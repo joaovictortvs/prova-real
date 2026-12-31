@@ -4,7 +4,7 @@ import { duracao, numero, porcento } from "@/lib/formato";
 import type { Periodo, Ponto } from "@/server/estudo/estatisticas";
 
 const PERIODOS: Record<Periodo, string> = { dia: "Dia", semana: "Semana", mes: "Mês" };
-const MEDIDAS = { questoes: "Questões", aproveitamento: "Aproveitamento", tempo: "Tempo de estudo" } as const;
+const MEDIDAS = { questoes: "Questões", aproveitamento: "Aproveitamento", tempo: "Tempo" } as const;
 type Medida = keyof typeof MEDIDAS;
 const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 const ALTURA = 220, TOPO = 14, BASE = 26, ESQ = 40;
@@ -51,7 +51,7 @@ export function Evolucao({ series }: { series: Record<Periodo, Ponto[]> }) {
   };
   const abas = <T extends string>(nome: string, o: Record<T, string>, v: T, mudar: (v: T) => void) => (
     <div role="group" aria-label={nome} className="inline-flex rounded-lg border border-linha p-0.5">
-      {(Object.entries(o) as [T, string][]).map(([k, r]) => <button key={k} aria-pressed={k === v} onClick={() => { mudar(k); setFoco(null); }} className={`min-h-8 rounded-md px-2.5 text-sm font-semibold ${k === v ? "bg-caneta-fraca text-caneta" : "text-tinta2 hover:text-tinta"}`}>{r}</button>)}
+      {(Object.entries(o) as [T, string][]).map(([k, r]) => <button key={k} aria-pressed={k === v} onClick={() => { mudar(k); setFoco(null); }} className={`min-h-8 whitespace-nowrap rounded-md px-2 sm:px-2.5 text-sm font-semibold ${k === v ? "bg-caneta-fraca text-caneta" : "text-tinta2 hover:text-tinta"}`}>{r}</button>)}
     </div>
   );
   return (
@@ -69,7 +69,7 @@ export function Evolucao({ series }: { series: Record<Periodo, Ponto[]> }) {
           </> : pontos.map((d, i) => <g key={d.inicio}>{medida === "tempo" ? coluna(x(i), 0, d.tempoSeg / 60, "var(--acertos)", true) : <>
             {coluna(x(i), 0, d.acertos, "var(--acertos)", !d.erros)}{coluna(x(i), d.acertos, d.acertos + d.erros, "var(--erros)", true)}
             {d.acertos > 0 && d.erros > 0 && <rect x={x(i) - col / 2} y={y(d.acertos) - 1} width={col} height="2" fill="var(--papel)" />}</>}</g>)}
-          {pontos.map((d, i) => ((pontos.length - 1 - i) % cada === 0 ? <text key={d.inicio} x={x(i)} y={ALTURA - 7} textAnchor="middle" fontSize="11.5" fill="var(--tinta2)">{curto(d.inicio, periodo)}</text> : null))}
+          {pontos.map((d, i) => ((pontos.length - 1 - i) % cada === 0 ? <text key={d.inicio} x={Math.min(x(i), largura - 18)} y={ALTURA - 7} textAnchor="middle" fontSize="11.5" fill="var(--tinta2)">{curto(d.inicio, periodo)}</text> : null))}
           {vazio && <text x={(largura + ESQ) / 2} y={TOPO + util / 2} textAnchor="middle" fontSize="14" fill="var(--tinta2)">Sem respostas neste período</text>}
         </svg>
         {p && foco !== null && (

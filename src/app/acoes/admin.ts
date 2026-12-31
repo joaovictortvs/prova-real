@@ -2,6 +2,7 @@
 import { revalidatePath } from "next/cache";
 import { db, importacoes } from "@/db";
 import { exigirAdmin } from "@/server/contas/sessao";
+import { limparCacheDeOpcoes } from "@/server/estudo/questoes";
 import { mensagens, questaoSchema } from "@/server/importacao/formato";
 import { editarQuestao, ErroDeArquivo, importar, lerArquivo, type ResultadoImportacao } from "@/server/importacao/servico";
 import type { Estado } from "./contas";
@@ -17,6 +18,7 @@ export async function importarArquivo(fd: FormData, simular: boolean): Promise<E
     const resultado = await importar(lerArquivo(arquivo.name, await arquivo.text()), { simular });
     if (!simular) {
       await db.insert(importacoes).values({ usuarioId: u.id, arquivo: arquivo.name, ...resultado });
+      limparCacheDeOpcoes();
       revalidatePath("/admin");
     }
     return { simulado: simular, resultado };
@@ -43,6 +45,7 @@ export async function salvarQuestao(id: number, _: Estado, fd: FormData): Promis
   const q = questaoSchema.safeParse(lerQuestao(fd));
   if (!q.success) return { erro: mensagens(q.error) };
   try { await editarQuestao(id, q.data); } catch (e) { if (e instanceof ErroDeArquivo) return { erro: e.message }; throw e; }
+  limparCacheDeOpcoes();
   revalidatePath(`/questoes/${id}`);
   return { ok: "Questão salva." };
 }
@@ -57,6 +60,7 @@ export async function cadastrarQuestao(_: Estado, fd: FormData): Promise<Estado>
     questoes: [lerQuestao(fd)],
   }]);
   if (r.erros.length) return { erro: r.erros.map((e) => e.mensagem).join("; ") };
+  limparCacheDeOpcoes();
   revalidatePath("/admin");
   if (fd.get("depois") === "outra") return { ok: r.criadas ? "Questão cadastrada. Os dados da prova foram mantidos para a próxima." : "Já existia uma questão com esse número nesta prova. Ela foi atualizada." };
   return { destino: "/admin/questoes" };

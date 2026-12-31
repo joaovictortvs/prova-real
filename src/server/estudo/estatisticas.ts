@@ -2,6 +2,7 @@ import { sql, type SQL } from "drizzle-orm";
 import { db } from "@/db";
 import { DIA, pesoDeEstudo } from "@/lib/revisao";
 import { diaIso, FUSO } from "@/lib/formato";
+import { SEM_ASSUNTO } from "@/lib/rotulos";
 import { DE } from "./questoes";
 
 export type Grupo = { id: number; nome: string; detalhe: string | null; total: number; acertos: number };
@@ -66,11 +67,13 @@ export async function analisar(usuarioId: string): Promise<Analise> {
   ]);
   const incidencia = new Map(inc.map((i) => [i.id, i.n]));
   const maior = Math.max(1, ...incidencia.values());
-  const avaliaveis = grupos.filter((g) => g.total >= MINIMO_ANALISE);
+  // "Assunto não classificado" não é um conteúdo que se possa estudar.
+  const definidos = grupos.filter((g) => g.nome !== SEM_ASSUNTO);
+  const avaliaveis = definidos.filter((g) => g.total >= MINIMO_ANALISE);
   const fracos = avaliaveis.filter((g) => g.acertos / g.total < 0.7)
     .map((g) => { const n = incidencia.get(g.id) ?? 0; return { ...g, incidencia: n, peso: pesoDeEstudo(g.acertos, g.total, n / maior) }; })
     .sort((a, b) => b.peso - a.peso).slice(0, 5);
-  const dominados = grupos.filter((g) => g.total >= MINIMO_DOMINIO && g.acertos / g.total >= 0.8).sort((a, b) => b.acertos / b.total - a.acertos / a.total || b.total - a.total);
+  const dominados = definidos.filter((g) => g.total >= MINIMO_DOMINIO && g.acertos / g.total >= 0.8).sort((a, b) => b.acertos / b.total - a.acertos / a.total || b.total - a.total);
   return { fracos, dominados, insuficiente: avaliaveis.length === 0 };
 }
 

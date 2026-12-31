@@ -13,6 +13,7 @@ export type FiltroSalvo = { id: number; nome: string; filtros: Filtros };
 
 export function PainelFiltros({ opcoes, inicial, salvos, incluirDesatualizadas }: { opcoes: Opcoes; inicial: Filtros; salvos: FiltroSalvo[]; incluirDesatualizadas: boolean }) {
   const [f, setF] = useState(inicial);
+  const [aberto, setAberto] = useState(false);
   const [nome, setNome] = useState<string | null>(null);
   const [erro, setErro] = useState<string | null>(null);
   const [pendente, iniciar] = useTransition();
@@ -32,7 +33,10 @@ export function PainelFiltros({ opcoes, inicial, salvos, incluirDesatualizadas }
           <input type="search" className="entrada" placeholder="Buscar no enunciado ou pelo código, como Q120" aria-label="Buscar questões" value={f.q ?? ""} onChange={(e) => setF({ ...f, q: e.target.value || undefined })} />
           <button className="botao botao-principal" disabled={pendente}>{pendente ? "Buscando…" : "Buscar"}</button>
         </div>
+        <button type="button" className="botao botao-neutro w-full sm:hidden" aria-expanded={aberto} aria-controls="campos-filtro" onClick={() => setAberto(!aberto)}>{aberto ? "Ocultar filtros" : contarFiltros(f) ? `Filtros (${contarFiltros(f)})` : "Filtros"}</button>
+        <div id="campos-filtro" className={aberto ? "max-sm:mt-4" : "max-sm:hidden"}>
         <CamposFiltro opcoes={opcoes} valor={f} aoMudar={setF} incluirDesatualizadas={incluirDesatualizadas} />
+        </div>
         <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-linha pt-4">
           <button className="botao botao-principal" disabled={pendente}>{mudou ? "Aplicar filtros" : "Filtrar questões"}</button>
           {contarFiltros(f) > 0 && <>

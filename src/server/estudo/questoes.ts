@@ -109,3 +109,15 @@ export async function opcoesDeFiltro(): Promise<Opcoes> {
   ]);
   return { banca, categoria, orgao, uf, municipio, concurso, prova, cargo, disciplina, assunto, anos: [anos.rows[0]!.de, anos.rows[0]!.ate] };
 }
+
+let cache: { em: number; opcoes: Promise<Opcoes> } | null = null;
+/** As opções só mudam com importações; um minuto de cache poupa a consulta mais cara. */
+export function opcoesEmCache(): Promise<Opcoes> {
+  if (!cache || Date.now() - cache.em > 60_000) {
+    const opcoes = opcoesDeFiltro();
+    cache = { em: Date.now(), opcoes };
+    opcoes.catch(() => { cache = null; });
+  }
+  return cache.opcoes;
+}
+export const limparCacheDeOpcoes = () => { cache = null; };

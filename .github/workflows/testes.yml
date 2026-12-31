@@ -1,0 +1,25 @@
+name: Testes
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: { POSTGRES_USER: provareal, POSTGRES_PASSWORD: provareal, POSTGRES_DB: provareal }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U provareal" --health-interval 3s --health-retries 20
+    env:
+      DATABASE_URL: postgres://provareal:provareal@localhost:5432/provareal
+      TEST_DATABASE_URL: postgres://provareal:provareal@localhost:5432/provareal_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck && npm run lint
+      - run: PGPASSWORD=provareal createdb -h localhost -U provareal provareal_test
+      - run: npm test
+      - run: npm run db:migrar && npm run db:semear
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e

@@ -7,7 +7,7 @@ import { db, filtrosSalvos } from "@/db";
 import { lerUrl, paraUrl } from "@/lib/filtros";
 import { plural } from "@/lib/formato";
 import { exigirUsuario } from "@/server/contas/sessao";
-import { listarQuestoes, opcoesDeFiltro } from "@/server/estudo/questoes";
+import { listarQuestoes, opcoesEmCache } from "@/server/estudo/questoes";
 
 export const metadata: Metadata = { title: "Questões" };
 
@@ -20,7 +20,7 @@ export default async function Questoes({ searchParams }: { searchParams: Promise
   const padrao = u.preferencias.ocultarDesatualizadas ? "nao" : undefined;
   const [{ total, questoes }, opcoes, salvos] = await Promise.all([
     listarQuestoes({ ...filtros, desatualizadas: filtros.desatualizadas ?? padrao }, u.id, pagina, porPagina),
-    opcoesDeFiltro(),
+    opcoesEmCache(),
     db.select({ id: filtrosSalvos.id, nome: filtrosSalvos.nome, filtros: filtrosSalvos.filtros }).from(filtrosSalvos).where(eq(filtrosSalvos.usuarioId, u.id)).orderBy(asc(filtrosSalvos.nome)),
   ]);
   const chave = paraUrl(filtros, { pagina });

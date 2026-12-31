@@ -15,7 +15,7 @@ export function Prioridades({ analise }: { analise: Analise }) {
             <p className="font-bold leading-snug">{f.nome}</p>
             <p className="text-sm text-tinta2">{f.detalhe}. {porcento(f.acertos, f.total)} de acertos em {plural(f.total, "resposta", "respostas")}; {plural(f.incidencia, "questão", "questões")} deste assunto no banco.</p>
           </div>
-          <Link className="botao botao-neutro shrink-0" href={`/questoes${paraUrl({ assunto: [f.id] })}`} aria-label={`Praticar ${f.nome}`}>Praticar</Link>
+          <Link className="botao botao-neutro shrink-0 self-center" href={`/questoes${paraUrl({ assunto: [f.id] })}`} aria-label={`Praticar ${f.nome}`}>Praticar</Link>
         </li>
       ))}
     </ol>

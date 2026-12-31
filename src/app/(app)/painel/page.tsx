@@ -25,7 +25,7 @@ export default async function Painel() {
       <Cabecalho titulo={`Olá, ${u.nome.split(" ")[0]}`} texto={r.total ? undefined : "Comece resolvendo algumas questões. O painel passa a mostrar sua evolução já na primeira resposta."}>
         <Link className="botao botao-neutro" href="/simulados/novo">Novo simulado</Link><Link className="botao botao-principal" href="/questoes">Resolver questões</Link>
       </Cabecalho>
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+      <div className="grid gap-5 lg:grid-cols-2">
         <section className="rounded-[10px] border border-cartao bg-cartao-fundo p-5">
           <h2 className="font-bold">Meta de hoje</h2>
           <p className="mt-0.5 text-sm text-tinta2">{r.hoje >= meta ? `Meta cumprida, com ${plural(r.hoje, "questão resolvida", "questões resolvidas")}.` : `${r.hoje} de ${plural(meta, "questão", "questões")}.`} {r.sequencia > 1 ? `Você estudou ${r.sequencia} dias seguidos.` : ""}</p>

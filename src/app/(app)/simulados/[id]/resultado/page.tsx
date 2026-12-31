@@ -36,7 +36,7 @@ export default async function Resultado({ params, searchParams }: { params: Prom
         <Link className="botao botao-neutro" href="/simulados">Meus simulados</Link>
         <Link className="botao botao-principal" href={n("errada") ? "/simulados/novo?modo=revisao" : "/simulados/novo"}>{n("errada") ? "Criar simulado de revisão" : "Novo simulado"}</Link>
       </Cabecalho>
-      <div className="grid gap-5 lg:grid-cols-2">
+      <div className="grid items-start gap-5 lg:grid-cols-2">
         <Secao titulo="Seu resultado">
           <p className="text-5xl font-bold tracking-tight">{porcento(n("certa"), validas)}</p>
           <p className="mt-1 text-tinta2">{plural(n("certa"), "acerto", "acertos")} em {plural(validas, "questão", "questões")}.</p>

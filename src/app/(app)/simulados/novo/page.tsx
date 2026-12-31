@@ -6,7 +6,7 @@ import { Cabecalho, Vazio } from "@/componentes/ui";
 import { db, filtrosSalvos } from "@/db";
 import { lerUrl, paraUrl } from "@/lib/filtros";
 import { exigirUsuario } from "@/server/contas/sessao";
-import { opcoesDeFiltro } from "@/server/estudo/questoes";
+import { opcoesEmCache } from "@/server/estudo/questoes";
 import { bancoDeRevisao } from "@/server/estudo/revisao";
 
 export const metadata: Metadata = { title: "Novo simulado" };
@@ -22,7 +22,7 @@ export default async function NovoSimulado({ searchParams }: { searchParams: Pro
   const modo = params.modo === "aleatorio" || params.modo === "revisao" ? params.modo : "personalizado";
   const filtros = lerUrl(params);
   const [opcoes, salvos, revisao] = await Promise.all([
-    opcoesDeFiltro(),
+    opcoesEmCache(),
     db.select({ id: filtrosSalvos.id, nome: filtrosSalvos.nome, filtros: filtrosSalvos.filtros }).from(filtrosSalvos).where(eq(filtrosSalvos.usuarioId, u.id)).orderBy(asc(filtrosSalvos.nome)),
     bancoDeRevisao(u.id),
   ]);

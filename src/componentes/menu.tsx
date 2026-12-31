@@ -21,7 +21,7 @@ export function Menu({ nome, admin, vencidas }: { nome: string; admin: boolean; 
         <Link href="/painel"><Marca /></Link>
         <button className="botao botao-neutro !px-3" onClick={() => setAberto(!aberto)} aria-expanded={aberto} aria-controls="menu">{aberto ? <X size={18} /> : <Icone size={18} />} Menu</button>
       </div>
-      <aside id="menu" className={`${aberto ? "flex" : "hidden"} fixed inset-x-0 bottom-0 top-[61px] z-30 flex-col overflow-y-auto border-r border-linha bg-papel px-3 py-4 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-64 lg:py-6`}>
+      <aside id="menu" className={`${aberto ? "flex" : "hidden"} fixed inset-x-0 bottom-0 top-[61px] z-30 flex-col overflow-y-auto border-r border-linha bg-papel px-3 py-4 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-[17.5rem] lg:shrink-0 lg:py-6`}>
         <Link href="/painel" className="mb-7 hidden px-3 lg:block"><Marca /></Link>
         <nav aria-label="Principal">
           <ul className="space-y-1">
@@ -31,7 +31,7 @@ export function Menu({ nome, admin, vencidas }: { nome: string; admin: boolean; 
                 <li key={href}>
                   <Link href={href} onClick={() => setAberto(false)} aria-current={ativo ? "page" : undefined}
                     className={`flex min-h-10 items-center gap-3 rounded-lg px-3 font-medium ${ativo ? "bg-caneta-fraca font-semibold text-caneta" : "text-tinta2 hover:bg-fundo hover:text-tinta"}`}>
-                    <Ic size={18} aria-hidden />{rotulo}
+                    <Ic size={18} className="shrink-0" aria-hidden />{rotulo}
                     {href === "/revisao" && vencidas > 0 && <span className="ml-auto rounded-full bg-caneta px-2 text-xs font-bold leading-5 text-sobre-caneta" title="Assuntos para revisar hoje">{vencidas}<span className="sr-only"> para revisar hoje</span></span>}
                   </Link>
                 </li>
