@@ -1,0 +1,980 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJDFT 2022",
+  "ano": 2022,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça do Distrito Federal e dos Territórios",
+   "sigla": "TJDFT",
+   "categoria": "tribunal",
+   "esfera": "federal",
+   "uf": "DF",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJDFT 2022 – Analista Judiciário - Análise de Sistemas",
+  "cargo": "Analista Judiciário - Análise de Sistemas",
+  "ano": 2022,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Justiça é consciência, não uma consciência pessoal, mas a consciência de toda a humanidade. Aqueles que reconhecem claramente a voz de suas próprias consciências normalmente reconhecem também a voz da justiça.” (Alexander Solzhenitsyn)\n\nA afirmação que está de acordo com a estruturação e a significação desse pensamento é:",
+   "alternativas": {
+    "A": "a conjunção “mas” mostra uma oposição entre “consciência” e “consciência de toda a humanidade”;",
+    "B": "ao dizer que justiça é a consciência de toda a humanidade, o autor mostra uma marca da justiça: a imparcialidade;",
+    "C": "o segmento “não uma consciência pessoal” corrige o erro do emprego do termo “consciência” no trecho anterior;",
+    "D": "o segundo período amplia a informação do texto, uma espécie de consequência da afirmação anterior;",
+    "E": "o termo “normalmente” indica que o processo de reconhecimento ocorre de forma particular em cada cidadão."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Quando se julga por indução e sem o necessário conhecimento dos fatos, às vezes chega-se a ser injusto até mesmo com os malfeitores.”\n\nO raciocínio abaixo que deve ser considerado como indutivo é:",
+   "alternativas": {
+    "A": "Os funcionários públicos folgam amanhã, por isso meu marido ficará em casa;",
+    "B": "Todos os juízes procuram julgar corretamente, por isso é o que ele também procura;",
+    "C": "Nos dias de semana os mercados abrem, por isso deixarei para comprar isso amanhã;",
+    "D": "No inverno, chove todos os dias, por isso vou comprar um guarda-chuva;",
+    "E": "Ontem nevou bastante, por isso as estradas devem estar intransitáveis."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Todos aqueles que devem deliberar sobre quaisquer questões devem manter-se imunes ao ódio e à simpatia, à ira e ao sentimentalismo.”\n\nTratando-se de um pensamento dirigido àqueles que julgam, o seu autor recomenda que eles:",
+   "alternativas": {
+    "A": "pratiquem a caridade em relação ao próximo;",
+    "B": "deixem de lado, no julgamento, questões pessoais;",
+    "C": "não abandonem o sentimento ao julgarem;",
+    "D": "considerem sempre a realidade do próximo;",
+    "E": "privilegiem sempre a verdade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Chegaram todos atrasados; além disso, não trouxeram as encomendas.\n\nNessa frase, aparece o conector “além disso” com valor de adição; a frase abaixo em que NÃO há um conector do mesmo valor aditivo é:",
+   "alternativas": {
+    "A": "Além de usar máscara, os passageiros dos ônibus deviam estar mais separados uns dos outros;",
+    "B": "Ainda por cima, as pessoas parecem considerar que a pandemia já acabou;",
+    "C": "Corria o risco de contrair a doença e mesmo assim não se importava;",
+    "D": "Nem a máscara nem o álcool protegem integralmente contra a Covid;",
+    "E": "Não só a pandemia não terminou, como também novas cepas são esperadas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Conectores e relações lógicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“A arte de interrogar não é tão fácil como se pensa. É mais uma arte de mestres do que discípulos; é preciso já ter aprendido muitas coisas para saber perguntar o que não se sabe.”\n\nA frase abaixo que mostra uma interrogação, ainda que indireta, é:",
+   "alternativas": {
+    "A": "Sei o porquê de ele ter chegado atrasado;",
+    "B": "Vi quando o táxi capotou;",
+    "C": "Desconheço onde ele mora;",
+    "D": "Vi como ela fez isso;",
+    "E": "Queria conhecer todas as respostas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“E da minha fidelidade não se deveria duvidar; pois, tendo-a sempre observado, não devo aprender a rompê-la agora; e quem foi fiel e bom por quarenta e três anos, como eu, não deve poder mudar de natureza: da minha fidelidade e da minha bondade é testemunha a minha pobreza.”\n\nNesse pensamento, o autor utiliza os adjetivos “fiel e bom” e, em seguida, os substantivos correspondentes “fidelidade” e “bondade”.\n\nA opção abaixo em que os dois adjetivos citados mostram substantivos adequados é:",
+   "alternativas": {
+    "A": "sensato e esperto / sensatez e espertez;",
+    "B": "claro e escuro / clareza e escureza;",
+    "C": "alto e gordo / altura e magrura;",
+    "D": "fundo e profundo / fundeza e profundeza;",
+    "E": "liso e áspero / lisibilidade e asperidade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Classes de palavras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Não há nada que demonstre tão bem a grandeza e a potência da inteligência humana, nem a superioridade e a nobreza do homem, como o fato de ele poder conhecer, compreender por completo e sentir fortemente a sua pequenez.”\n\nOs termos desse pensamento mostram paralelismo perfeito nos seguintes segmentos:",
+   "alternativas": {
+    "A": "“Não há nada” / “como o fato”;",
+    "B": "“que demonstre” / “de ele poder conhecer”;",
+    "C": "“a grandeza e a potência da inteligência humana” / “a superioridade e a nobreza do homem”;",
+    "D": "“poder conhecer” / “compreender por completo”;",
+    "E": "“como o fato de ele poder conhecer” / “compreender por completo e sentir fortemente”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“A liberdade, como a vida, só a merece quem deve conquistá-la a cada dia!”\n\nEssa frase exemplifica um caso de linguagem figurada que é um(a):",
+   "alternativas": {
+    "A": "pleonasmo, com a repetição da palavra “liberdade” por meio do pronome pessoal em “a merece”;",
+    "B": "hipérbole, com a expressão “deve conquistá-la a cada dia”, já que indica um exagero;",
+    "C": "elipse do termo “liberdade” no segmento “só a merece quem deve conquistá-la”;",
+    "D": "ironia na comparação “como a vida”, igualando duas realidades muito diferentes: a liberdade e a vida;",
+    "E": "anacoluto com o termo inicial “liberdade”, já que ele não mostra continuidade sintática na frase."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Figuras e funções da linguagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Os regimes que reprimem a liberdade da palavra, por se incomodarem com a liberdade que ela difunde, fazem como as crianças que fecham os olhos para não serem vistas.”\n\nSobre esse pensamento, é correto afirmar que:",
+   "alternativas": {
+    "A": "o segmento “que reprimem a liberdade da palavra” explica o termo anterior;",
+    "B": "o termo “da palavra” marca o paciente de “liberdade”;",
+    "C": "“por se incomodarem com a liberdade que ela difunde” indica a consequência da repressão da liberdade da palavra;",
+    "D": "a comparação com as crianças marca uma atitude infantil dos regimes citados;",
+    "E": "“que fecham os olhos para não serem vistas” mostra uma ação claramente irracional."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Também leio livros, muitos livros: mas com eles aprendo menos do que com a vida. Apenas um livro me ensinou muito: o dicionário. Oh, o dicionário, adoro-o. Mas também adoro a estrada, um dicionário muito mais maravilhoso.”\n\nDepreende-se desse pensamento que seu autor:",
+   "alternativas": {
+    "A": "nada aprende com os livros, com exceção do dicionário;",
+    "B": "deve tudo que conhece ao dicionário;",
+    "C": "adquire conhecimentos com as viagens que realiza;",
+    "D": "conhece o mundo por meio da experiência de vida;",
+    "E": "constatou que os dicionários registram o melhor da vida."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O prefeito do Município Alfa decidiu promover uma ampla reestruturação da Administração pública indireta. Para tanto, decidiu que fosse elaborado um estudo preliminar, de modo a delinear os contornos gerais de: (1) duas entidades com personalidade jurídica própria, para a execução dos serviços públicos de limpeza urbana e de administração de cemitérios públicos; e (2) de órgãos específicos, a serem criados no âmbito da Secretaria de Saúde e da Secretaria de Ordem Pública, de modo a aumentar a especialização e, consequentemente, o nível de eficiência estatal.\n\nÉ correto afirmar que:",
+   "alternativas": {
+    "A": "em (1) são mencionados exemplos de descentralização administrativa por especificação e em (2) de descentralização administrativa por serviços;",
+    "B": "em (1) são mencionados exemplos de desconcentração administrativa por especificação e em (2) de desconcentração administrativa por serviços;",
+    "C": "em (1) são mencionados exemplos de descentralização administrativa por serviços e em (2) de desconcentração administrativa;",
+    "D": "em (1) são mencionados exemplos de desestatização por serviços e em (2) de descentralização administrativa por eficiência;",
+    "E": "em (1) são mencionados exemplos de desestatização por serviços e em (2) de estatização por padrão de eficiência."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, servidora pública federal, foi aposentada por incapacidade permanente. Após algum tempo, junta médica oficial declarou insubsistentes os motivos da aposentadoria.\n\nComo Maria estava plenamente apta ao exercício das funções que sempre desempenhou, deve ocorrer o(a) seu/sua:",
+   "alternativas": {
+    "A": "aproveitamento;",
+    "B": "reintegração;",
+    "C": "readaptação;",
+    "D": "recondução;",
+    "E": "reversão."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana, jovem e renomada escritora de livros infantis, faleceu. O mais velho dos seus herdeiros, com 18 anos de idade, preocupado com a situação dos livros, que geravam uma elevada renda para Joana, questionou um advogado a respeito da proteção constitucional oferecida a direitos dessa natureza.\n\nO advogado respondeu, corretamente, que o direito de utilização, publicação ou reprodução das obras de Joana pertence:",
+   "alternativas": {
+    "A": "de modo exclusivo e em caráter perpétuo, aos herdeiros;",
+    "B": "de modo exclusivo e pelo tempo que a lei fixar, aos herdeiros;",
+    "C": "ao poder público, não aos herdeiros, que têm assegurado o direito de participação nos lucros obtidos;",
+    "D": "ao público em geral, não aos herdeiros, que têm assegurado o direito de participação nos lucros obtidos;",
+    "E": "aos herdeiros, ao poder público e ao público em geral, assegurando-se aos primeiros o direito de participação nos lucros."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Lei federal nº XX impôs a todos os cidadãos determinada obrigação de caráter cívico, a ser cumprida em certos períodos por aqueles que fossem sorteados. João, em razão de suas convicções políticas, decidiu que não iria cumprir a obrigação.\n\nÀ luz da sistemática constitucional, João:",
+   "alternativas": {
+    "A": "não poderá sofrer consequência desfavorável, por ter exercido plenamente a sua liberdade de consciência, que não pode ser afrontada pelo poder público, sob pena de violação à dignidade da pessoa humana;",
+    "B": "preservará o direito de votar, mas ficará inelegível, consequência que será afastada caso cumpra a prestação alternativa fixada em lei;",
+    "C": "deverá cumprir a prestação alternativa fixada em lei e, caso se recuse, terá a cidadania suspensa em suas acepções ativa e passiva;",
+    "D": "terá os direitos políticos suspensos, os quais serão restabelecidos caso cumpra a prestação alternativa fixada em lei;",
+    "E": "deverá cumprir a prestação alternativa fixada em lei e, caso se recuse, ficará inelegível."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após grande mobilização dos servidores públicos do Estado Alfa, foi promulgada a Lei estadual nº XX. De acordo com esse diploma normativo, os servidores públicos, titulares de cargos de provimento efetivo, que ocupassem cargos em comissão por um período mínimo de oito anos consecutivos, fariam jus à incorporação do respectivo valor à remuneração do cargo efetivo.\n\nIrresignado com o teor da Lei estadual nº XX, o governador do Estado solicitou que fosse analisada a sua compatibilidade com a ordem constitucional, concluindo-se, corretamente, que esse diploma normativo é:",
+   "alternativas": {
+    "A": "inconstitucional, pois é vedada a incorporação de vantagens vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo;",
+    "B": "inconstitucional, pois a não extensão do benefício da incorporação às vantagens vinculadas ao exercício de função de confiança caracteriza distinção arbitrária;",
+    "C": "inconstitucional, pois somente as vantagens vinculadas ao exercício de função de confiança podem ser incorporadas à remuneração do cargo efetivo;",
+    "D": "constitucional, desde que seja assegurada a incorporação proporcional da vantagem caso os oito anos consecutivos não sejam integralizados;",
+    "E": "constitucional, pois a incorporação das vantagens recebidas pelo servidor público por longos períodos é um imperativo de segurança jurídica."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, servidor público federal ocupante de cargo efetivo, no exercício das funções, opôs resistência injustificada ao andamento de documento e processo.\n\nDe acordo com o regime jurídico disciplinar da Lei nº 8.112/1990, que lhe é aplicável, observadas as cautelas procedimentais legais, em tese, João, que até então nunca havia praticado qualquer infração funcional, está sujeito à sanção de:",
+   "alternativas": {
+    "A": "advertência, que terá seu registro cancelado, após o decurso de três anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar;",
+    "B": "suspensão, que terá seu registro cancelado, após o decurso de três anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar;",
+    "C": "suspensão, que terá seu registro cancelado, após o decurso de cinco anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar;",
+    "D": "demissão, que terá seu registro cancelado, após o decurso de três anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar;",
+    "E": "demissão, que terá seu registro cancelado, após o decurso de cinco anos de efetivo exercício, se João não houver, nesse período, praticado nova infração disciplinar."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em matéria de composição do primeiro grau de jurisdição no Distrito Federal, de acordo com a Lei nº 11.697/2008, que dispõe sobre a Organização Judiciária do Distrito Federal e dos Territórios:",
+   "alternativas": {
+    "A": "a Magistratura de primeiro grau do Distrito Federal compõe-se apenas de juízes de direito;",
+    "B": "o Tribunal de Justiça não poderá remanejar Varas dentre as Circunscrições Judiciárias;",
+    "C": "a especialização de Varas ocorre após votação dos juízes de primeiro grau e mediante estudo técnico;",
+    "D": "a especialização de Varas é ato privativo do presidente do Tribunal, sendo desnecessário estudo técnico;",
+    "E": "o Tribunal de Justiça poderá utilizar, como critério para criação de novas Circunscrições Judiciárias, as Regiões Administrativas do Distrito Federal, mediante Resolução."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, dar posse aos servidores do quadro do Tribunal de Justiça e àqueles investidos em cargo em comissão é atribuição administrativa do:",
+   "alternativas": {
+    "A": "presidente do Tribunal;",
+    "B": "governador do Estado;",
+    "C": "primeiro vice-presidente do Tribunal;",
+    "D": "corregedor do Tribunal;",
+    "E": "secretário de Estado de Administração."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Lei nº 11.697/2008, que dispõe sobre a Organização Judiciária do Distrito Federal e dos Territórios, estabelece que aos juízes de direito cabe, além de processar e julgar os feitos de sua competência:",
+   "alternativas": {
+    "A": "inspecionar os serviços cartorários, informando, mensalmente, ao corregedor o resultado das inspeções;",
+    "B": "nomear servidores para cargo em comissão e função de confiança na respectiva Secretaria;",
+    "C": "conceder a delegação para o exercício da atividade notarial e de registro, bem como extingui-la, na respectiva comarca;",
+    "D": "aplicar aos servidores que lhes sejam subordinados penalidades disciplinares que não excedam a trinta dias de suspensão;",
+    "E": "regular a atividade do depositário público, dispondo sobre as formas de controle dos bens em depósito, bem como as atividades dos contadores-partidores e distribuidores."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No âmbito do Tribunal de Justiça do Distrito Federal e dos Territórios, tramita ação que tem por objeto a declaração de ilegalidade de greve de servidores distritais não regidos pela legislação trabalhista.\n\nConsoante dispõe o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, o processo e julgamento de ações como a mencionada compete:",
+   "alternativas": {
+    "A": "ao Conselho Especial;",
+    "B": "à Câmara de Uniformização;",
+    "C": "ao presidente do Tribunal;",
+    "D": "às Turmas Cíveis;",
+    "E": "às Câmaras Cíveis."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJDFT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Júlio está desenvolvendo uma aplicação e precisa implementar um mecanismo de desfazer/refazer de um editor de texto utilizando o algoritmo LIFO (Last In, First Out).\n\nPara implementar o algoritmo LIFO, Júlio deve usar a estrutura de dados:",
+   "alternativas": {
+    "A": "fila;",
+    "B": "pilha;",
+    "C": "árvore;",
+    "D": "nó folha;",
+    "E": "tabela hash."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Java a seguir.\nimport java.util.Arrays;\nclass xSort {\nvoid xsort(int array[]) {\nint size = array.length;\nfor (int step = 1; step < size; step++) {\nint key = array[step];\nint j = step - 1;\nwhile (j >= 0 && key < array[j]) {\narray[j + 1] = array[j];\n--j;\n}\narray[j + 1] = key;\nSystem.out.println(Arrays.toString(array));\n}\n}\npublic static void main(String args[]) {\nint[] data = { 2, 5, 1, 4, 3 };\nxSort is = new xSort();\nis.xsort(data);\n}\n}\nConsidere a seguinte saída no terminal após a execução do código Java apresentado:\n[2, 5, 1, 4, 3]\n[1, 2, 5, 4, 3]\n[1, 2, 4, 5, 3]\n[1, 2, 3, 4, 5]\nO algoritmo de ordenação implementado no código Java apresentado é o:",
+   "alternativas": {
+    "A": "Bubble Sort;",
+    "B": "Selection Sort;",
+    "C": "Insertion Sort;",
+    "D": "Merge Sort;",
+    "E": "Quick Sort."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "PedidosSemEstresse é uma aplicação Web destinada a digitalizar o processo de pedidos de serviços de um órgão da administração pública. A interface de PedidosSemEstresse utilizada pelos usuários faz chamadas a uma API RESTful e não utiliza facilidades de login único (single sign-on – SSO). Recentemente, o usuário interno João utilizou suas próprias credenciais com privilégios somente de execução de métodos GET para explorar vulnerabilidades e teve acesso direto a API RESTful. Assim, João fez chamadas a métodos POST com sucesso.\n\nCom base no OWASP Top Ten, a vulnerabilidade explorada por João é da categoria:",
+   "alternativas": {
+    "A": "Injection;",
+    "B": "Broken Access Control;",
+    "C": "Software and Data Integrity Failures;",
+    "D": "Vulnerable and Outdated Components;",
+    "E": "Identification and Authentication Failures."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em User Interface (UI), Formulário é um grupo de controles de entrada relacionados que permite que os usuários forneçam dados ou configurem opções. O Input está entre os componentes de entrada de dados mais utilizados e pode fazer uso de Placeholders.\n\nO uso de Placeholders pode proporcionar mais clareza no design pois eles:",
+   "alternativas": {
+    "A": "agrupam elementos em formulários;",
+    "B": "dispensam a utilização de máscaras;",
+    "C": "geram rótulos dinâmicos tais como Legends;",
+    "D": "são acionáveis pelos usuários em caso de dúvidas;",
+    "E": "fornecem dicas e exemplos sobre o dado correto a ser inserido."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Mateus configurou um pipeline CI/CD para o projeto TJApp no GitLab. O repositório de TJApp denomina-se TJAppRepo. Mateus precisou controlar o comportamento do pipeline de TJApp condicionando o início de sua execução aos eventos de push de tags para o TJAppRepo.\nPara aplicar essa condição ao pipeline de TJApp, Mateus precisou modificar o arquivo .gitlab-ci.yml na raiz de TJAppRepo, adicionando uma regra na seção:",
+   "alternativas": {
+    "A": "default;",
+    "B": "include;",
+    "C": "stages;",
+    "D": "variables;",
+    "E": "workflow."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de analista de sistemas está desenvolvendo o software ProgramaTJ aplicando a metodologia Lean. A equipe decidiu implementar apenas as funcionalidades formalmente requisitadas pelo cliente, evitando adicionar qualquer funcionalidade extra à ProgramaTJ por conta própria.\n\nEssa decisão da equipe remete, de forma direta, ao princípio da metodologia Lean para o desenvolvimento de software de:",
+   "alternativas": {
+    "A": "otimização do todo;",
+    "B": "adiar comprometimento;",
+    "C": "eliminação de desperdícios;",
+    "D": "respeitar as pessoas;",
+    "E": "criação de conhecimento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de analista de sistemas Alfa aplica o DevSecOps ativamente em seu processo de desenvolvimento de software.\n\nTodos os membros da equipe Alfa são incentivados a se preocuparem com a segurança do software de forma proativa desde o início do processo de desenvolvimento, aplicando diretamente a prática DevSecOps:",
+   "alternativas": {
+    "A": "shift left;",
+    "B": "rastreabilidade;",
+    "C": "auditabilidade;",
+    "D": "visibilidade;",
+    "E": "bug bounty."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista de sistemas Bravo desenvolveu o webservice TJService para o TJDFT sem mecanismos de controle de segurança. A comunicação de TJService ocorre conforme especificações do protocolo SOAP (Simple Object Access Protocol). A fim de proteger a troca de mensagens de TJService, Bravo foi orientado pelo TJDFT a implementar o suporte à autenticação baseada em token.\n\nOs mecanismos de proteção de mensagens SOAP baseados em token que Bravo deve implementar são definidos na especificação Web Services:",
+   "alternativas": {
+    "A": "Dynamic Discovery;",
+    "B": "Addressing;",
+    "C": "Reliable Messaging;",
+    "D": "Security;",
+    "E": "Make Connection."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista de sistemas Pedro desenvolveu o webservice RService aplicando o estilo de arquitetura REST (Representational State Transfer). As aplicações clientes que utilizam o RService são desenvolvidas de forma desacoplada e dissociada de RService e manipulam os recursos de RService através de representações transferidas em mensagens autodescritivas.\n\nPara habilitar a independência no desenvolvimento de aplicações clientes com o uso de representações em mensagens autodescritivas, Pedro aplicou em RService o princípio REST:",
+   "alternativas": {
+    "A": "arquitetura cliente-servidor;",
+    "B": "código sob demanda;",
+    "C": "interface uniforme;",
+    "D": "sistema em camadas;",
+    "E": "capacidade de cache."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação à tabela TURFE, descrita anteriormente, o comando SQL que exibe, para cada páreo, somente o cavalo vencedor com o respectivo tempo é:",
+   "alternativas": {
+    "A": "select pareo, cavalo, tempo\n   from TURFE\n   where not exists\n   (select * from TURFE t\n   where t.pareo = TURFE.pareo\n   and t.tempo < TURFE.tempo)",
+    "B": "select pareo, cavalo, tempo\n   from TURFE\n   where exists\n   (select * from TURFE t\n   where t.pareo = TURFE.pareo\n   and t.tempo > TURFE.tempo)",
+    "C": "select pareo, cavalo, tempo\n   from TURFE\n   where not exists\n   (select * from TURFE t\n   where t.pareo <> TURFE.pareo\n   and t.tempo = TURFE.tempo)",
+    "D": "select pareo, cavalo, tempo\n   from TURFE\n   where exists\n   (select * from TURFE t\n   where t.pareo = TURFE.pareo\n   and t.tempo < TURFE.tempo)",
+    "E": "select pareo, cavalo, tempo\n   from TURFE\n   where not exists\n   (select * from TURFE t\n   where t.pareo = TURFE.pareo\n   and t.tempo <> TURFE.tempo)"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação à tabela TURFE, descrita anteriormente, analise o comando SQL a seguir.\nselect distinct cavalo\nfrom TURFE t1\nwhere not exists\n(select * from TURFE t2, TURFE t3\nwhere t2.cavalo = t1.cavalo\nand t3.pareo = t2.pareo\n        and t3.tempo > t2.tempo)\nA execução do comando acima produz, somente, todos os cavalos que, em suas corridas:",
+   "alternativas": {
+    "A": "nunca chegaram em último lugar;",
+    "B": "nunca venceram e nunca chegaram em último lugar;",
+    "C": "nunca venceram;",
+    "D": "sempre chegaram em último lugar;",
+    "E": "sempre venceram."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação à tabela TURFE, descrita anteriormente, analise o comando SQL a seguir.\nselect\ncavalo,\n(select avg(tempo)\nfrom TURFE t\nwhere t.cavalo = TURFE.cavalo) media\nfrom TURFE\nO número de linhas do resultado produzido pela execução do comando acima, excetuada a linha de títulos, é:",
+   "alternativas": {
+    "A": "3;",
+    "B": "6;",
+    "C": "9;",
+    "D": "11;",
+    "E": "16."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na página web que Maria está desenvolvendo, há um botão que, quando é clicado, exibe data e hora correntes.\n\nO código que implementa essa característica corretamente é:",
+   "alternativas": {
+    "A": "<button id=\"xpto\" onclick=\n   get(\"xpto\").innerHTML=Date()\">…</button>",
+    "B": "<button\n   onclick=\"button.innerHTML=Date()\">…</button>",
+    "C": "<button onclick=\"this.innerHTML=Date()\">…</button>",
+    "D": "<button onclick=exhibit Date()>…</button>",
+    "E": "<button onclick=\"function() return\n   Date()\">…</button>"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do JavaScript, analise as afirmativas a seguir a respeito do comportamento do JS de mover declarações para o top (em inglês, Hoisting).\n\nI. Variáveis declaradas por meio de var podem ser utilizadas antes de declaradas.\n\nII. Variáveis declaradas com let e const são movidas para o topo do bloco somente quando inicializadas na declaração.\n\nIII. Usar uma constante (const) antes de declarada gera um erro de sintaxe.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "somente I;",
+    "B": "somente I e II;",
+    "C": "somente I e III;",
+    "D": "somente II e III;",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do Python 3.9, analise o trecho a seguir.\ns1 = \"{\\\"nome\\\": \\\"Paulo\\\", \\\"cep\\\": \"99999-999\"}\"\ns2 = \"[\\\"um\\\", \\\"dois\\\"]\"\ns3 = \"true\"\ns4 = \"null\"\nprint(json.loads(s1))\nprint(json.loads(s2))\nprint(json.loads(s3))\nprint(json.loads(s4))\nDado que “\\” funciona como escape character, o resultado exibido pela execução desse trecho é:",
+   "alternativas": {
+    "A": "{'nome': 'Paulo', 'cep': '99999-999'}\n   ['um', 'dois']\n   True\n   None",
+    "B": "{'nome': 'Paulo', 'cep': '99999-999'}\n   ('um', 'dois')\n   true\n   Null",
+    "C": "{nome: 'Paulo', cep: '99999-999'}\n   ('um', 'dois')\n   true\n   None",
+    "D": "{nome: 'Paulo', cep: '99999-999'}\n   ['um', 'dois']\n   True\n   None",
+    "E": "{nome: 'Paulo', cep: '99999-999'}\n   ['um', 'dois']\n   true\n   Null"
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Python 3.9 a seguir.\nclass Teste:\ndef ----------\nself.altura = xaltura\nself.largura = xlargura\ndef dimensoes(self):\nprint(\"altura = \" + str(self.altura) + \"\\n\" \\\n+ \"largura = \" + str(self.largura))\nx = Teste(12, 20)\nx.dimensoes()\nPara que a execução desse código exiba\naltura = 12\nlargura = 20\no trecho tracejado na segunda linha deve ser substituído por:",
+   "alternativas": {
+    "A": "__init__(self, xaltura, xlargura):",
+    "B": "__init__(xaltura, xlargura):",
+    "C": "init (xaltura, xlargura):",
+    "D": "new (self, args[xaltura, xlargura]):",
+    "E": "new (self, xaltura, xlargura):"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do MySQL 8.x, analise as afirmativas a seguir a respeito da utilização de índices do tipo FULLTEXT.\n\nI. Índices FULLTEXT podem ser aplicados somente para tabelas InnoDB e MyISAM.\n\nII. Consultas baseadas em índices FULLTEXT devem usar a sintaxe SEARCH(col1, col2, ...) FOR(expressão [modificador]).\n\nIII. O comando ALTER TABLE não pode ser utilizado para a criação de índices FULLTEXT.\n\nEstá correto somente o que se afirma em:",
+   "alternativas": {
+    "A": "I;",
+    "B": "II;",
+    "C": "I e II;",
+    "D": "I e III;",
+    "E": "II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do Oracle, analise o comando a seguir e as afirmativas a respeito das consequências desse mesmo comando.\ncreate global temporary table temp\n( a int not null primary key,\nb varchar(20) not null );\nI. Dados introduzidos numa sessão (em inglês, session) são removidos no fim da sessão.\n\nII. Dados inseridos numa sessão podem ser acessados somente pela própria sessão.\n\nIII. Ao término de uma transação por meio de um comando commit, os dados são automaticamente removidos da tabela.\n\nEstá correto somente o que se afirma em:",
+   "alternativas": {
+    "A": "I;",
+    "B": "II;",
+    "C": "I e II;",
+    "D": "I e III;",
+    "E": "II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No SQL Server 19, o comando de criação de restrições de chaves estrangeiras (em inglês, foreign key constraints) oferece as cláusulas ON DELETE e ON UPDATE, cujo conjunto de opções permitidas é:",
+   "alternativas": {
+    "A": "CASCADE, NO ACTION, RAISE ERROR e SET NULL;",
+    "B": "CASCADE, NO ACTION, RESTRICT e SET NULL;",
+    "C": "CASCADE, NO ACTION, SET DEFAULT e SET NULL;",
+    "D": "NO ACTION, RAISE ERROR, SET DEFAULT e SET NULL;",
+    "E": "RESTRICT, SET DEFAULT e SET NULL."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Lino precisa preparar um grande volume de dados para minerar realizando operações de limpeza, adequação de formato, exclusão de brancos e inclusão de novos atributos derivados.\n\nPara realizar o pré-processamento dos dados, Lino deve usar uma ferramenta do tipo:",
+   "alternativas": {
+    "A": "ETL;",
+    "B": "OLAP;",
+    "C": "Apriori;",
+    "D": "Data Mart;",
+    "E": "Data Lake."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista de sistemas Lucas definiu uma nova política para o ciclo de vida de índices, denominada EspacoPolicy, no Elasticsearch. A EspacoPolicy, quando aplicada a um índice B, deve disparar rollover automático de B para um novo índice quando B atingir determinado nível de ocupação de espaço em disco.\n\nEssa condição para o rollover de um índice baseado no nível de espaço em disco ocupado foi definida em EspacoPolicy, por Lucas, para a fase do ciclo de vida de índices:",
+   "alternativas": {
+    "A": "hot;",
+    "B": "warm;",
+    "C": "cold;",
+    "D": "frozen;",
+    "E": "delete."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de analistas de sistemas do TJDFT desenvolveu o Operator COperator para o servidor OpenShift OSServer do Tribunal a fim de automatizar o gerenciamento da aplicação Kubernetes AppK.\n\nPara implantar o COperator no formato Bundle através do OLM (Operator Lifecycle Manager) do OSServer, a equipe precisou definir os metadados referentes a nome e mantenedor do COperator no seu respectivo:",
+   "alternativas": {
+    "A": "install plan;",
+    "B": "cluster service version;",
+    "C": "registry;",
+    "D": "operator groups;",
+    "E": "operator conditions."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de desenvolvimento (ED) de um órgão da administração pública gerencia, implementa, entrega e faz manutenção de novas soluções de software para uso dos diversos setores do órgão. A ED, alinhada ao Framework COBIT ® 2019, definiu e segue um acordo de nível de serviço específico para atender demandas de correções e de melhorias das soluções de software entregues.\n\nSendo assim, a prática do objetivo de governança e gestão do Framework COBIT ® 2019 utilizada pela ED é o:",
+   "alternativas": {
+    "A": "APO03 - Arquitetura corporativa gerenciada (Managed Enterprise Architecture);",
+    "B": "APO04 - Inovação gerenciada (Managed Innovation);",
+    "C": "APO05 - Portfólio gerenciado (Managed Portfolio);",
+    "D": "APO08 –Relacionamentos gerenciados (Managed Relationships);",
+    "E": "APO09 - Contratos de serviços gerenciados (Managed Service Agreements)."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de desenvolvimento de sistemas de software (EDSS) está trabalhando no desenvolvimento de uma nova aplicação Web utilizando práticas ágeis alinhadas com o Scrum. Algumas funcionalidades da aplicação Web já foram disponibilizadas aos clientes, porém um dos Product Owners solicitou mudanças em algumas delas.\n\nSabendo-se que a EDSS está no meio do andamento de uma Sprint de 4 semanas cujo Sprint Goal não tem relação direta com as funcionalidades entregues, para atender à solicitação do Product Owner, a EDSS deve:",
+   "alternativas": {
+    "A": "alterar o prazo planejado para desenvolvimento da Sprint de modo a adicionar a alteração solicitada;",
+    "B": "realizar uma Sprint Retrospective para decidir quando adicionar a alteração solicitada;",
+    "C": "executar uma Sprint Review para determinar as adaptações para adicionar a alteração solicitada;",
+    "D": "manter o prazo planejado para desenvolvimento da Sprint, removendo um dos itens do Sprint Backlog para adicionar a alteração solicitada;",
+    "E": "manter o prazo planejado para desenvolvimento da Sprint, adicionando a alteração solicitada no Product Backlog."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O departamento de segurança da informação do TJDFT vinha percebendo que suas mensagens cifradas não eram computacionalmente seguras, por isso resolveram alterar o modo de operação do algoritmo utilizado para o modo counter (CTR).\n\nPara melhorar os níveis de segurança no trâmite das mensagens, as características do CTR que devem ser selecionadas são:",
+   "alternativas": {
+    "A": "a não utilização do preenchimento, operação em tempo real, texto cifrado com mesmo tamanho do texto em claro, e cifra e decifra com o mesmo algoritmo;",
+    "B": "algoritmo de cifração e decifração diferentes, paralelismo de múltiplos blocos, trocar as chaves com segurança;",
+    "C": "disponibilidade de um valor de nonce, não utilização de preenchimento, paralelismo de múltiplos blocos e pré-processamento de dados;",
+    "D": "cifração e decifração com o mesmo algoritmo, um valor inicial de nonce disponível, a saída da encriptação em um bloco é entrada do próximo bloco;",
+    "E": "algoritmo de cifração e decifração diferentes, o bloco seguinte depende da cifração anterior e remoção dos padrões do texto em claro."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana precisa enviar a mensagem M para Bráulio de forma sigilosa pela rede do Tribunal de Justiça atendendo aos requisitos de segurança: autenticidade, não repúdio, integridade e confidencialidade. Para isso, Ana deve enviar uma chave secreta K para Bráulio e gerar uma assinatura digital AD(M).\n\nConsiderando que a chave K deve ser conhecida apenas por Ana e Bráulio, após esse processo deve-se cifrar K e AD(M) com a chave:",
+   "alternativas": {
+    "A": "privada de Bráulio;",
+    "B": "privada de Ana;",
+    "C": "pública de Ana;",
+    "D": "pública de Bráulio;",
+    "E": "secreta de Ana."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante uma auditoria externa contratada pelo Tribunal de Justiça ao departamento de segurança da informação, foram avaliados os sistemas existentes seguindo a Norma ABNT NBR ISO/IEC 27001. Durante a avaliação, houve a necessidade de prover um sistema de gerenciamento de senhas interativo e com qualidade.\n\nPara criar o seu sistema, o departamento de segurança deve fazer uso do objetivo de controle:",
+   "alternativas": {
+    "A": "requisitos do negócio para controle de acesso;",
+    "B": "controle de acesso ao sistema e à aplicação;",
+    "C": "responsabilidade pelos ativos;",
+    "D": "segurança em recursos humanos;",
+    "E": "gerenciamento de acesso do usuário."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Poder Judiciário criou a Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) para disponibilizar soluções para uso por todos os sistemas de processo judicial eletrônico do Poder Judiciário nacional. A PDPJ-Br é disponibilizada na forma de um marketplace que pode ser hospedada em nuvem.\n\nO requisito a ser observado para permitir a hospedagem da PDPJ-Br em um provedor de serviços de nuvem é que a nuvem:",
+   "alternativas": {
+    "A": "seja híbrida e exclusiva para o Poder Judiciário;",
+    "B": "seja híbrida, podendo ser compartilhada somente outro órgão público;",
+    "C": "armazene os dados em um datacenter em território nacional;",
+    "D": "transmita os dados por equipamentos em território nacional;",
+    "E": "realize o backup dos dados em equipamentos do Poder Judiciário."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Estratégia Nacional de Segurança da Informação e Cibernética do Poder Judiciário (ENSEC-PJ) foi instituída com o objetivo de incrementar a segurança cibernética nos órgãos do Poder Judiciário, abrangendo aspectos essenciais da segurança da informação e definindo objetivos para fortalecer o espaço cibernético do Poder Judiciário, assim como divulgar ações para os órgãos em seu âmbito de atuação.\n\nUm dos objetivos da ENSEC-PJ, instituída pela Resolução CNJ nº 396/2021, é:",
+   "alternativas": {
+    "A": "estabelecer modelo centralizado de governança cibernética nacional;",
+    "B": "permitir a manutenção e a continuidade dos serviços, ou o seu restabelecimento em menor tempo possível;",
+    "C": "fortalecer as ações de governança cibernética;",
+    "D": "realizar prática em gestão de incidentes e efetivar o aprimoramento contínuo do processo;",
+    "E": "estabelecer rede de cooperação do Judiciário para a segurança cibernética."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Lei Geral de Proteção de Dados Pessoais (LGPD) tem entre seus objetivos a proteção dos direitos fundamentais de liberdade e de privacidade da pessoa natural. A LGPD define o que são dados pessoais, classificando alguns como sensíveis, além de definir responsabilidades entre os manipuladores desses dados, obrigando os órgãos públicos e empresas privadas a adequarem seus processos para operarem em conformidade com a nova Lei.\n\nDe acordo com o Art. 4º da LGPD, uma das exceções para o tratamento de dados pessoais é:",
+   "alternativas": {
+    "A": "que a atividade de tratamento tenha por objetivo a oferta ou o fornecimento de bens ou serviços ou o tratamento de dados de indivíduos localizados no território nacional;",
+    "B": "que os dados pessoais objeto do tratamento tenham sido coletados no território nacional com o consentimento do titular;",
+    "C": "que se destine à realização de estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais;",
+    "D": "que seja realizado para fins exclusivos de atividades de investigação e repressão de infrações penais;",
+    "E": "que seja realizado para o exercício regular de direitos em processo judicial, administrativo ou arbitral (nos termos da Lei nº 9.307/1996)."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

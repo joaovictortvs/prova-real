@@ -1,8 +1,8 @@
 /**
  * Transforma a saída de extrair.py no formato de importação.
- * Uso: npx tsx scripts/fgv/montar.ts extraidas.json saida.json [--sem-textos-de-terceiros]
+ * Uso: npx tsx scripts/fgv/montar.ts extraidas.json <saida.json ou pasta> [--sem-textos-de-terceiros]
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { treinar, type Item } from "../oab/disciplinas";
 import { AREAS, classificarAssunto, REGRAS, SEM_ASSUNTO } from "../oab/taxonomia";
 import { REGRAS_GERAIS } from "./assuntos";
@@ -118,14 +118,20 @@ const lotes = provas.map((p, i) => {
       return [{ numero: q.numero, tipo: "multipla_escolha", textoApoio: q.textoApoio, enunciado: q.enunciado, alternativas: q.alternativas, gabarito: g === "*" ? null : g, anulada: g === "*", disciplina: d, assunto, subassunto, classificacao: "automatica" }];
     }),
   };
-}).filter((l) => l.questoes.length);
+}).map((l, i) => ({ arquivo: provas[i]!.id.replace(/^(\d+)_(.*)-fgv-(\d{4})$/, "$3-$1-$2").slice(0, 90), ...l })).filter((l) => l.questoes.length);
 // Versão para site público: sem notícias, poemas e trechos de livros reproduzidos nas questões.
 if (process.argv.includes("--sem-textos-de-terceiros")) {
   const antes = lotes.reduce((s, l) => s + l.questoes.length, 0);
   for (const l of lotes) l.questoes = l.questoes.filter((q) => !temTextoDeTerceiros(q));
   console.log(`${antes - lotes.reduce((s, l) => s + l.questoes.length, 0)} questões com texto de terceiros ficaram de fora.`);
 }
-writeFileSync(process.argv[3]!, JSON.stringify(lotes, null, 1) + "\n");
+const destino = process.argv[3]!;
+if (destino.endsWith(".json")) writeFileSync(destino, JSON.stringify(lotes.map(({ arquivo: _, ...l }) => l), null, 1) + "\n");
+else {
+  // Uma pasta: um arquivo por prova, mais fácil de revisar no Git.
+  mkdirSync(destino, { recursive: true });
+  for (const { arquivo, ...l } of lotes) if (l.questoes.length) writeFileSync(`${destino}/${arquivo}.json`, JSON.stringify(l, null, 1) + "\n");
+}
 console.log({ provas: lotes.length, questoes: lotes.reduce((s, l) => s + l.questoes.length, 0), repetidas, precisaoClassificador: +(certos / total).toFixed(3), disciplinaPeloClassificador: automatica.n, semAssunto: semAssunto.n, anuladas: anuladas.n });
 console.log(Object.entries(cont).sort((a, b) => b[1] - a[1]));
 for (const l of lotes) console.log(l.prova.dataAplicacao, l.prova.nome, l.questoes.length);

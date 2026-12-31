@@ -1,0 +1,714 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "MPU 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Ministério Público da União",
+   "sigla": "MPU",
+   "categoria": "ministerio_publico",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "MPU 2025 – Analista do MPU - Suporte e Infraestrutura",
+  "cargo": "Analista do MPU - Suporte e Infraestrutura",
+  "ano": 2025,
+  "dataAplicacao": "2025-05-04",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista de suporte José precisa otimizar o banco de dados DMJus do ambiente de Data Warehouse do MPU. O DMJus implementa modelos de dados multidimensionais cujas dimensões possuem muitos atributos de baixa cardinalidade, ou seja, apresentam um número baixo de valores distintos – por exemplo, Unidades da Federação (UF).\nPara otimizar o DMJus, melhorando seu desempenho, José deve criar um índice do tipo:",
+   "alternativas": {
+    "A": "hash;",
+    "B": "bitmap;",
+    "C": "caching;",
+    "D": "clustered;",
+    "E": "non-clustered."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Pablo está implementando várias rotinas de carga de dados no Data Warehouse do MPU. Pablo observou que os dados origem, que alimentam as principais dimensões, possuem sua própria chave de identificação.\nPara não comprometer o uso dessas chaves com a sobreposição de chaves oriundas de outras fontes, Pablo deve implementar uma chave artificial por meio de um(a):",
+   "alternativas": {
+    "A": "controle de versões;",
+    "B": "barramento de dados;",
+    "C": "slowly changing dimension;",
+    "D": "gerenciador de hierarquias;",
+    "E": "rotina de geração de chaves surrogadas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista de suporte Theo está projetando e otimizando a infraestrutura de desenvolvimento de soluções de inteligência artificial do MPU. Theo observou que a maior demanda de recurso computacional ocorre na fase de treinamento de redes neurais, quando a demanda é diretamente proporcional à quantidade de iterações do modelo sobre o conjunto de dados de treinamento. Considerando o observado, Theo deve analisar a quantidade de vezes que o modelo percorre todo o conjunto de dados de treinamento.\nEssa quantidade é representada por uma:",
+   "alternativas": {
+    "A": "TPU;",
+    "B": "NPU;",
+    "C": "época;",
+    "D": "feature;",
+    "E": "camada."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Mário está utilizando a Biblioteca ITIL para melhorar a prestação de serviços de tecnologia da informação do MPU, começando pelo atendimento ao usuário.\nDe acordo com a Biblioteca ITIL versão 4, para que haja um ponto de comunicação entre o provedor de serviço e todos os seus usuários, deve-se implementar um service:",
+   "alternativas": {
+    "A": "desk;",
+    "B": "request;",
+    "C": "portfolio;",
+    "D": "value system (SVS);",
+    "E": "level agreement (SLA)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O diretor de TIC Bruno está implementando o Framework de Privacidade e Segurança da Informação no MPU de acordo com o Guia da Secretaria de Governo Digital. A metodologia para implementação desse framework é composta pela atuação de um Sistema de Controle Interno (SCI) que é dividido em linhas de defesa. A primeira linha de defesa é responsável por identificar, avaliar, controlar e mitigar os riscos, guiando o desenvolvimento e a implementação de políticas e procedimentos internos destinados a garantir que as atividades sejam realizadas de acordo com as metas e objetivos da organização.\nPara atuar na primeira linha de defesa do SCI, Bruno deve coordenar ações para a definição:",
+   "alternativas": {
+    "A": "dos proprietários de ativos;",
+    "B": "da Auditoria Interna (Audin);",
+    "C": "da Secretaria de Controle Interno (Ciset);",
+    "D": "da Autoridade Corporativa de Proteção de Dados;",
+    "E": "da Equipe de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos (ETIR)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João é consultor de uma empresa de armazenamento de dados e foi contratado pela empresa X para buscar a solução mais adequada. João então elaborou um relatório com os requisitos. A empresa X possui um servidor dedicado e um data center. Esse servidor dedicado exige um controle direto sobre o armazenamento e a segurança dos dados, com acesso à camada de hardware do dispositivo. Entretanto, o data center busca uma solução em um sistema especializado especificamente para block storage, com recursos como capturas instantâneas, provisionamento fino e data replication.\nCom base no relatório de João, a empresa X implementará um storage, respectivamente:",
+   "alternativas": {
+    "A": "virtual e físico;",
+    "B": "definido por software e físico;",
+    "C": "físico e físico;",
+    "D": "virtual e definido por software;",
+    "E": "físico e definido por software."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa Y foi contratada para eliminar/mitigar as ameaças existentes após a migração dos serviços de uma multinacional para a nuvem. A empresa Y iniciou o processo de identificação dessas ameaças na nova infraestrutura utilizada e elencou como principais ameaças a serem trabalhadas: funcionários maliciosos, perda de dados ou vazamento e perfis de risco desconhecido.\nComo contramedidas a essas ameaças, a empresa Y deverá implementar, respectivamente:",
+   "alternativas": {
+    "A": "a adoção de técnicas de autenticação fortes de dois fatores, sempre que possível (monitoramento e envio de alertas sobre informações necessárias) e processos iniciais mais rigorosos de registro e validação;",
+    "B": "o monitoramento de listas negras públicas para os seus próprios blocos de rede, e a garantia de que os fortes controles de autenticação e de acesso estejam implementados com as transmissões sendo encriptadas;",
+    "C": "a determinação de processos de notificação de violação de segurança, a análise da proteção dos dados em tempo de projeto e de execução, e a divulgação dos registros históricos e dos dados correlatos;",
+    "D": "a proibição do compartilhamento das credenciais da conta entre usuários e serviços, a utilização de técnicas de autenticação fortes de dois fatores, sempre que possível, e o emprego de monitoração proativa para detectar atividades não autorizadas;",
+    "E": "a condução de varreduras de vulnerabilidades e auditorias de configuração, o monitoramento do ambiente para mudanças/atividades não autorizadas, e a exigência de transparência nas práticas gerais de segurança e de gerenciamento de informações, bem como de relatórios de conformidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Amanda trabalha em uma empresa de desenvolvimento de aplicações que faz uso de Docker na elaboração de seus projetos.\nEla identificou alguns erros na aplicação e precisará executar alguns comandos para corrigir o problema. Inicialmente deverá listar os dockers em execução. Após isso, deverá executar alguns comandos em um Docker listado e reiniciá-lo.\nA alternativa que indica os comandos Docker a serem executados por Amanda na ordem correta é:",
+   "alternativas": {
+    "A": "ps, exec, stop, start;",
+    "B": "ps, pull, pause, init;",
+    "C": "network, ls, exec, restart;",
+    "D": "ls, pull, stop, restart;",
+    "E": "ps, exec, pause, start."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Ministério Público da União (MPU) está criando um departamento de governança de dados, que terá, como uma de suas atividades, controlar a performance de seus servidores federais. O objetivo é alocar o número certo de pessoas em cada departamento de forma a equalizar o trabalho entre todos. Contudo, esse novo departamento deverá trabalhar com dados estatísticos somente, sem acesso a dados de um indivíduo específico.\nComo forma de evitar problemas de segurança com relação aos dados armazenados, o Departamento de Segurança do MPU, junto com os DBAs, precisarão:",
+   "alternativas": {
+    "A": "usar variáveis de ligação (BIND), além de remover caracteres de escape das cadeias de caracteres de entrada das consultas das aplicações;",
+    "B": "restringir o acesso de funções de banco de dados padronizadas ou personalizáveis, além de funções de agregação como COUNT, SUM, MIN, MAX, AVERAGE, dentre outras;",
+    "C": "restringir o acesso aos dados individualizados com a criptografia de dados críticos, além de proibir sequência de consultas à mesma população de tuplas;",
+    "D": "introduzir pequenas imprecisões ou ruídos nos resultados das consultas, além de efetuar o particionamento do banco de dados;",
+    "E": "atribuir uma classe de segurança para cada programa em execução, além de permitir a leitura para determinados segmentos de memória."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Departamento de Infraestrutura do Ministério Público da União (MPU) fará uma reestruturação na rede local de alguns departamentos. O departamento de gestão de dados tem 30 servidores públicos que acessam duas redes independentes, uma para o acesso às bases de dados e outra para o trâmite de documentos, e tem 30 hosts, cada um com duas interfaces de rede para o acesso a cada rede independentemente. Para que todos os hosts sejam completamente atendidos com acesso a ambas as redes e com o mínimo de perda de endereços IP, o departamento de infraestrutura deverá configurar a máscara de sub-rede para ambas as redes como sendo:",
+   "alternativas": {
+    "A": "255.255.255.240 e 255.255.255.192;",
+    "B": "255.255.255.224 e 255.255.255.224;",
+    "C": "255.255.255.192 e 255.255.255.240;",
+    "D": "255.255.255.128 e 255.255.255.248;",
+    "E": "255.255.255.0 e 255.255.255.252."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Departamento de Segurança do Ministério Público da União (MPU) precisa cifrar um documento para outro departamento de forma a reduzir a necessidade de processamento. Resolveu fazer uso de uma cifra de transposição com a técnica cerca de trilho, pois esse tipo de cifra é um componente das cifras simétricas. A intenção é escrever a mensagem linha a linha e ler por coluna. A ordem de leitura das colunas determina a chave do algoritmo. O texto cifrado é: MINISTERIOPUBLICODAUNIAO.\nApós a execução da cifra, o Departamento de Segurança terá como saída, sendo a chave 4132:",
+   "alternativas": {
+    "A": "MSIBONITOLDINEPIAAIRUCUO;",
+    "B": "IRUCUONEPIAAITOLDIMSIBON;",
+    "C": "ITOLDIIRUCUONEPIAAMSIBON;",
+    "D": "NEPIAAMSIBONITOLDIIRUCUO;",
+    "E": "ITOLDIMSIBONIRUCUONEPIAA."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Lara é analista de segurança e está trabalhando em uma aplicação de detecção de cor da pele que seja capaz de identificar características faciais em indivíduos. Após muitos testes, Lara identificou uma brecha de segurança que usa a esteganografia para a ocultação de informações dentro de mídias digitais, adaptando o processo de incorporação às características específicas da mídia de cobertura. Tal fato dificulta a descoberta de um ataque via ocultação da informação.\nA brecha de segurança descoberta por Lara faz uso da esteganografia:",
+   "alternativas": {
+    "A": "social;",
+    "B": "em mídia de streaming;",
+    "C": "adaptativa;",
+    "D": "física;",
+    "E": "em sistemas IoT (Internet das coisas)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Karen é funcionária pública do Ministério Público da União (MPU)\ne foi designada para determinar e implementar controles de acordo com a Norma ABNT NBR ISO/IEC 27002:2022 para tratamento de riscos de segurança da informação em um sistema de gestão de segurança da informação (SGSI) do MPU, baseado na ABNT NBR ISO/IEC 27001. Entretanto, para iniciar esse processo, Karen precisará determinar, junto com a organização, os requisitos de segurança necessários para atender a demanda do MPU.\nPara identificar esses requisitos, as principais fontes de requisitos, segundo a Norma ABNT NBR ISO/IEC 27002:2022, observadas por Karen, são:",
+   "alternativas": {
+    "A": "avaliação de riscos da organização, considerando estratégia e os objetivos globais de negócios e requisitos legais que devem ser cumpridos;",
+    "B": "plano estratégico de Tecnologia da Informação, além de seus requisitos contratuais com as partes interessadas e seu ambiente sociocultural;",
+    "C": "plano de continuidade de negócios e conjunto de princípios, objetivos e requisitos de negócios para as etapas do ciclo de vida da informação do MPU;",
+    "D": "sistema de gestão e continuidade de negócios e avaliação de riscos da organização;",
+    "E": "plano de continuidade de negócios e requisitos regulamentares a serem cumpridos pela organização, assim como suas partes interessadas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Ministério Público da União (MPU) contratou a empresa J para modernizar as conexões de redes existentes entre seu centro de dados (CD) e sua contingência. O objetivo é melhorar a qualidade e a velocidade de transmissão de informações entre esses CD's implementando um sistema Ethernet de 10 Gigabits. Serão substituídos todos os cabos categoria 5e existentes por fibras óticas exigidas para a comunicação em 10 Gbps.\nSabendo-se que a distância dos segmentos entre esses CD's é maior que 15 km, as fibras utilizadas a serem licitadas nesse processo devem ser especificadas como:",
+   "alternativas": {
+    "A": "10GBase - SR;",
+    "B": "10GBase - LR;",
+    "C": "10GBase - ER;",
+    "D": "10GBase - CX4;",
+    "E": "10GBase - T."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Departamento de Infraestrutura do Ministério Público da União (MPU) tem recebido muitos chamados com problemas em sua rede e no tráfego de informações. Alguns usuários mais experientes informaram que o problema estava na camada de sessão do modelo OSI implementado.\nO Departamento de Infraestrutura confirmou que a falha estava na camada de sessão do modelo de referência OSI, pois havia problema(s) no(a):",
+   "alternativas": {
+    "A": "conversão do formato do dado recebido em um formato comum a ser usado na transmissão desse dado;",
+    "B": "segmentação da informação entre a camada superior e inferior do modelo, além da falta de controle de fluxo da informação;",
+    "C": "detecção de erros que estavam acontecendo em virtude de um possível rompimento de cabo;",
+    "D": "coordenação do fluxo de dados entre os nós comunicantes, no gerenciamento de sessões e na criptografia implementada;",
+    "E": "roteamento de funções, e também na realização da fragmentação e remontagem dos dados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante a navegação na Internet, Karen identificou que as páginas solicitadas não encontravam, corretamente, o servidor do site, objeto de sua busca. Ela concluiu que sua aplicação enviava, corretamente, o endereço para que fosse buscado, porém o endereço IP correto não estava retornando para sua aplicação.\nEm uma pesquisa rápida do problema, Karen descobriu que, no processo de pesquisa pelo IP correto no DNS, o problema estava na pesquisa recursiva contra um conjunto de resolvedores de DNS que rodava no(s):",
+   "alternativas": {
+    "A": "resolvedor stub;",
+    "B": "gethostbyname;",
+    "C": "servidor de domínio superior;",
+    "D": "registrantes;",
+    "E": "resolvedor local."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Amanda está mudando a arquitetura do banco de dados da empresa onde trabalha de forma a torná-lo distribuído. Para melhorar a flexibilidade e ocultar detalhes de implementação de usuários finais, ela está fazendo uso de algumas formas de transparência de dados.\nCom intenção de melhoria da performance nas consultas executadas, Amanda tem trabalhado na fragmentação horizontal:",
+   "alternativas": {
+    "A": "copiando os mesmos objetos de dados em vários nós da rede;",
+    "B": "distribuindo, por vários nós da rede, algumas tabelas em um subconjunto de linhas;",
+    "C": "permitindo que o comando para uma tarefa seja emitido independentemente da localização dos dados;",
+    "D": "permitindo que uma transação seja distribuída entre os nós da rede;",
+    "E": "distribuindo pelos nós da rede um subconjunto de colunas de algumas tabelas existentes."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de banco de dados (BD) do Ministério Público da União (MPU) identificou uma falha não catastrófica no seu sistema, de forma que mantinha o BD em um estado não consistente. Para se recuperar da falha, a equipe identificou que antes as atualizações eram gravadas no log ou no buffer da memória principal e somente eram gravadas no banco após a confirmação da transação. Ao desfazer as operações confirmadas, baseadas no log, a falta de consistência foi removida.\nA técnica de recuperação utilizada pela equipe foi o algoritmo:",
+   "alternativas": {
+    "A": "NO-UNDO/REDO;",
+    "B": "UNDO/REDO;",
+    "C": "UNDO/NO-REDO;",
+    "D": "logging write-ahead;",
+    "E": "steal/no-force."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma multinacional está implementando um banco de dados distribuído com a intenção de disponibilizar o acesso às suas filiais. Após o sistema entrar em produção, foi identificado um percurso dos dados que violam a política de segurança da empresa. Tal fato permite a redução da classificação por meios impróprios, de forma que uma informação que possui um grau de sigilo maior consegue ser tramitada por um caminho com nível de classificação mais baixo.\nA multinacional precisou tomar, como medida, o controle:",
+   "alternativas": {
+    "A": "de acesso;",
+    "B": "de inferência;",
+    "C": "da atribuição do nível de segurança;",
+    "D": "da concessão de privilégios;",
+    "E": "de fluxo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Virgínia enviará uma informação confidencial a João por um canal não seguro. Ela fará uso de algoritmos simétricos com dois modos de operação diferentes para cada objetivo. O modo de operação A será utilizado para transmitir uma mensagem de baixa entropia (caracteres de inicialização para o modo de operação B) e poderá usar o paralelismo. Já o modo de operação B deverá cifrar o conteúdo da mensagem usando o número de inicialização enviado pelo modo de operação A e, mesmo que a mensagem tenha baixa entropia, o modo de operação B conseguirá remover as estatísticas da mensagem. Os modos A e B fazem uso do completamento da mensagem ao seu final para adequar ao tamanho do bloco.\nPortanto, Virgínia fará uso dos modos de operação A e B, respectivamente:",
+   "alternativas": {
+    "A": "Counter - OFB;",
+    "B": "OFB - CFB;",
+    "C": "CFB - CBC;",
+    "D": "ECB - CBC;",
+    "E": "ECB - CFB."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Departamento de Segurança da Informação implementou um sistema de segurança no Ministério Público da União (MPU) para detectar intrusão e vírus em sua rede local. Eles efetuaram o cálculo da função de hash dos arquivos existentes e guardaram-no de forma segura. Caso houvesse dúvida quanto a algum arquivo malicioso, seu hash seria calculado e comparado com o hash arquivado anteriormente.\nA garantia da integridade dos dados para a aplicação de detecção de intrusão e vírus deverá ser conseguida, no mínimo, pela propriedade de resistência:",
+   "alternativas": {
+    "A": "à segunda pré-imagem somente;",
+    "B": "à primeira pré-imagem somente;",
+    "C": "a nenhuma pré-imagem nem colisões;",
+    "D": "às primeira e segunda pré-imagens além de colisões;",
+    "E": "a colisões somente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa de segurança observou que os pacotes transmitidos começaram a não chegar em seus destinos. Suas mensagens eram cifradas com o RSA e estavam sendo direcionadas para uma outra máquina intrusa. O responsável pela segurança foi informado e conseguiu invadir a máquina do destino dos pacotes e identificou que os pacotes sofriam ataques de temporização, ou seja, tentava identificar a variação de tempo em implementações da exponenciação modular (como no RSA). Para dificultar o ataque, foi utilizada a técnica de multiplicar o texto cifrado por um número aleatório antes de realizar a exponenciação.\nEm seu relatório, o responsável pela segurança descreveu a técnica usada como:",
+   "alternativas": {
+    "A": "tempo de exponenciação constante;",
+    "B": "atraso aleatório;",
+    "C": "análise eletromagnética simples;",
+    "D": "ofuscação;",
+    "E": "análise de potência simples."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Ministério Público da União (MPU) está substituindo o sistema operacional Ubuntu de suas estações de trabalho pelo Windows. Para manter as estações de trabalho atualizadas, em conjunto, está sendo implementado um servidor WSUS para gerenciar e distribuir as atualizações.\nO Departamento de Suporte está na segunda etapa, chamada de configuração do WSUS, e está trabalhando na atividade de:",
+   "alternativas": {
+    "A": "instalação da função de servidor do WSUS;",
+    "B": "escolha de uma abordagem para atribuir computadores clientes a grupos de computadores;",
+    "C": "decisão do cenário de implantação do WSUS;",
+    "D": "configuração do WSUS para aprovar automaticamente a instalação de atualizações para grupos selecionados;",
+    "E": "definição das configurações da política de grupo para atualizações automáticas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa Y está revisando sua estrutura e processo de gestão de riscos. Ela se baseia na norma NBR ISO 31000:2018, pois nela existem princípios que convém ser aplicados para que essa gestão seja feita de forma eficaz. A empresa Y está analisando o envolvimento apropriado e oportuno das partes interessadas de forma a obter conhecimentos, pontos de vista e percepções que possam ser considerados. Tal fato resulta em melhor conscientização e gestão de riscos.\nNesse processo, está sendo trabalhado pela empresa Y o princípio:",
+   "alternativas": {
+    "A": "personalizado;",
+    "B": "inclusivo;",
+    "C": "dinâmico;",
+    "D": "integrado;",
+    "E": "dos fatores humanos e culturais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Aline é gestora de infraestrutura em uma multinacional e observou um crescimento nas quantidades de chamados ao seu departamento relatando lentidão no envio das mensagens. Após algumas verificações, ela identificou que as mensagens não faziam o controle de congestionamento no nível da camada de transporte, nesse caso, no cabeçalho TCP, de forma que o bit que faz esse controle não estava sendo selecionado da maneira correta e o transmissor não recebia a solicitação de redução de velocidade.\nAline resolveu o problema reparando a inserção no cabeçalho do bit:",
+   "alternativas": {
+    "A": "ACK;",
+    "B": "URG;",
+    "C": "PSH;",
+    "D": "RST;",
+    "E": "ECE."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma montadora de automóveis está trabalhando em sua linha de produção para instalar sensores em seus veículos que possam detectar falhas iminentes dos seus equipamentos nos veículos que já estão nas ruas, alertando e informando aos motoristas com detalhes e recomendações. Os estados desses sensores vão se modificando conforme o veículo se desloca pelas ruas.\nO gerenciamento dessa mudança de contexto a ser feita pelo veículo é uma característica fundamental do sistema IoT elencada na opção:",
+   "alternativas": {
+    "A": "segurança;",
+    "B": "interconectividade;",
+    "C": "heterogeneidade;",
+    "D": "mudanças dinâmicas;",
+    "E": "conectividade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Como forma de evitar erros em processos manuais, o Ministério Público da União (MPU) está implementando o gerenciamento e provisionamento da infraestrutura por meio de códigos. A equipe de implementação está utilizando dois tipos de abordagens. A primeira abordagem mantém uma lista do estado atual dos objetos do seu sistema, simplificando o gerenciamento da desativação da infraestrutura. Em outra parte do ambiente, serão definidos comandos específicos necessários para obter a configuração desejada, de forma que, após esse processo, os comandos devam ser executados na ordem correta. Em seu relatório final, a equipe de implementação fez uso das abordagens, respectivamente:",
+   "alternativas": {
+    "A": "imperativa - declarativa;",
+    "B": "declarativa - imperativa;",
+    "C": "declarativa - subjetiva;",
+    "D": "subjetiva - imperativa;",
+    "E": "preditiva - declarativa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Por ordem da chefia, Wallace está analisando possíveis melhorias ao protocolo da camada de acesso ao meio na rede local onde trabalha. Ele identificou que o protocolo usado escuta o canal quando deseja enviar um quadro e, se ninguém mais estiver transmitindo, inicia a transmissão imediatamente. Contudo, caso o canal esteja sendo utilizado, não ficará escutando o canal para identificar o fim da transmissão anterior. Então, ele aguardará um intervalo aleatório e repetirá o algoritmo.\nWallace identificou que sua rede local faz uso do protocolo:",
+   "alternativas": {
+    "A": "CSMA não persistente;",
+    "B": "CSMA 1-persistente;",
+    "C": "CSMA p-persistente;",
+    "D": "CSMA/CD;",
+    "E": "ALOHA."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Caio recebeu, em seu departamento, um grande número de chamados que relatavam uma lentidão demasiada na execução das consultas no banco de dados que ele mantinha. Então, ele iniciou a busca da solução pelo algoritmo de otimização algébrico heurístico, intrínseco a seu banco de dados. Esse algoritmo é executado em seis etapas e trabalha com algumas regras básicas, que, na maioria das vezes, conseguem melhorar a performance das consultas.\nAo analisar as etapas do algoritmo de otimização, Caio identificou um erro na etapa de:",
+   "alternativas": {
+    "A": "desmembramento das operações de seleção com condições conjuntivas em uma cascata de operações de seleção;",
+    "B": "movimentação das operações de seleção o mais baixo possível na árvore de consulta que for permitido pelos atributos envolvidos na condição de seleção;",
+    "C": "reorganização dos nós folhas da árvore de consulta, posicionando as relações com as operações de projeção mais restritivas;",
+    "D": "combinação de um produto cartesiano com uma seleção subsequente na árvore de consulta para uma operação de junção a ser executada;",
+    "E": "desmembramento e movimentação da lista de atributos de projeção para o mais baixo possível, criando novas operações de projeção, conforme a necessidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Mário trabalha em uma empresa que está elaborando seu plano de gerenciamento de riscos. Com o objetivo de estabelecer o valor de cada ativo na organização, ela precisa inicialmente identificar seus riscos em um nível de detalhamento adequado.\nBaseando-se na norma ABNT NBR ISO/IEC 27005:2019, sabe-se que os ativos são divididos em primários e de suporte.\nPara facilitar o processo de identificação, Mário iniciou seu documento de ativos primários pelo:",
+   "alternativas": {
+    "A": "equipamento automático de processamento de dados, incluindo os itens necessários para sua operação independente;",
+    "B": "software para o gerenciamento de bases de dados e software de gerenciamento de fluxo de trabalho;",
+    "C": "pessoal de produção/manutenção e desenvolvedores;",
+    "D": "processo que contém procedimentos secretos e processos envolvendo tecnologia proprietária;",
+    "E": "meio físico e a infraestrutura, pontes (“relays”) passivas ou ativas e interface de comunicação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa de TV a cabo está passando por problemas na transmissão do sinal de TV, feita em micro-ondas, a seus clientes.\nSabe-se que a comunicação nessa área não atravessa muito bem a parede dos prédios. Além disso, o feixe de transmissão do sinal, mesmo concentrado no transmissor, ainda possui algumas divergências no espaço. A empresa identificou que o grande problema eram as ondas refratadas nas camadas atmosféricas mais baixas que chegavam atrasadas ao receptor ou fora de fase, podendo cancelar o sinal.\nA empresa relatou o problema como:",
+   "alternativas": {
+    "A": "perda no caminho;",
+    "B": "óptica do espaço livre;",
+    "C": "modulação;",
+    "D": "multiplexação;",
+    "E": "enfraquecimento por múltiplos caminhos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um intruso atacou os servidores DNS do Ministério Público da União (MPU) enviando centenas de solicitações de DNS para o domínio do MPU, assim como um conjunto de respostas falsificadas para as solicitações fingindo ser um servidor de nomes de nível seguinte e carregando uma suposição diferente para o ID da consulta. O servidor de nomes local armazenou o mapeamento em seu cache. Nesse momento, o invasor passou a atuar como intermediário entre os clientes e o servidor (man-in-the-middle). Após isso, o invasor continuou a atacar não um único site, mas a zona inteira de DNS's.\nA Divisão de Segurança do MPU iniciou a busca pela solução ao ataque de:",
+   "alternativas": {
+    "A": "Kaminsky;",
+    "B": "spoofing de conexão;",
+    "C": "sequestro de conexão;",
+    "D": "envenenamento de ARP;",
+    "E": "canal lateral."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Davi é gerente de segurança em uma multinacional e recebeu a demanda de implementar a segurança na rede Wi-Fi de uma das filiais. Ele buscou por um protocolo que conseguisse ter um bom nível de segurança e não consumisse muitos recursos com criptografia.\nApós alguns estudos, Davi selecionou o WPA2 em virtude de ser um modelo de criptografia mais utilizado em redes sem fio e possuir características voltadas para o uso empresarial e corporativo, além de ter um nível de segurança considerado:",
+   "alternativas": {
+    "A": "médio, protocolo de criptografia TKIP e método de autenticação PSK;",
+    "B": "alto, protocolo de criptografia AES e método de autenticação PSK;",
+    "C": "baixo, protocolo de criptografia RC4 e método de autenticação CRC;",
+    "D": "altíssimo, protocolo de criptografia AES e método de autenticação SAE;",
+    "E": "baixo, protocolo de criptografia EAP-MD5 e método de autenticação RADIUS."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Suzana estava monitorando a rede local de onde trabalha e constatou que houve um comprometimento da segurança. Ela identificou o atacante e notou que ele modificou algumas configurações e modos de funcionamento dos equipamentos de sua rede local. Uma das modificações foi aumentar o domínio de colisão para o equipamento inteiro, em contraste com o que ocorria antes quando cada porta representava seu domínio de colisão. Outra modificação foi deixar todas as portas operando na mesma velocidade, sendo que, anteriormente, cada porta poderia enviar quadros a uma velocidade diferente. Em seu feedback para a chefia, Suzana informou, corretamente, que:",
+   "alternativas": {
+    "A": "o gateway de aplicação da rede local passou a operar como roteador;",
+    "B": "o roteador da rede local foi afetado e passou a operar como HUB;",
+    "C": "o switch da rede local foi afetado e passou a operar como um repetidor;",
+    "D": "o HUB da rede local foi afetado e passou a operar como um repetidor;",
+    "E": "o gateway de transporte foi afetado e passou a operar como um switch."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Ministério Público da União (MPU) está disponibilizando para seus servidores públicos uma rede segregada, Wi-Fi, para acesso à Internet isolado da sua rede interna. O Departamento de Infraestrutura informou que, para uma melhor qualidade no acesso, deverá usar canais mais largos, 80 Mhz e 160 Mhz, com modulação 256-QAM e multiusuário com múltiplas entradas e múltiplas saídas com até oito fluxos. Nessa configuração, o limite teórico é de 7 Gbps.\nO Departamento de Infraestrutura relatou à chefia que o modelo a ser implementado segundo essas especificações seria o:",
+   "alternativas": {
+    "A": "802.11b;",
+    "B": "802.11g;",
+    "C": "802.11n;",
+    "D": "802.11ac;",
+    "E": "802.11ax."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana estava acessando algumas páginas na Internet e recebia a mensagem com problemas por falta de verificação de certificado.\nEla sabe que, para evitar um gargalo no acesso a certificados, não existe uma única raiz, e sim várias raízes com suas autoridades de registro e autoridades certificadoras. Contudo, Joana identificou que seu problema consistia no não carregamento, efetuado por padrão, das chaves públicas das raízes principais em seu navegador.\nPara resolver o problema, Joana, corretamente, fez uma recarga manual:",
+   "alternativas": {
+    "A": "da corrente de confiança;",
+    "B": "do caminho de certificação;",
+    "C": "da lista de certificados revogados;",
+    "D": "nos dados de autoridades regionais;",
+    "E": "da âncora de confiança."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  }
+ ]
+}

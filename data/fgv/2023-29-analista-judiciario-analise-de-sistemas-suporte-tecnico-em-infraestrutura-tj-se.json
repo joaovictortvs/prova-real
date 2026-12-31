@@ -1,0 +1,467 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-SE 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Sergipe",
+   "sigla": "TJ-SE",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "SE",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-SE 2023 – Analista Judiciário - Especialidade - Análise de Sistemas - Suporte Técnico em Infraestrutura",
+  "cargo": "Analista Judiciário - Especialidade - Análise de Sistemas - Suporte Técnico em Infraestrutura",
+  "ano": 2023,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Carlos foi contratado para substituir a tecnologia de armazenamento atual que usa a técnica de stripping e não aplica o conceito de redundância. Na tecnologia futura, indicada para substituir a atual, os dados são divididos entre todos os discos menos um, que servirá exclusivamente para inserir os elementos de paridade, e o tamanho dos blocos a serem armazenados é grande, indicado para casos de arquivos grandes.\n\nAs tecnologias de armazenamento atual e futura que Carlos deverá substituir são, respectivamente:",
+   "alternativas": {
+    "A": "RAID 0 e RAID 5;",
+    "B": "RAID 2 e RAID 4;",
+    "C": "RAID 1 e RAID 2;",
+    "D": "RAID 2 e RAID 5;",
+    "E": "RAID 0 e RAID 4."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para o pleno funcionamento de serviços importantes como telefonia IP, FTP, DNS e outros, é fundamental a característica de alguns protocolos da camada de transporte.\n\nBaseado nessas informações, é correto afirmar que:",
+   "alternativas": {
+    "A": "para se referir ao pacote na camada de transporte, no TCP é chamado datagrama, e para o UDP é segmento;",
+    "B": "o UDP oferece à aplicação solicitante um serviço orientado para conexão;",
+    "C": "o UDP e o TCP fornecem verificação de integridade ao incluir campos de detecção de erros nos cabeçalhos de seus segmentos;",
+    "D": "o TCP não fornece os serviços de entrega de dados processo a processo e verificação de erros;",
+    "E": "o TCP fornece transferência confiável de dados, mas não fornece controle de congestionamento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Alessandra, analista judiciária, fazendo a depuração de um problema de conectividade, recebeu a mensagem ICMP TIME EXCEEDED.\n\nCom isso, Alessandra pode concluir que:",
+   "alternativas": {
+    "A": "o roteador não pode localizar o destino;",
+    "B": "o pacote foi descartado, pois seu contador de TTL (time to live) alcançou 255;",
+    "C": "o pacote com o bit DF não pode ser entregue porque uma rede com pacote pequeno se encontra no caminho;",
+    "D": "o pacote foi descartado, pois seu contador de TTL (time to live) alcançou 1;",
+    "E": "o pacote está realizando, sintomaticamente, um looping."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em redes de computadores, sobre o IPv4 a opção Strict source routing apresenta o(a):",
+   "alternativas": {
+    "A": "caminho restrito da origem;",
+    "B": "caminho completo a ser seguido;",
+    "C": "lista de roteadores que podem ser a origem;",
+    "D": "lista de cada roteador que anexou seu endereço IP;",
+    "E": "lista de roteadores que não devem ser esquecidos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Marcelo, administrador de rede, está configurando um servidor Linux (Ubuntu) que distribua endereços IP para qualquer sistema que o solicite. O servidor também deve ser responsável por distribuir os locais dos servidores DNS e o gateway padrão.\n\nPara redes IPv4, Marcelo deve configurar o arquivo de configuração principal, que é o:",
+   "alternativas": {
+    "A": "dhcpd4.conf;",
+    "B": "named.conf;",
+    "C": "dhcpd.conf;",
+    "D": "squid.conf;",
+    "E": "squid4.conf."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Luís, analista judiciário, com o objetivo de utilizar o NFS, apresentou algumas características para o gerente de TI decidir sobre a utilização desse sistema de arquivos.\n\nEstá correto o que Luís afirma em:",
+   "alternativas": {
+    "A": "NFS considera um conjunto de estações de trabalho separadas como um conjunto de máquinas independentes com sistemas de arquivos interdependentes;",
+    "B": "um dos objetivos de projeto do NFS é operar em um ambiente heterogêneo com diferentes computadores, sistemas operacionais e arquiteturas de rede. A especificação do NFS é independente dessas mídias;",
+    "C": "a independência de mídias é obtida através do uso de primitivos RPC construídos no topo de um protocolo de representação externa de dados (XDR), usado entre duas interfaces dependentes de implementação;",
+    "D": "a especificação do NFS não faz distinção entre os serviços fornecidos por um mecanismo de montagem e os serviços reais de acesso a arquivos remotos. Ou seja, dois protocolos separados são especificados para esses serviços;",
+    "E": "o objetivo do NFS é permitir algum grau de compartilhamento entre esses sistemas de arquivos (por solicitação implícita) de maneira clara. Um computador que é cliente não pode ser servidor."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na computação em nuvem, o modelo de serviço no qual o cliente se utiliza de aplicações, como browser, para acessar os servidores, e todo o controle e gerenciamento do armazenamento é realizado pelo provedor de serviço, é:",
+   "alternativas": {
+    "A": "Infraestrutura como Serviço (IaaS);",
+    "B": "Rede como Serviço (NaaS);",
+    "C": "Software como Serviço (SaaS);",
+    "D": "Plataforma como Serviço (PaaS);",
+    "E": "Comunicação como Serviço (CaaS)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Dentre os métodos mais eficazes utilizados para fornecer segurança da informação, incluem-se a criptografia, a esteganografia e as funções hash.\n\nA técnica da esteganografia pode ser descrita como um(a):",
+   "alternativas": {
+    "A": "categoria de algoritmo criptográfico simétrico;",
+    "B": "técnica para decifrar o texto cifrado sem qualquer conhecimento da mensagem original e do algoritmo criptográfico utilizado;",
+    "C": "método utilizado por malwares, transportando códigos escondidos em imagens ou outros tipos de arquivos;",
+    "D": "forma de análise de desempenho dos algoritmos criptográficos;",
+    "E": "método utilizado para esconder a existência da mensagem."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa Y foi contratada por uma fabricante de software para verificar uma quebra de segurança, com perda da confidencialidade ocorrida na empresa, e suas consequências. Em seu relatório, a empresa Y informou que:\n\n- houve uma perda financeira limitada;\n\n- ocorreram danos limitados nos recursos da organização;\n\n- a organização consegue realizar suas funções primárias, mas com a eficiência delas notadamente reduzida.\n\nA partir dessas caraterísticas, a empresa Y informou que o nível de impacto sobre a organização foi:",
+   "alternativas": {
+    "A": "baixo;",
+    "B": "alto;",
+    "C": "moderado;",
+    "D": "muito baixo;",
+    "E": "muito alto."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria é uma estagiária na divisão de redes de computadores do Tribunal de Justiça de Sergipe. Foi solicitado a Maria, partindo do IP 194.24.16.0/28 com máscara de rede /28, o número de hosts por sub-redes possível existentes nesse range, de forma a buscar uma distribuição dos endereços IPs.\n\nO número de hosts por sub-redes informado por Maria é:",
+   "alternativas": {
+    "A": "8;",
+    "B": "16;",
+    "C": "32;",
+    "D": "64;",
+    "E": "128."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Davi é funcionário da empresa Z, que foi contratada para implementar criptografia e compactação de dados na rede SAN (Storage Area Network) do Tribunal de Justiça de Sergipe (TJSE). A rede SAN do Tribunal foi implementada com o protocolo de comunicação Fibre Channel (FC). Esse modelo define uma arquitetura com múltiplas camadas para o transporte de dados pela rede.\n\nDe forma a atender às premissas de criptografia e compactação, Davi deverá implementar essas funções na camada:",
+   "alternativas": {
+    "A": "FC-0;",
+    "B": "FC-1;",
+    "C": "FC-2;",
+    "D": "FC-3;",
+    "E": "FC-4."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Mário é CEO (Chief Executive Officer) da empresa Z e pertence à organização da ICP-Brasil. A empresa Z desempenha atividades descritas nas Políticas de Certificado (PC) e na Declaração de Práticas de Certificação (DPC) da Autoridade Certificadora a que estiver vinculada.\n\nCom base nas informações, a empresa de Mário é um ente da ICP-Brasil chamado:",
+   "alternativas": {
+    "A": "AC – Raiz – Autoridade Certificadora Raiz;",
+    "B": "PSBio - Prestador de Serviços Biométricos;",
+    "C": "ACT - Autoridade Certificadora do Tempo;",
+    "D": "AR - Autoridade de Registro;",
+    "E": "PSS - Prestador de Serviços de Suporte."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João é um administrador de banco de dados MySQL e precisa realizar o backup lógico completo do banco de dados \"tjse_db\". Para isso, João deverá utilizar o comando:",
+   "alternativas": {
+    "A": "backup -u root -p tjse_db > backup.sql",
+    "B": "mybackup -u root -p tjse_db > backup.sql",
+    "C": "mysqldump -u root -p tjse_db > backup.sql",
+    "D": "dump database -u root -p tjse_db > backup.sql",
+    "E": "select * from tjse_db into outfile backup.sql"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de administração de banco de dados relacional, para melhorar o desempenho das consultas aos dados, é uma prática recomendada:",
+   "alternativas": {
+    "A": "dividir as tabelas em várias partições menores para distribuir os dados;",
+    "B": "remover todos os índices da tabela para reduzir a sobrecarga de acesso;",
+    "C": "desnormalizar todas as tabelas para reduzir o número de relacionamentos;",
+    "D": "adicionar índices adequados às colunas usadas em condições de filtro e junções;",
+    "E": "aumentar o número de colunas em cada tabela para evitar a necessidade de junções."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João é um administrador de banco de dados MySQL e precisa criar uma rotina de carga de dados para ler os dados do arquivo \"dados.csv\" e inserir na tabela “tabela_dados”.\n\nPara tal, João deverá utilizar o comando:",
+   "alternativas": {
+    "A": "insert into tabela_dados values 'dados.csv';",
+    "B": "insert all from 'dados.csv' into tabela_dados;",
+    "C": "import data 'dados.csv' to tabela_dados fields\n   terminated by ',' lines terminated by '\\n'\n   ignore 1 lines (id, nome);",
+    "D": "load to 'dados.csv' into table tabela_dados\n   fields terminated by ',' lines terminated by\n   '\\n' ignore 1 lines (id, nome);",
+    "E": "load data infile 'dados.csv' into table\n   tabela_dados fields terminated by ',' lines\n   terminated by '\\n' ignore 1 lines (id, nome);"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de TI do TJSE precisa identificar as causas raiz dos problemas de desempenho do banco de dados de RH, decorrentes de uma recente atualização do sistema.\n\nDe acordo com as práticas do ITIL v.4, a melhor abordagem é:",
+   "alternativas": {
+    "A": "voltar o sistema para a versão anterior à atualização;",
+    "B": "implementar uma política de restrição de acessos ao banco de dados;",
+    "C": "contratar um consultor externo para revisar a configuração do banco de dados;",
+    "D": "utilizar ferramentas de monitoramento de desempenho para identificar gargalos;",
+    "E": "realizar um backup completo do banco de dados antes de fazer qualquer alteração."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte script de concessão de privilégios em MySQL a seguir.\nCREATE DATABASE db;\nCREATE TABLE db.t1 (c INT);\nINSERT INTO db.t1 VALUES ROW (1);\nCREATE TABLE db.t2 (c INT);\nINSERT INTO db.t2 VALUES ROW (1);\nCREATE USER u1;\nGRANT SELECT, UPDATE ON db.t1 TO u1;\nCREATE USER u2;\nGRANT ALL PRIVILEGES ON db.t2 TO u2;\nCREATE USER u3;\nGRANT SELECT, INSERT, UPDATE ON db.* TO u3 WITH\nGRANT OPTION;\nREVOKE INSERT ON db.t2 FROM u2;\nApós a execução do script apresentado, é correto afirmar que o(s) usuário(s):",
+   "alternativas": {
+    "A": "u2 poderá executar a instrução DELETE FROM db.t1;",
+    "B": "u3 poderá conceder o privilégio de INSERT para o usuário u1;",
+    "C": "u2 poderá conceder o privilégio de DELETE para o usuário u1;",
+    "D": "u1 e u3 poderão executar a instrução UPDATE db.t2 SET c=2;",
+    "E": "u2 poderá executar a instrução INSERT INTO db.t2 VALUES ROW (2);"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador de banco de dados do TJSE deverá criar um banco de dados relacional para armazenar um grande volume de dados, oriundos do novo sistema de gestão de processos, e precisa considerar seu crescimento futuro e desempenho.\n\nNesse sentido, a abordagem mais apropriada para o dimensionamento inicial do banco de dados é:",
+   "alternativas": {
+    "A": "atribuir um tamanho fixo de armazenamento para todas as tabelas e índices para evitar expansões automáticas e fragmentações;",
+    "B": "utilizar o tamanho padrão de armazenamento fornecido pelo sistema gerenciador de banco de dados (SGBD) para todas as tabelas e índices;",
+    "C": "estimar o tamanho inicial de cada tabela e índice com base em projeções de crescimento e adicionar uma margem de segurança para o espaço de armazenamento necessário;",
+    "D": "colocar todas as tabelas em um espaço de armazenamento pequeno e, a partir do crescimento dos dados, aumentá-lo conforme a necessidade;",
+    "E": "desconsiderar dimensionar o espaço de armazenamento do banco de dados inicialmente, pois os SGBDs são capazes de fornecer, automaticamente, o tamanho necessário para armazenar todas as tabelas e índices."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TJSE está construindo um ambiente analítico de dados por meio do desenvolvimento de um Data Warehouse. Para isso, solicitou ao analista de infraestrutura Juca a disponibilização de um banco de dados, acessível apenas pelos desenvolvedores, para armazenar temporariamente os dados que estão sendo extraídos das fontes e transformados para serem carregados no ambiente de consultas analíticas.\n\nPara isso, Juca deverá disponibilizar um(a):",
+   "alternativas": {
+    "A": "ETL;",
+    "B": "OLAP;",
+    "C": "Stage Area;",
+    "D": "Cubo de Dados;",
+    "E": "Repositório de Metadados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Luca, do Setor de Inovação do TJSE, está propondo a criação de um ambiente para armazenar dados que não se sabe, a priori, qual é a sua estrutura, ou seja, um banco de dados schemaless. Então, Luca solicitou ao Setor de Infraestrutura a disponibilização de um banco de dados em que as entidades são armazenadas em nós e os relacionamentos entre essas entidades são armazenados em vértices.\n\nPara atender a demanda de Luca, o Setor de Infraestrutura deverá disponibilizar um banco de dados:",
+   "alternativas": {
+    "A": "Grafo;",
+    "B": "Colunar;",
+    "C": "Chave-valor;",
+    "D": "Multidimensional;",
+    "E": "Orientado a documento."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista de infraestrutura Jair recebeu a demanda de preparar um ambiente para armazenar dados massivos oriundos do Sistema de Tramitação Eletrônica de Processos, do Correio eletrônico e do log do tráfego de rede.\n\nPara isso, a característica de banco de dados massivos (Big Data) sobre os tipos de dados e heterogeneidade das fontes de dados que Jair deve considerar é:",
+   "alternativas": {
+    "A": "valor;",
+    "B": "volume;",
+    "C": "variedade;",
+    "D": "velocidade;",
+    "E": "veracidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante a Mineração dos Dados sobre a tramitação dos processos eletrônicos do TJSE, o analista Pedro não estava chegando a resultados compreensíveis e resolveu verificar se havia anomalias nos dados.\n\nPara isso, o analista Pedro empregou a técnica:",
+   "alternativas": {
+    "A": "clusterização;",
+    "B": "detecção de outlier;",
+    "C": "regras de associação;",
+    "D": "análise de regressão;",
+    "E": "normalização de dados."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa Vendas SA coleta dados cadastrais e de consumo de seus clientes utilizando uma ferramenta Web desenvolvida pela empresa WebTI. A Vendas SA informou quais dados quer coletar, por quanto tempo e qual tipo de análises quer fazer com esses dados. A WebTI é a responsável pelos protocolos de acesso, armazenagem, backup e proteção contra invasões, tudo de acordo com as especificações de segurança da Vendas SA.\n\nDe acordo com a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), o papel desempenhado pela empresa WebTI é de:",
+   "alternativas": {
+    "A": "titular;",
+    "B": "operador;",
+    "C": "encarregado;",
+    "D": "controlador;",
+    "E": "responsável legal."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

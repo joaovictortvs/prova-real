@@ -1,0 +1,676 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "ALEAM 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Assembleia Legislativa do Estado do Amazonas",
+   "sigla": "ALEAM",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "AM",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "ALEAM 2025 – Analista Legislativo - Analista de Sistema",
+  "cargo": "Analista Legislativo - Analista de Sistema",
+  "ano": 2025,
+  "dataAplicacao": "2025-12-14",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um projeto de melhoria de processos na área de TI da Assembleia, o Analista de Sistemas precisa iniciar o trabalho com uma compreensão clara e detalhada da forma como o processo de Atendimento de Chamados de Suporte é executado atualmente. Essa é uma etapa importante para identificar ineficiências, gargalos e desvios da norma.\n\nQual técnica de mapeamento de processos é a mais adequada para descrever o processo exatamente como ele se encontra no momento atual da organização?",
+   "alternativas": {
+    "A": "Modelo TO-BE (To Be).",
+    "B": "Modelo BPMN (Business Process Model and Notation).",
+    "C": "Modelo Futuro.",
+    "D": "Modelo AS-IS (As Is).",
+    "E": "Simulação de Processos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de Análise de Sistemas decidiu utilizar a notação BPMN (Business Process Model and Notation) para padronizar a modelagem dos processos legislativos e administrativos da casa. A notação fornece um conjunto de símbolos e regras que facilitam a comunicação e o entendimento do fluxo de trabalho.\n\nO elemento da notação BPMN utilizado para representar uma atividade que não pode ser decomposta em um nível mais detalhado dentro do modelo em foco, indicando uma tarefa atômica é o(a)",
+   "alternativas": {
+    "A": "Subprocesso (Colapsado)",
+    "B": "Tarefa (Retângulo de cantos arredondados)",
+    "C": "Evento (Circular)",
+    "D": "Gateway (Losango)",
+    "E": "Piscina (Pool)"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após a análise do Modelo AS-IS e a identificação de gargalos no processo de aquisição de licenças de software (AS-IS), a equipe de Analista de Sistemas está focada em desenhar o Modelo TO-BE.\n\nO principal objetivo da criação do Modelo TO-BE em um projeto de melhoria de processos é",
+   "alternativas": {
+    "A": "documentar o processo exatamente como ele ocorre no momento.",
+    "B": "validar a notação gráfica utilizada (ex: BPMN).",
+    "C": "representar o processo redesenhado e otimizado, incorporando as melhorias propostas.",
+    "D": "coletar dados para a simulação do processo atual, apenas.",
+    "E": "servir como o primeiro passo para o mapeamento, antes mesmo do Modelo AS-IS."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para monitorar a eficácia e a eficiência dos processos de negócio, é fundamental estabelecer Indicadores Chave de Desempenho (KPIs). O Analista de Sistemas deve selecionar métricas que se alinhem aos objetivos estratégicos de gestão.\n\nConsiderando que um Analista de Sistemas precisa medir a eficiência do processo de Liberação de Acesso a Sistemas, identifique qual dos indicadores abaixo é mais apropriado para avaliar a eficiência da relação entre recursos utilizados e resultados.",
+   "alternativas": {
+    "A": "Custo por Transação Processada (em R$).",
+    "B": "Tempo Médio de Ciclo (em horas ou dias).",
+    "C": "Número de incidentes críticos por mês.",
+    "D": "Satisfação do Usuário (em %).",
+    "E": "Volume Total de Demandas Atendidas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de melhoria de processos decidiu utilizar a técnica de Simulação para analisar o novo Modelo TO-BE do Processo de Votação Eletrônica de Projetos de Lei antes de sua implementação.\n\nA principal vantagem da utilização da Simulação de Processos antes da implementação de um novo Modelo TO-BE é",
+   "alternativas": {
+    "A": "garantir que o modelo AS-IS esteja perfeitamente documentado em BPMN.",
+    "B": "assegurar que os recursos de TI serão imediatamente liberados.",
+    "C": "reduzir a necessidade de definição de Indicadores de Desempenho (KPIs).",
+    "D": "testar o comportamento do novo processo sob diferentes cenários e cargas de trabalho sem afetar a operação real.",
+    "E": "eliminar a necessidade de documentação do Modelo AS-IS."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um ciclo típico de Gestão de Processos de Negócio (BPM), as atividades de mapeamento, análise e melhoria de processos seguem uma sequência lógica.\n\nA sequência lógica mais comum para o ciclo de redesenho e melhoria de um processo é",
+   "alternativas": {
+    "A": "Simulação do TO-BE -> Análise do AS-IS -> Implementação do AS-IS -> Mapeamento do TO-BE.",
+    "B": "Definição de Indicadores -> Mapeamento do TO-BE -> Mapeamento do AS-IS -> Implementação.",
+    "C": "Mapeamento do AS-IS -> Análise do AS-IS -> Desenho do TO-BE -> Simulação/Validação do TO-BE.",
+    "D": "Desenho do TO-BE -> Mapeamento do AS-IS -> Análise do AS-IS -> Monitoramento.",
+    "E": "Implementação -> Mapeamento do TO-BE -> Análise do TO-BE -> Mapeamento do AS-IS."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assembleia Legislativa, visando à satisfação do público, estabeleceu um requisito de que o tempo médio de resposta a pedidos de informação seja de, no máximo, 48 horas.\n\nO tipo de indicador de processo que mede o grau em que os resultados do processo atendem aos objetivos e aos requisitos dos stakeholders é o",
+   "alternativas": {
+    "A": "Indicador de Eficácia.",
+    "B": "Indicador de Capacidade.",
+    "C": "Indicador de Produtividade.",
+    "D": "Indicador de Eficiência.",
+    "E": "Indicador de Conformidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um sistema de folha de pagamento da Assembleia, o Analista de Sistemas está modelando a hierarquia de funcionários. A classe base Pessoa contém atributos comuns como nome e cpf. A classe Funcionario herda de Pessoa e possui o método calcularRemuneracaoMensal(). No entanto, a forma de cálculo varia radicalmente entre subtipos como Efetivo e Comissionado, e a classe Funcionario por si só nunca deve ser instanciada, servindo apenas como um contrato para as classes filhas. O conceito de Orientação a Objetos aplicado à classe Funcionario para impedir sua instanciação direta, ao mesmo tempo em que impõe a obrigatoriedade de implementação do método calcularRemuneracaoMensal() nas suas subclasses é o(a)",
+   "alternativas": {
+    "A": "Encapsulamento, por meio de um construtor privado.",
+    "B": "Polimorfismo, por meio de sobrecarga do método.",
+    "C": "Herança Múltipla, por meio de interfaces.",
+    "D": "Abstração, por meio da definição como Classe Abstrata e método Abstrato.",
+    "E": "Coesão, garantindo a especialização dos métodos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas está revisando um código que trata de licitações. Existe uma classe base Licitacao com um método iniciar(). Uma subclasse LicitacaoPresencial sobrescreve o método iniciar() com sucesso. No entanto, outra subclasse, LicitacaoEletronica, sobrescreve o método iniciar() mas, em certas condições, lança uma exceção de Processo Inválido que não está presente na assinatura do método da classe base Licitacao.\n\nO seguinte princípio SOLID está sendo violado pela classe LicitacaoEletronica, quebrando a expectativa de que um objeto da subclasse possa ser substituído por um objeto da superclasse sem alterar a corretude do programa:",
+   "alternativas": {
+    "A": "Princípio da Responsabilidade Única (SRP).",
+    "B": "Princípio do Aberto/Fechado (OCP).",
+    "C": "Princípio da Substituição de Liskov (LSP).",
+    "D": "Princípio da Segregação de Interfaces (ISP).",
+    "E": "Princípio da Inversão de Dependência (DIP)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assembleia Legislativa utiliza diferentes sistemas operacionais (Windows, Linux) em seus gabinetes e precisa gerar relatórios de auditoria que sejam compatíveis com cada ambiente. O Analista de Sistemas deseja criar famílias de objetos relacionados (GeradorRelatorioWindows, GeradorRelatorioLinux e VisualizadorWindows, VisualizadorLinux) sem que o código cliente precise saber as classes concretas que estão sendo utilizadas.\n\nO Padrão de Projeto Criacional ideal para fornecer uma interface para a criação de famílias de objetos relacionados ou dependentes, sem especificar suas classes concretas, é o",
+   "alternativas": {
+    "A": "Abstract Factory.",
+    "B": "Prototype.",
+    "C": "Adapter.",
+    "D": "Builder.",
+    "E": "Command."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um sistema de controle de tramitação de proposições, a classe Proposicao contém a lógica para manipular o atributo situacao. O acesso direto ao atributo é impedido (privado), e todas as modificações são feitas por métodos públicos como avancarSituacao() e reverterSituacao(), que contêm validações de regras de negócio.\nA restrição de acesso direto aos dados (situacao) e a concentração da lógica de validação dentro da própria classe Proposicao são exemplos, respectivamente, de",
+   "alternativas": {
+    "A": "Polimorfismo e Herança.",
+    "B": "Abstração e Acoplamento.",
+    "C": "Acoplamento e Baixa Abstração.",
+    "D": "Herança e Baixa Coesão.",
+    "E": "Encapsulamento e Alta Coesão."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após a entrega do sistema de Protocolo Eletrônico, o Analista de Sistemas é acionado para realizar três tipos de intervenção: 1) Correção de um bug em uma regra de tramitação; 2) Adaptação do sistema para funcionar com a nova versão do Banco de Dados;\n3) Adição de um novo relatório estatístico solicitado pela Presidência.\n\nEssas atividades se enquadram na Fase de Manutenção do Ciclo de Vida do Software e são classificadas, respectivamente, como:",
+   "alternativas": {
+    "A": "Preventiva, Corretiva, Adaptativa.",
+    "B": "Corretiva, Adaptativa, Evolutiva.",
+    "C": "Adaptativa, Evolutiva, Corretiva.",
+    "D": "Preventiva, Evolutiva, Adaptativa.",
+    "E": "Corretiva, Evolutiva, Preventiva."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um sistema legado da Assembleia Legislativa utiliza um módulo de criptografia CriptoLegado com uma interface específica criptografar(dados, chave). O Analista de Sistemas precisa integrar esse módulo a um novo framework que espera que todos os serviços de segurança implementem a interface IServicoSeguranca, que define o método protegerInformacao(dados,tipoAlgoritmo).\n\nO Padrão de Projeto Estrutural que deve ser empregado para que o módulo legado possa ser utilizado pelo novo framework sem que seja necessário modificar o código do módulo legado ou a interface do novo framework é o",
+   "alternativas": {
+    "A": "Decorator.",
+    "B": "Bridge.",
+    "C": "Facade.",
+    "D": "Proxy.",
+    "E": "Adapter."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de desenvolvimento do sistema de gestão de documentos adotou o Kanban para gerenciar seu fluxo de trabalho. Em seu quadro visual, a coluna Em Desenvolvimento possui um limite de WIP (Work in Progress) de 3 tarefas. O objetivo dessa limitação é aumentar a taxa de entrega e reduzir o tempo de ciclo.\n\nO principal efeito direto da limitação de WIP, como 3 tarefas em desenvolvimento, no fluxo de trabalho de uma equipe Kanban será",
+   "alternativas": {
+    "A": "diminuir a necessidade de reuniões diárias (Daily Scrum), aumentando o tempo de programação.",
+    "B": "aumentar o número total de tarefas iniciadas simultaneamente, promovendo a produtividade individual.",
+    "C": "forçar a equipe a concentrar-se na finalização do trabalho, expondo gargalos e reduzindo o Context Switching.",
+    "D": "aumentar o inventário de trabalho em cada etapa, garantindo que os desenvolvedores nunca fiquem ociosos.",
+    "E": "tornar o Product Owner responsável por gerenciar a fila de itens prontos para serem puxados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe do projeto de modernização do workflow legislativo adotou o Extreme Programming (XP). Uma das práticas centrais do XP é o Desenvolvimento Orientado a Testes (TDD), que exige que os testes unitários sejam escritos antes do código de produção.\n\nA prática essencial do XP que está diretamente ligada e potencializada pela adoção contínua do TDD, visando manter a qualidade e a simplicidade da base de código ao longo das iterações é o",
+   "alternativas": {
+    "A": "On-Site Customer.",
+    "B": "Sustainable Pace.",
+    "C": "Pair Programming.",
+    "D": "Refactoring.",
+    "E": "Metaphor."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No projeto do sistema de gestão de recursos, a equipe utiliza uma ferramenta de análise de qualidade para monitorar a Cobertura de Teste do código. Uma métrica comum utilizada é a Cobertura de Decisão (Decision Coverage), também conhecida como Cobertura de Ramificação (Branch Coverage).\n\nO principal foco da métrica Cobertura de Decisão na avaliação da qualidade do código-fonte é",
+   "alternativas": {
+    "A": "assegurar que 100% das linhas de código sejam executadas pelo menos uma vez.",
+    "B": "assegurar que todos os caminhos lógicos possíveis de todas as estruturas condicionais tenham sido exercitados pelos testes.",
+    "C": "medir a quantidade de funcionalidades do sistema que foram mapeadas para um teste de aceitação.",
+    "D": "determinar a porcentagem de classes que possuem todos os seus métodos testados.",
+    "E": "avaliar a eficiência do código em tempo de execução, ou seja, o desempenho do sistema."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Product Owner da Assembleia Legislativa, pressionado pelo prazo de fim de ano, sugere que, para o próximo projeto, as Sprints de quatro semanas sejam reduzidas para uma semana, a fim de acelerar o desenvolvimento.\n\nA principal desvantagem de reduzir drasticamente a duração de uma Sprint em um ambiente complexo e com alta burocracia, como um órgão público é",
+   "alternativas": {
+    "A": "o aumento do Velocity da equipe devido ao foco intensificado.",
+    "B": "a diminuição da frequência de inspeção e adaptação, reduzindo o feedback do Product Owner.",
+    "C": "o Sprint Backlog ser forçado a incluir mais itens técnicos do que itens funcionais.",
+    "D": "a facilitação da negociação do scope creep durante o Sprint.",
+    "E": "o Overhead de reuniões de Planning, Review e Retrospective em relação ao tempo produtivo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Pair Programming é uma prática central do XP, onde dois desenvolvedores trabalham juntos em um único computador na mesma tarefa. Um atua enquanto Piloto e o outro como Navegador.\n\nAlém da melhoria imediata na qualidade do código, o benefício intangível de longo prazo mais significativo do Pair Programming para o conhecimento da equipe será",
+   "alternativas": {
+    "A": "a eliminação da necessidade de Unit Tests, já que o código é revisado em tempo real.",
+    "B": "a redução dos custos com licenças de software e computadores.",
+    "C": "o aumento da Coesão do código e redução do Acoplamento Externo.",
+    "D": "a disseminação do conhecimento e expertise do sistema entre os membros da equipe.",
+    "E": "o aumento da velocidade de codificação em 100% por ter dois desenvolvedores."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um sistema de peticionamento eletrônico, um erro de programação fez com que a data da petição fosse formatada incorretamente (o ano aparece como 0025 em vez de 2025). Esse erro se manifesta quando o usuário final tenta visualizar o documento.\n\nTecnicamente, o erro de programação no código é o Defect, e o comportamento incorreto observado pelo usuário final é classificado como",
+   "alternativas": {
+    "A": "Não Conformidade",
+    "B": "Causa Raiz",
+    "C": "Failure",
+    "D": "Anomalia",
+    "E": "Vulnerabilidade"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para garantir que o novo portal de informações legislativas da Assembleia Legislativa seja responsivo, exibindo-se corretamente em smartphones e desktops, o Analista de Sistemas deve configurar a viewport no cabeçalho HTML.\n\nO elemento <meta> que deve ser adicionado ao cabeçalho da página HTML para instruir o navegador a renderizar a largura da página na largura do dispositivo e definir o zoom inicial, permitindo que o CSS Responsivo funcione corretamente é",
+   "alternativas": {
+    "A": "<meta name=\"scale\" content=\"width=device-width, initial-scale=1.0\">",
+    "B": "<meta name=\"rendering\" content=\"responsive\">",
+    "C": "<meta name=\"viewport\" content=\"device-width, initial-scale=1.0\">",
+    "D": "<meta name=\"display\" content=\"mobile-first\">",
+    "E": "<meta name=\"responsive\" content=\"true\">"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao projetar uma página responsiva utilizando a abordagem Mobile First, o Analista de Sistemas deve garantir que o estilo base (móvel) seja definido primeiro e, posteriormente, as regras para telas maiores sejam aplicadas.\n\nDas estruturas Media Query abaixo, a que está sintaticamente correta e é tipicamente usada para aplicar estilos específicos para telas maiores que 768px em um projeto Mobile First é a",
+   "alternativas": {
+    "A": "@media screen and (max-width: 768px) { ... }",
+    "B": "@media screen and (min-width: 768px) { ... }",
+    "C": "@media screen and (orientation: landscape) { ... }",
+    "D": "@media screen, print and (width: 768px) { ... }",
+    "E": "@media screen and (resolution: 2x) { ... }"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um sistema que utiliza a prática de Integração Contínua, o código é frequentemente integrado e testado automaticamente. A metodologia XP enfatiza a prática de Refatoração como essencial para a qualidade contínua.\n\nno contexto da Refatoração contínua, o conceito de Technical Debt representa",
+   "alternativas": {
+    "A": "o custo financeiro total do desenvolvimento, incluindo salários e software.",
+    "B": "o atraso na entrega de novas funcionalidades devido à má documentação dos requisitos.",
+    "C": "a diferença entre o cronograma do projeto e o cronograma real de desenvolvimento.",
+    "D": "o custo futuro de retrabalho imposto por decisões de design ou implementações de baixa qualidade feitas no passado.",
+    "E": "a quantidade de testes unitários que a equipe ainda precisa escrever para atingir 100% de cobertura."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Muitos princípios ágeis, especialmente o Kanban, são fortemente influenciados pelo pensamento Lean Enxuto, que busca otimizar o fluxo de valor.\n\nAssinale a opção que apresenta um exemplo de desperdício no desenvolvimento de software que o Kanban e o Lean buscam ativamente minimizar.",
+   "alternativas": {
+    "A": "Reuniões diárias de Daily Scrum de 15 minutos.",
+    "B": "Integração contínua do código a cada poucas horas.",
+    "C": "Trabalho parcialmente concluído com itens que permanecem na coluna Em Teste ou Em Desenvolvimento por longos períodos.",
+    "D": "O código-fonte que possui alta Coesão e baixo Acoplamento.",
+    "E": "O processo de Pair Programming para garantir qualidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas deseja que o tamanho da fonte e o espaçamento de um elemento de navegação se ajustem de forma relativa ao tamanho do viewport, e não de forma fixa.\n\nA seguinte unidade de medida CSS deve ser utilizada para que o tamanho de um elemento seja relativo ao tamanho da viewport, sendo importante para um design fluido e responsivo",
+   "alternativas": {
+    "A": "px (Pixels).",
+    "B": "em (Relativo ao tamanho da fonte do elemento pai).",
+    "C": "rem (Relativo ao tamanho da fonte da raiz, root).",
+    "D": "% (Porcentagem, relativo ao elemento pai).",
+    "E": "vw (Largura da viewport)."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas da Assembleia deve projetar a infraestrutura de um novo sistema de votação eletrônica, que exige alta escalabilidade, isolamento de ambientes e portabilidade entre o ambiente de desenvolvimento local e a nuvem de produção.\n\nNesse contexto, assinale a afirmativa correto em relação ao papel principal do Kubernetes em relação ao Docker, em uma arquitetura de microsserviços",
+   "alternativas": {
+    "A": "O Kubernetes é uma ferramenta de virtualização que substitui as máquinas virtuais, enquanto o Docker é usado apenas para gestão de storage.",
+    "B": "O Kubernetes é o orquestrador que automatiza a implantação, o escalonamento, o gerenciamento e o balanceamento de carga dos containers Docker em um cluster.",
+    "C": "O Kubernetes é o motor de runtime para execução de containers, sendo um concorrente direto do Docker.",
+    "D": "O Kubernetes é uma ferramenta de Continuous Integration/Continuous Delivery (CI/CD) para automatizar a criação de imagens Docker.",
+    "E": "O Kubernetes é o único responsável pelo isolamento de recursos do sistema operacional, função que o Docker não executa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma aplicação web para o backoffice da Casa, o modelo MVC (Model-View-Controller) é adotado para separar as preocupações do código, promovendo a manutenibilidade e a testabilidade.\n\nA principal responsabilidade do Model em uma aplicação MVC clássica, no contexto de uma requisição web é",
+   "alternativas": {
+    "A": "gerenciar a interação do usuário e receber as entradas para decidir qual ação será executada.",
+    "B": "determinar o formato de apresentação dos dados e exibi-los ao usuário.",
+    "C": "tratar exclusivamente a lógica de segurança e criptografia da sessão do usuário.",
+    "D": "representar a lógica de negócio, persistência de dados e as regras de domínio, sendo totalmente independente da View e do Controller.",
+    "E": "atuar como um gateway de API, roteando as requisições HTTP para os serviços de backend."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas está aplicando a Arquitetura Hexagonal (Ports and Adapters) no novo sistema de gestão de Atos Normativos para garantir que a lógica de domínio não seja poluída por detalhes técnicos externos.\n\nNesse contexto, a principal vantagem que o uso de Portas e Adaptadores oferece à Lógica de Domínio da aplicação é",
+   "alternativas": {
+    "A": "isolar completamente a Lógica de Domínio dos detalhes de implementação de infraestrutura e agentes externos.",
+    "B": "garantir a comunicação direta e otimizada entre o domínio e o banco de dados.",
+    "C": "permitir que o domínio seja desenvolvido em uma linguagem de programação diferente da usada nos adaptadores.",
+    "D": "simplificar o deploy da aplicação, eliminando a necessidade de containers.",
+    "E": "impor o uso de Padrões de Projeto Estruturais como Adapter e Facade, em todo o sistema."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No projeto de gestão orçamentária, seguindo o Domain Driven Design (DDD), a entidade RequisicaoOrcamentaria contém uma coleção de itens detalhados (ItemOrcamento). Para garantir a integridade transacional e a consistência das regras de negócio, o acesso e a manipulação de qualquer ItemOrcamento só podem ocorrer através da entidade RequisicaoOrcamentaria.\nEm termos de DDD, a entidade RequisicaoOrcamentaria é classificada como o",
+   "alternativas": {
+    "A": "Value Object",
+    "B": "Service Layer",
+    "C": "Repository",
+    "D": "Bounded Context",
+    "E": "Aggregate Root"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assembleia Legislativa decide migrar o portal de consulta a projetos de lei para uma arquitetura em Nuvem Pública para lidar com picos de acesso, como em dias de votação importante.\n\nA característica fundamental das plataformas de Nuvem que permite que a infraestrutura se expanda automaticamente durante os picos de demanda e se recolha quando o tráfego diminui, otimizando os custos, é o(a)",
+   "alternativas": {
+    "A": "Measured Service",
+    "B": "Resource Pooling",
+    "C": "Elasticity/Rapid Elasticity",
+    "D": "Broad Network Access",
+    "E": "High Availability"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas está revisando a estratégia de testes do projeto e observa a utilização de dois métodos ágeis, TDD e BDD.\n\nA principal diferença de foco entre eles reside no fato de que",
+   "alternativas": {
+    "A": "o TDD foca nos Testes de Integração, enquanto o BDD foca nos Testes de Unidade.",
+    "B": "o TDD foca na validação do sistema através de Testes de Aceitação, enquanto o BDD foca na cobertura de código.",
+    "C": "o TDD usa o framework JUnit 5, e o BDD usa exclusivamente o framework Mockito.",
+    "D": "o TDD é usado apenas em projetos XP, e o BDD, apenas em projetos Scrum.",
+    "E": "o TDD é uma disciplina de desenvolvimento focada em detalhes técnicos, enquanto o BDD é uma abordagem de comunicação focada em comportamentos de negócio."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas está debatendo a substituição de um sistema de integração baseado em RPC por uma API RESTful.\n\nA principal mudança filosófica e de design ao migrar para REST é a mudança de foco da execução de métodos ou funções no servidor para a manipulação de",
+   "alternativas": {
+    "A": "sessões de backend e cookies de segurança.",
+    "B": "recursos identificados por URIs e a utilização uniforme de verbos HTTP.",
+    "C": "eventos e mensageria assíncrona.",
+    "D": "dados estruturados apenas no formato XML.",
+    "E": "conexões de banco de dados diretamente pelo cliente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após a conclusão dos Testes Unitários, o Analista de Sistemas precisa verificar se o novo módulo de autenticação consegue se comunicar com sucesso com o banco de dados de usuários e com o serviço externo de autorização (API).\n\nO tipo de teste que se concentra em verificar as interfaces e interações entre diferentes módulos do sistema, incluindo suas dependências reais (como banco de dados, arquivos ou APIs externas), é o",
+   "alternativas": {
+    "A": "Teste Unitário",
+    "B": "Smoke Test",
+    "C": "Teste de Integração",
+    "D": "Teste de Regressão",
+    "E": "White-Box Test"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O time de DevSecOps está avaliando duas ferramentas de teste de segurança. A Ferramenta A verifica a aplicação em execução, simulando ataques externos através da interface web. A Ferramenta B analisa o código-fonte estaticamente, sem executá-lo, em busca de padrões de código inseguros.\n\nA Ferramenta A e a Ferramenta B são exemplos dos seguintes tipos de análise de segurança, respectivamente,",
+   "alternativas": {
+    "A": "Interactive Application Security Testing (IAST) e Software Composition Analysis (SCA).",
+    "B": "Vulnerability Scanning e Penetration Testing.",
+    "C": "Dynamic Application Security Testing (DAST) e Static Application Security Testing (SAST)",
+    "D": "Runtime Application Self-Protection (RASP) e DAST.",
+    "E": "Acceptance Testing e Unit Testing."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas precisa garantir que o histórico de mudanças do código-fonte do novo sistema de gestão de protocolo seja registrado, permitindo que a equipe possa rastrear as alterações, reverter para versões anteriores ou trabalhar em paralelo em diferentes funcionalidades. A ferramenta adotada para isso é o GIT.\n\nO seguinte conceito fundamental no GIT representa a cópia isolada e independente do código-fonte, que permite aos desenvolvedores trabalhar em uma nova funcionalidade ou correção sem afetar o código principal:",
+   "alternativas": {
+    "A": "Remote.",
+    "B": "Commit.",
+    "C": "Staging Area.",
+    "D": "Branch.",
+    "E": "Repository."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  }
+ ]
+}

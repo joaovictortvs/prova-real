@@ -1,0 +1,1094 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "EBSERH 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Empresa Brasileira de Serviços Hospitalares",
+   "sigla": "EBSERH",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "EBSERH 2025 – Analista de Tecnologia da Informação",
+  "cargo": "Analista de Tecnologia da Informação",
+  "ano": 2025,
+  "dataAplicacao": "2025-03-16",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Abaixo estão cinco frases de pessoas diferentes do emissor, devidamente identificadas.\n\nAssinale a opção em que a informação sobre a autoria alheia de uma frase é omitida.",
+   "alternativas": {
+    "A": "Foi então que o policial falou: — Esteja preso!",
+    "B": "Como diz o ditado popular “Quem não chora, não mama!”",
+    "C": "Pedro me disse que ele precisava sair rapidamente.",
+    "D": "As pessoas ainda acreditam em “Quem viver, verá!”",
+    "E": "Com as queimadas, a frase “Minha terra tem palmeiras”, de Gonçalves Dias, não vai ser verdadeira."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As frases listadas a seguir mostram objetividade.\n\nAssinale a frase em que o acréscimo feito tem valor subjetivo.",
+   "alternativas": {
+    "A": "Os pais dos alunos se opuseram ao fechamento da escola /\nOs pais dos alunos se opuseram, através dos jornais, ao fechamento da escola.",
+    "B": "Tóquio, assim como Londres, possui mais de cinco milhões de habitantes / Tóquio, assim como Londres, possui na atualidade mais de cinco milhões de habitantes.",
+    "C": "O governo nigeriano não pretende aumentar os impostos / o governo nigeriano não pretende mais aumentar os impostos este ano.",
+    "D": "O réu foi condenado à prisão perpétua após o julgamento / o réu, finalmente, foi condenado à prisão perpétua após o julgamento.",
+    "E": "As tarifas telefônicas vão ter aumento de 50% / as tarifas telefônicas vão ter aumento, assim como os Correios, de 50%."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Das frases listadas a seguir, a única que mostra construção integral com a linguagem culta, é:",
+   "alternativas": {
+    "A": "Não sabia que a gente tinha tantas armas nucleares. Para que precisamos delas?",
+    "B": "O que diminui a criminalidade não é o tamanho da pena e sim a certeza da punição.",
+    "C": "Enquanto não tiver financiamento público, as mulheres vão continuar tendo dificuldades para suas campanhas.",
+    "D": "Me disseram que a história não é escrita por covardes.",
+    "E": "Você não fez o que devia e vai ter de se virar para prestar contas do dinheiro."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Variação linguística",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que está inserida no campo dos textos argumentativos.",
+   "alternativas": {
+    "A": "No domínio científico, o cientista quer demonstrar a correção de sua descoberta.",
+    "B": "No domínio político, um membro de um partido tenta levar um adversário a mudar de opinião.",
+    "C": "No domínio jurídico, o advogado procura mostrar que seu cliente é inocente.",
+    "D": "No domínio artístico, o pintor procura novas soluções para a elaboração das imagens.",
+    "E": "No domínio comercial, o negociante procura lucro como se vê nas campanhas publicitárias."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Abaixo há um grupo de frases de valor argumentativo.\n\nAssinale a frase que faz um apelo às emoções no sentido de convencer.",
+   "alternativas": {
+    "A": "Não deixe para amanhã o que pode fazer hoje.",
+    "B": "Não se deve prestar falso testemunho.",
+    "C": "Não fume na cama: o incêndio se aproxima!",
+    "D": "Só se deve abrir a boca ao ter certeza.",
+    "E": "Casa arrombada, tranca na porta."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte texto argumentativo:\n\nO que o Mestre diz toca todas as cordas do ser humano; ele não apresenta nunca uma ideia apoiada somente no intelecto, mas veste essa ideia de forma a que o coração a sinta, para que a imaginação a forme e que a vontade passe a ter um desejo intenso de a realizar.\n\nNesse caso, a argumentação do Mestre",
+   "alternativas": {
+    "A": "apela somente para a emoção.",
+    "B": "apela somente para a inteligência.",
+    "C": "apela para a intimidação e a emoção.",
+    "D": "apela somente para a intimidação.",
+    "E": "apela para a inteligência e a emoção."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que se insere entre os textos injuntivos.",
+   "alternativas": {
+    "A": "O deus do mundo é o prazer.",
+    "B": "Cedo ou tarde o prazer cobra o seu preço.",
+    "C": "O que não se parece a nada não existe.",
+    "D": "Gosto de quem sonha com o impossível.",
+    "E": "No princípio era o Verbo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que indica um desejo, uma esperança.",
+   "alternativas": {
+    "A": "A marquesa estava deslumbrante na festa.",
+    "B": "Os ministros ainda estão em Brasília.",
+    "C": "Se somente ele tivesse sido eleito!",
+    "D": "O tempo não está esplêndido?",
+    "E": "Como neva nos Estados Unidos nesta época."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que não mostra uma palavra depreciativa.",
+   "alternativas": {
+    "A": "Eles moram num barraco na margem do rio.",
+    "B": "Os turistas chegaram num calhambeque antigo.",
+    "C": "Nem todos os filósofos apreciam a natureza.",
+    "D": "Eles só tinham uns níqueis no bolso.",
+    "E": "A roupa do secretário estava um lixo!"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que a concordância verbal ou nominal está correta.",
+   "alternativas": {
+    "A": "Elas cantaram alto a noite inteira.",
+    "B": "Todos os convidados estavam meios tontos.",
+    "C": "Para mim chegar na hora vai ser difícil.",
+    "D": "Todos estavam bastantes cansados.",
+    "E": "Chegou os garçons para a festa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Concordância",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Empresa Brasileira de Serviços Hospitalares (Ebserh), com sede e foro em Brasília, foi regulamentada pela Lei nº 12.550/2011, a qual estabelece que a empresa pode",
+   "alternativas": {
+    "A": "receber profissionais titulados e ativos em instituição de ensino superior, desde que sejam cedidos para exercer atividades de assistência à saúde ou de gestão de políticas sanitárias.",
+    "B": "ser contratada, mediante licitação, pela Administração Pública para realizar atividades relacionadas ao seu objeto social, como prestar serviços de apoio ao processo de gestão dos hospitais universitários.",
+    "C": "prestar os serviços relacionados às suas competências mediante contrato com as instituições federais de ensino ou instituições congêneres, respeitado o princípio da autonomia universitária.",
+    "D": "criar subsidiárias regionais para administrar os hospitais universitários de universidades privadas já contempladas pelo Programa Nacional de Reestruturação dos Hospitais Universitários Federais (Rehuf).",
+    "E": "constituir equipe de governança para os hospitais universitários federais, mediante contrato que prevê concurso de administradores e nomeação de supervisores oriundos da Diretoria Executiva da empresa."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de EBSERH",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Regulamento de Pessoal da Ebserh tem por finalidade disciplinar os direitos, os deveres, as obrigações e as penalidades aplicáveis aos integrantes do quadro de pessoal da empresa, suas filiais e demais unidades descentralizadas.\n\nEm relação ao referido Regulamento, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O desenvolvimento na carreira do empregado da Ebserh ocorre mediante progressões horizontais e verticais regulamentadas no Plano de Cargos, Carreiras e Salários, com base em critérios específicos, incluída a avaliação de desempenho.",
+    "B": "O salário-base é fixado pelo Plano de Cargos, Carreiras e Salários e consiste no valor total percebido pelo empregado, resultante da soma do piso salarial, das gratificações e de outras vantagens remuneratórias.",
+    "C": "A jornada de trabalho dos empregados com exercício nas filiais e em outras unidades descentralizadas é de quatro, seis ou oito horas diárias, observado o teto de 56 horas semanais, considerando as exceções previstas em lei.",
+    "D": "A progressão funcional possibilita a mudança de cargo quando forem demonstrados a qualificação e o aperfeiçoamento profissional alcançados por meio de programas permanentes de capacitação da própria empresa.",
+    "E": "O adicional de periculosidade é o valor pago na prestação de serviços enquadrados nas atividades e operações insalubres ou perigosas, conforme laudo a ser expedido por autoridade competente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de EBSERH",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Norma Operacional de Controle Disciplinar dispõe sobre o procedimento apuratório para aplicação da penalidade disciplinar no âmbito da Ebserh.\n\nA respeito da comunicação no processo disciplinar, avalie as afirmativas a seguir.\n\nI. A comunicação poderá ser efetuada via correio eletrônico institucional ou particular, aplicativos de mensagens instantâneas, meios eletrônicos corporativos colocados à disposição dos empregados ou recursos tecnológicos similares.\nII. O interessado que se encontrar em local incerto e não sabido poderá ser notificado dos atos correcionais por edital publicado no Boletim de Serviço da Ebserh, devendo ser inserida a cópia da publicação no processo.\nIII. No caso de recusa do recebimento da comunicação processual, deverá ser lavrado termo próprio constando nome, data, hora, local e assinatura do responsável pelo ato e de duas testemunhas, o que não implicará a presunção de ciência do destinatário.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e III, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de EBSERH",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ética é uma dimensão fundamental para a Ebserh, listada como um dos sete valores aprovados pela Alta Administração para sustentar o propósito da Empresa de “Ensinar para transformar o cuidar”.\n\nNesse contexto, o Código de Ética e Conduta (CEC) estabelece que",
+   "alternativas": {
+    "A": "os diretores e colaboradores que atuam na Comissão de Ética devem se comprometer a não ser coniventes com qualquer infração ao CEC, bem como aos demais atos normativos da empresa.",
+    "B": "os parceiros da Ebserh devem agir em conformidade com as políticas governamentais vigentes, prestando serviços de forma responsável e em consonância com os interesses das agências de fomento à pesquisa em saúde.",
+    "C": "os funcionários da empresa devem nortear suas ações com o intuito de preservar o bom relacionamento com o público, visando à satisfação no atendimento e à preservação do princípio da integralidade.",
+    "D": "o corpo técnico que apura denúncias referentes a descumprimento de conduta éticas deve ser terceirizado para garantir a lisura e a objetividade na aplicação das medidas disciplinares previstas por lei.",
+    "E": "os colaboradores devem zelar pela predominância da probidade administrativa, devendo preservar a confidencialidade profissional mesmo após o desligamento da instituição."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de EBSERH",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O órgão de orientação superior da Ebserh é o Conselho de Administração, composto por nove membros, nomeados pelo Ministro de Estado da Educação.\n\nA respeito da constituição e das competências do Conselho de Administração, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "É atribuição do Conselho de Administração editar normas necessárias ao funcionamento dos órgãos e serviços da Ebserh, de acordo com a distribuição de competências estabelecidas pela Diretoria.",
+    "B": "É prerrogativa do Conselho de Administração reunir-se ordinária e trimestralmente e, extraordinariamente, sempre que for convocado pelo Presidente.",
+    "C": "É competência do Conselho de Administração aprovar o orçamento e o programa de investimentos e acompanhar a sua execução.",
+    "D": "É faculdade do Conselho de Administração submeter a indicação de até 50% dos seus membros ao Ministro do Planejamento e Orçamento.",
+    "E": "É da alçada exclusiva do Conselho de Administração apresentar, trimestralmente, ao Conselho Consultivo relatórios qualificados de metas e atividades da Ebserh."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de EBSERH",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Portaria GM/MS nº 1.526/2023 alterou a normativa anterior e dispôs sobre a Política Nacional de Atenção Integral à Saúde da Pessoa com Deficiência (PNAISPD) e sobre a Rede de Cuidados à Pessoa com Deficiência (RCPD) no âmbito do Sistema Único de Saúde (SUS).\n\nCom base nessa Portaria, avalie as afirmativas a seguir.\n\nI. O financiamento adequado da PNAISPD é de responsabilidade tripartite, de acordo com a pactuação nas instâncias colegiadas de gestão do SUS.\nII. O objetivo da RCPD é ofertar ações e serviços de saúde para o cuidado universal com a pessoa com deficiência, articulados em Redes de Atenção à Saúde de acordo com o Planejamento Regional Integrado.\nIII. A operacionalização da RCPD cabe à União que, por intermédio do Ministério da Saúde, designa os membros titular e suplente para exercer as funções de coordenação do Grupo Condutor da Rede.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Planejamento, gestão e qualidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A terceira diretriz da Carta dos Direitos e Deveres da Pessoa Usuária da Saúde afirma que toda pessoa tem direito ao atendimento inclusivo, humanizado e acolhedor, realizado por profissionais qualificados, em ambiente limpo, confortável e acessível.\n\nResolução CNS nº 553, de 9 de agosto de 2017\n\nAssinale a afirmativa que está em conformidade com a diretriz citada.",
+   "alternativas": {
+    "A": "As listas de espera de baixa, média e alta complexidade devem considerar critérios de agilidade e transparência.",
+    "B": "A oferta dos serviços de saúde deve obedecer à média entre a demanda da população e à oferta de atendimento predeterminado.",
+    "C": "O atendimento deve ser garantido, independentemente do cumprimento da carga horária de trabalho dos profissionais de saúde.",
+    "D": "A lista dos deveres das pessoas que trabalham no serviço de saúde deve ser disponibilizada, caso a requisição do usuário seja considerada pertinente.",
+    "E": "O uso de tecnologias e procedimentos nos serviços deve proporcionar celeridade na realização de exames e diagnósticos e na disponibilização dos resultados."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Lei Complementar (LC) nº 141/2012 definiu o que pode ser considerado como despesas em ações e serviços públicos de saúde, valorizou o processo de planejamento e o controle social, definiu a transferência regular e automática por meio dos fundos de saúde para custeio e investimento, entre outras questões.\n\nCom base nessa LC, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Compete ao Ministério da Saúde, no âmbito de suas atribuições, verificar a aplicação dos recursos mínimos em ações e serviços públicos de saúde de cada ente da Federação.",
+    "B": "Para efeito de cálculo dos recursos mínimos a que se refere essa LC, serão consideradas as despesas empenhadas e liquidadas, inscritas em Restos a Pagar até o limite das disponibilidades de caixa ao final do exercício, consolidadas no Fundo de Saúde.",
+    "C": "É permitido aos Estados, ao Distrito Federal e aos Municípios excluir da base de cálculo das receitas de que trata essa LC parcelas de impostos ou transferências constitucionais vinculadas a fundos ou despesas, por ocasião da apuração do percentual ou montante mínimo a ser aplicado em ações e serviços públicos de saúde.",
+    "D": "Na hipótese de descumprimento dos percentuais mínimos de saúde por parte dos Estados, do Distrito Federal ou dos Municípios, as transferências voluntárias da União e dos Estados poderão ser restabelecidas desde que o ente beneficiário comprove o cumprimento do disposto nessa LC.",
+    "E": "O rateio dos recursos dos Estados transferidos aos Municípios para ações e serviços públicos de saúde será realizado segundo o critério de disponibilidade do orçamento federal para a saúde e a capacidade de oferta de ações e de serviços de saúde, observada a necessidade de reduzir as especificidades regionais."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Orçamento público",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Resolução do CNS nº 333/2003 aprovou as diretrizes para a criação, a reformulação, a estruturação e o funcionamento dos Conselhos de Saúde.\n\nCom base na citada Resolução, assinale a afirmativa correta sobre a estrutura e o funcionamento dos Conselhos de Saúde.",
+   "alternativas": {
+    "A": "As decisões do Conselho de Saúde serão adotadas mediante quórum mínimo (metade mais um) dos seus integrantes, ressalvados os casos regimentais em que se exija quórum especial ou maioria qualificada de votos.",
+    "B": "As Plenárias de Conselhos de Saúde foram criadas, principalmente, para promover a relação dos Conselhos de Saúde com a esferas municipal e estadual e, com isso, fortalecer ainda mais a participação popular no Sistema Único de Saúde.",
+    "C": "Os Conselhos de Saúde, desde que com a devida justificativa, buscarão auditorias externas e independentes, sobre as contas e atividades do Gestor do Sistema Único de Saúde (SUS), ouvindo os Ministérios da Saúde e da Justiça.",
+    "D": "O Conselho deve examinar as denúncias que chegam a ele, investigar e ter ação resolutiva, evitando o encaminhamento para outros órgãos ou outras instâncias de auditoria e fiscalização.",
+    "E": "Os Conselhos de Saúde indicam os representantes para a Coordenação Nacional da Plenária Nacional de Conselhos de Saúde, composta por quatro representantes de cada Estado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Políticas públicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A respeito da quantidade de equipes de Saúde da Família na modalidade transitória, a Política Nacional de Atenção Básica (PNAB) determina que o Município,",
+   "alternativas": {
+    "A": "com até 50 mil habitantes e contando com até três equipes de Saúde da Família, poderá ter até duas equipes na modalidade transitória.",
+    "B": "com até 50 mil habitantes e com mais de três equipes, poderá ter até 50% das equipes de Saúde da Família na modalidade transitória.",
+    "C": "com população entre 100 mil e 300 mil habitantes, poderá ter até 30% das equipes de Saúde da Família na modalidade transitória.",
+    "D": "com população entre 50 mil e 100 mil habitantes, poderá ter até 20% das equipes de Saúde da Família na modalidade transitória.",
+    "E": "com população acima de 300 mil habitantes, poderá ter até 10% das equipes de Saúde da Família na modalidade transitória."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os Núcleos de Apoio à Saúde da Família (NASF) foram criados pelo Ministério da Saúde em 2008 com o objetivo de apoiar a consolidação da Atenção Primária no Brasil, ampliando as ofertas de saúde na rede de serviços, assim como a resolutividade, a abrangência e o alvo das ações.\n\nSobre os NASF, avalie as afirmativas a seguir.\n\nI. Os Núcleos são compostos por grupos multiprofissionais que atuam de forma integrada com as equipes de Saúde da Família e de Atenção Básica, compartilhando as práticas e os saberes em saúde sob a responsabilidade dessas equipes.\nII. Os Núcleos visam contribuir para a integralidade do cuidado aos usuários do Sistema Único de Saúde (SUS), principalmente por intermédio da ampliação da clínica, auxiliando no aumento da capacidade de análise e de intervenção em problemas e necessidades de saúde, tanto em termos clínicos quanto sanitários e ambientais.\nIII. Os Núcleos conduzem atividades de apoio como a discussão de casos, o atendimento conjunto ou não, a interconsulta, a construção conjunta de projetos terapêuticos e a educação permanente, além de ações de prevenção e promoção da saúde.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Planejamento, gestão e qualidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Portaria nº 198/GM, de 13 de fevereiro de 2004, instituiu a Política Nacional de Educação Permanente em Saúde como estratégia do Sistema Único de Saúde (SUS) para a formação e o desenvolvimento de trabalhadores para o setor. Para a condução dessa política, foram implantados os Polos de Educação Permanente em Saúde (Peps), que funcionam como dispositivos do SUS para promover mudanças nas práticas de saúde e na educação em saúde.\n\nCom base na referida Portaria, assinale a afirmativa que descreve corretamente uma atribuição dos Peps.",
+   "alternativas": {
+    "A": "Organizar a seleção de profissionais da saúde aptos a prosseguir e especializar sua formação, estabelecendo convênios com pós-graduações conceituadas.",
+    "B": "Mobilizar a formação de gestores de sistemas, ações e serviços para a integração da rede de atenção como cadeia de cuidados regressivos à saúde.",
+    "C": "Formular políticas de formação e desenvolvimento de formadores e de formuladores de políticas, fortalecendo a capacidade docente e a capacidade de gestão do SUS em cada base locorregional.",
+    "D": "Estabelecer a pactuação e a negociação permanentes entre os atores das ações e dos serviços do SUS, docentes e estudantes da área da saúde e educação.",
+    "E": "Descentralizar a capacidade pedagógica na saúde pela rede do SUS com incentivos que permitam prolongar o tempo e a carreira nas áreas de saúde mais demandadas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em 2005 foi homologada a Declaração Universal sobre Bioética e Direitos Humanos, assinada pelos países-membros das Nações Unidas. O documento contém uma série de diretrizes para nortear novas legislações e estabelecer parâmetros sobre o que é ético no desenvolvimento de experimentos científicos.\n\nCom base nessa Declaração, assinale a afirmativa que descreve corretamente um de seus princípios.",
+   "alternativas": {
+    "A": "O avanço de conhecimentos, práticas e tecnologias médicas deve obedecer ao critério de maximizar os efeitos benéficos para os doentes, os participantes em investigações e os outros indivíduos envolvidos e minimizar qualquer efeito nocivo suscetível de afetar esses indivíduos.",
+    "B": "O respeito à vulnerabilidade humana na condução de pesquisas científicas é prioritário, motivo pelo qual indivíduos e grupos particularmente vulneráveis devem ser tutelados por instituições capazes de julgar e autorizar o processo conducente ao consentimento para tais pesquisas.",
+    "C": "A autonomia e a responsabilidade dos indivíduos devem ser respeitadas, seja quando possam, seja quando não possam ser responsáveis pelo processo de tomada dessas decisões, desde que seja assegurado o respeito à autonomia dos demais.",
+    "D": "A pesquisa científica deve ser realizada priorizando o pluralismo e a diversidade cultural das pessoas envolvidas, mesmo quando isso contraria os direitos de gênero ou as liberdades definidas como universais pela tradição ocidental.",
+    "E": "Os experimentos realizados em grupos de indivíduos devem ser precedidos do consentimento coletivo da comunidade a que pertencem ou do consentimento de um líder da comunidade ou de outra autoridade que possa substituir o consentimento individual informado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Planejamento, gestão e qualidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com base no Art. 199 da Constituição Federal de 1988, que estabelece que a assistência à saúde é livre à iniciativa privada, avalie as afirmativas a seguir.\n\nI. As instituições privadas podem participar de forma complementar do Sistema Único de Saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio.\nII. A participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no país é vedada, salvo nos casos previstos em lei.\nIII. A destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos é permitida, desde que fiscalizada pelo Ministério da Saúde.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A exposição ocupacional a agentes biológicos decorre da presença desses agentes no ambiente de trabalho.\n\nA esse respeito, considere atividades como: pesquisas ou projetos de desenvolvimento que envolvam a manipulação direta de agentes biológicos; atividades realizadas em laboratórios de diagnóstico microbiológico; atividades relacionadas à biotecnologia (desenvolvimento de antibióticos, enzimas e vacinas, entre outros).\n\nCom base na NR-32, avalie as afirmativas a seguir sobre a categoria de risco biológico exemplificada pelas atividades citadas e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Essas atividades geram uma exposição com intenção deliberada, pois derivam de ação laboral que implica na utilização ou manipulação do agente biológico, o qual constitui o objeto principal do trabalho.\n( ) Nessas atividades, na maioria dos casos, a presença do agente precisa ser determinada, de modo que os riscos à exposição são elevados, já que as características do agente e os procedimentos de manipulação são desconhecidos.\n( ) Essas atividades envolvem uma exposição que decorre da atividade laboral, mas sem que essa implique na manipulação direta e deliberada do agente biológico como objeto principal do trabalho, portanto não envolvem alto risco.\n\nA sequência correta, na ordem apresentada, é",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "V – V – F.",
+    "C": "F – V – V.",
+    "D": "V – F – F.",
+    "E": "F – F – F."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Planejamento, gestão e qualidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com base na Resolução CNS nº 330/2003, avalie se compete aos Conselhos de Saúde:\n\nI. examinar propostas e denúncias de indícios de irregularidades e apreciar recursos a respeito de deliberações do Conselho, em suas respectivas instâncias;\nII. fiscalizar e acompanhar o desenvolvimento das ações e dos serviços de saúde e encaminhar os indícios de denúncias aos respectivos órgãos, conforme legislação vigente;\nIII. avaliar a organização e o funcionamento do Sistema Único de Saúde (SUS), explicitando os critérios utilizados, e acompanhar a atuação do setor privado credenciado mediante contrato ou convênio na área de saúde.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Resolução nº 453/12 do Conselho Nacional de Saúde estabeleceu diretrizes para a instituição, a reformulação, a reestruturação e o funcionamento dos Conselhos de Saúde.\n\nA respeito da representatividade e da participação social nos Conselhos de Saúde, a referida Resolução estabelece que",
+   "alternativas": {
+    "A": "a representação de usuários, trabalhadores e prestadores de serviço deve se dar por meio da presença de entidades representativas e de reconhecida abrangência nos territórios, garantindo a complementariedade do conjunto da sociedade nas decisões sobre a política de saúde.",
+    "B": "o critério de paridade deve ser considerado na composição dos conselhos, garantindo a presença equânime na representação do governo estadual e dos secretários municipais de saúde, indicados pelo Conselho de Secretários Municipais de Saúde dos Estados (Cosems).",
+    "C": "a renovação periódica da composição do Conselho para uma ampla participação popular deve garantir que, a cada eleição, os segmentos de representações de usuários, trabalhadores e prestadores de serviços, tenha renovação de, no mínimo, 50%\nde suas entidades representativas.",
+    "D": "a eleição do Presidente do Conselho deve ser transparente e o seu cronograma amplamente divulgado, para que os grupos da sociedade possam tomar ciência e indicar o colégio eleitoral a quem cabe escolher os candidatos indicados pela Plenária.",
+    "E": "as reuniões plenárias dos Conselhos devem ser abertas ao público e acontecer em espaços e horários que possibilitem a participação da sociedade civil, de modo que a comunidade atue na gestão pública, determinando a destinação dos gastos do Estado em saúde para beneficiar o interesse coletivo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Políticas públicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A assistência terapêutica e a incorporação de tecnologia em saúde são fatores determinantes na melhoria da qualidade da saúde da população e na redução nas taxas de mortalidade de um número considerável de doenças, motivo pelo qual sua definição, incorporação e financiamento têm sido objeto de diversos dispositivos legais.\n\nA esse respeito, com base na Lei nº 8.080/90, assinale a afirmativa que caracteriza corretamente a assistência terapêutica e/ou a incorporação de tecnologia em saúde.",
+   "alternativas": {
+    "A": "A incorporação, exclusão ou alteração pelo Sistema Único de Saúde (SUS) de novos medicamentos, produtos e procedimentos, bem como a constituição ou alteração de protocolo clínico, são atribuições da Agência Nacional de Saúde, assessorada pela Comissão Nacional de Incorporação de Tecnologias no SUS.",
+    "B": "A autorização e o financiamento de novos procedimentos médicos são avaliados pela Comissão Nacional de Incorporação de Tecnologias (Conitec), que assessora o Conselho Federal de Medicina e o Conselho Nacional de Saúde a respeito dessas decisões.",
+    "C": "O aprimoramento da assistência terapêutica é planejado pela Conitec, independentemente da avaliação econômica comparativa do Ministério da Saúde sobre benefícios e custos em relação às tecnologias já incorporadas, inclusive quanto aos atendimentos domiciliar, ambulatorial ou hospitalar.",
+    "D": "A determinação de protocolos clínicos e diretrizes terapêuticas experimentais permite importar os medicamentos ou produtos disponíveis para as diferentes fases evolutivas da doença ou do agravo à saúde de que tratam, ficando as terapias de segunda linha a critério do serviço de saúde responsável.",
+    "E": "A definição de assistência terapêutica integral contempla a oferta de procedimentos terapêuticos, em regime domiciliar, ambulatorial e hospitalar, constantes de tabelas elaboradas pelo Gestor Federal do Sistema Único de Saúde, realizados no território nacional por serviço próprio, conveniado ou contratado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Planejamento, gestão e qualidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A implementação da Política Nacional de Humanização (PNH) pressupõe vários eixos de ação que objetivam a institucionalização e difusão de suas estratégias, bem como a apropriação de seus resultados pela sociedade.\nA respeito da PNH, assinale a afirmativa que descreve corretamente um de seus eixos.",
+   "alternativas": {
+    "A": "No eixo da educação, preconiza-se a inclusão da PNH no debate sobre a saúde, por intermédio de ação da mídia e discurso social amplo.",
+    "B": "No eixo das instituições do Sistema Único de Saúde (SUS), estabelece-se a integração de recursos vinculados a programas específicos de humanização e outros recursos de subsídio à atenção.",
+    "C": "No eixo da gestão do trabalho, propõe-se a promoção de ações que assegurem a participação dos trabalhadores nos processos de discussão e decisão, fortalecendo e valorizando sua motivação e seu crescimento profissional.",
+    "D": "No eixo da cogestão, indica-se uma política incentivadora de ações integrais, promocionais e intersetoriais de saúde, inovando nos processos de trabalho que busquem o compartilhamento dos cuidados.",
+    "E": "No eixo da informação permanente em saúde, recomenda-se que a PNH seja incluída como componente curricular de cursos de graduação, pós-graduação e extensão em saúde, vinculadas às instituições de formação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Políticas públicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para garantir a plena execução de sua atividade administrativa e a prestação eficiente dos serviços públicos à população, o Estado organiza sua atuação em unidades de poder menores e mais especializadas.\n\nAssinale a opção que apresenta uma característica da desconcentração.",
+   "alternativas": {
+    "A": "Transferência de competências para entidades dotadas de personalidade jurídica própria, que atuam de maneira independente do poder hierárquico do Estado.",
+    "B": "Descentralização administrativa, em que o Estado delega a execução de políticas públicas a entidades privadas ou entes autônomos.",
+    "C": "Execução direta de políticas públicas pelo Estado, sem subdivisão ou delegação de competências.",
+    "D": "Distribuição de competências dentro da mesma pessoa jurídica por meio da criação de órgãos públicos sem personalidade jurídica própria.",
+    "E": "Extinção de órgãos públicos e concentração de poder na Administração Direta, visando maior eficiência administrativa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Políticas públicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os entes que compõem a Administração Direta são considerados pessoas jurídicas de direito público.\n\nAssinale a opção que apresenta uma característica, em regra, dos entes que compõem a Administração Direta.",
+   "alternativas": {
+    "A": "Compõem-se de empregados públicos.",
+    "B": "Seus atos administrativos não possuem presunção de legitimidade.",
+    "C": "Seus bens podem ser penhorados.",
+    "D": "Seus créditos são pagos diretamente, sem necessidade de precatórios.",
+    "E": "Compõem-se de servidores públicos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As empresas estatais, compreendendo as empresas públicas e as sociedades de economia mista, foram introduzidas no ordenamento jurídico brasileiro com natureza jurídica de direito privado.\n\nUma característica das empresas estatais reside no fato de que",
+   "alternativas": {
+    "A": "a criação de empresas estatais depende exclusivamente de ato administrativo do Poder Executivo.",
+    "B": "as empresas públicas podem adotar qualquer forma societária admitida em direito, enquanto as sociedades de economia mista são obrigatoriamente constituídas sob a forma de sociedade limitada.",
+    "C": "tanto as empresas públicas quanto as sociedades de economia mista estão sujeitas ao controle estatal.",
+    "D": "as sociedades de economia mista são constituídas exclusivamente por capital público, enquanto as empresas públicas possuem composição mista de capital público e privado.",
+    "E": "as empresas estatais não podem desempenhar atividades econômicas, estando restritas à prestação de serviços públicos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Constituição Federal de 1988 inovou em termos orçamentários.\nEmbora a Lei Orçamentária Anual (LOA) já existisse no ordenamento jurídico brasileiro, foram instituídos a Lei de Diretrizes Orçamentárias (LDO) e o Plano Plurianual (PPA), criando um sistema de planejamento integrado e harmônico de curto e médio prazo, compatível com o modelo orçamentário denominado Orçamento-Programa atualmente adotado no Brasil.\n\nAssinale a afirmativa correta acerca das características do orçamento público brasileiro.",
+   "alternativas": {
+    "A": "A LOA é uma lei de execução com duração de um ano, sendo elaborada em consonância com o PPA e a LDO, prevendo receitas e fixando despesas para o exercício financeiro.",
+    "B": "O PPA é uma lei de curto prazo, com duração de um ano, e traz as metas e prioridades da Administração Pública.",
+    "C": "A LDO é uma lei de médio prazo, com duração de quatro anos, e define os objetivos e programas estratégicos do governo.",
+    "D": "A LDO pertence ao plano estratégico e traduz o conteúdo do PPA diretamente para o orçamento propriamente dito.",
+    "E": "O PPA, a LDO e a LOA são independentes entre si e não precisam estar alinhados no planejamento orçamentário."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Orçamento público",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Plano Plurianual (PPA) configura uma lei que tem por objeto a programação global de médio prazo a fim de promover a integração nacional destinada à consecução do desenvolvimento regional e nacional.\n\nAssinale a opção que apresenta uma característica do PPA.",
+   "alternativas": {
+    "A": "É um instrumento de planejamento de curto prazo que estabelece as diretrizes, objetivos e metas da Administração Pública para as despesas de capital e outras delas decorrentes.",
+    "B": "Nenhum investimento cuja execução ultrapasse um exercício financeiro pode ser iniciado sem prévia inclusão no PPA ou sem autorização específica por lei, sob pena de crime de responsabilidade.",
+    "C": "Emendas ao projeto de lei do orçamento anual podem ser aprovadas mesmo que sejam incompatíveis com o PPA, desde que sejam justificadas pelo Congresso Nacional.",
+    "D": "Emendas ao projeto de Lei de Diretrizes Orçamentárias podem ser aprovadas independentemente de sua compatibilidade com o PPA, desde que não alterem a meta fiscal.",
+    "E": "A elaboração de planos e programas nacionais, regionais e setoriais é facultativa e não precisa seguir as diretrizes do PPA."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Orçamento público",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Imagine uma situação em que certa empresa pública não esteja promovendo a transparência ativa de suas informações, na medida em que não está veiculando dados que são de interesse público e que não estão abarcadas pelo sigilo.\n\nCaso seja apresentado, por determinado interessado, pedido de acesso a tais informações, à luz do disposto na Lei nº 12.527/2011 (Lei de Acesso à Informação), assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O deferimento do acesso às informações em análise depende da indicação dos motivos determinantes para a sua obtenção.",
+    "B": "A mencionada empresa pública não tem a obrigação de fornecer as informações em questão, em decorrência de sua personalidade jurídica de direito privado.",
+    "C": "A norma em comento impõe a proteção das informações pela aludida entidade administrativa, mas não a sua disponibilidade, autenticidade e integridade.",
+    "D": "O pedido de acesso a tais informações pelo mencionado interessado deverá conter a identificação do requerente e a especificação da informação requerida.",
+    "E": "A referida entidade administrativa pode impor exigências para que o requerente tenha acesso às informações em comento, ainda que tais exigências possam inviabilizar a sua solicitação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Organização administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Certo órgão da Administração Pública verificou a necessidade de promover uma contratação em que haverá transferência de tecnologia de produtos estratégicos para o Sistema Único de Saúde (SUS), conforme elencados em ato da direção nacional do SUS, inclusive por ocasião da aquisição desses produtos durante as etapas de absorção tecnológica, e em valores compatíveis com aqueles definidos no instrumento firmado para a transferência de tecnologia.\n\nConsiderando que a licitação é viável, diante da existência de mais de um fornecedor, as autoridades competentes, para analisar as peculiaridades acerca da necessidade de realizar licitação em relação à situação descrita, em consonância com o disposto na Lei nº 14.133/2021, concluíram corretamente que é",
+   "alternativas": {
+    "A": "necessária a realização de licitação na modalidade leilão.",
+    "B": "possível dispensar a realização de licitação.",
+    "C": "impositivo o reconhecimento da inexigibilidade de licitação.",
+    "D": "admitida a licitação na modalidade convite.",
+    "E": "cabível a contratação direta em qualquer de suas modalidades."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Licitações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No exercício de suas atribuições, Durvalina precisa apreciar diversos processos administrativos, há muito represados no órgão em que atua, os quais versam sobre a validade de atos administrativos.\n\nDiante dessa situação hipotética, à luz do disposto na Lei nº 9.784/99, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A Administração tem o prazo de dez anos para revogar os atos administrativos eivados de nulidade insanável e o mesmo prazo para convalidar os vícios sanáveis.",
+    "B": "Não há prazo para a Administração exercer o direito de anular os atos eivados de vícios insanáveis, aplicando-se o prazo de cinco anos apenas para os defeitos sanáveis.",
+    "C": "Na análise da validade de atos que gerem efeitos patrimoniais contínuos, o prazo decadencial de cinco anos deve ser contado do primeiro pagamento.",
+    "D": "Os atos que apresentam vícios insanáveis poderão ser convalidados pela própria Administração a qualquer tempo, ainda que importem em prejuízos a terceiros.",
+    "E": "No caso de o ato não apresentar vícios, ainda será possível à Administração promover a sua anulação em decorrência de motivo de conveniência e oportunidade, a qualquer tempo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Atos administrativos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com vistas a regulamentar as respectivas disposições constitucionais, a Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000) delimita como despesa total com pessoal o somatório dos gastos do ente da Federação com os ativos, os inativos e os pensionistas, relativos a mandatos eletivos, cargos, funções ou empregos, civis, militares e de membros de Poder, com quaisquer espécies remuneratórias, tais como vencimentos e vantagens, fixas e variáveis, subsídios, proventos da aposentadoria, reformas e pensões, inclusive adicionais, gratificações, horas extras e vantagens pessoais de qualquer natureza, bem como encargos sociais e contribuições recolhidas pelo ente às entidades de Previdência.\n\nNesse contexto, é correto afirmar que a Lei Complementar nº 101/2000 estabelece que a despesa total com pessoal, em cada período de apuração para os Municípios, não poderá exceder o seguinte percentual da receita corrente líquida:",
+   "alternativas": {
+    "A": "20%.",
+    "B": "30%.",
+    "C": "50%.",
+    "D": "60%.",
+    "E": "70%."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a 7ª edição do PMBOK, o tipo e o número de fases de um projeto podem ser baseados em um ciclo de vida que depende de muitas variáveis, principalmente da cadência de entrega e da abordagem de desenvolvimento.\n\nAs fases de um projeto com ciclo de vida do tipo preditivo são",
+   "alternativas": {
+    "A": "conceito, plano, design e construção.",
+    "B": "conceito, planejamento, design, construção e finalização.",
+    "C": "viabilidade, design, construção, testes, implantação e encerramento.",
+    "D": "viabilidade, análise, codificação, validação, implantação e encerramento.",
+    "E": "definição de visão do projeto e produtos, n etapas de interação envolvendo feedback, backlog, priorização e finalização."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ISO 27001 (2013) é a norma que define requisitos para a gestão da segurança da informação, sendo que o tratamento de riscos possui um grande destaque. Uma decisão de tratamento de risco dever ser tomada para cada risco identificados após sua avaliação.\n\nAvalie se são possíveis controles para o tratamento de riscos dispostos na ISO 27001:\n\nI. mitigar de forma consciente e objetiva os riscos considerados mais baixos, desde que satisfaçam claramente a política de custos e os critérios de aceitação de risco da organização;\nII. evitar riscos, não permitindo ações que possam causar sua ocorrência;\nIII. aplicar os controles adequados para reduzir os riscos, transferir os riscos associados a outras partes, por exemplo, para seguradoras ou fornecedores.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I e III, apenas.",
+    "B": "I e II, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I, II e III.",
+    "E": "II, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "ITIL visa garantir uma gestão eficaz de processos e uma boa experiência para os clientes. As dimensões de gerenciamento de serviços do ITL são importantes para a entrega de valor ao cliente e para a gestão de serviços de TI.\n\nRelacione as quatro dimensões elencadas a seguir às suas respectivas aplicações.\n\n1. Organizações e pessoas.\n2. Informação e tecnologias.\n3. Parceiros e fornecedores.\n4. Fluxos de valor e processos.\n( ) Essa dimensão trata do modo como as informações são trocadas entre diferentes serviços e componentes. A\narquitetura de informação dos serviços precisa ser bem compreendida e continuamente otimizada, levando em consideração critérios como disponibilidade, confiabilidade, acessibilidade, pontualidade, precisão e relevância das informações fornecidas aos usuários e trocadas entre serviços.\n( ) Essa dimensão é aplicável tanto ao ITIL service value system (SVS), quanto a produtos e serviços específicos. Em ambos os contextos, ela define as atividades, controles e procedimentos necessários para atingir os objetivos acordados.\n( ) Essa dimensão trata do modo como as relações entre organizações podem envolver vários níveis de integração e formalidade. Ela pode variar de contratos formais com clara separação de responsabilidades, até parcerias flexíveis nas quais as partes compartilham objetivos e riscos e colaboram para alcançar os resultados desejados.\n( ) Essa dimensão abrange funções e responsabilidades, organização formal estruturas, cultura e pessoal e competências necessários, todos relacionados à criação, entrega, e melhoria de um serviço.\n\nA relação correta, na ordem apresentada, é:",
+   "alternativas": {
+    "A": "3 – 4 – 1 – 2.",
+    "B": "2 – 4 – 3 – 1.",
+    "C": "3 – 2 – 4 – 1.",
+    "D": "4 – 1 – 2 – 3.",
+    "E": "1 – 3 – 4 – 2."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Resolução CGPAR nº 11, de 10 de maio de 2016, tratava de como as empresas estatais deveriam planejar, implementar e manter práticas de governança de Tecnologia da Informação (TI) para atender de forma adequada os padrões usualmente reconhecidos nessa área. No entanto, ela foi revogada. A nova resolução que a substituiu estabelece as diretrizes e parâmetros para implementação, desenvolvimento e aperfeiçoamento da Governança de TI e Comunicação nas empresas estatais federais.\n\nA nova resolução CGPAR é a",
+   "alternativas": {
+    "A": "nº 29, de 5 de abril de 2022;",
+    "B": "nº 41, de 4 de agosto de 2022;",
+    "C": "nº 45, de 30 de dezembro de 2022;",
+    "D": "nº 50, de 27 de dezembro de 2023;",
+    "E": "nº 52, de 17 de abril de 2024."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A elicitação de requisitos é um processo de aquisição de conhecimento no qual se busca compreender melhor o negócio, identificar as partes interessadas e os requisitos.\n\nAs quatro atividades fundamentais da técnica de elicitação de requisitos são",
+   "alternativas": {
+    "A": "exame, refinamento, documentação e aprovação.",
+    "B": "preparação, execução, documentação e confirmação.",
+    "C": "levantamento, refinamento, codificação e refatoração.",
+    "D": "análise, descrição de casos de uso, refatoração e gerência.",
+    "E": "planejamento, entrevistas, descrição de restrições e aceitação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A prototipação evolucionária está baseada na ideia de desenvolver uma implementação inicial expondo-a precocemente aos comentários dos usuários, aperfeiçoando-a ao longo de vários estágios até que o sistema adequado tenha sido desenvolvido. No entanto, existem problemas com relação a esse tipo de prototipação.\n\nCom relação aos problemas mais importantes relacionados ao desenvolvimento de sistema de grande porte com longo tempo de duração, avalie as afirmativas a seguir.\n\nI. As estruturas de gerenciamento de software para sistemas de grande porte são estabelecidas para lidar com um modelo de processo de software que gera produtores regulares. Entretanto, os protótipos evoluem tão rapidamente que não é eficaz, do ponto de vista de custos, produzir um grande volume de documentação para o sistema.\nII. A continuidade das mudanças tende a corromper a estrutura do protótipo do sistema. Significando que qualquer um que não seja do grupo de desenvolvedores originais provavelmente terá dificuldades de compreendê-la.\nIII. O modelo normal de contrato entre o cliente e o desenvolvedor de software se baseia na especificação formal do sistema. Quando não houver especificação poder ser difícil de estabelecer um contrato, os clientes podem não se sentir à vontade com projetos que possuem serviços prolongados e ultrapassem o orçamento definido.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "III, apenas.",
+    "B": "II e III, apenas.",
+    "C": "I e III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O CMMI é um metamodelo de processos qualificado em uma série de capacidades de sistemas que devem estar presentes à medida que as organizações alcançam diferentes níveis de maturidade de processos.\n\nO CMMI representa processos de duas maneiras diferentes: (a)\ncomo um modelo “contínuo” e (b) como um modelo “por níveis”.\n\nCom relação ao CMMI e seus níveis, avalie as afirmativas a seguir.\n\nI. O metamodelo é contínuo e descreve um processo em duas dimensões (nível de capacidade x área do processo). Onde cada área de processo (por exemplo, planejamento de projeto, gerenciamento de requisitos, medição e análise, governança de configuração) é formalmente avaliada em relação as metas e práticas específicas e é classificada de acordo com níveis de capacidade.\nII. No nível 3, conhecido como controlado, todos os critérios do nível de capacidade 2 foram satisfeitos. Além disso, todo o trabalho associado à área de processo está de acordo com uma política definida em termos de organização; todas as pessoas que estão fazendo o trabalho têm acesso a recursos adequados para executar o trabalho; os envolvidos agem ativamente na área de processo conforme necessário; todas as tarefas e produtos são “monitorados, controlados, revisados e avaliados quanto à conformidade com a descrição de processo”.\nIII. No nível 5, conhecido como quantitativamente otimizado, todos os critérios do nível de capacidade 4 foram satisfeitos.\nAlém disso, a área de processo é adaptada e otimizada usando meios quantitativos e estatísticos para predizer às mudanças de necessidades do cliente e melhorar continuamente a eficácia da área de processo em produção.\n\nEstá correto apenas o que se afirma em",
+   "alternativas": {
+    "A": "I.",
+    "B": "II.",
+    "C": "I e II.",
+    "D": "I e III.",
+    "E": "II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Data Warehouses (DW) e Mineração de Dados (MD) são muito difundidos em diversos tipos de organizações. Eles possuem usos consagrados nas áreas de arquiteturas de sistemas de informação e Big Data.\nCom relação ao DW e MD, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) O objetivo do DW é dar suporte ao processo de tomada de decisão com dados por intermédio de diversos tipos de algoritmos tais como regras de associação, árvores de classificação. A MD pode ser usado juntamente com o DW para com certos tipos de tomada de decisão em cenários de aplicações de Big Data.\n( ) Para tornar o DM mais eficiente o DW dever ter uma coleção de dados agregada e resumida. A MD ajuda na extração de novos padrões que não podem ser encontrados apenas ao consultar e processar dados e metadados do DW.\n( ) As aplicações de MD devem ser projetadas para facilitar seu uso juntamente com o DW. Para bancos de dados muito grandes (da ordem de grandeza de terabytes até petabytes de dados), o uso bem-sucedido das aplicações de MD dependerá, em primeiro lugar da construção de um DW.\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "F – V – V.",
+    "C": "V – F – F.",
+    "D": "V – V – F.",
+    "E": "F – F – V."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A forma normal Boyce-Codd (FNBC) foi inicialmente proposta como um tipo de simplificação de uma determina forma normal (FN). No entanto, descobriu-se que ela era mais rigorosa.\nA FN que a FNBC visava simplificar é a",
+   "alternativas": {
+    "A": "1FN.",
+    "B": "2FN.",
+    "C": "3FN.",
+    "D": "4FN.",
+    "E": "5FN."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Modelagem e normalização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Não existe uma definição única e precisa de aplicações ou sistemas de Big Data embora se saiba que eles podem manipular dados estruturados, semiestruturados ou não estruturados. As aplicações ou sistemas de Big Data são tipicamente caracterizados pelos conceitos que compõem os “quatro Vs” (embora outros também tenham sido especificados).\nEm relação ao tema, relacione os conceitos a seguir às suas respectivas aplicações.\n1. Volume.\n2. Variedade.\n3. Velocidade.\n4. Veracidade.\n( ) Os sistemas gerenciadores de bancos de dados relacionais foram projetados e otimizados para funcionar em dados estruturados. Em aplicações de Big Data isto não é mandatório, os demais tipos de dados também têm de ser geridos e processados. Além dos estruturados, os dados podem incluir imagens, texto, áudio e vídeo.\nAproximadamente 90% dos dados gerados atualmente são não estruturados. Os sistemas de Big Data precisam ser capazes de gerenciar e processar todos esses tipos de dados perfeitamente.\n( ) Os dados usados em aplicações de Big Data vêm de muitas fontes, cada uma pode ter estruturas distintas e não ser totalmente confiáveis, podem haver erros, ruídos, inconsistências, desinformações deliberadas entre outros. São comumente referidos como “dados sujos”, alega-se que dados sujos custam bilhões dólares por ano e os sistemas de Big Data precisam “limpar” os dados e manter sua proveniência para justificar sua confiabilidade.\n( ) Os conjuntos de dados usados nas aplicações de Big Data são massivos, normalmente na faixa de petabytes, com o rápido crescimento da Internet as aplicações em breve atingirão zettabytes. Para colocar isso em perspectiva, em 2016, o Google informou que os uploads de usuários para o YouTube exigiram 1 petabytes de nova capacidade de armazenamento por dia. Em 2018, o Facebook armazenava cerca de 250 bilhões de imagens exigindo exabytes de armazenamento.\n( ) Um aspecto importante das aplicações de Big Data é que elas precisam lidar com dados que chegam ao sistema sob a forma fluxos em tempo real, exigindo que sejam capazes de processar os dados à medida que eles chegam. O Facebook processa mais de 900 milhões de fotos que os usuários carregam por dia. O Alibaba informou que durante um recente período de pico tiveram que processar 470 milhões registros de eventos por segundo. Sistemas desse tipo não permitem que os dados sejam armazenados antes do processamento.\nA relação correta, na ordem apresentada, é:",
+   "alternativas": {
+    "A": "1 - 3 - 4 – 2.",
+    "B": "2 - 4 - 1 – 3.",
+    "C": "3 - 1 - 4 – 2.",
+    "D": "3 - 2 - 1 – 4.",
+    "E": "4 - 3 - 2 – 1."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Balanced Scorecard (BSC) é uma metodologia de medição e gestão de desempenho que desenvolvida em 1997 Robert Kaplan e David Norton.\n\nAs perspectivas em que o BSC está baseado são",
+   "alternativas": {
+    "A": "econômica, processos e aprendizado.",
+    "B": "financeira, processos internos e desenvolvimento.",
+    "C": "financeira, cliente, processos internos, aprendizado e crescimento.",
+    "D": "econômica, cliente, processos internos e externos, aprendizado e amadurecimento.",
+    "E": "econômica, financeira, processos internos e externos, aprendizado e desenvolvimento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Puppet (versão 8.10.0) é uma ferramenta de automação que possui código-aberto que ajuda tanto administradores quanto os DevOps no gerenciamento e automatização das configurações de servidores.\n\nCom relação ao Puppet, avalie afirmativas a seguir.\n\nI. É configurado em uma arquitetura agente-servidor, onde um nó primário (sistema) controla informações de configuração para um ou mais nós (agentes) gerenciados.\nII. Servidores e agentes se comunicam por intermédio do protocolo HTTPS usando certificados SSL. Ele utiliza uma autoridade de certificação oferecida por terceiros para gerenciar seus certificados.\nIII. Todos as configurações e dados gerados pelo Puppet são armazenados no seu repositório de dados e metadados (que pode ser instanciado em qualquer tipo de banco NoSQL). Armazenar os dados e metadados permite que o Puppet opere mais rapidamente e fornece uma API para que outros aplicativos acessarem o repositório com mais segurança.\n\nEstá correto apenas o que se afirma em",
+   "alternativas": {
+    "A": "I e II.",
+    "B": "I e III.",
+    "C": "II e III.",
+    "D": "II.",
+    "E": "I."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Apache Web Server (versão 2.4) oferece importantes recursos de autenticação de usuários que tentam acessar uma aplicação Web e autorização para que o usuário tenha permissão de realização a ação desejada.\n\nEle oferece aos administradores três grupos de controles para operacionalizar os processos de autenticação e autorização e cada grupo possui diversos módulos.\n\nOs módulos do grupo authentication type são",
+   "alternativas": {
+    "A": "mod_auth_dbm e mod_auth_file.",
+    "B": "mod_auth_basic e mod_auth_digest.",
+    "C": "mod_authn_anon e mod_authn_dbd.",
+    "D": "mod_authn_groupfile e mod_authn_host.",
+    "E": "mod_authnz_ldap e mod_authn_socache."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise a mensagem request HTTP exibida a seguir.\nGET /somedir/page.html HTTP/1.1\nHost: www.someschool.edu.br\nConnection: close\nUser-agent: Mozilla/5.0\nAccept-language: br\nConsiderando a pilha de protocolos TCP/IP, é correto afirmar que, de acordo com a mensagem, o protocolo nela indicado é da camada de",
+   "alternativas": {
+    "A": "redes.",
+    "B": "enlace.",
+    "C": "internet.",
+    "D": "aplicação.",
+    "E": "transporte."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Aplicativos de software ou scripts que executam tarefas sob comando de terceiros, permitindo que um invasor assuma remotamente o controle total do computador afetado, em que a máquina comprometida também pode ser chamada de zumbi são rotulados pelo termo:",
+   "alternativas": {
+    "A": "web drive-by.",
+    "B": "backdoor.",
+    "C": "scraper.",
+    "D": "trojan.",
+    "E": "bot."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O prontuário eletrônico do paciente (PEP) é um repositório de informações eletrônicas mantidas ao longo da vida de um indivíduo. Nele estão armazenadas as informações de saúde, clínicas e administrativas, originadas das ações das diversas categorias profissionais que compõem a Atenção Primária à Saúde (APS).\n\nCom relação aos benefícios do PEP para o nível de gestão, avalie as afirmativas a seguir.\n\nI. Há o registro seguro dos dados e facilidade de serem restaurados, caso se percam os originais ou ocorra algum acidente.\nII. Os registros dos dados são padronizados, de acordo com a condição avaliada e os ciclos de vida, facilitando o trabalho dos profissionais de saúde.\nIII. O PEP não restringe o acesso aos dados clínicos do cidadão e somente os profissionais de saúde cadastrados têm acesso.\n\nEstá correto somente o que se afirma em",
+   "alternativas": {
+    "A": "I.",
+    "B": "III.",
+    "C": "I e III.",
+    "D": "II e III.",
+    "E": "I e II."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Conjunto Mínimo de Dados da Atenção à Saúde (CMD) é o documento público que coleta os dados dos atendimentos em saúde realizados em qualquer estabelecimento de saúde público ou privado do Brasil.\n\nTrata-se de uma estratégia assumida pelos gestores do Sistema Nacional de Saúde das três esferas de gestão para redução da fragmentação dos sistemas de informação que possuem dados de caráter clínico-administrativo da atenção à saúde.\n\nCom relação ao CMD, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) O CMD substitui os principais sistemas de informação da atenção à saúde do país, a saber: Sistema de Informações Ambulatoriais(SIA), Sistema de Informação Hospitalar (SIH) e Comunicação de Informação Hospitalar e Ambulatorial (CIHA), além de subsistemas de coleta e apoio. O CMD tem adoção obrigatória em todo o Sistema Nacional de Saúde, abrangendo pessoas físicas e jurídicas que realizam atenção à saúde nas esferas pública ou privada, integrantes ou não do SUS.\n( ) A coleta dos contatos assistenciais pode ser realizado de duas formas: Sistemas próprios ou pelo Sistema de Cartão Nacional de Saúde (CADSUSWEB), aplicativo móvel desenvolvido pelo Ministério da Saúde.\n( ) Com relação à integração das bases do SISAB (AB/SUS) e TISS/ANS (saúde suplementar) com a base do CMD, os contatos assistenciais provenientes dos atendimentos da Saúde Suplementar, enviados à ANS através da TISS, ou os contatos assistenciais realizados pelas Equipes de Atenção Básica do SUS, que compõem a base do Sistema de Informação em Saúde para a Atenção Básica (SISAB), não precisam ser coletados e enviados para o CMD. Essas bases de dados serão integradas diretamente à base do CMD por meio de serviços Web RESTFul de integração com arquivos XML.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "F – V – V.",
+    "C": "V – F – F.",
+    "D": "F – F – V.",
+    "E": "V – V – F."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Portaria nº 2.073, de 31 de agosto de 2011, regulamenta o uso de padrões de interoperabilidade e informação em saúde para sistemas de informação em saúde no âmbito do Sistema Único de Saúde (SUS) nos níveis Municipal, Distrital, Estadual e Federal e para os sistemas privados e do setor de saúde suplementar.\n\nCom base no catálogo de padrões de informação presente na portaria, avalie as afirmativas a seguir.\n\nI. Os padrões são definidos em nível lógico e não no nível físico de arquivamento de bancos de dados. Esses padrões documentam propriedades de exibição, enquanto os sistemas legados podem ter suas respostas para integração e interoperação encapsuladas em arquivos JSON aderentes aos padrões do CMD, de forma que, mesmo sem obedecer internamente ao padrão catalogado, possam comunicar-se fazendo uso dele, por meio de JSON Schemas dinâmicos.\nII. Para a definição do Registro Eletrônico em Saúde (RES) será utilizado o modelo de referência OpenEHR que define como representar o conhecimento clínico de forma estruturada e computável.\nIII. Para estabelecer a interoperabilidade entre sistemas, com vistas à integração dos resultados e solicitações de exames, será utilizado o padrão HL7 e possui formatos pré-definidos para a troca de dados de saúde sob a forma de mensagens que são transmitidos entre diversos sistemas.\n\nEstá correto somente o que se afirma em",
+   "alternativas": {
+    "A": "II e III.",
+    "B": "I e II.",
+    "C": "I e III.",
+    "D": "I.",
+    "E": "III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  }
+ ]
+}

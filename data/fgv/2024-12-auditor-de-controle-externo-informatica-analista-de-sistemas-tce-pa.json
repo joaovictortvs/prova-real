@@ -1,0 +1,1664 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TCE-PA 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Contas do Estado do Pará",
+   "sigla": "TCE-PA",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "PA",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TCE-PA 2024 – Auditor de Controle Externo - Área de Informática Analista de Sistemas",
+  "cargo": "Auditor de Controle Externo - Área de Informática Analista de Sistemas",
+  "ano": 2024,
+  "dataAplicacao": "2024-08-11",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Leia a frase abaixo com atenção:\n\nA carta é telefonema antiquado, do tempo em que as pessoas sabiam escrever e ler.\n\nAssinale a afirmativa correta acerca da frase apresentada.",
+   "alternativas": {
+    "A": "A frase mostra a superioridade da língua escrita sobre a língua falada.",
+    "B": "A frase traz uma crítica à educação moderna.",
+    "C": "A carta é comparada a um telefonema por ambos os meios serem considerados antiquados.",
+    "D": "O autor da frase indica um aspecto da modernidade superior aos tempos passados.",
+    "E": "Saber escrever e ler não é visto na frase como traço se qualidade superior."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um dos problemas da escrita é o emprego desnecessário de palavras.\n\nAssinale a frase a seguir em que não ocorre esse problema.",
+   "alternativas": {
+    "A": "Todas as interações humanas são oportunidades ou para aprender ou para ensinar.",
+    "B": "O destino do mundo depende em primeiro lugar dos estadistas. Em segundo lugar, dos intérpretes.",
+    "C": "Para o seu próprio bem, não fale demais.",
+    "D": "Umas vezes penso; outras vezes, existo.",
+    "E": "Uma hora de conversação vale mais que 50 cartas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que houve troca indevida entre A e HÁ.",
+   "alternativas": {
+    "A": "Os atletas estão há poucos dias das Olimpíadas.",
+    "B": "Não há muito o que fazer nessas circunstâncias.",
+    "C": "Dentro da caixa há uma série de brinquedos.",
+    "D": "O que há de novo na guerra Rússia X Ucrânia?",
+    "E": "Sem problemas, pois há dois meses até o pagamento."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que não está presente qualquer processo de abreviação vocabular ou textual.",
+   "alternativas": {
+    "A": "Expressei-me clara e calmamente.",
+    "B": "Foram abordados os micro e macroproblemas do país.",
+    "C": "Os EUA participaram da conferência sobre o clima.",
+    "D": "Os países anglo-saxônicos são bem desenvolvidos.",
+    "E": "Os animais e os humanos participam do mesmo mundo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Verbos abundantes são aqueles que possuem mais de uma forma de valor equivalente, o que ocorre principalmente no particípio.\n\nAssinale a opção que mostra uma forma inadequada de particípio.",
+   "alternativas": {
+    "A": "aceitar / aceitado e aceite.",
+    "B": "entregar / entregado e entregue.",
+    "C": "chegar / chegado e chego.",
+    "D": "pegar / pegado e pego.",
+    "E": "expressar / expressado e expresso."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Verbos: tempos, modos e vozes",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Entre as frases abaixo – do livro A Cidade e as Serras, de Eça de Queiroz -, aquela em que a forma debaixo está mal-empregada, é:",
+   "alternativas": {
+    "A": "“-Ainda estive para me abrigar em casa do Esgueira, que é um caseiro de cá. Aquela casa, ali debaixo, onde está a figueira...”.",
+    "B": "“Os séculos rolam; e sempre imutáveis farrapos lhe cobrem o corpo, e sempre debaixo deles, através do longo dia, os homens labutarão e as mulheres chorarão”.",
+    "C": "“No Inverno, logo que na amável cidade começavam a morrer de frio, debaixo das pontes, criancinhas sem abrigo – ela preparava com comovido cuidado os seus vestidos de patinagem”.",
+    "D": "“Findou pôr voltar ao montão de jornais amarrotados, ergueu melancolicamente um velho Diário de Notícias, e com ele debaixo do braço subiu ao seu quarto, para dormir, para esquecer”.",
+    "E": "“Assobiando o fado meigo tirei debaixo da cama a minha velha mala, e meti solicitamente entre calças e peúgas um Tratado de direito civil, para aprender enfim, nos vagares da aldeia, estendido sob a faia, as leis que regem os homens”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As frases a seguir mostram locuções adjetivas que foram substituídas por adjetivos, indicados entre parênteses.\n\nEntre as substituições propostas, assinale aquela que é possível e adequada.",
+   "alternativas": {
+    "A": "O artista tem uma concepção original do infinito (infinita).",
+    "B": "A vida da cidade (suburbana) é um inferno, mas ninguém quer mudar-se para o paraíso.",
+    "C": "Escrever humor é um método de lucro (lucrativo) engraçado.",
+    "D": "O dever da literatura (literário) é levar a pessoa a inserir-se na história.",
+    "E": "Fora o cachorro, o livro é o melhor amigo do homem (humano)."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Classes de palavras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A negação de Paulo gosta de futebol ou João gosta de basquetebol é",
+   "alternativas": {
+    "A": "Paulo gosta de futebol e João não gosta de basquetebol.",
+    "B": "Paulo não gosta de futebol ou João gosta de basquetebol.",
+    "C": "Paulo pode gostar de futebol e João pode não gostar de basquetebol.",
+    "D": "Paulo não gosta de futebol e João gosta de basquetebol.",
+    "E": "Nem Paulo gosta de futebol nem João gosta de basquetebol."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Lógica proposicional",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com os algarismos 0, 1, 2, 3, 4 e 5 é possível formar a seguinte quantidade de números de 3 algarismos:",
+   "alternativas": {
+    "A": "120.",
+    "B": "144.",
+    "C": "156.",
+    "D": "180.",
+    "E": "216."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A amostra de idades a seguir foi obtida:\n\n20 35 23 54 46 22 41 50 38 40 35 18 32 29 31 56 37\n\nA mediana dessas idades é igual a",
+   "alternativas": {
+    "A": "34",
+    "B": "35",
+    "C": "36",
+    "D": "37",
+    "E": "38"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A urna I contém 6 bolas brancas e 10 bolas azuis; a urna II contém 8 bolas brancas e 11 bolas azuis. Sorteamos ao caso uma bola da urna I e a colocamos na urna II sem observar sua cor. Em seguida, sorteamos duas bolas da urna II, sem reposição.\n\nA probabilidade de que as duas bolas sorteadas da urna II sejam brancas é aproximadamente igual a",
+   "alternativas": {
+    "A": "0,180.",
+    "B": "0,305.",
+    "C": "0,366.",
+    "D": "0,466.",
+    "E": "0,482."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Probabilidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao compulsar a Lei nº 5.810/1994 do Estado do Pará, que dispõe sobre o Regime Jurídico Único dos Servidores Públicos Civis da Administração Direta, das Autarquias e das Fundações Públicas do Estado do Pará, Aparício verificou que existem penalidades que serão aplicadas por meio de portaria, entre elas as seguintes:",
+   "alternativas": {
+    "A": "repreensão e suspensão.",
+    "B": "demissão e cassação de aposentadoria.",
+    "C": "destituição de cargo em comissão e suspensão.",
+    "D": "repreensão e cassação de disponibilidade.",
+    "E": "demissão e destituição de cargo em comissão."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No exercício de suas atribuições como auditor de controle externo do Tribunal de Contas do Estado do Pará, regularmente investido no cargo, Rozendo entendeu ser necessário averiguar as normas aplicáveis aos servidores no tocante às relações com o fiscalizado, à luz da Resolução nº 18.523/2013 (Código de Ética), vindo a concluir corretamente que, durante os trabalhos de fiscalização a cargo do Tribunal, o servidor deverá:",
+   "alternativas": {
+    "A": "conferir prioridade ao caráter inquisitorial às indagações formuladas ao fiscalizado.",
+    "B": "evitar que interesses pessoais e interpretações tendenciosas interfiram na apresentação e nos tratamentos dos fatos levantados.",
+    "C": "dar preferência para realização de sugestões sobre assunto administrativo interno do órgão, entidade ou programa fiscalizado durante os trabalhos de campo.",
+    "D": "manter atitude de independência em relação ao fiscalizado, deixando clara a sua posição de superioridade.",
+    "E": "manter sigilo quanto às sanções aplicáveis em virtude da sonegação de informação e obstrução ao livre exercício das atividades de controle externo, para não prejudicar ulterior procedimento sancionatório."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Governança, transparência e controle",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sociedade Açucena praticou conduta que caracteriza ato lesivo à Administração Pública Estadual, situação em que, à luz da Lei nº 12.846/13,",
+   "alternativas": {
+    "A": "eventual responsabilização da pessoa jurídica na esfera administrativa não afasta a possibilidade de responsabilização na via judicial.",
+    "B": "a instauração de processo administrativo específico de reparação integral do dano prejudica a aplicação imediata das sanções estabelecidas na norma em comento, afastando, assim, a imposição de tais penalidades.",
+    "C": "a aplicação de sanções na esfera judicial depende da caraterização do elemento doloso, não bastando a mera voluntariedade do agente para fins de responsabilização.",
+    "D": "não há possibilidade de aplicação de sanções à pessoa jurídica, diante da ausência do elemento volitivo, restringindo-se a aplicação de penalidades aos dirigentes e administradores da sociedade.",
+    "E": "não pode ser a ela aplicada sanção na via administrativa, restringindo-se tal esfera de responsabilização aos atos lesivos à Administração Pública federal e estrangeira."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em decorrência de determinada conduta realizada no exercício de suas atribuições como servidora pública do Estado do Pará, Jasmine está respondendo por crime de abuso de autoridade na esfera penal, e tomou ciência de que será instaurado um processo administrativo-disciplinar pelos mesmos fatos.\n\nDiante dessa situação hipotética, acerca das esferas de responsabilização mencionadas, à luz do disposto na Lei nº 13.869/2019, é correto afirmar que",
+   "alternativas": {
+    "A": "nenhuma decisão penal absolutória pode fazer coisa julgada em âmbito administrativo-disciplinar, considerando a independência das esferas de responsabilização.",
+    "B": "as penas previstas na lei de abuso de autoridade abarcam as sanções administrativas, impedindo a instauração do processo administrativo-disciplinar, inexistindo independência entre tais esferas de responsabilização.",
+    "C": "as questões que venham a ser decidas pelo Juízo criminal quanto à negativa de autoria não podem mais ser questionadas em âmbito administrativo-disciplinar, apesar da independência das esferas de responsabilização.",
+    "D": "não há independência entre as esferas de responsabilização, de modo que qualquer decisão absolutória penal, ainda que por ausência de provas, repercute na esfera administrativo-disciplinar.",
+    "E": "apenas pode refletir ou fazer coisa julgada no processo administrativo-disciplinar a decisão penal absolutória que reconheça a inexistência do fato, diante da independência das esferas de responsabilização."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Planejamento, gestão e qualidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João e Maria são servidores públicos estáveis do Estado do Pará que cometeram infrações funcionais, sendo certo que aquela cometida por João enseja a penalidade de demissão, enquanto a de Maria é punível, em princípio, com repreensão, considerando que ela nunca sofreu penalidade em decorrência do exercício de suas atribuições.\n\nAmbos estão interessados em formular um Termo de Ajustamento Disciplinar (TAD), na forma da atual redação da Lei nº 5.810/1994, sendo correto afirmar, acerca do tema, em consonância com as peculiaridades narradas, que",
+   "alternativas": {
+    "A": "o TAD não pode ser formalizado em nenhum dos casos, na medida em que aplicável nas hipóteses em que caracterizada mera irregularidade, pois nenhuma sanção pode ser substituída pelo aludido instrumento consensual.",
+    "B": "no caso de Maria poderá ser formalizado o TAD, que depende de pedido a ser formalizado pela interessada, o qual não pode ser recusado pela Administração, devendo ela se comprometer a ajustar sua conduta e a observar os deveres e proibições previstos na legislação vigente, mas a sua formalização na situação de João dependeria de sua aposentadoria.",
+    "C": "apenas João poderá formalizar o TAD, que deve ser proposto pela Administração, mas depende de sua aceitação expressa no sentido de se comprometer a ajustar sua conduta e a observar os deveres e proibições previstos na legislação vigente, não sendo aplicável na situação de Maria, em razão da respectiva penalidade.",
+    "D": "o TAD pode ser formalizado em ambos os casos, de ofício ou a pedido dos interessados, constituindo direito subjetivo dos interessados, que devem se comprometer a ajustar sua conduta e a observar os deveres e proibições previstos na legislação vigente.",
+    "E": "no caso de João não é cabível a formalização do TAD, já na situação de Maria é possível a sua formalização, a pedido ou de ofício pelas autoridades competentes, dependendo de sua aceitação formal, no sentido de se comprometer a ajustar sua conduta e a observar os deveres e proibições previstos na legislação vigente."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "XX, Deputado Estadual no âmbito da Assembleia Legislativa do Estado do Pará, almejava apresentar projeto de lei sobre determinada temática. Após alentada análise de sua assessoria, foi constatado que a referida temática se inseria no rol de competências legislativas privativas da União. Além disso, também se verificou que a União ainda não tinha editado uma lei disciplinando a referida temática.\n\nÀ luz da Constituição do Estado do Pará, é correto afirmar, em relação à competência legislativa da Assembleia Legislativa do Estado do Pará, que esse ente",
+   "alternativas": {
+    "A": "pode legislar sobre a temática, se houver autorização da União por meio de lei complementar.",
+    "B": "não pode legislar sobre a temática, não sendo possível a concessão de autorização ou de delegação pela União.",
+    "C": "somente pode legislar sobre a temática nos casos em que a Constituição da República adota o instituto do reenvio.",
+    "D": "pode legislar sobre a temática, sendo que a superveniência da lei da União revogará a lei estadual, caso dela destoe.",
+    "E": "pode legislar sobre a temática, sendo que a superveniência da lei da União suspenderá a eficácia da lei estadual, caso dela destoe."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-PA",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Contas do Estado do Pará, em processo de tomada de contas, realizou imputação de débito a Antônio, que atuara como ordenador de despesas no âmbito de uma fundação pública estadual. Após a emissão da certidão de débito, constatou-se que o custo da cobrança seria superior ao valor do ressarcimento.\n\nEm situação dessa natureza, à luz do disposto na Lei Complementar estadual nº 81/2012, é correto afirmar que",
+   "alternativas": {
+    "A": "pode ser determinado o arquivamento do processo, com cancelamento do débito, sendo dada quitação a Antônio.",
+    "B": "deve ser determinado o arquivamento do processo, com cancelamento do débito, não sendo dada quitação a Antônio.",
+    "C": "pode ser determinado o arquivamento do processo, sem cancelamento do débito, não sendo dada quitação a Antônio.",
+    "D": "deve-se prosseguir com as medidas direcionadas à cobrança, considerando a natureza repressiva e pedagógica da condenação.",
+    "E": "pode ser determinado o arquivamento do processo, desde que Antônio não tenha sido beneficiado por medida similar nos cinco anos anteriores."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-PA",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em determinado processo administrativo, o Tribunal de Contas do Estado do Pará constatou que a sociedade empresária Alfa tinha comprovadamente incorrido em fraude em uma licitação realizada por Beta, ente da Administração Pública indireta do Estado do Pará. Durante o julgamento do caso, foram realizados debates em relação à aplicação da declaração de inidoneidade para licitar e contratar.\n\nPor fim, à luz do disposto na Lei Complementar estadual nº 81/2012, conclui-se corretamente que",
+   "alternativas": {
+    "A": "a sanção apresenta caráter puramente administrativo, logo, sua aplicação, ou não, no caso concreto, fica a critério exclusivo da autoridade competente de Beta.",
+    "B": "o Tribunal de Contas somente pode aplicar a sanção pelo voto da maioria absoluta dos seus membros, observadas as garantias do contraditório e da ampla defesa.",
+    "C": "caso o Tribunal de Contas entenda que é pertinente, deve aplicar a sanção no âmbito do processo administrativo em que constatar a ocorrência da fraude à licitação.",
+    "D": "caso o Tribunal de Contas entenda que é pertinente, deve determinar que a autoridade competente de Beta aplique a sanção, e, se a determinação não for atendida em noventa dias, deve aplicá-la.",
+    "E": "o Tribunal de Contas deve aplicar a sanção caso a autoridade competente de Beta ainda não a tenha aplicado, requisito não atendido com a mera realização de juízo de valor diverso do que prevaleceu no colegiado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-PA",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana, estagiária no âmbito do Tribunal de Contas do Estado do Pará, teve acesso a um expediente recém-protocolizado, cujo objeto era uma consulta formulada pelo diretor-presidente de uma autarquia estadual.\n\nO supervisor de estágio solicitou que Ana realizasse uma análise inicial, o que a levou a concluir que:\n\nI. o consulente carece de legitimidade;\nII. cabe ao relator sorteado decidir sobre a admissibilidade do seu processamento;\nIII. caso seja admitida para análise, o processo relativo à consulta tramitará em regime de urgência, se, por sua natureza, exija imediata solução.\n\nAo analisar as afirmações de Ana, o supervisor lhe explicou, corretamente, que, à luz do Regimento Interno:",
+   "alternativas": {
+    "A": "todas estão certas.",
+    "B": "apenas a afirmação II está certa.",
+    "C": "apenas a afirmação III está certa.",
+    "D": "apenas as afirmações I e II estão certas.",
+    "E": "apenas as afirmações I e III estão certas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-PA",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Poder Executivo do Estado do Pará realizou estudos com o objetivo de promover a descentralização da prestação de determinado serviço público de competência estadual. Nesses estudos, foi debatida a possibilidade de que a referida descentralização fosse direcionada a uma entidade paraestatal.\n\nAo final, concluiu-se corretamente, à luz da Constituição do Estado do Pará, que",
+   "alternativas": {
+    "A": "a outorga do serviço público deve ser necessariamente antecedida de licitação, o que impede o direcionamento almejado.",
+    "B": "como o ente paraestatal integra a Administração Pública indireta, cabe apenas ao Poder Executivo avaliar a conveniência, ou não, do direcionamento almejado.",
+    "C": "a outorga apenas se dará mediante lei autorizadora, devendo ser demonstrada, na perspectiva técnica ou econômica, a impossibilidade ou inconveniência da centralização.",
+    "D": "o direcionamento é ato privativo do Poder Executivo, mas pressupõe a demonstração de suas vantagens, na perspectiva da economicidade e da eficiência, em relação à licitação.",
+    "E": "a forma de outorga do serviço, se mediante contratação direta ou mediante licitação, com entes da Administração Pública indireta ou entes privados, deve ser definida pela Assembleia Legislativa."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-PA",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O reinado de D. José I foi marcado por um projeto de reorganização administrativa do império luso e por uma reconfiguração da gestão metropolitana do Estado do Grão-Pará e Maranhão (1751) governado por Francisco Xavier de Mendonça Furtado (1751-59), meio-irmão do Marquês de Pombal.\n\nAssinale a opção que apresenta um instrumento das novas diretrizes econômico-administrativas metropolitanas para a região.",
+   "alternativas": {
+    "A": "A instituição da Companhia Geral do Comércio do Grão-Pará e Maranhão (1755), sem caráter monopolista, tinha como proposito aumentar as atividades comerciais na região, introduzindo o sistema de comissários volantes como intermediários entre as praças coloniais e metropolitanas.",
+    "B": "A implementação da Lei de Liberdade dos índios (1755) levou à abolição do trabalho forçado indígena e estabeleceu um prazo máximo de 10 anos de prestação de trabalho aos colonos e a posterior libertação dos indígenas.",
+    "C": "O alvará de extinção do poder temporal dos regulares sobre os índios do Grão-Pará e Maranhão (1755) aboliu o controle administrativo dos missionários de qualquer ordem religiosa sobre os aldeamentos indígenas.",
+    "D": "O Diretório dos Índios (1757) previa o incentivo ao casamento entre índios e brancos, além da eleição de um diretor indígena para cada aldeia, o qual apoiaria a implementação do Diretório in loco.",
+    "E": "A criação da Capitania de São José do Rio Negro (1755), desvinculada e autônoma em relação ao Estado do Grão-Pará e Maranhão, em função da distância em que se encontrava a região fronteiriça amazônica em relação aos centros de decisão, instalados em Belém e em São Luís."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em 2024, Belém completou 408 anos. Sua arquitetura e sua urbanização, entretanto, conservam ainda o que foi realizado durante o ciclo da borracha, dando origem à cultura da Belle Époque paraense (1870-1910).\n\nAs afirmativas a seguir descrevem corretamente a Belle Époque paraense, à exceção de uma. Assinale-a.",
+   "alternativas": {
+    "A": "O então gestor da cidade, o intendente Antônio Lemos, desejava reproduzir na América uma configuração urbana europeizada, por isso favoreceu a construção de ruas largas, chamadas boulevards, e de áreas verdes como o Bosque Rodrigues Alves, inspirado no Bois de Boulogne parisiense.",
+    "B": "A urbanização e a cultura da Belle Époque inspiravam-se sobretudo na cultura francesa, de modo que políticos e elites locais buscavam transpor para Belém o modo de vida e as manifestações artísticas da Paris da época, mediante a construção de teatros líricos, como o Theatro da Paz, por exemplo.",
+    "C": "A construção de um espaço urbano considerado civilizado levou à formulação de um paisagismo tropical moderno, marcado por canteiros curvos e fluidos e pela valorização da vegetação nativa, como se experimentava em Paris e Londres no mesmo período.",
+    "D": "O poder público implantou em Belém serviços pautados em tecnologia avançada, como o bonde elétrico, a iluminação pública e um modelo sanitarista pautado na construção de redes de esgoto, de abastecimento de água e de tratamento do lixo.",
+    "E": "O conceito de modernidade aplicado às reformas de Belém estava ligado à ideia de progresso, materializada pela construção de símbolos modernos como as ferrovias, associadas à intensificação das redes comerciais no último quarto do século XIX."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Governança Corporativa de TI busca fazer o alinhamento entre a área de Tecnologia da Informação (TI) em uma organização com os objetivos estratégicos e operacionais da empresa. Para isso, algumas normas buscam caminhos para alcançar tal alinhamento.\n\nO principal objetivo da norma ABNT NBR ISO/IEC 38500 em Governança Corporativa de TI é",
+   "alternativas": {
+    "A": "definir requisitos técnicos específicos para sistemas de TI.",
+    "B": "estabelecer diretrizes para a gestão eficaz da governança de TI.",
+    "C": "fornecer procedimentos detalhados para auditoria de segurança da informação.",
+    "D": "implementar práticas para desenvolvimento ágil de software.",
+    "E": "padronizar protocolos de rede para interoperabilidade entre sistemas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Conjuntos de boas práticas, diretrizes e ferramentas de governança e gestão de TI são mapeados por meio de frameworks para auxiliar a implantação de tais instrumentos nas empresas. Um dos principais frameworks na indústria é o COBIT 2019.\n\nO principal objetivo do framework COBIT 2019 na governança e gestão de TI é",
+   "alternativas": {
+    "A": "estabelecer padrões internacionais para desenvolvimento de software.",
+    "B": "fornecer metodologias para análise de mercado de TI.",
+    "C": "definir diretrizes para a gestão e controle de tecnologia da informação.",
+    "D": "implementar práticas para otimização de infraestrutura de rede.",
+    "E": "padronizar processos para conformidade fiscal em TI."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Relacione os conceitos presentes na elaboração do Planejamento Estratégico de uma Organização, às suas respectivas definições.\n\n1. Objetivos Estratégicos\n2. Missão\n3. Visão\n4. Análise SWOT\n( ) Definição de onde a empresa almeja estar no futuro.\n( ) Realizar a análise do cenário competitivo de um negócio no mercado, através da identificação dos pontos fortes e fracos, assim como as oportunidades e ameaças.\n( ) Norteia o planejamento estratégico e as tomadas de decisões, fazendo com que a execução das ações esteja sempre alinhada aos interesses da organização.\n( ) Razão da empresa existir.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "2 – 4 – 1 – 3",
+    "B": "3 – 4 – 1 – 2",
+    "C": "1 – 4 – 3 – 2",
+    "D": "2 – 1 – 4 – 3",
+    "E": "3 – 1 – 4 – 2"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com Robert Kaplan e David Norton, o Balanced Scorecard (BSC) traduz a missão e a estratégia de uma organização em objetivos e medidas, organizados segundo as seguintes quatro perspectivas:",
+   "alternativas": {
+    "A": "Financeira; Clientes; Processos Internos; Governamental.",
+    "B": "Financeira; Clientes; Processos Externos; Aprendizado e Crescimento.",
+    "C": "Financeira; Responsabilidade Social; Processos Externos; Ambiental.",
+    "D": "Financeira; Clientes; Processos Internos; Aprendizado e Crescimento.",
+    "E": "Financeira; Clientes; Processos Internos; Processos Externos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Segundo o Guia PMBOK 7ª edição, um domínio de desempenho do projeto é um grupo de atividades relacionadas, que são críticas para a entrega eficaz dos resultados do projeto. São áreas de foco interativas, inter-relacionadas e interdependentes, que trabalham em coesão para alcançar os resultados do projeto.\n\nNesse contexto, os oito domínios de desempenho abordados no Guia PMBOK, 7ª ed. são",
+   "alternativas": {
+    "A": "das Partes Interessadas; do Escopo; do Cronograma; do Planejamento; da Abordagem de Desenvolvimento e Ciclo de Vida; dos Riscos; da Qualidade; dos Custos.",
+    "B": "do Escopo; do Cronograma; dos Custos; da Qualidade; dos Recursos; das Comunicações; dos Riscos; das Aquisições.",
+    "C": "das Partes Interessadas; da Equipe; da Abordagem de Desenvolvimento e Ciclo de Vida; do Planejamento; do Trabalho do Projeto; da Entrega; da Medição; da Incerteza.",
+    "D": "do Escopo; do Cronograma; dos Custos; da Qualidade; dos Recursos; das Comunicações; dos Riscos; das Partes Interessadas.",
+    "E": "da Colaboração; da Empatia; do Foco no Valor; do Pensamento Sistêmico; da Liderança; da Qualidade; dos Riscos; da Adaptabilidade e Resiliência."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com base nos conceitos referentes ao Gerenciamento de Processos de Negócio (BPM), analise as afirmativas a seguir.\n\nI. O BPMS (Business Process Management System) é um conjunto de símbolos que representam os fluxos dos processos da empresa de forma padronizada para facilitar seu entendimento.\nII. O BPM é um ciclo contínuo para projetar, modelar, simular, executar, monitorar e melhorar os processos de negócio da organização, automatizados ou não, para alcançar resultados consistentes e alinhados com os objetivos estratégicos da organização.\nIII. O BPMN (Business Process Modeling and Notation) é um software que facilita a implementação de práticas de BPM em todas as suas etapas, mapeando, automatizando, executando e monitorando os processos da empresa.\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "II e III, apenas.",
+    "B": "II, apenas.",
+    "C": "I, II e III.",
+    "D": "III, apenas.",
+    "E": "I e II, apenas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação aplicável a licitações de bens e serviços de Tecnologia da Informação e Comunicação (TIC), analise as afirmativas a seguir.\n\nI. Um acordo de nível de serviço (ANS), segundo a ITIL v4, é um acordo documentado entre um provedor de serviços de TIC e um cliente que define os serviços a serem prestados e o nível de qualidade que o provedor deve se comprometer a cumprir na prestação destes serviços. Em documentos da fase interna de processos licitatórios para a contratação de Centrais de Serviços (Service Desk), como Estudos Técnicos Preliminares ou Termos de Referência, é esperado encontrar requisitos da solução de TIC no formato de ANS.\nII. Na fase interna de licitações de bens e serviços de TIC no poder público, a adoção da Lei 14.133/2021 e da IN SGD/ME nº 94/2022 são mandatórias. Além destes documentos, a equipe técnica responsável deve adotar princípios orientadores e boas práticas de gerenciamento de serviços de TIC. Para isto, a lei brasileira exige que os órgãos públicos mantenham servidores capacitados, exclusivamente, nesta metodologia ITIL v4 de gerenciamento de serviços de TIC.\nIII. Segundo a IN SGD/ME nº 94/2022, é vedada a contratação de soluções de autenticação em aplicações destinadas a serviços públicos digitais, salvo nos casos em que o órgão ou entidade tenha obtido autorização prévia pelo Órgão Central do SISP.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação aplicável a contratos administrativos de bens e serviços de Tecnologia da Informação e Comunicação (TIC), analise as afirmativas a seguir.\n\nI. A fase de Gestão do Contrato se iniciará com a assinatura do contrato e com a nomeação do Gestor e da Equipe de Fiscalização do Contrato, composta por Fiscal Técnico, Fiscal Requisitante, Fiscal Administrativo e Fiscal Setorial, quando necessário.\nII. Em contratações de serviços de TIC, o encaminhamento formal de demandas, a cargo do Gestor do Contrato, deverá ocorrer por meio de Ordens de Serviço.\nIII. No início do contrato administrativo, para soluções compostas exclusivamente de serviços de TIC, é facultado à contratada participar da reunião inicial convocada pelo Gestor do Contrato, apresentar seu preposto e entregar os Termos de Compromisso e de Ciência.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Avalie as afirmativas a seguir, a respeito de contrato de eficiência celebrado entre a Administração e a Contratada:\n\nI. A remuneração da Contratada deverá ser fixada em percentual sobre a economia efetivamente obtida na execução do contrato.\nII. O julgamento da proposta será baseado na economia que se estima gerar deduzida a proposta de preço.\nIII. No caso de não ocorrer a economia prevista no contrato de eficiência, o contrato será rescindido.\n\nEstá correto o que se apresenta em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A respeito de preços em processo licitatório para aquisição de bens e contratação de serviços em geral, é correto afirmar que",
+   "alternativas": {
+    "A": "o preço dos itens deve ser levantado prioritariamente por meio de pesquisa direta com no mínimo 3 (três) fornecedores.",
+    "B": "a utilização de dados de preços publicados em mídia especializada para fins de licitação não deve ser utilizada pela Administração.",
+    "C": "o critério de julgamento de menor preço por itens deve ser adotado quando for demonstrada a inviabilidade de se promover a adjudicação por grupo.",
+    "D": "o sistema de registro de preços pode ser utilizado pela Administração, observado o índice de atualização de preços correspondente.",
+    "E": "a pesquisa baseada na base nacional de notas fiscais eletrônicas não é permitida."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A segurança da informação é fundamentada em três pilares principais:\n\n1. Confidencialidade: Garantir que a informação seja acessível apenas a indivíduos autorizados.\n2. Integridade: Assegurar que a informação seja precisa e completa, não sofrendo alterações não autorizadas.\n3. Disponibilidade: Garantir que a informação e os recursos estejam disponíveis para uso quando necessário.\n\nEsses conceitos são frequentemente referidos como a Tríade CIA (Confidentiality, Integrity, Availability).\n\nA equipe de TI do TCE-PA está desenvolvendo um plano de segurança da informação. Eles precisam garantir que informações sensíveis estejam protegidas contra acessos não autorizados, que os dados das transações permaneçam inalterados e corretos, e que os sistemas estejam sempre disponíveis para realizarem suas operações.\n\nAssinale a opção que melhor representa a implementação dos três pilares da segurança da informação (confidencialidade, integridade e disponibilidade) no cenário descrito.",
+   "alternativas": {
+    "A": "Utilizar funções de hash para garantir que os dados estão ´-íntegros, criptografia para assegurar a confidencialidade e redundância de servidores para garantir a disponibilidade.",
+    "B": "Utilizar criptografia para proteger a integridade dos dados, backups regulares para assegurar a confiabilidade e redundância de servidores para garantir a disponibilidade.",
+    "C": "Implementar redundância de servidores para proteger a confiabilidade, criptografia para assegurar a integridade e backups regulares para garantir a disponibilidade",
+    "D": "Utilizar criptografia para proteger a disponibilidade dos dados, backups regulares para assegurar a integridade e redundância de servidores para garantir a confiabilidade.",
+    "E": "Implementar redundância de servidores para proteger a disponibilidade, criptografia para assegurar a confiabilidade e backups regulares para garantir a confidencialidade"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TCE-PA está revisando suas políticas de segurança da informação para garantir que tanto a segurança física quanto a lógica estejam adequadamente implementadas. O objetivo é proteger os ativos do tribunal contra uma variedade de ameaças, desde intrusões físicas até ataques cibernéticos.\n\nAssinale a opção que exemplifica a integração de medidas de segurança física e lógica, respectivamente, para proteger os ativos da organização.",
+   "alternativas": {
+    "A": "Instalar câmeras de vigilância para monitorar áreas de acesso restrito / implementar firewalls para proteger a rede.",
+    "B": "Implementar sistemas de backup regulares / utilizar sistemas de controle de versionamento.",
+    "C": "Utilizar autenticação multifator para acesso a sistemas críticos / configurar sistemas de detecção de intrusão ao ambiente.",
+    "D": "Implementar sistemas de detecção de intrusão / estabelecer procedimentos de criptografia para os dados sensíveis.",
+    "E": "Configurar mecanismos de controle de acesso a áreas sensíveis / instalar geradores de energia de reserva."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o cenário em que uma empresa está revisando suas políticas de segurança da informação para garantir a proteção abrangente de seus dados. A empresa deseja assegurar que suas práticas estejam alinhadas com os melhores padrões de segurança.\n\nEm relação ao tema, analise as afirmativas a seguir.\n\nI. A classificação de informações ajuda a determinar o nível de proteção necessário para diferentes tipos de dados.\nII. A implementação de controles de acesso e autenticação garante que apenas pessoas autorizadas possam acessar informações sensíveis.\nIII. A segurança física é irrelevante para a proteção dos dados digitais, pois a segurança lógica é suficiente para impedir acessos não autorizados.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para assegurar que apenas usuários autorizados possam acessar informações sensíveis e realizar atividades específicas dentro do sistema, uma organização deve implementar eficazmente",
+   "alternativas": {
+    "A": "procedimentos de segurança e segurança física.",
+    "B": "auditoria, conformidade e segurança física.",
+    "C": "controle de acesso e autenticação.",
+    "D": "classificação de informações, métricas e indicadores.",
+    "E": "confiabilidade, integridade e disponibilidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TCE-PA deseja fortalecer (hardening) a segurança de suas estações de trabalho para proteger contra diversas ameaças. As ações que devem ser tomadas pelo tribunal incluem",
+   "alternativas": {
+    "A": "implementar hardening e ignorar a aplicação de patches.",
+    "B": "usar apenas antivírus e firewall.",
+    "C": "aplicar políticas de senhas fortes e monitorar vulnerabilidades em serviços.",
+    "D": "desativar o IPS e focar apenas em hardening.",
+    "E": "evitar a implementação de políticas de senhas e confiar somente em firewalls."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para assegurar que o SGSI esteja em conformidade com a norma ABNT NBR ISO/IEC 27001:2022, a organização deve",
+   "alternativas": {
+    "A": "focar na tecnologia, sem considerar o contexto da organização.",
+    "B": "envolver a alta administração e definir políticas claras de segurança da informação.",
+    "C": "implementar controles de segurança sem a necessidade de avaliação de riscos.",
+    "D": "evitar o monitoramento contínuo e a avaliação de desempenho do SGSI.",
+    "E": "ignorar a necessidade de melhorias contínuas após a implementação inicial."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TCE-PA está implementando medidas de segurança para proteger suas comunicações e dados sensíveis.\n\nPara assegurar a proteção das comunicações do tribunal por meio da internet, a organização deve utilizar o protocolo",
+   "alternativas": {
+    "A": "AES",
+    "B": "RSA",
+    "C": "SSL/TLS",
+    "D": "DES",
+    "E": "SSH"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O departamento de TI do TCE-PA está implementando medidas para proteger seus sistemas contra diferentes tipos de malware.\n\nOs programas maliciosos que se disfarçam como softwares legítimos são denominados",
+   "alternativas": {
+    "A": "virus.",
+    "B": "worms.",
+    "C": "ransomwares.",
+    "D": "adwares.",
+    "E": "trojans."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TCE-PA está implementando um sistema de assinatura digital para garantir a autenticidade e integridade dos documentos eletrônicos que serão enviados e recebidos pelos seus sistemas.\n\nPara assegurar que a chave pública do emissor esteja corretamente associada à sua identidade, o tribunal deve utilizar um",
+   "alternativas": {
+    "A": "algoritmo de hashing.",
+    "B": "certificado digital.",
+    "C": "sistema de criptografia simétrica.",
+    "D": "protocolo SSL/TLS.",
+    "E": "firewall."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei nº 12.527, de 2011, que trata da Lei do Acesso à informação, as informações são classificadas de acordo com o grau de sigilo.\n\nNesse contexto, as informações relativas ao Chefes de Missões Diplomáticas são classificadas como",
+   "alternativas": {
+    "A": "ostensivas.",
+    "B": "secretas.",
+    "C": "reservadas.",
+    "D": "ultrassecretas.",
+    "E": "públicas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A elaboração de um relatório técnico requer a compilação de dados referentes a ocorrências registradas por comarca e por tipificação.\n\nSelecione a opção que contém a cláusula SQL que viabiliza a contagem de registros que atendem aos critérios citados.",
+   "alternativas": {
+    "A": "COUNT",
+    "B": "GROUP BY",
+    "C": "JOIN",
+    "D": "OVER",
+    "E": "WHERE"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao projetar uma tabela para acompanhamento de processos, deseja-se evitar inconsistência temporal entre as etapas, permitindo que o sistema verifique se o valor a ser inserido em um campo preserve a cronologia das etapas.\n\nNesse contexto, a cláusula SQL que implementa essa restrição é a",
+   "alternativas": {
+    "A": "CHECK",
+    "B": "FOREIGN KEY",
+    "C": "NOT NULL",
+    "D": "PRIMARY KEY",
+    "E": "UNIQUE"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um processo, o funcionário responsável foi substituído por outro funcionário da mesma organização. Tal substituição deve ser registrada no banco de dados do departamento de pessoal.\n\nA cláusula SQL mais indicada para implementar essa alteração, mantendo a integridade do banco, é denominada",
+   "alternativas": {
+    "A": "ALTER",
+    "B": "INSERT",
+    "C": "JOIN",
+    "D": "UPDATE",
+    "E": "WITH"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um banco de dados projetado para apoiar a tarefa de alocação automática de analistas para os processos recém inseridos no sistema. O modelo relacional especificado e implementado restringe a alocação de processos apenas a analistas disponíveis no departamento. Caso haja tentativa de inserção de nome fora da lista de valores já registrados, a transação não será completada, ou seja, nenhum valor será inserido.\n\nSelecione a alternativa que contém duas propriedades de transação aplicáveis ao cenário acima.",
+   "alternativas": {
+    "A": "Atomicidade e Consistência.",
+    "B": "Consistência e Durabilidade.",
+    "C": "Durabilidade e Segurança.",
+    "D": "Isolamento e Segurança.",
+    "E": "Isolamento e Consistência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "SGBD é a sigla para Sistema de Gerenciamento de Banco de Dados. Trata-se de um software que permite a criação, manipulação e administração de bancos de dados. Como um ecossistema completo para gerenciamento dos dados, muitos recursos são implementados nos SGBDs, sendo um dos mais importantes os chamados índices.\n\nEm um Sistema de Gerenciamento de Banco de Dados (SGBD), os índices são utilizados para",
+   "alternativas": {
+    "A": "armazenar dados sensíveis de forma criptografada.",
+    "B": "melhorar o desempenho das consultas ao permitir acesso rápido aos registros.",
+    "C": "controlar as permissões de acesso aos dados por meio de políticas de segurança.",
+    "D": "efetuar cópias de segurança (backups) automáticos dos dados do banco.",
+    "E": "executar operações de migração de esquema entre diferentes versões do SGBD."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de SGBD (Sistema de Gerenciamento de Banco de Dados) e de gerenciamento de banco de dados, relacionamento é um importante conceito para garantir o correto funcionamento de um sistema que se utiliza de banco de dados, em relação à sua modelagem.\n\nEm um Sistema de Gerenciamento de Banco de Dados (SGBD), um relacionamento refere-se a",
+   "alternativas": {
+    "A": "um conjunto de operações matemáticas aplicadas aos dados para gerar novos valores.",
+    "B": "uma estrutura hierárquica utilizada para organizar os dados em múltiplos níveis.",
+    "C": "uma associação entre tabelas que define como os dados estão interligados.",
+    "D": "um método para compactar e armazenar os dados de forma eficiente em disco.",
+    "E": "um algoritmo usado para distribuir os dados em diferentes servidores de banco de dados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um Sistema de Gerenciamento de Banco de Dados (SGBD), recursos como Stored Procedures e Triggers são utilizados para dar maior flexibilidade para as aplicações a serem desenvolvidas, com o objetivo de regras e controles serem implementados na camada do banco.\n\nNo contexto apresentado, assinale a opção que mostra a principal diferença entre Stored Procedures e Triggers.",
+   "alternativas": {
+    "A": "Stored Procedures são usadas para automatizar a execução de tarefas rotineiras, enquanto Triggers são usadas para armazenar procedimentos complexos.",
+    "B": "Stored Procedures são acionadas automaticamente em resposta a eventos específicos, enquanto Triggers são procedimentos armazenados que podem ser chamados explicitamente por comandos SQL.",
+    "C": "Stored Procedures são sempre escritas em linguagens de programação de alto nível, enquanto Triggers são escritas em SQL puro.",
+    "D": "Stored Procedures são armazenadas no disco junto com os dados do banco, enquanto Triggers são armazenadas apenas na memória principal do servidor.",
+    "E": "Stored Procedures são executadas apenas uma vez por evento, enquanto Triggers são executadas repetidamente até que o evento seja concluído."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Diferentemente do armazenamento feito em sistema de arquivos, o armazenamento em sistemas de banco de dados ou SGBD possui características especiais que garantem um funcionamento superior em relação à outras formas de armazenamento.\n\nNesse contexto, as propriedades fundamentais garantidas pelo conceito ACID em sistemas de banco de dados são:",
+   "alternativas": {
+    "A": "Atomicidade, Complexidade, Integridade, Durabilidade.",
+    "B": "Atividade, Consistência, Inovação, Durabilidade.",
+    "C": "Atomicidade, Consistência, Isolamento, Durabilidade.",
+    "D": "Autenticidade, Conformidade, Integridade, Desempenho.",
+    "E": "Automação, Convergência, Interoperabilidade, Desempenho."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para garantir que operações complexas sejam executadas de maneira segura e eficiente, assegurando que o banco de dados mantenha sua integridade mesmo em situações adversas, os Sistemas de Gerenciamento de Banco de Dados (SGBD) implementam o conceito de transação. Transação é",
+   "alternativas": {
+    "A": "um conjunto de operações que são executadas sequencialmente para garantir a integridade dos dados.",
+    "B": "um mecanismo que permite a cópia de segurança (backup) automática dos dados do banco.",
+    "C": "um protocolo utilizado para distribuir os dados entre diferentes servidores de banco de dados.",
+    "D": "um conjunto de operações que devem ser tratadas como uma unidade atômica e indivisível.",
+    "E": "um método para criar índices que otimizam o acesso aos dados armazenados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Modelos de aprendizagem de máquina são, em geral, avaliados com métricas que indicam os quão poderosos e relevantes eles são.\n\nEntre exemplos de métricas de avaliação utilizadas para modelos de classificação binária, é correto citar\n• a taxa de precisão (razão entre verdadeiros positivos e o total dos verdadeiros positivos e falsos positivos);\n• a taxa de sensibilidade (razão entre verdadeiros positivos e o total dos verdadeiros positivos e falsos negativos, também conhecida por recall); e\n• o escore F1 (F1-score, também chamado de F-measure), que relaciona as taxas de precisão e de sensibilidade.\n\nSuponha a existência de um modelo de classificação binária cuja taxa de precisão é de 90,00% e cuja taxa de sensibilidade é de 75,00%. Utilize aproximação de duas casas decimais.\n\nO escore F1 referente a esse modelo é",
+   "alternativas": {
+    "A": "41,42%.",
+    "B": "81,82%.",
+    "C": "82,15%.",
+    "D": "82,50%.",
+    "E": "82,84%."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As arquiteturas de modelos de linguagem de larga escala (Large Language Models – LLM) surgiram recentemente, revolucionando a área de inteligência artificial nas áreas de processamento e geração de texto. A arquitetura desses modelos baseia-se, majoritariamente, nas redes neurais do tipo transformers.\n\nRelacione as arquiteturas a seguir as suas características principais.\n\n1. BERT\n\n2. GPT\n\n3. T5\n\n( ) Utiliza decoders das redes transformer para prever novos tokens a partir de uma sequência, tornando-se ideal para a geração de textos.\n( ) Utiliza encoders das redes transformer para \"entender\" o contexto de frases, tornando-se ideal para classificação de textos.\n( ) Utiliza encoders e decoders das redes transformer, sendo adaptável a situações em que seja necessário gerar novos textos ou processar textos para \"entender\" o contexto das frases.\n( ) Em comparação com as outras arquiteturas, tem menor necessidade de fine-tuning para melhora de performance.\n\nA relação correta, na ordem apresentada, é",
+   "alternativas": {
+    "A": "1 – 3 – 2 – 2.",
+    "B": "2 – 3 – 1 – 3.",
+    "C": "3 – 2 – 1 – 2.",
+    "D": "3 – 1 – 2 – 2.",
+    "E": "2 – 1 – 3 – 3."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Alguns dos primeiros modelos de linguagem de larga escala desenvolvidos tendiam a gerar resultados incorretos com excesso de confiança, caracterizando o que se convencionou chamar de alucinações dos modelos. Uma estratégia de mitigação das alucinações é o uso da técnica de Geração Aumentada por Recuperação, ou Retrieval-Augmented Generation (RAG).\n\nA respeito da RAG, avalie as afirmativas a seguir.\n\nI. Baseia-se na combinação de sistemas de recuperação de informações e de modelos generativos capazes de produzir novos textos.\nII. Permite aos modelos buscarem informações relevantes em bases de dados mais confiáveis durante o processamento das consultas dos usuários (user queries), viabilizando melhor adequação a contextos e melhor qualidade das respostas.\nIII. Não altera os parâmetros dos modelos generativos, e, portanto, não influencia o treinamento das redes neurais com informações recuperadas de bases de dados externas.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em processamento de linguagem natural (Natural Language Processing - NLP), é fundamental que sejam utilizadas técnicas para representar palavras numericamente como vetores. As representações numéricas são importantes para capturar relações semânticas entre as palavras, permitindo, por exemplo, processamentos para a detecção de similaridades entre palavras e o desenvolvimento de chatbots.\n\nEntre as técnicas de NLP para a representação numérica de palavras destacam-se as seguintes:",
+   "alternativas": {
+    "A": "word2vec e GloVe.",
+    "B": "stemming e lemmatization.",
+    "C": "segmentation e efficient embedding.",
+    "D": "seq2seq e symbolic representation.",
+    "E": "text-to-speech (TTS) e part-of-speech (POS)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O campo da inteligência artificial generativa é dedicado ao desenvolvimento de algoritmos capazes de gerar novas instâncias de dados. Suas aplicações incluem, por exemplo, a criação de textos, imagens, áudio e vídeo. As redes generativas adversárias (Generative Adversarial Networks – GANs) são um exemplo de IA generativa que possuem arquitetura baseada em duas redes, chamadas geradora e discriminadora, que competem entre si.\n\nUm dos principais problemas das GANs ocorre quando a rede geradora produz apenas uma quantidade limitada de tipos de dados, mesmo que seus dados de treinamento sejam mais ricos e diversificados. Isso ocorre porque a rede geradora consegue “enganar” a rede discriminadora mais facilmente quando dados daqueles tipos específicos são produzidos.\n\nA esse fenômeno dá-se o nome de",
+   "alternativas": {
+    "A": "Falha de Convergência (Convergence Failure).",
+    "B": "Sobreajuste (Overfitting).",
+    "C": "Colapso de Modo (Mode Collapse).",
+    "D": "Filtragem Estocástica (Stochastic Filtering).",
+    "E": "Crescimento de Padrões Frequentes (Frequent Pattern Growth)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O desenvolvimento de algoritmos de Inteligência Artificial generativa está relacionado a aspectos éticos com impactos sociais, culturais e econômicos. Entre as diretrizes presentes em diversos instrumentos regulatórios relacionados à IA generativa, destaca-se a priorização de abordagens considerando os aspectos que formam a matriz FAT.\n\nO acrônimo FAT é formado pelos seguintes princípios éticos relacionados ao desenvolvimento de algoritmos:",
+   "alternativas": {
+    "A": "Feedback, Algorithm e Training.",
+    "B": "Framework, Agents e Tasks.",
+    "C": "Fairness, Accountability e Transparency.",
+    "D": "Freedom, Autonomy e Trust.",
+    "E": "Fidelity, Altruism e Truthfulness."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere a biblioteca Pandas e o trecho de código a seguir:\nimport pandas as pd\ndata = {'Cidade': ['Parauapebas', 'Marabá',\n'Altamira'], 'Região': ['I', 'II', 'II'], 'Jan': [150,\n395, 300], 'Fev': [275, 195, 250], 'Mar': [250, 280,\n200] }\ndf = pd.DataFrame(data,\ncolumns=['Cidade','Região','Jan', 'Fev','Mar'])\nprint(df.groupby('Região')[['Jan', 'Fev',\n'Mar']].mean().iloc[1,2])\nAssinale a opção que apresenta o valor numérico exibido como saída ao comando print.",
+   "alternativas": {
+    "A": "195.0",
+    "B": "240.0",
+    "C": "275.0",
+    "D": "225.0",
+    "E": "250.0"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação aos tipos estruturados da linguagem de programação Python 3, avalie as afirmativas a seguir:\nI. A tentativa de utilizar conjunto (set) como chave de um dicionário (dict) retorna erro.\nII. O conjunto (set) não permite elementos repetidos.\nIII. O construtor do tipo list retorna erro ao receber uma string como argumento (entrada).\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para auditores de controle externo na especialidade de analista de sistemas, o conhecimento de Business Intelligence e Data Warehouses é essencial. Essas tecnologias suportam várias funcionalidades, desde a análise de dados até a segurança da informação, incluindo o planejamento, orientação, supervisão e desenvolvimento de sistemas de computação aplicáveis às atividades do Tribunal.\nNesse contexto, analise as seguintes afirmações sobre o emprego da Engenharia de Dados no contexto de Business Intelligence e Data Warehouses.\nI. O uso de Business Intelligence permite a coleta e análise de grandes volumes de dados de diversas fontes, sendo essencial para auditores identificarem tendências, padrões e anomalias que possam indicar fraudes ou ineficiências.\nII. As atividades dos sistemas de computação aplicados aos tribunais podem se beneficiar do uso de Data Warehouses. Além de realizar operações de consulta e exclusão, essas tecnologias permitem a modificação de dados, possibilitando a correção de possíveis inconsistências em informações previamente inseridas no sistema.\nIII. Em relação à orientação e coordenação das atividades, as ferramentas de Business Intelligence permitem a criação de dashboards e relatórios que facilitam a comunicação de resultados e insights, enquanto os Data Warehouses centralizam os dados, garantindo que todos os membros da equipe tenham acesso às mesmas informações atualizadas. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando o uso de metodologias ágeis para gerenciar projetos de desenvolvimento de software de forma iterativa e incremental, avalie as afirmativas a seguir.\n\nI. Em reuniões diárias e de curta duração (Daily Scrums), os membros do time Scrum são incentivados a expor o que fizeram desde a última reunião, o que planejam fazer até a reunião seguinte e a reportar algum impedimento que esteja atrapalhando o desenvolvimento de suas atividades.\nII. O uso do Scrum junto ao método Kanban é uma prática muito comum nas organizações. De forma sucinta, cria-se um sistema em que as histórias de usuário são puxadas sob demanda, de acordo com a capacidade do sistema, como um todo, em identificar, desenvolver e entregar os itens de maior valor.\nIII. A necessidade de agregar maior valor aos processos de desenvolvimento de software propiciou o surgimento de metodologias ágeis tais como o Extreme Programming (XP), com foco em feedback constante e entregas incrementais. Uma prática fundamental do XP é o desenvolvimento orientado a testes (Test Driven Development – TDD). Com testes automatizados aplicados somente ao final do processo de desenvolvimento, o TDD possibilita maior alinhamento aos requisitos e menor risco de falhas.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação à ferramenta Azure Devops, avalie as afirmativas a seguir.\n\nI. A funcionalidade Boards permite gerenciar a lista de pendências de produtos.\nII. A funcionalidade Pipelines permite o gerenciamento de requisitos, incluindo bugs e tarefas.\nIII. A funcionalidade Repos permite revisar, baixar e editar arquivos e revisar o histórico de alterações de um arquivo.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação a metodologias de desenvolvimento de software, avalie as afirmativas a seguir:\n\nI. O desenvolvimento ágil enfatiza a entrega contínua de software funcional e a adaptação a mudanças de requisitos ao longo do projeto.\nII. O modelo em cascata segue uma abordagem linear e sequencial onde cada fase deve ser completada antes de passar para a próxima.\nIII. O modelo espiral é uma abordagem rígida e sequencial que não permite revisões ou iterações uma vez que uma fase está concluída.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III apenas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação às métricas de projeto para software orientado a objetos é correto afirmar que",
+   "alternativas": {
+    "A": "conforme o número de métodos cresce para uma dada classe, seu potencial de reutilização também aumenta.",
+    "B": "conforme a extensão da árvore de herança (DIT, do inglês depth of the inheritance tree) cresce, a previsibilidade do comportamento de uma classe aumenta.",
+    "C": "conforme o número de filhas (NOC, do inglês number of children) de uma classe aumenta, a quantidade de teste (necessário para exercitar cada classe filha) será reduzido.",
+    "D": "conforme o acoplamento entre objetos de uma dada classe (CBO, do inglês coupling between object classes) aumenta, a complexidade de testes por modificações dessa classe diminui.",
+    "E": "conforme a resposta para uma classe (RFC, do inglês response for a class) aumenta, a complexidade geral de projeto da classe aumenta."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Você, como Analista de Sistemas do TCE-PA, provavelmente fará uso da Análise de Pontos de Função (APF) caso deseje medir o esforço para desenvolver ou proporcionar uma base objetiva para a contratação de desenvolvimento de software.\n\nNesse contexto, assinale a opção que não corresponde a uma característica de pontos de função.",
+   "alternativas": {
+    "A": "Medem o tamanho do software com base na funcionalidade solicitada e fornecida ao usuário final.",
+    "B": "Têm como principal métrica a Complexidade Ciclomática das funcionalidades.",
+    "C": "São uma medida de tamanho lógico, em oposição a uma medida de tamanho físico, como linhas de código ou objetos.",
+    "D": "São compostos por entradas, saídas, consultas, dados internos e dados de interface externa.",
+    "E": "São derivados de requisitos e são aplicáveis para medição durante todo o ciclo de vida de desenvolvimento."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Algumas vezes chamado de teste alfa, este tipo de teste corresponde à fase final do processo de testes, precedendo a liberação do software para uso operacional.\n\nA aplicação é testada com dados fornecidos pelo cliente, o que pode revelar problemas na definição dos requisitos do sistema, uma vez que o software é provocado de maneira diferente ao usar os dados reais em vez de dados de teste.\n\nA definição acima descreve aspectos a respeito do teste de",
+   "alternativas": {
+    "A": "aceitação.",
+    "B": "componente.",
+    "C": "sistema.",
+    "D": "regressão.",
+    "E": "unidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto da Análise de Pontos de Função, relacione os tipos de funções de dados ou de transação com suas respectivas definições.\n\n1. Arquivo Lógico Interno (ALI)\n2. Arquivo de Interface Externa (AIE)\n3. Entrada Externa (EE)\n4. Consulta Externa (CE)\n( ) Tem como função primária armazenar dados mantidos através de um ou mais processos elementares do sistema que está sendo contado.\n( ) Conjunto de dados relacionados ou informação de controle, referenciado pelo software sendo medido, mas que é mantido dentro da fronteira de outra aplicação.\n( ) Processo elementar que envia dados ou informações de controle para fora da fronteira do sistema.\n( ) Processa dados ou informações de controle oriundos de fora do software. Pode alterar o comportamento da aplicação.\n\nA relação correta, na ordem apresentada, é:",
+   "alternativas": {
+    "A": "4 – 1 – 2 – 3.",
+    "B": "3 – 2 – 4 – 1.",
+    "C": "2 – 1 – 3 – 4.",
+    "D": "1 – 2 – 4 – 3.",
+    "E": "1 – 4 – 3 – 2."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação aos conceitos da programação orientada a objetos, avalie as afirmativas a seguir.\n\nI. Herança e polimorfismo são pilares da programação orientada a objeto.\nII. Uma classe contém os atributos (dados ou propriedades) do objeto e as funções (métodos) que podem ser executadas por ele.\nIII. Um objeto é uma instância de uma classe.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 81,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A estrutura de dados utilizada pelas linguagens de programação em que o elemento removido da estrutura é o que foi inserido mais recentemente é chamada de",
+   "alternativas": {
+    "A": "fila.",
+    "B": "pilha.",
+    "C": "lista encadeada.",
+    "D": "árvore.",
+    "E": "tabela."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 82,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O ASP.NET Core é uma tecnologia da Microsoft de código aberto, multiplataforma e alto desempenho para a criação de aplicativos conectados à Internet e aptos para a nuvem.\n\nSobre o ASP.NET Core, é correto afirmar que",
+   "alternativas": {
+    "A": "não oferece suporte para hospedagem de serviços RPC.",
+    "B": "Razor é um framework front-end baseado em componentes que suporta renderização do lado do servidor e interatividade do cliente em um único modelo de programação.",
+    "C": "o ASP.NET 4.x possui desempenho superior ao ASP.NET Core.",
+    "D": "a classe HttpRequest encapsula informações sobre a solicitação HTTP de entrada e permite somente leitura.",
+    "E": "é possível implementar Injeção de dependência no ASP.NET Core registrando a dependência em um contêiner de serviço interno, o IServiceProvider."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 83,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analisadores estáticos são particularmente importantes para determinadas linguagens de programação. A análise estática pode descobrir um grande número de erros potenciais e reduzir bastante os custos de teste.\n\nAssinale a opção que contém a relação correta entre possíveis problemas encontrados pela análise estática de código e sua respectiva classe de defeitos.",
+   "alternativas": {
+    "A": "Variáveis não declaradas são da classe defeitos de controle.",
+    "B": "Funções e procedimentos não chamados são da classe defeitos de dados.",
+    "C": "Ponteiros não atribuídos são da classe de defeitos de gerenciamento de armazenamento.",
+    "D": "Código inacessível é da classe de defeitos de interface.",
+    "E": "Possíveis violações de limites de vetor são da classe de defeitos de entrada/saída."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 84,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma das principais facilidades da programação orientada a objetos é a possibilidade de sobrecarregar funções.\n\nConsidere que existe uma função chamada calcularArea apresentada com o seu protótipo em pseudocódigo no formato:\ntipo_retorno nome_Função (tipo_Argumento1\nnome_Argumento1, …, tipo_ArgumentoN nome_ArgumentoN)\nO protótipo da função calcularArea é:\nfloat calcularArea (Quadrado quadrado1)\nAssinale a opção que apresenta um exemplo de sobrecarga da função calcularArea.",
+   "alternativas": {
+    "A": "Class Circulo implements Quadrado",
+    "B": "Class Quadrado extends Poligono",
+    "C": "float calcularAreaCirculo (float raio)",
+    "D": "inteiro calcularArea (Quadrado quadrado1)",
+    "E": "float calcularArea (Circulo circulo1)"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 85,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A fundação OWASP lista alguns dos principais riscos inerentes às aplicações web. Relacione os riscos a seguir com os exemplos de vulnerabilidades.\n\n( ) Broken Access Control\n( ) Injection\n( ) Cryptographic Failures\n( ) Identification and Authentication Failures\n1. Permitir ataques por força bruta ou outros ataques automatizados.\n2. Permitir ações que necessitem de login sem que o login tenha sido feito.\n3. Transmitir senhas em claro.\n4. Utilizar dados inseridos pelo usuário sem validação.\n\nA relação correta, na ordem dada, é",
+   "alternativas": {
+    "A": "2 – 4 – 3 – 1.",
+    "B": "2 – 1 – 4 – 3.",
+    "C": "3 – 2 – 1 – 4.",
+    "D": "3 – 2 – 4 – 1.",
+    "E": "1 – 4 – 3 – 2."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 86,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma grande vantagem das cifras assimétricas é permitir a comunicação segura entre duas partes sem combinação prévia de chaves. Isso é possível através do uso de chaves públicas que são divulgadas através da rede insegura e chaves privadas que são mantidas em segredo.\n\nEntretanto para que esse processo funcione as partes envolvidas precisam confiar que a outra parte é realmente a dona da chave pública que está apresentado, senão ambos ficam vulneráveis a um certo tipo de ataque durante a troca de chaves.\n\nO nome deste ataque e o sistema responsável por garantir a propriedade das chaves públicas são, respectivamente,",
+   "alternativas": {
+    "A": "força bruta e Cadastro Público.",
+    "B": "man in the middle e Autoridade Certificadora.",
+    "C": "inversão de hash e Autoridade Publicadora.",
+    "D": "rainbow attack e Cadastro de Chaves.",
+    "E": "ataque de dicionário e Chaveiro Certificado."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 87,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte trecho de código XML:\n<acervo>\n<filme id=\"1\">\n<title>O concurseiro vencedor</title>\n<author>José da Silva</author>\n<year>2023</year>\n</filme>\n<filme id=\"2\">\n<title>A festa da aprovação</title>\n<author>Maria dos Anjos</author>\n<year>2024</year>\n</filme>\n<serie id=\"1\">\n<title>A preparação em etapas</title>\n<issue>13</issue>\n<month>Janeiro</month>\n<year>2024</year>\n</serie>\n</acervo>\nA expressão XPath que seleciona corretamente o título de todos os filmes no acervo é:",
+   "alternativas": {
+    "A": "/acervo/filme//title",
+    "B": "//filme/title",
+    "C": "/acervo/serie/title",
+    "D": "//title",
+    "E": "//acervo/filme/title"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 88,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O conceito essencial para garantir a escalabilidade e a performance de um Sistema de Gestão de Conteúdo (CMS) em um ambiente de alta demanda é",
+   "alternativas": {
+    "A": "a integração de plugins de SEO.",
+    "B": "o uso de temas responsivos.",
+    "C": "a implementação de cache de página.",
+    "D": "a personalização de conteúdos dinâmicos.",
+    "E": "o gerenciamento de usuários e permissões."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 89,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte trecho de código Python que faz uma chamada a um serviço web e processa a resposta XML.\nimport requests\nimport xml.etree.ElementTree as ET\ndef get_student_name():\nurl = \"http://example.com/studentService\"\nheaders = {'Accept': 'application/xml'}\nresponse = requests.get(url, headers=headers)\nif response.status_code != 200:\nraise Exception(\"Failed : HTTP error code : \"\n+ str(response.status_code))\nroot = ET.fromstring(response.content)\nnames = root.findall('.//nomeAluno')\nname = names[1].text\nnamesResp = root.findall('.//nomeResp')\nnameResp = namesResp[1].text\nif name == \"Fulano de Tal\":\nprint(\"Nome: \" + nameResp)\nelif name == \"Beltrano da Silva\":\nprint(\"Nome: \" + name)\nelse:\nprint(\"Aluno não reconhecido\")\ntry:\nget_student_name()\nexcept Exception as e:\nprint(e)\nSuponha que a resposta XML do serviço web seja a seguinte:\n<alunos>\n<aluno>\n<matricula>12345</matricula>\n<nomeAluno>Fulano de Tal</nomeAluno>\n<emailAluno>fulano.tal@example.com</emailAluno>\n<nomeResp>Ciclano de Tal</nomeResp>\n</aluno>\n<aluno>\n<matricula>12346</matricula>\n<nomeAluno>Beltrano da Silva</nomeAluno>\n<emailAluno>beltrano.silva@example.com</emailAluno>\n<nomeResp>Antonio da Silva</nomeResp>\n</aluno>\n</alunos>\nO valor impresso pelo programa será:",
+   "alternativas": {
+    "A": "Nome: Ciclano de Tal",
+    "B": "Nome: Fulano de Tal",
+    "C": "Nome: Beltrano da Silva",
+    "D": "Nome: Antonio da Silva",
+    "E": "Aluno não reconhecido"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 90,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma aplicação web que exibe dados dinâmicos provenientes de usuários, o método mais eficaz para prevenir ataques de Cross-Site Scripting (XSS), entre as opções abaixo, é",
+   "alternativas": {
+    "A": "utilizar HTTPS para todas as comunicações entre cliente e servidor.",
+    "B": "implementar cabeçalhos de segurança HTTP como Content Security Policy (CSP).",
+    "C": "validar os dados do usuário apenas no lado do cliente utilizando JavaScript.",
+    "D": "utilizar tokens de sessão com tempo de expiração curto.",
+    "E": "fazer backup regular dos dados do usuário."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 91,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um ambiente de microsserviços, o Service Discovery é essencial para a comunicação eficiente entre serviços.\n\nAnalise as seguintes práticas de implementação:\n\nI. Utilizar um sistema de Service Discovery centralizado com registros dinâmicos e consultas via DNS ou API.\nII. Codificar os endereços IP dos serviços nos arquivos de configuração dos consumidores para reduzir a latência de busca.\nIII. Utilizar um balanceador de carga junto com Service Discovery para distribuir o tráfego entre instâncias de serviço.\n\nCom o objetivo de garantir uma descoberta de serviços robusta e resiliente, é(são) prática(s) correta(s):",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 92,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação ao desenvolvimento de software utilizando plataformas low-code e no-code, analise as práticas a seguir.\n\nI. Implementar uma governança de TI que inclua revisões de segurança e conformidade das aplicações desenvolvidas, além de políticas de controle de versão.\nII. Utilizar apenas as bibliotecas e componentes internos da plataforma para evitar incompatibilidades e problemas de integração.\nIII. Desenvolver todas as aplicações críticas em paralelo utilizando métodos tradicionais de desenvolvimento para garantir a redundância.\n\nPara garantir que as aplicações desenvolvidas atendam às boas práticas para segurança, escalabilidade e manutenção, é(são) correta(s) a(s) prática(s):",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 93,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A descoberta de conhecimento em base de dados é caracteriza como um processo composto por várias etapas operacionais: o pré-processamento, a mineração de dados e o pós-processamento.\n\nDas listadas a seguir, assinale a que é uma tarefa da etapa de mineração de dados.",
+   "alternativas": {
+    "A": "seleção de dados (ou redução de dados).",
+    "B": "limpeza de dados.",
+    "C": "codificação de dados.",
+    "D": "descoberta de associações.",
+    "E": "enriquecimento de dados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 96,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre banco de dado NoSQL orientado a grafos, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V).\n\nI. Se compararmos com um banco de dados relacional, os nós de um grafo correspondem às colunas de uma tabela.\nII. As operações de junção nesse tipo de banco são frequentemente mais eficientes do que em bancos de dados relacionais, pois utilizam chaves estrangeiras para realizar o relacionamento entre os nós.\nIII. Diferentemente dos outros tipos de banco de dados NoSQL, bancos orientados a grafos não são próprios para se trabalhar com um grande volume de dados.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – F.",
+    "B": "F – V – F.",
+    "C": "F – F – V.",
+    "D": "V – F – V.",
+    "E": "F – F – F."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "NoSQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 97,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O auditor de controle externo Amon foi encarregado de configurar um contêiner para a plataforma Grafana, especializada em análise e visualização de dados. Ele precisa criar e iniciar um novo contêiner Docker a partir da imagem grafana/grafana, executando-o em segundo plano. Além disso, Amon deseja nomear o contêiner como grafanatce e mapear as portas entre o contêiner e o host, onde a porta 3000 do contêiner será mapeada para a porta 8080 do host (sua máquina local).\n\nDiante disso, assinale a opção que apresenta os comandos que atendem à essas especificações",
+   "alternativas": {
+    "A": "docker run -d --name=grafanatce -P 8080:3000\n   grafana/grafana",
+    "B": "docker run -d --name= grafanatce -p 3000:8080\n   grafana/grafana",
+    "C": "docker run -D --name= grafanatce -p 3000: 8080\n   grafana/grafana",
+    "D": "docker run -d --name= grafanatce -p 8080:3000\n   grafana/grafana",
+    "E": "docker run -d --name= grafanatce -P 3000:8080\n   grafana/grafana"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 98,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Azure DevOps dá suporte a uma cultura colaborativa e um conjunto de processos que reúnem desenvolvedores, gerentes de projetos e colaboradores para desenvolver software. Ele permite que as organizações criem e melhorem produtos em ritmos mais acelerados do que o fariam com abordagens tradicionais de desenvolvimento de software.\n\nSobre os serviços incluídos no Azure DevOps, avalie as descrições a seguir.\n\nI. Azure Test Plans - Fornece várias ferramentas para testar seus aplicativos, incluindo testes manuais/exploratórios e testes contínuos.\nII. Azure Pipelines - Fornece serviços de compilação e lançamento para dar suporte à integração contínua e à distribuição de seus aplicativos.\nIII. Azure Boards - Entrega um conjunto de ferramentas Agile para dar apoio ao trabalho de planejamento e acompanhamento, aos defeitos de código e aos problemas de uso dos métodos Kanban e Scrum.\n\nEstá correto o que se descreve em",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 99,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de DevOps e CD/CI (Continuous Delivery/ Continuous Integration), avalie as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) O processo de testes automatizados engloba os testes unitários e os testes de integração, mas não incluem os testes de sistema ou de funcionalidade.\n( ) A automação é um dos principais princípios do DevOps, permitindo executar tarefas mais rapidamente, diminuindo a possibilidade de erros humanos e tornando os processos mais confiáveis e auditáveis.\n( ) Uma de suas vantagens de implementação é a realização de deploy de incrementos ou melhorias de software sob supervisão de especialistas.\n( ) Essa abordagem busca aumentar o fluxo de trabalho completado, proporcionando uma maior frequência de deploys, enquanto aumenta a estabilidade e robustez do ambiente de produção.\n\nAs afirmativas são, respetivamente,",
+   "alternativas": {
+    "A": "F – F – F – V.",
+    "B": "F – V – F – V.",
+    "C": "V – V – V – V.",
+    "D": "V – V – F – F.",
+    "E": "F – F – V – F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  }
+ ]
+}

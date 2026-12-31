@@ -18,7 +18,7 @@ await db.insert(disciplinas).values(DISCIPLINAS.map((nome) => ({ nome }))).onCon
 
 // data/extras fica fora do repositório: é para acervos que você tem, mas não quer publicar.
 const listar = (pasta: string, filtro: RegExp) => (existsSync(pasta) ? readdirSync(pasta).filter((f) => filtro.test(f)).sort().map((f) => `${pasta}/${f}`) : []);
-const lotes = [...listar("data/oab", /^\d{4}.*\.json$/), ...listar("data/extras", /\.json$/)].flatMap((f) => lerArquivo(f, readFileSync(f, "utf8")));
+const lotes = [...listar("data/oab", /^\d{4}.*\.json$/), ...listar("data/fgv", /\.json$/), ...listar("data/extras", /\.json$/)].flatMap((f) => lerArquivo(f, readFileSync(f, "utf8")));
 const r = await importar(lotes);
 console.log(`${lotes.length} provas: ${r.criadas} questões criadas, ${r.atualizadas} atualizadas, ${r.inalteradas} sem mudança, ${r.erros.length} com erro.`);
 for (const e of r.erros) console.log(`  ${e.local}: ${e.mensagem}`);

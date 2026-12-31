@@ -1,0 +1,638 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TRF1 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal Regional Federal da 1ª Região",
+   "sigla": "TRF1",
+   "categoria": "tribunal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TRF1 2024 – Analista Judiciário - Área Apoio Especializado - Especialidade: Análise de Sistemas de Informação",
+  "cargo": "Analista Judiciário - Área Apoio Especializado - Especialidade: Análise de Sistemas de Informação",
+  "ano": 2024,
+  "dataAplicacao": "2024-09-29",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Dentre as funcionalidades da aplicação Web MeACOMPANHA, os usuários podem, opcionalmente, registrar três telefones, dois endereços físicos e dois endereços de e-mail como informações de contato. Para os usuários que já utilizaram a aplicação, o sistema apresenta as informações de contato cadastradas viabilizando a opção de alterá-las ou excluí-las. O MeACOMPANHA emite mensagens para o usuário (de erro, de aviso, de alerta e de confirmação) de acordo com suas ações. Com base na Análise de Pontos de Função (APF), as funcionalidades supracitadas da aplicação MeACOMPANHA representam:",
+   "alternativas": {
+    "A": "quatro Processos Elementares (PE) e um Arquivo Lógico (ALR);",
+    "B": "cinco Processos Elementares (PE) e um Arquivo Lógico (ALR);",
+    "C": "doze Processos Elementares (PE) e um Arquivo Lógico (ALR);",
+    "D": "treze Processos Elementares (PE) e três Arquivos Lógicos (ALR);",
+    "E": "dezesseis Processos Elementares (PE) e quatro Arquivos Lógicos (ALR)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana é a responsável pelo Departamento de Desenvolvimento de Sistemas (DDS) de uma organização. O DDS passará por uma avaliação MPS.BR. Ana definiu processos de software e incluiu atividades para que todos os produtos de software fossem validados e verificados. Definiu, ainda, que as atividades devem ser registradas formalmente para compor a documentação dos projetos.\nConsiderando o modelo MPS.BR (Melhoria de Processo do Software Brasileiro), as atividades de validação e verificação dos produtos de software devem ser:",
+   "alternativas": {
+    "A": "realizadas por meio de testes automatizados e estão aderentes a capacidades do nível B;",
+    "B": "precedidas de programação em pares e estão aderentes a capacidades do nível C;",
+    "C": "conduzidas por meio de testes e revisão por pares e estão aderentes a capacidades do nível D;",
+    "D": "garantidas em ambiente de homologação pelo representante do usuário e estão aderentes a capacidades do nível E;",
+    "E": "baseadas em métodos, procedimentos e critérios, ter ambientes definidos e estar aderentes a capacidades do nível F."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os analistas do Time de Desenvolvimento de Software (TDS) estão utilizando User Story (História de Usuário) do Extreme Programming (XP) para todos os novos projetos, em substituição aos Casos de Uso em UML.\nNa escrita das User Stories, os analistas devem:",
+   "alternativas": {
+    "A": "considerar que histórias podem ser construídas em mais de uma iteração;",
+    "B": "ordenar a escrita das histórias, visto que há uma dependência entre elas;",
+    "C": "detalhar os critérios de testes a serem executados com base na história;",
+    "D": "considerar que uma história pode ser um ou mais cenários em um caso de uso;",
+    "E": "focar nos objetivos do usuário e em como a interação com o sistema satisfaz esses objetivos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Time de Soluções Inovadoras (TISI) de uma organização está utilizando práticas do Kanban no processo de desenvolvimento de soluções de software.\nCom o uso do Kanban, o TISI visa a:",
+   "alternativas": {
+    "A": "manter um workflow padrão para o processo de inovação;",
+    "B": "gerenciar e melhorar o desempenho dos indivíduos do time;",
+    "C": "estabelecer uma metodologia de desenvolvimento de soluções de software de modo iterativo;",
+    "D": "aplicar um processo para definição de incrementos para desenvolvimento de soluções de software;",
+    "E": "utilizar uma abordagem de mudança evolutiva, baseada em feedbacks, para o processo de desenvolvimento de soluções de software."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe do Núcleo de Gestão de Tecnologia da Informação (NucTI) de uma organização optou por utilizar Infrastructure as Code (IaC).\nCom o uso de IaC, o provedor terá responsabilidade sobre algumas funções, mas a equipe do NucTI terá que gerenciar:",
+   "alternativas": {
+    "A": "os dados e o crescimento de storage;",
+    "B": "as aplicações, os dados e as storages;",
+    "C": "a virtualização, o sistema operacional e as aplicações;",
+    "D": "a virtualização, o middleware e o ambiente de execução;",
+    "E": "as aplicações, os dados, o middleware e o sistema operacional."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assessoria de Tecnologia da Informação de uma organização está usando Kubernetes como plataforma de orquestração de containers. O\nKubernetes foi configurado para escalar automaticamente workloads no modo HorizontalPodAutoscaler (HPA).\nSendo assim, o Kubernetes irá:",
+   "alternativas": {
+    "A": "ajustar periodicamente o número de réplicas em um workload para corresponder a determinada utilização de recursos;",
+    "B": "dimensionar workloads com base no número de eventos a serem processados, como a quantidade de mensagens em uma fila;",
+    "C": "escalar workloads no horário especificado pelo usuário, viabilizando a redução do consumo de recursos fora dos horários de pico;",
+    "D": "observar as configurações personalizadas para os workloads que definem como e quando dimensionar os recursos das réplicas gerenciadas;",
+    "E": "observar as solicitações de recursos na criação e atualização dos pods, descartando-os quando os recursos solicitados forem diferentes da configuração ajustada."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Equipe de Gestão de Inovações (EGI) de uma organização vem estudando conceitos de estratégias para desenvolvimento de front-end de aplicações. Assim, decidiu desenvolver algumas pequenas soluções de software, na qualidade de testes dos conceitos, pautadas em Single-Page Application (SPA), e outras pautadas em Progressive Web App (PWA).\nEm seu estudo, a EGI deve considerar que:",
+   "alternativas": {
+    "A": "SPA recarrega uma página atualizada em resposta a cada ação do usuário;",
+    "B": "SPA possui suporte para envio de alertas automáticos via notificações push;",
+    "C": "motores de busca possuem suporte para indexar conteúdo desenvolvido em PWA;",
+    "D": "SPA e PWA utilizam threads próprias e viabilizam o carregamento rápido de conteúdos independentemente da rede;",
+    "E": "os critérios de instalação de PWA no manifesto de aplicativo da Web devem ser genéricos o suficiente para atender aos diferentes browsers."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A CERTI_Online é uma aplicação Web que viabiliza a solicitação de certidões e comprovantes para pessoas físicas. A CERTI_Online requer que o usuário se autentique para que possa preencher formulários para cada solicitação. Júlia, ao utilizar a CERT_ Online, precisou de bastante tempo para preencher um dos formulários. Quando ela tentou enviar a solicitação, a CERT_ Online apresentou uma mensagem dizendo que o tempo de preenchimento havia expirado.\nPara que Júlia tenha uma experiência consonante às recomendações do WCAG (World Content Accessibility Guide), a CERT_ Online deve:",
+   "alternativas": {
+    "A": "reter dados do formulário no servidor, disponibilizar a opção de novo processo de autenticação e aguardar novo login de Júlia bem-sucedido dentro do prazo de expiração do token;",
+    "B": "dispensar a reautenticação caso Júlia esteja interagindo com a aplicação por meio de um leitor de tela, visto que ela pode precisar de mais tempo para navegar e preencher o formulário;",
+    "C": "verificar se o processo usado para passar os dados para a página de reautenticação está configurado e iniciar nova contagem de tempo em separado para expiração do processo de novo login de Júlia;",
+    "D": "viabilizar a reautenticação de Júlia, a qual, se bem sucedida, permite que o processo continue e seja concluído sem perda de dados, incluindo os dados originais e quaisquer alterações feitas após a reautenticação;",
+    "E": "fornecer uma funcionalidade para verificar se Júlia deseja receber um código por e-mail ou telefone para dar continuidade ao preenchimento do formulário e preservar os dados digitados no modo oculto na página até que Júlia decida o que fazer."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Cintia elaborou um diagrama BPMN representando diversas atividades que ocorrem em repetição (loopings). Com isso, o diagrama apresenta longas linhas de sequência de fluxos que se cruzam.\nPara evitar essas longas linhas ao representar repetições em fluxo normal, o tipo de evento intermediário (Intermediate Event Types) que Cintia deve usar é:",
+   "alternativas": {
+    "A": "link;",
+    "B": "signal;",
+    "C": "message;",
+    "D": "escalation;",
+    "E": "parallel multiple."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Joaquim implementou o código do sistema TRF1Web seguindo os princípios SOLID. O TRF1Web já se encontra em produção. A documentação do TRF1Web, escrita por Joaquim, estabelece que novas funcionalidades devem ser introduzidas no sistema por meio de plugins, sem modificar o código atual do sistema.\nEssa maneira de introduzir novas funcionalidades no TRF1Web é resultado direto da aplicação do seguinte princípio SOLID:",
+   "alternativas": {
+    "A": "aberto/fechado;",
+    "B": "substituição de Liskov;",
+    "C": "responsabilidade única;",
+    "D": "segregação de interfaces;",
+    "E": "inversão de dependência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O sistema TRF1Web possui um módulo orientado a eventos, chamado TRF1Sync. No TRF1Sync, há um objeto central que implementa um loop síncrono, responsável por receber eventos de indicação. Ao receber um evento, o objeto central dispara a operação associada mediante um objeto manipulador de evento.\nEsse comportamento do TRF1Sync é resultado direto da aplicação do seguinte padrão da Pattern-Oriented Software Architecture:",
+   "alternativas": {
+    "A": "reactor;",
+    "B": "proactor;",
+    "C": "interceptor;",
+    "D": "objeto ativo;",
+    "E": "objeto monitor."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte código em JavaScript:\nconst array = [\"T\", \"R\", \"F\", 1]\narray.splice(0, 0, '>')\nconsole.log(array.filter(v=>!!v))\nAo ser executado, o código acima exibirá na saída do console:",
+   "alternativas": {
+    "A": "um erro de violação de constante;",
+    "B": "o array [\">\", \"T\", \"R\", \"F\", 1];",
+    "C": "o array [\"T\", \"R\", \"F\", 1];",
+    "D": "um erro de sintaxe;",
+    "E": "o array []."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Anderson foi incumbido de introduzir o suporte a paralelismo na aplicação Java NetTRF. Conforme documentação do Java Development Kit usado na NetTRF, Anderson pode implementar threads virtuais ou threads de plataforma. Enquanto um tipo de thread é escalonado diretamente pelo sistema operacional (SO), o outro é escalonado pelo próprio Java runtime (JRE). Para fins de simplicidade, o analista deve escolher apenas um tipo de thread. Na NetTRF, cada thread deve ter uma pilha de chamadas de baixa profundidade.\nPara permitir o maior número possível de threads na NetTRF, dadas as condições, Anderson deve implementar threads:",
+   "alternativas": {
+    "A": "virtuais, pois as threads de plataforma não possuem pilha de chamadas própria;",
+    "B": "de plataforma, pois as threads virtuais não possuem pilha de chamadas própria;",
+    "C": "virtuais, pois são escalonadas pelo JRE de forma a permitir um número maior de threads;",
+    "D": "de plataforma, pois são escalonadas pelo JRE de forma a permitir um número maior de threads;",
+    "E": "de plataforma, pois são escalonadas pelo SO de forma a permitir um número maior de threads."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Glenda precisa adicionar uma biblioteca de código fechado a um projeto Java com Maven. A biblioteca possui um conjunto de funções criptográficas implementadas por uma empresa terceirizada. A empresa disponibilizou a biblioteca por meio de um Java Archive (JAR) que não foi construído pelo Maven.\nPara que o Maven adicione ao repositório local o JAR da empresa terceirizada, a analista deve executar a seguinte meta do maven-install-plugin:",
+   "alternativas": {
+    "A": "lib-jar;",
+    "B": "lib-local;",
+    "C": "install-jar;",
+    "D": "install-file;",
+    "E": "install-local."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte código de um componente funcional do React Native:\nfunction printTheme(props) {\nconst theme = useState(props?.index?0:1);\ntry { console.log(theme); }\ncatch (e) { console.log(e); }\nreturn <Text>{theme}</Text>;\n}\nConsidere feitas as importações necessárias.\nAo ser utilizado em uma aplicação React Native, o componente acima apresentará:",
+   "alternativas": {
+    "A": "o valor do state theme;",
+    "B": "falha, pois há uma ou mais falhas de sintaxe no interior do componente;",
+    "C": "falha, pois o argumento passado ao hook useState não pode conter expressões;",
+    "D": "falha, pois o nome de um componente funcional deve ser iniciado com letra maiúscula;",
+    "E": "falha, pois o fluxo principal de um componente funcional não deve conter um bloco try-catch."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Eric foi designado para compatibilizar um antigo projeto de software Java com o recente Spring Boot 3. A versão atual do projeto utiliza Spring Boot 2.1 com Java 8, além de algumas Application Programming Interfaces (APIs) do Java Enterprise Edition (JEE).\nA fim de atualizar o projeto para o Spring Boot 3 observando estritamente o mínimo necessário, Eric deve atualizar o Java para a versão:",
+   "alternativas": {
+    "A": "11, mantendo o uso das APIs do Java EE;",
+    "B": "17, mantendo o uso das APIs do Java EE;",
+    "C": "21, mantendo o uso das APIs do Java EE;",
+    "D": "17, migrando o uso das APIs do Java EE para o Jakarta EE;",
+    "E": "21, migrando o uso das APIs do Java EE para o Jakarta EE."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Flávia está escrevendo as regras de Cascading Style Sheets (CSS) para uma página web. Flávia precisa que determinada regra seja aplicada aos elementos da página que possuam ambas as classes “redondo” e “sem-borda”.\nPara aplicar a regra através de seletores CSS, a analista deve utilizar o seletor:",
+   "alternativas": {
+    "A": "redondo&sem-borda",
+    "B": "redondo+sem-borda",
+    "C": ".redondo.sem-borda",
+    "D": ".redondo+.sem-borda",
+    "E": ".redondo&.sem-borda"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Jeferson está configurando um projeto no SonarQube.\nAo configurar as métricas de código que devem ser monitoradas, Jefferson adicionou ao projeto a métrica que indica o tempo necessário para corrigir todos os code smells presentes no código.\nJefferson adicionou ao projeto no SonarQube a métrica:",
+   "alternativas": {
+    "A": "technical debt;",
+    "B": "quality gate status;",
+    "C": "security remediation;",
+    "D": "maintainability rating;",
+    "E": "reliability remediation."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um ambiente de microsserviços, é muito comum utilizar o RabbitMQ como plataforma de mensageria. Trata-se de um produto de fácil configuração para execução em contêineres.\nSobre o RabbitMQ, é correto afirmar que:",
+   "alternativas": {
+    "A": "por ter sido criado na linguagem Erlang, exige a utilização de consumidores implementados na mesma linguagem;",
+    "B": "permite trabalhar apenas com AMQP 0.9.1, inviabilizando qualquer forma de utilização do STOMP ou MQTT;",
+    "C": "embora gerencie internamente os privilégios dos usuários, permite o uso de LDAP para autenticação;",
+    "D": "trabalha apenas com filas duráveis, o que garante que todas as mensagens se recuperem de eventuais quedas do servidor;",
+    "E": "oferece diversos tipos de exchange, como topic exchange, que direciona a mensagem de forma automática para todas as filas associadas, no modelo broadcast."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Roberto foi contratado para gerenciar a implantação de um novo data center, que servirá para hospedar o ambiente de nuvem de um conjunto de organizações. Nesse ambiente, cada organização participante poderá criar seus serviços, com base nas ferramentas disponibilizadas no ambiente de nuvem, mas sem poder utilizar tecnologias arbitrárias.\nSegundo as definições da recomendação NIST SP 800-145, o ambiente configurado por Roberto é classificado como:",
+   "alternativas": {
+    "A": "nuvem pública com modelo de serviço SaaS;",
+    "B": "nuvem comunitária com modelo de serviço IaaS;",
+    "C": "nuvem pública com modelo de serviço IaaS;",
+    "D": "nuvem privada com modelo de serviço PaaS;",
+    "E": "nuvem comunitária com modelo de serviço PaaS."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A plataforma Node.js trouxe uma grande revolução em termos da aplicabilidade do Java Script, que agora é utilizado também na implementação de aplicativos servidores. Ele traz uma série de características robustas, como o Event Loop, para gerenciar eventos e operações de entrada e saída na forma assíncrona, e cuja implementação é baseada:",
+   "alternativas": {
+    "A": "no interpretador Chrome V8;",
+    "B": "na biblioteca Libuv;",
+    "C": "no gerenciador NPM;",
+    "D": "na Core API do Java Script;",
+    "E": "no gerenciador YARN."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Carla precisa integrar dois serviços criados com tecnologia Node.js: o primeiro é um backend na arquitetura REST e o segundo, um frontend que consome os serviços do primeiro. Os serviços executam no Docker, respectivamente, através dos contêineres back001 e front001, e apenas front001 oferece acesso no ambiente externo ao Docker.\nPara integrá-los, Carla criou a rede virtual net001 no Docker e adicionou back001 e front001 a essa rede, utilizando os comandos:",
+   "alternativas": {
+    "A": "docker add network -d bridge net001\ndocker connect --network net001 back001\ndocker connect --network net001 front001",
+    "B": "docker config network -a net001\ndocker run -itd --network net001 [back001, front001]",
+    "C": "docker network new -d bridge net001\ndocker network connect net001 back001\ndocker network connect net001 front001",
+    "D": "docker network create -d bridge net001\ndocker run -itd --network net001 back001\ndocker run -itd --network net001 front001",
+    "E": "docker add network -d bridge net001\ndocker run -itd --network net001 [back001, front001]"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No sistema transacional da organização PrevData, há o registro dos pedidos de licença médica de todos os seus funcionários.\nPara apoiar as campanhas de prevenção, foi levantado o seguinte requisito analítico: quantidade de atestados de crise respiratória durante as estações do ano, ao longo dos últimos 10 anos.\nPara atender a esse requisito analítico, deve ser elaborado o Modelo Multidimensional de Dados com a estrutura:",
+   "alternativas": {
+    "A": "FATO_ATESTADOS (Quantidade, Descrição)\nDIMENSÃO_TEMPO (Ano, Estação)",
+    "B": "FATO_ATESTADOS (Estação, ANO_ATESTADO >= SYSDATE -\nINTERVAL '10' YEAR)\nDIMENSÃO_TIPO_ATESTADO (Descrição)",
+    "C": "DIMENSÃO_ATESTADOS (Quantidade, Estação)\nDIMENSÃO_TIPO_ATESTADO (Descrição)",
+    "D": "FATO_ATESTADOS (Quantidade)\nDIMENSÃO_TEMPO (Ano, Estação)\nDIMENSÃO_TIPO_ATESTADO (Descrição)",
+    "E": "FATO_ATESTADOS (Quantidade, Tipo_Atestado)\nDIMENSÃO_TEMPO (DATEDIFF(ANO_ATESTADO,-10)"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A implementação de um banco de dados analítico requer a carga de dados extraídos de outros bancos. Cada banco de dados de origem implementa as suas próprias chaves para identificar seus registros.\nPara evitar conflitos com as chaves utilizadas nos bancos de dados de origem dos sistemas transacionais, a rotina ETL de um Data Mart deve gerar uma chave:",
+   "alternativas": {
+    "A": "candidata;",
+    "B": "estrangeira;",
+    "C": "composta;",
+    "D": "surrogada;",
+    "E": "alternativa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Depois de implementar um cubo de dados, carregando dados de diversos bancos de dados, o analista Davi precisa desenvolver a camada de visualização dos dados para que os tomadores de decisão possam analisá-los em diversas granularidades e por diferentes perspectivas.\nNo Power BI, para visualizar dados multidimensionais de um Data Mart, permitindo operações OLAP, Davi deve implementar o visual:",
+   "alternativas": {
+    "A": "matriz;",
+    "B": "cartões;",
+    "C": "dispersão;",
+    "D": "narrativa inteligente;",
+    "E": "gráficos de combinação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O planejamento de tecnologia da informação é um processo de gestão que norteia a execução das ações e dos projetos de tecnologia da informação e comunicação (TIC) da organização. No planejamento de tecnologia da informação, a análise SWOT possibilita:",
+   "alternativas": {
+    "A": "identificar os canais de participação popular disponibilizados na organização;",
+    "B": "analisar a organização como um todo para estabelecer um inventário de necessidades de TIC;",
+    "C": "analisar o ambiente interno e externo da TIC com enfoque no uso e gestão de TIC pela organização como um todo;",
+    "D": "analisar o contexto geral em que se estrutura a unidade de TIC, evidenciando a hierarquia e as relações de subordinação;",
+    "E": "realizar uma auditoria na área de TIC para criar uma base de referência que permita identificar necessidades a serem atendidas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O gerente de um projeto do TRF1 decidiu por empregar o Método do Caminho Crítico (CPM) em sua fase de planejamento. O CPM serve ao propósito de:",
+   "alternativas": {
+    "A": "estimar a duração mínima do projeto;",
+    "B": "estimar a duração máxima do projeto;",
+    "C": "levantar as atividades com mais custo do projeto;",
+    "D": "levantar as atividade mais importantes de um projeto;",
+    "E": "levantar as atividades que possuem maior risco no projeto."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Paulo foi designado gerente de um projeto no TRF1 e, desde o início de suas atividades, teve grandes conflitos com o patrocinador. Devido ao pouco prazo para a execução do contrato e à posição superior do patrocinador, e com intuito de manter com este um bom relacionamento, Paulo tem buscado resolver o conflito.\nNesse cenário, tendo como base o Modelo de Conflito previsto no PMBOK 7ª edição, a maneira mais apropriada de Paulo resolver o conflito é:",
+   "alternativas": {
+    "A": "impondo;",
+    "B": "conciliando;",
+    "C": "colaborando;",
+    "D": "afastando e evitando;",
+    "E": "estabilizando e acomodando."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de Tecnologia da Informação (TI) do órgão XYZ está desenvolvendo um projeto cujo registro de propriedade intelectual ainda não foi realizado. Para proteger o conteúdo desenvolvido, a equipe de TI utilizou a técnica Least Significant Bits (LSB) de estenografia nas imagens utilizadas no projeto, usando os bits menos significativos para guardar os dados que se deseja esconder para evitar cópias do projeto desenvolvido. Para inserir ou esconder informações na imagem, o LSB baseia-se no critério de:",
+   "alternativas": {
+    "A": "ruído;",
+    "B": "espalhamento da informação;",
+    "C": "ordenação;",
+    "D": "divisão da informação;",
+    "E": "criptografia."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A organização da ICP-Brasil é constituída por várias entidades com atribuições específicas no processo de geração de certificados digitais. Periodicamente é emitida uma Lista de Certificados Revogados (LCR), os quais não podem ser utilizados para assinatura pelos responsáveis enquanto permanecerem na LCR.\nA entidade responsável por emitir e assinar digitalmente a LCR é o(a):",
+   "alternativas": {
+    "A": "Autoridade de Registro;",
+    "B": "Autoridade Certificadora do Tempo;",
+    "C": "Prestador de Serviço Biométrico;",
+    "D": "Comitê Gestor da ICP-Brasil;",
+    "E": "Autoridade Certificadora."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TRF1 instituiu uma equipe de planejamento para a contratação de uma solução de tecnologia da informação e comunicação.\nDurante os trabalhos dessa equipe, José elaborou os requisitos de arquitetura da informação, incluindo a definição de padrões e significação dos termos, expressões e sinais a serem utilizados no nivelamento do entendimento da solução a ser contratada.\nAo elaborar tal requisito tecnológico, José estava exercendo a atribuição de integrante:",
+   "alternativas": {
+    "A": "técnico, tendo realizado a atividade juntamente com o integrante demandante;",
+    "B": "técnico, tendo realizado a atividade juntamente com o integrante administrativo;",
+    "C": "administrativo, tendo realizado a atividade juntamente com o integrante técnico;",
+    "D": "administrativo, tendo realizado a atividade juntamente com o integrante demandante;",
+    "E": "demandante, tendo realizado a atividade juntamente com o integrante administrativo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As contratações de soluções de tecnologia da informação e comunicação (STIC) serão precedidas de planos de contratações de STIC.\nO plano de contratações de STIC preverá o(a):",
+   "alternativas": {
+    "A": "adequada caracterização da equipe de contratação;",
+    "B": "metodologia de trabalho para a implantação da solução;",
+    "C": "indicação dos recursos orçamentários para seu pagamento;",
+    "D": "alinhamento estratégico com o plano de transformação digital;",
+    "E": "fundamentação legal que permita a contratação do bem ou serviço."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

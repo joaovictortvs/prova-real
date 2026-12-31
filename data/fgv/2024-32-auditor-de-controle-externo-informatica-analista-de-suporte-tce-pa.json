@@ -1,0 +1,676 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TCE-PA 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Contas do Estado do Pará",
+   "sigla": "TCE-PA",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "PA",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TCE-PA 2024 – Auditor de Controle Externo - Área de Informática Analista de Suporte",
+  "cargo": "Auditor de Controle Externo - Área de Informática Analista de Suporte",
+  "ano": 2024,
+  "dataAplicacao": "2024-08-11",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Quanto às características e ao funcionamento das redes locais sem fio padrão IEEE 802.11 (Wi-Fi), é correto afirmar que",
+   "alternativas": {
+    "A": "ao se utilizar a topologia AdHoc é obrigatório instalar pontos de acesso (AP – Access Point) para prover comunicações entre as estações.",
+    "B": "em uma rede infraestruturada, um ESS (Extended Service Set) é um conjunto estendido de serviços que representam um conjunto de estações formado pela união de vários conjuntos básicos de serviços conectados por um sistema de distribuição.",
+    "C": "o padrão de comunicação IEEE 802.11a é compatível como o padrão de comunicação IEEE 802.11g.",
+    "D": "uma estação que utiliza a faixa de frequência de 2,4 a 2,485 GHz faz uma varredura nos 14 canais para se associar a um ponto de acesso (AP – Acess Point).",
+    "E": "o padrão IEEE 802.11 emprega o método de acesso chamado CSMA/CD (Carrier-Sense Multiple Access with Collision Detection)."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Três estações A, B e C estão conectadas em uma rede local sem fio padrão IEEE 802.11. Suponha que a estação A esteja transmitindo para a estação B. Suponha também que a estação C esteja transmitindo para a estação B.\n\nNeste contexto podem ocorrer dois problemas: problema do terminal oculto e problema desvanecimento do sinal.\n\nCom relação aos problemas citados, avalie as afirmativas a seguir.\n\nI. Quando ocorrem obstruções físicas no ambiente da rede (por exemplo, um edifício ocultando a estação A, pode impedir que A e C escutem as transmissões de um e de outro, mesmo que as transmissões de A e C estejam interferindo no destino, B. Isto é chamado de problema do terminal oculto.\nII. O problema do desvanecimento do sinal pode ocorrer em que a localização de A e C é tal que as potências de seus sinais não são suficientes para que eles detectem as transmissões um do outro, mas mesmo assim, são suficientes fortes para interferir uma com a outra na estação B.\nIII. A solução para o problema da estação oculta é o emprego de quadros chamados de Request to Send (RTS) e Clear to Send (CTS). Considere que B e C estão ocultas uma em relação à outra no que diz respeito a A. Vamos supor que um quadro RTS proveniente de A chega em B, mas não em C. Entretanto, como A e C estão dentro do alcance de B, um quadro CTS, que contenha a duração da transmissão de dados de B para A, atinge C. A estação C sabe que alguma estação oculta está usando o canal e para de transmitir.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma estação é considerada parte de uma rede local (LAN – Local Area Network) se pertencer fisicamente a ela. O critério de participação é geográfico. Muitas vezes precisamos de uma conexão virtual entre duas estações pertencentes a duas LANs físicas diferentes. Assim, utilizamos uma VLAN (Virtual Local Area Network), uma rede local virtual como uma rede local configurada por software em vez de meio físico. Para fornecer o suporte de configuração e funcionamento de uma VLAN (Virtual Local Area Network) foi definido o Padrão IEEE 802.1q.\n\nDo exposto as seguintes afirmativas estão corretas, à exceção de uma. Assinale-a.",
+   "alternativas": {
+    "A": "As VLANs permitem reduzir problemas de controle de tráfego broadcast (por exemplo, tráfego gerado pelo protocolo ARP -Address Resolution Protocol), uma vez que o alcance dos quadros de difusão fica restrito a domínios reduzidos.",
+    "B": "O padrão IEEE 802.1q introduziu campos de identificação nos quadros Ethernet. Essa informação extra pode ser utilizada no roteamento dos quadros, e serão usados pelos switches (comutadores) para encaminhar ou filtrar o tráfego recebido.",
+    "C": "O padrão IEEE 802.1q introduziu campos de identificação nos quadros Ethernet. Dentre os campos introduzidos, podemos citar VLAN Identifier (bits que identificam a que VLAN o quadro pertence).",
+    "D": "Algumas características podem ser usadas para agrupar estações em uma VLAN. Os fabricantes usam apenas características como números das portas e endereços IP ponto-a-ponto.",
+    "E": "As VLANs trazem benefícios no gerenciamento da rede. Podemos citar a segurança, pois o meio de cada rede virtual permanece isolado das demais estações que estão fora da VLAN em questão, impedindo assim, que os dados trafegados nela fiquem expostos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para o encaminhamento de datagramas IPv4 (Internet Protocol versão 4) dentro de Sistemas Autônomos na Internet, são empregados dois protocolos de roteamento: o protocolo RIP (Routing Information Protocol) e o protocolo OSPF (Open Shortest Path First).\n\nCom relação a esses protocolos de roteamento, avalie as afirmativas a seguir.\n\nI. O protocolo OSPF usa o algoritmo de Dijkstra para calcular as melhores rotas entre a origem e o destino de um datagrama, tendo como informações um banco de dados dos estados de enlaces da topologia do sistema autônomo.\nII. O protocolo RIP utiliza o algoritmo de roteamento vetor distância, enviando mensagens regulares entre os roteadores para difundir informações sobre largura de banda dos enlaces.\nIII. O protocolo OSPF possui um tempo de convergência menor que o protocolo RIP. O tempo de convergência é o período decorrido até que os roteadores completem a execução de uma reação à queda de um determinado roteador, escolhendo outro caminho disponível para os destinos afetados.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para o encaminhamento de datagramas IPv4 (Internet Protocol versão 4) entre os Sistemas Autônomos na Internet, é empregado o protocolo de roteamento BGP (Border Gateway Protocol).\n\nCom relação ao funcionamento do protocolo BGP, as seguintes afirmativas estão corretas, à exceção de uma. Assinale-a.",
+   "alternativas": {
+    "A": "Cria tabelas de roteamento que contém duas informações básicas: a rede destino, e a rota para alcançar o destino. Sendo que a rota composta de sistemas autônomos (cada sistema autônomo é identificado por um número único na Internet).",
+    "B": "Para que os roteadores BGP possam trocar suas tabelas de roteamento entre sistemas autônomos, faz-se necessário a criação de uma sessão entre dois roteadores utilizando o protocolo UDP (User Datagrama Protocol). A sessão é denominada BGP externo.",
+    "C": "O protocolo BGP permite que cada sistema autônomo conheça quais destinos podem ser alcançados via seus sistemas autônomos vizinhos. Os destinos não são hospedeiros (hosts), mas um prefixo, sendo que representa uma sub-rede ou um conjunto de sub-redes.",
+    "D": "Com a finalidade de melhorar o roteamento do protocolo BGP, os sistemas autônomos são divididos em 3 (três) tipos: Stub, Multirresidente (Multihoming) e Trânsito.",
+    "E": "O protocolo BGP permite a implementação de políticas de roteamento. Quando um roteador recebe uma mensagem, ele pode verificar a rota. Se um dos sistemas autônomos listados na rota for contrário à sua política, ele pode ignorar essa rota e esse destino."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa está se preparando para uma licitação e por isso, todos os seus empregados estão trabalhando para elaborar a proposta a ser apresentada.\n\nAo iniciar mais um dia de trabalho, os empregados constataram que os servidores estavam inacessíveis, impossibilitando-os de trabalhar na proposta.\n\nApós ser notificada do fato, a equipe de TI analisou a situação e chegou à conclusão que a empresa sofreu um ataque do tipo Distributed Denial of Service (DDoS).\n\nDe acordo a NBR ISO/IEC 27005, da ABNT, o objetivo alvo dos atacantes era",
+   "alternativas": {
+    "A": "espionagem.",
+    "B": "pré-posicionamento estratégico.",
+    "C": "Influência.",
+    "D": "desafio.",
+    "E": "obstáculo ao funcionamento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma empresa hipotética, o departamento de TI está realizando uma força tarefa com o objetivo de instalar um programa de criptografia em todos as pastas de documentos dos computadores de seus colaboradores.\n\nDe modo a informar suas atividades, o departamento de TI coloca em todos os setores da empresa um gráfico de tendência relacionando a proporção de máquinas concluídas.\n\nDe acordo com a NBR ISO 27004, da ABNT, o descritor da informação empregado pela equipe de TI por meio dos gráficos é",
+   "alternativas": {
+    "A": "o identificador de medida.",
+    "B": "a medida.",
+    "C": "a meta.",
+    "D": "a parte responsável.",
+    "E": "o formato comunicação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao final de três meses da implantação da gestão de riscos em uma empresa, foi realizado um estudo, onde foi mensurado o desempenho da estrutura da gestão de riscos, os indicadores e comportamento esperado.\n\nAo final do estudo, foi constatado que as ações estão eficazes e a empresa está com plenas condições de alcançar os seus objetivos dentro da gestão de riscos.\n\nDe acordo com a NBR ISO 31000, da ABNT, a componente da estrutura da gestão de riscos associada à atividade descrita é",
+   "alternativas": {
+    "A": "liderança.",
+    "B": "integração.",
+    "C": "concepção.",
+    "D": "avaliação.",
+    "E": "implementação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa hipotética está instalada em um local com grande incidência de falta de energia elétrica.\n\nApós a identificação dos riscos provenientes da falta de energia elétrica ao negócio da empresa, foram instalados um grupo motor-gerador e um sistema nobreak.\n\nDentro do contexto da NBR ISSO 22301, da ABNT, a estratégia de continuidade de negócios adotada pela empresa é",
+   "alternativas": {
+    "A": "definindo e selecionando.",
+    "B": "determinação dos recursos necessários.",
+    "C": "proteção e mitigação.",
+    "D": "avaliação.",
+    "E": "medição."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Segundo a NBR ISO 27003, da ABNT, e considerando a implantação de um Sistema de Gestão de Segurança da Informação (SGSI), a documentação a ser gerada durante a fase de condução de análise dos requisitos de segurança da informação é",
+   "alternativas": {
+    "A": "a aprovação da direção para iniciar o SGSI.",
+    "B": "a política de segurança da informação.",
+    "C": "o plano final de ação para a implantação do SGSI.",
+    "D": "a identificação dos ativos.",
+    "E": "o plano de tratamento de risco."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Relacione as ameaças cibernéticas a seguir com as suas características:\n\n1. worm\n2. cavalo de Tróia\n3. spyware\n4. ransomware\n( ) Tipo de malware que busca obter informações da máquina alvo sem levantar suspeitas.\n( ) Tipo de malware que infecta máquinas alvo através da rede sem interação dos usuários.\n( ) Tipo de malware que criptografa os dados da máquina alvo.\n( ) Tipo de malware que se passa por um programa legítimo para que o usuário o execute.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "2 – 1 – 4 – 3.",
+    "C": "3 – 2 – 1 – 4.",
+    "D": "3 – 1 – 4 – 2.",
+    "E": "1 – 4 – 3 – 2."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma empresa ocorreu um incidente de segurança no qual uma das contas de e-mail de seus funcionários foi comprometida e começou a enviar diversos e-mails de SPAM para todos os endereços cadastrados na sua lista de contatos.\n\nDurante a análise do ocorrido, um analista de segurança concluiu que a conta não foi comprometida por infecção de malware na máquina, mas sim que o próprio usuário havia inadvertidamente disponibilizado sua senha para o atacante após clicar em um link malicioso que havia recebido.\n\nAssinale a opção que indica a técnica usada nesse ataque e um exemplo de seu uso.",
+   "alternativas": {
+    "A": "Engodo eletrônico e spoofing.",
+    "B": "Vírus e macro.",
+    "C": "Worm e ransomware.",
+    "D": "Botnet e zumbi.",
+    "E": "Engenharia social e phishing."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação a tecnologias de segurança de rede, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) Um IPS é um sistema que busca detectar ataques em curso, e pode tomar uma ação automática para mitigar ou impedir o ataque.\n( ) Um analisador de tráfego como o WireShark permite visualizar pacotes que trafegam pela rede desde que sua interface de rede não esteja em modo promíscuo.\n( ) O NAT (Network Address Translation) pode ser divido em DNAT que altera o cabeçalho dos pacotes e SNAT que altera o payload dos pacotes.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – F.",
+    "B": "F – F – F.",
+    "C": "V – V – V.",
+    "D": "V – F – V.",
+    "E": "F – V – V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao configurar uma rede wireless corporativa, é importante implementar controles contra acessos não autorizados. Uma dessas tecnologias é a autenticação baseada em servidor.\n\nPara fornecer autenticação de usuários por meio de um servidor de autenticação centralizado é comumente utilizado em redes corporativas o protocolo",
+   "alternativas": {
+    "A": "WEP.",
+    "B": "AES.",
+    "C": "RADIUS.",
+    "D": "TKIP.",
+    "E": "WPS."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para aumentar a segurança em uma rede wireless, é essencial implementar medidas eficazes contra ataques de falsificação de pontos de acesso (Evil Twin Attacks). Uma das técnicas desse tipo de ataque consiste em criar um ponto de acesso falso com o mesmo SSID (ou similar) de um ponto de acesso legítimo, com o objetivo de interceptar e manipular o tráfego de dados dos usuários que se conectam a ele.\n\nUma prática que pode ajudar a identificar e mitigar os riscos associados a esse tipo de ataques é",
+   "alternativas": {
+    "A": "desativar o broadcast do SSID.",
+    "B": "usar um protocolo de criptografia forte como AES.",
+    "C": "implementar autenticação WPA2-PSK.",
+    "D": "configurar um sistema de detecção de intrusos (IDS).",
+    "E": "ativar o modo de economia de energia nos dispositivos wireless."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante uma auditoria de segurança de uma rede corporativa, foi descoberto que alguns servidores apresentavam vulnerabilidades significativas. Entre os problemas identificados foram relacionados vazamentos de senhas, diversas aplicações com falta de atualizações críticas e contas de ex-funcionários ainda ativas com permissões administrativas.\n\nCom base nessa situação hipotética, considerando os problemas encontrados e as boas práticas de hardening, as seguintes combinações de medidas de segurança são as mais apropriadas para proteger esses servidores e mitigar essas vulnerabilidades:",
+   "alternativas": {
+    "A": "configurar o firewall nos servidores para impedir acessos não autorizados, proibir os compartilhamentos de senhas, e excluir contas de usuários inativos logo após a saída deles da empresa.",
+    "B": "atualizar os sistemas operacionais e aplicar os patches de segurança, tirar as permissões administrativas dos usuários inativos, criar uma única senha forte com autenticação multifatorial (MFA) para o uso compartilhado pelos administradores dos sistemas.",
+    "C": "atualizar política para o uso de senhas fortes e configurar o Host-Based Intrusion Detection System (HIDS) para proteger contra as senhas vazadas, atualizar os sistemas operacionais e aplicar os patches de segurança, e redefinir as senhas das contas dos usuários inativos.",
+    "D": "atualizar política para uso de senhas fortes e configurar o Host-Based Intrusion Prevention System (HIPS) para proteger contra as senhas vazadas, atualizar os sistemas operacionais e aplicar os patches de segurança, excluir contas de usuários inativos logo após a saída deles da empresa.",
+    "E": "atualizar política para o uso de senhas fortes e configurar autenticação multifatorial (MFA), manter o sistema sempre atualizado e aplicar os patches de segurança, e desativar contas de usuários inativos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa deseja implementar uma política de backup que equilibre a necessidade de backups frequentes com a redução do tempo e do espaço de armazenamento.\n\nPara atender a essas necessidades no processo de backup, a combinação de tipos de backup e frequência mais indicada é fazer backup",
+   "alternativas": {
+    "A": "completo semanal e backups diferenciais diários.",
+    "B": "completo mensal e backups incrementais diários.",
+    "C": "completo semanal e backups incrementais diários.",
+    "D": "diferencial mensal e backups incrementais semanais.",
+    "E": "completo diário e backups incrementais mensais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 81,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Sistema de Gestão de Segurança da Informação (SGSI) é um conjunto de políticas, procedimentos, diretrizes e recursos associados, que são utilizados para proteger a informação dentro de uma organização.\n\nAssinale, entre as normas da International Organization for Standardization (ISO) e/ou International Electrotechnical Commission (IEC) apresentadas abaixo, aquela que oferece estrutura abrangente para a implantação de um SGSI.",
+   "alternativas": {
+    "A": "9001 (Ano 2015).",
+    "B": "14001 (Ano 2015).",
+    "C": "27001 (Ano 2022).",
+    "D": "45001 (Ano 2018).",
+    "E": "50001 (Ano 2018)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 82,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O padrão de utilização de cifra assimétrica por muitos anos foi a cifra RSA. Atualmente está em curso a seleção de um novo padrão de criptografia assimétrica pelo órgão de padronização norte-americano NIST.\n\nA motivação principal para esta mudança que visa substituir o RSA é a evolução",
+   "alternativas": {
+    "A": "das LLM e o surgimento de IA generativa.",
+    "B": "das telecomunicações e a tecnologia 5G.",
+    "C": "dos computadores quânticos e o algoritmo de Shor.",
+    "D": "dos criptoativos e a tecnologia Blockchain.",
+    "E": "das GPU e os algoritmo de Grover."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 83,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na criptografia, o conceito de força de uma cifra representa a dificuldade para se encontrar a chave em um processo de busca exaustiva. Esse conceito permite comparar sistemas criptográficos bastante distintos por meio de um número em comum. Normalmente a força de uma cifra é representada em número de bits.\n\nNesse contexto, é correto afirmar que",
+   "alternativas": {
+    "A": "as cifras assimétricas sempre possuem força maior que cifras simétricas.",
+    "B": "uma cifra RSA de 1024bits é 4 vezes mais forte que uma cifra AES 256bits.",
+    "C": "uma cifra é matematicamente indecifrável apenas quando sua força é infinita.",
+    "D": "uma cifra tipo One Time Pad é considerada teoricamente segura segundo a teoria da informação.",
+    "E": "a força de uma cifra assimétrica é igual à dificuldade de se descobrir sua chave pública."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 84,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante uma auditoria de segurança, uma organização descobriu que seus logs de eventos estavam distribuídos em vários servidores. A organização decidiu implementar um servidor de log centralizado que possa receber logs de servidores Linux via Syslog e de servidores Windows via Microsoft Event Viewer.\n\nAssinale a opção que melhor descreve a principal vantagem de implementar um servidor de log centralizado.",
+   "alternativas": {
+    "A": "Reduzir o espaço de armazenamento necessário para logs em cada servidor individual.",
+    "B": "Facilitar a correlação e análise de eventos de segurança de toda a infraestrutura.",
+    "C": "Eliminar a necessidade de configuração de logs em servidores individuais.",
+    "D": "Aumentar a segurança dos logs ao mantê-los apenas localmente nos servidores.",
+    "E": "Melhorar o desempenho dos servidores individuais ao desativar a geração de logs."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 85,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Netcat (nc) é uma ferramenta poderosa que permite ler e escrever dados por meio de redes de computadores utilizando a pilha de protocolos TCP/IP.\n\nConsidere o pequeno programa a seguir utilizando essa ferramenta.\n                  #!/bin/bash\n                  nc 192.168.1.1 4343\nAssinale a opção que apresenta a correta função desse programa.",
+   "alternativas": {
+    "A": "Recebe conexão do IP 192.168.1.1 por meio do processo número 4343.",
+    "B": "Realiza conexão com o IP 192.168.1.1 na porta UDP 4343.",
+    "C": "Recebe conexão do IP 192.168.1.1 na porta TCP 4343.",
+    "D": "Realiza conexão com o IP 192.168.1.1 na porta TCP 4343.",
+    "E": "Recebe conexão do IP 192.168.1.1 na porta UDP 4343."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 86,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um administrador de redes está configurando um servidor Linux Ubuntu e precisa garantir que ele tenha um firewall básico configurado para se proteger contra acessos não autorizados.\n\nO comando do ufw (Uncomplicated Firewall) que deve ser utilizado para permitir conexões do tipo SSH (Secure Shell) neste servidor é",
+   "alternativas": {
+    "A": "ufw enable 23/tcp",
+    "B": "ufw allow 22/tcp",
+    "C": "ufw enable 22/tcp",
+    "D": "ufw allow 23/tcp",
+    "E": "ufw allow 22/udp"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 88,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa possui uma aplicação corporativa em software, onde seus funcionários executam projetos e trocam informações. A equipe de Tecnologia da Informação (TI) desta empresa contratou um serviço de computação em nuvem, e migrou esta aplicação de seu datacenter corporativo para aquele ambiente disponível na internet. Depois disso, a equipe de TI deixou de se preocupar com os ativos e serviços de infraestrutura necessários à operação daquele software, como servidores, switches, roteadores, energia elétrica, refrigeração, conexão com internet etc. Entretanto, manteve a necessidade da instalação de máquinas virtuais, sistemas operacionais, customização do software, gerenciamento de permissões de usuários etc. para operação da aplicação corporativa no novo ambiente.\n\nAssinale a opção que apresenta o tipo de computação em nuvem contratado pela empresa para o novo modelo de operação do software em questão.",
+   "alternativas": {
+    "A": "IaaS (Infrastructure as a Service).",
+    "B": "DaaS (Datacenter as a Service).",
+    "C": "PaaS (Platform as a Service).",
+    "D": "CaaS (Computer as a Service).",
+    "E": "SaaS (Software as a Service)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 89,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Correlacione os modelos de implementação de computação em nuvem e suas respectivas definições, aplicações ou explicações.\n\n1. Nuvem Pública\n2. Nuvem Privada\n3. Nuvem Hibrida\n( ) Os serviços de computação são fornecidos por meio de datacenters corporativos.\n( ) Os serviços de computação são providos tanto por provedores de computação em nuvem terceirizados, como por meio de datacenters corporativos.\n( ) Os serviços de computação são fornecidos por um provedor de nuvem terceirizado e são acessíveis pela internet.\n\nA relação correta, na ordem apresentada, é",
+   "alternativas": {
+    "A": "1 – 2 – 3.",
+    "B": "2 – 3 – 1.",
+    "C": "1 – 3 – 2.",
+    "D": "2 – 1 – 3.",
+    "E": "3 – 2 – 1."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 90,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "SSL (Secure Sockets Layer) e TLS (Transport Layer Security) são protocolos criptográficos fundamentais para a segurança na internet. A confidencialidade, a integridade e a autenticidade são base da segurança da informação.\n\nNeste sentido, correlacione os princípios da confidencialidade, da integridade e da autenticidade com os respectivos protocolos apresentados.\n\n1. Confidencialidade\n2. Integridade\n3. Autenticidade\n( ) SHA (Secure Hash Algorithm)\n( ) PSK (Pre-Shared Key)\n( ) AES (Advanced Encryption Standard)\n( ) RSA (Rivest-Shamir-Adleman)\n\nA relação correta, na ordem apresentada, é",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 1.",
+    "B": "2 – 1 – 2 – 3.",
+    "C": "3 – 1 – 2 – 1.",
+    "D": "1 – 2 – 3 – 2.",
+    "E": "2 – 3 – 1 – 3."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 91,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A virtualização é uma tecnologia que permite a execução de múltiplos sistemas operacionais e aplicações em um único servidor físico, otimizando recursos e aumentando a eficiência operacional.\n\nEntre as empresas especializadas em virtualização se destaca a VMWare, que suporta diversos serviços e aplicações de abrangência global sobre sua plataforma.\n\nCom relação à solução de virtualização da VMWare, avalie as afirmativas a seguir.\n\nI. vCenter é um hypervisor da VMware, que é o componente fundamental para criar e gerenciar máquinas virtuais. Ele é instalado diretamente no hardware e permite que várias máquinas virtuais operem em um único servidor físico.\nII. ESXi (Elastic Sky X Integrated) é uma plataforma de gerenciamento centralizada da VMware, que permite administrar múltiplos vCenter e VMs a partir de uma única interface.\nIII. vSphere é o conjunto completo de produtos e tecnologias de virtualização da VMware, que inclui ESXi, vCenter e outros componentes de infraestrutura de virtualização VMWare.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I, II e III, apenas.",
+    "E": "III, apenas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 92,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa possui uma aplicação comercial disponível na internet. Essa aplicação opera 24 horas por dia e está hospedada em um provedor que possui infraestrutura de virtualização da VMWare.\n\nEm um determinado dia, o servidor onde estava sendo executada a máquina virtual responsável pela aplicação desta empresa sofreu uma sobrecarga de energia e parou de funcionar repentinamente. Uma funcionalidade da infraestrutura de virtualização da VMWare permitiu que esta aplicação fosse rapidamente reiniciada em outro servidor.\n\nDiante do exposto, a funcionalidade VMWare que permitiu que essa máquina virtual fosse reiniciada em outro servidor nas condições apresentadas foi",
+   "alternativas": {
+    "A": "VMWare vMotion",
+    "B": "VMWare DRS (Distributed Resourse Scheduler)",
+    "C": "VMWare HA (High Availability)",
+    "D": "VMWare HotSwap",
+    "E": "ESXi (Elastic Sky X Integrated)"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 95,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de DevOps e CD/CI (Continuous Delivery/ Continuous Integration), avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) O processo de testes automatizados englobam os testes unitários e os testes de integração mas não incluem os testes de sistema ou de funcionalidade.\n( ) A automação é um dos principais princípios do DevOps, permitindo executar tarefas mais rapidamente, diminuindo a possibilidade de erros humanos e tornando os processos mais confiáveis e auditáveis.\n( ) Uma de suas vantagens de implementação é a realização de deploy de incrementos ou melhorias de software sob supervisão de especialistas.\n( ) Essa abordagem busca aumentar o fluxo de trabalho completado, proporcionando uma maior frequência de deploys, enquanto aumenta a estabilidade e robustez do ambiente de produção.\n\nAs afirmativas são, respetivamente,",
+   "alternativas": {
+    "A": "F – F – F – V.",
+    "B": "F – V – F – V.",
+    "C": "V – V – V – V.",
+    "D": "V – V – F – F.",
+    "E": "F – F – V – F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 96,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O GIT é uma ferramenta importante, amplamente utilizada no desenvolvimento de códigos de computador. Com seu uso, múltiplos desenvolvedores podem participar de um projeto simultaneamente, editando e criando arquivos sem o risco de que suas alterações conflitem de formas inesperadas.\n\nEm relação ao GIT, avalie as afirmativas a seguir.\n\nI. Ao fazer modificações que visem apenas a otimização da velocidade de execução e utilização da memória do código base da aplicação, o commit deve ser realizado simultaneamente nos diversos branches ativos.\nII. Mudanças salvas com o comando git stash podem ser reaplicadas em branches diferentes daquelas em que foram geradas.\nIII. O comando git log, sem argumentos, lista os commits realizados no repositório.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I e III, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 97,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O armazenamento de dados é fundamental ao funcionamento dos sistemas computacionais modernos, permitindo que pessoas e as organizações gerenciem e preservem informações vitais.\n\nCorrelacione as tecnologias associadas ao armazenamento de dados a seguir com suas respectivas características.\n\n1. Direct Attached Storage (DAS)\n2. Storage Area Network (SAN)\n3. Network Attached Storages (NAS)\n4. Redundant Array of Independent Disks (RAID)\n( ) Armazenamento diretamente conectado a um servidor ou computador, sem rede intermediária, oferecendo alta velocidade e simplicidade.\n( ) Tecnologia que combina múltiplos discos em uma unidade lógica para melhorar desempenho e/ou redundância dos dados.\n( ) Dispositivo de armazenamento conectado à rede de computadores, permitindo o compartilhamento de arquivos entre múltiplos usuários e dispositivos.\n( ) Rede de dados dedicada à conexão de servidores e dispositivos de armazenamento de alto padrão, proporcionando alta performance e centralização dos dados.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "4 – 2 – 3 – 1.",
+    "C": "1 – 4 – 3 – 2.",
+    "D": "2 – 3 – 1 – 4.",
+    "E": "4 – 1 – 3 – 2."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 98,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os sistemas de arquivos são fundamentais para a organização, armazenamento e recuperação de dados em sistemas computacionais. Um analista de segurança deve escolher um sistema de arquivos para um disco de armazenamento de dados onde será instalado o sistema operacional Linux Ubuntu.\n\nDos sistemas de arquivos apresentados a seguir, assinale o mais apropriado para a instalação desse sistema operacional.",
+   "alternativas": {
+    "A": "NTFS (New Technology File System).",
+    "B": "EXT4 (Fourth Extended File System).",
+    "C": "VMFS (Virtual Machine File System).",
+    "D": "ReFS (Resilient File System).",
+    "E": "HFS+ (Hierarchical File System Plus)."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 99,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de TI de uma empresa hipotética está estudando o tipo de Data Center que será implantado. Após a análise das alternativas, optou-se por contratar o Data Center em uma empresa especializada em Data Centers. O Data Center funcionará fora das instalações da empresa e a fornecedora do serviço contratado será responsável por toda a infraestrutura, a saber: construção, sistema de refrigeração, sistemas de segurança e velocidade de conexão.\n\nDiante do exposto, a solução adotada pela equipe de TI deve ser um Data Center do tipo",
+   "alternativas": {
+    "A": "compartilhado.",
+    "B": "corporativo.",
+    "C": "na nuvem.",
+    "D": "de serviços gerenciados.",
+    "E": "doméstico."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 100,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um Data Center hipotético possui um sistema redundante de fornecimento de energia elétrica. Nesse Data Center, a energia pode ser fornecida pela concessionária de energia ou por um grupo motor-gerador.\n\nNesse contexto, durante a interrupção do fornecimento de energia para a concessionária, o grupo motor-gerador passará a fornecer energia ao Data Center por intermédio de um(a)",
+   "alternativas": {
+    "A": "transformador.",
+    "B": "disjuntor.",
+    "C": "quadro de transferência automática.",
+    "D": "elo fusível.",
+    "E": "chave seccionadora."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

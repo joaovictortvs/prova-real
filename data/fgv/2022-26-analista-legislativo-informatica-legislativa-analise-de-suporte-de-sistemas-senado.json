@@ -1,0 +1,353 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "Senado 2022",
+  "ano": 2022,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Senado Federal",
+   "sigla": "Senado",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "Senado 2022 – Analista Legislativo - Informática Legislativa - Análise de Suporte de Sistemas",
+  "cargo": "Analista Legislativo - Informática Legislativa - Análise de Suporte de Sistemas",
+  "ano": 2022,
+  "dataAplicacao": "2022-11-06",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": "A empresa Brasil Eventos, especializada em produções artísticas, vem trabalhando fortemente na padronização de seus projetos segundo o Guia PMBOK® e na adoção de boas práticas ITIL®. O\nobjetivo destas ações visa melhorar os serviços de Tecnologia da Informação (TI) para seus departamentos internos e seus consumidores finais.\n\nVocê trabalha nesta empresa há muitos anos, na equipe de infraestrutura de TI e participa ativamente destas ações e em diversos projetos.\n\nApesar de ter iniciado pequena e ser familiar, a Brasil Eventos hoje possui muitas áreas. Uma de suas metas para o ano é a conclusão do conselho administrativo a ser formado por integrantes da família e executivos de mercado.\n\nAlguns destes executivos possuem certificações internacionais e experiências alinhadas aos objetivos descritos acima e desejam implementar melhorias e novos processos, porém isso tem sido visto com bastante resistência pelos membros familiares da empresa, que entendem que as práticas atuais já são bem executadas. Isso tem gerado desde então diversos conflitos internos.\n\nCom base nesse cenário, responda à duas questões a seguir.",
+   "enunciado": "Ao longo de uma das reuniões para definição do Escritório de Projetos (PMO), foi solicitado aos seus responsáveis que apresentassem ao conselho administrativo, como os projetos podem dar um retorno tangível aos negócios da Brasil Eventos segundo o Guia PMBOK®.\n\nCom base nisso, analise os exemplos de elementos de valor de negócio a seguir:\n\nI. Criação e registro de marcas das produções realizadas pela Brasil Eventos.\nII. Construção de um espaço físico para divulgação de produções artísticas da Brasil Eventos.\nIII. Aumento na participação de mercado da Brasil Eventos.\n\nSobre elementos tangíveis, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I, II e III.",
+    "D": "II e III, apenas.",
+    "E": "II apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": "A empresa Brasil Eventos, especializada em produções artísticas, vem trabalhando fortemente na padronização de seus projetos segundo o Guia PMBOK® e na adoção de boas práticas ITIL®. O\nobjetivo destas ações visa melhorar os serviços de Tecnologia da Informação (TI) para seus departamentos internos e seus consumidores finais.\n\nVocê trabalha nesta empresa há muitos anos, na equipe de infraestrutura de TI e participa ativamente destas ações e em diversos projetos.\n\nApesar de ter iniciado pequena e ser familiar, a Brasil Eventos hoje possui muitas áreas. Uma de suas metas para o ano é a conclusão do conselho administrativo a ser formado por integrantes da família e executivos de mercado.\n\nAlguns destes executivos possuem certificações internacionais e experiências alinhadas aos objetivos descritos acima e desejam implementar melhorias e novos processos, porém isso tem sido visto com bastante resistência pelos membros familiares da empresa, que entendem que as práticas atuais já são bem executadas. Isso tem gerado desde então diversos conflitos internos.\n\nCom base nesse cenário, responda à duas questões a seguir.",
+   "enunciado": "Um dos projetos mais importantes da Brasil Eventos, na qual você faz parte com sendo um membro do time do projeto, tem enfrentado diversas dificuldades com relação às suas entregas.\n\nA Expert – Soluções em TI, consultoria contratada para auxiliar na solução, diagnosticou que o principal problema se refere a forma como o Gerente de Projetos (GP) tem se posicionado. Então sugere aos responsáveis da Brasil Eventos que, para as próximas duas semanas, o GP foque seu comportamento priorizando apenas atitudes e habilidades de liderança de equipe e não de gerenciamento.\n\nDiante disso, seu gerente imediato, sabendo que você conhece o Guia PMBOK®, solicita uma ajuda indicando a ele como deverá ser o comportamento do GP tendo como base a recomendação da consultoria.\n\nSobre o comportamento do GP, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) Precisará influenciar e guiar as equipes, utilizando seu poder de relacionamento dentro da Brasil Eventos ao invés de utilizar-se de sua posição de Gerente de Projetos.\n( ) Deverá se manter focado nas metas de curto prazo do projeto e não ter foco e visão de longo alcance durante as duas semanas.\n( ) Deverá sempre manter o alinhamento e a motivação da equipes além de inspirar sua confiança.\n( ) Durante o período recomendado pela consultoria, o GP deverá administrar o projeto e não inovar na sua forma de atuar.\n( ) Apenas ao longo das duas semanas, o GP deverá manter o foco nos sistemas e na estrutura da organização para que o projeto alcance os resultados e não no relacionamento com as pessoas e com o time.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F, F, V, F e V.",
+    "B": "V, F, V, F e F.",
+    "C": "V, F, V, V e V.",
+    "D": "F, V, F, F e V.",
+    "E": "V, F, V, V e F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante a definição da fase de Melhoria Contínua do Serviço, foi solicitado ao time de Governança de TI da Brasil Eventos, que apresentasse ao conselho administrativo exemplos de interação entre esta e as demais fases do ciclo de vida de um serviço, segundo a ITIL®.\n\nOs exemplos a seguir representam saídas das demais fases e ao mesmo tempo são entradas para a fase de Melhoria Contínua do Serviço.\n\nRelacione os exemplos com suas respectivas fases.\n\n( ) Relatório de erros conhecidos da central de serviços da Brasil Eventos.\n( ) Plano estratégico e a visão e missão da Brasil Eventos.\n( ) Catálogo de serviços de TI da Brasil Eventos para seus departamentos internos.\n( ) Relatório de Mudanças emergências realizadas ao longo do ano corrente na Brasil Eventos para o departamento de Marketing.\n1. Desenho do Serviço\n2. Estratégia do Serviço\n3. Transição do Serviço\n4. Operação do Serviço\n\nAnalise a opção que indica a relação correta na ordem apresentada.",
+   "alternativas": {
+    "A": "2, 4, 1 e 3.",
+    "B": "4, 2, 3 e 1.",
+    "C": "4, 3, 1 e 2.",
+    "D": "3, 2, 4 e 3.",
+    "E": "4, 2, 1 e 3."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa do setor imobiliário está implantando uma nova infraestrutura de servidores para hospedar seus sites.\n\nConsidere os seguintes pré-requisitos:\n\nI. Os sites serão acessíveis por um único IP público através dos protocolos HTTP e HTTPS, porém estarão instalados em servidores diferentes em seu datacenter.\nII. Deve-se evitar a comunicação direta entre usuários e servidores onde estarão hospedados os sites, impedindo ataques diretos a estes.\n\nAssinale a opção que denota a solução que atende os pré-requisitos listados acima.",
+   "alternativas": {
+    "A": "Não é possível que vários servidores atendam a um único IP público.",
+    "B": "Configurar o Switch da rede interna para os servidores responderem para o mesmo IP privado.",
+    "C": "Configurar o serviço de DNS para distribuir corretamente o conteúdo do site pela internet.",
+    "D": "Configurar um proxy-reverso para redirecionar o tráfego dos sites para o servidor correto de acordo com os cabeçalhos HTTP.",
+    "E": "Configurar um balanceador de carga da camada 4 para distribuir os pacotes TCP entre os servidores de acordo com os cabeçalhos HTTP."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Você foi contratado para liderar uma equipe de DevOps. Um dos objetivos da sua liderança é aumentar a velocidade das entregas e a qualidade de novos recursos das aplicações utilizando o desenvolvimento orientado a testes.\n\nAssinale a opção que indica a ordem que descreve corretamente o ciclo de desenvolvimento orientado a testes.",
+   "alternativas": {
+    "A": "Refatorar - > Escrever um código funcional",
+    "B": "Escrever um caso de teste -> Refatorar",
+    "C": "Refatorar - > Escrever um código funcional - > Escrever um caso de teste",
+    "D": "Escrever um caso de teste -> Escrever um código funcional -> Refatorar",
+    "E": "Escrever um código funcional -> Escrever um caso de teste -> Refatorar"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Nos últimos anos, a adoção de ambientes em nuvem cresceu expressivamente. Modelos de serviços em nuvem facilitam a criação de soluções tecnológicas modernas de maneiras diferentes.\n\nA seguir, estão listadas algumas características de um desses modelos.\n\nI. O provedor de nuvem fica responsável pelo gerenciamento da infraestrutura de servidores, sistemas operacionais, atualizações e outras tarefas administrativas.\nII. Acessível pela internet por meio do navegador web.\nIII. Permite equipes de desenvolvimento colaborarem em todo o ciclo de vida de um aplicativo, incluindo codificação, integração, teste, entrega, implantação e feedback.\n\nAs características descritas nos itens I, II e III referem-se a",
+   "alternativas": {
+    "A": "IAC.",
+    "B": "TaaS.",
+    "C": "SaaS.",
+    "D": "IaaS.",
+    "E": "PaaS."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando que o firewall irá atuar como DHCP para a sua rede interna, assinale a opção que representa um endereço válido possível para o computador 3.",
+   "alternativas": {
+    "A": "10.0.1.3",
+    "B": "10.1.10.2",
+    "C": "0064:ff9b:0001:0000:0000:0000:0000:0001",
+    "D": "0064:ff9b:0001:0000:0000:0000:0000:0002",
+    "E": "0065:ff9b:0002:0000:0000:0000:0000:0003"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assumindo que exista um túnel VPN ligando o firewall A ao firewall B, e que este túnel não usa NAT, pode-se afirmar corretamente que, caso o dispositivo móvel usado pelo usuário 6\ntentasse acessar um serviço disponível no computador 4,",
+   "alternativas": {
+    "A": "a comunicação seria possível caso seja adotada uma técnica conhecida como IPv4-embedded IPv6.",
+    "B": "seria possível fazer a comunicação caso um túnel de IPv6\nsobre IPv4 fosse estabelecido nos roteadores.",
+    "C": "a comunicação não seria possível pois os computadores estão em redes separadas.",
+    "D": "a comunicação não seria possível pois um dispositivo móvel não consegue acessar redes privadas.",
+    "E": "o usuário 6 não conseguiria acessar o computador 4 pois as redes usam modelos de endereçamento diferentes."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Há uma aplicação no Computador 2 que deseja acessar um serviço disponível na rede do Firewall A, porém a porta de comunicação TCP necessária não é conhecida pela aplicação.\nNesse sentido, assinale a opção que descreve corretamente um mecanismo que resolve este problema.",
+   "alternativas": {
+    "A": "A aplicação pode mandar uma requisição SYN na rede solicitando a porta necessária para o roteador.",
+    "B": "O administrador pode configurar o protocolo 802.1x para que a aplicação faça requisições ao servidor de acesso e descubra a porta necessária.",
+    "C": "O administrador pode configurar um registro de DNS do tipo SRV que descreve os servidores e portas disponíveis para o serviço. Se isso for feito, a aplicação pode consumir esses dados via requisições ao servidor de DNS.",
+    "D": "A aplicação pode enviar um pacote para o endereço de broadcast da rede solicitando que o servidor responda com o número da porta configurada.",
+    "E": "A aplicação pode enviar uma solicitação na porta 993 ao Firewall utilizando o protocolo WOL para descobrir a porta."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Protocolo OSPF Open Shortest Path First é um protocolo aberto (open), pois sua especificação se encontra em um documento de domínio público. Uma de suas características é que, ao utilizá-lo, um roteador não precisa manter uma tabela com todas as rotas possíveis na rede.\n\nEssa característica é possível, pois",
+   "alternativas": {
+    "A": "os roteadores descobrem as rotas dinamicamente por meio do uso de requisições IP ao endereço de broadcast da rede.",
+    "B": "para redes utilizando o protocolo OSPF, rotas não são necessárias.",
+    "C": "esse protocolo implementa um mecanismo no qual cada roteador indica aos demais somente as rotas cuja distância é menor que a média da rede.",
+    "D": "cada roteador do sistema autônomo é capaz de gerar as rotas por meio do cálculo do menor caminho em um grafo compartilhado por todos.",
+    "E": "nesse tipo de rede, é responsabilidade dos dispositivos finais conhecer as rotas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma rede de uma empresa é composta por 5 VLANs, cada uma atendendo a um departamento específico. Em um determinado momento, ao estudar a troca dos switches que compõem a rede, o gestor da empresa precisa tomar uma decisão.\n\nAssumindo que o gestor deseja manter o modelo de VLANs existente, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "É possível concentrar as VLANs em um único switch contanto que ele tenha portas suficientes para atender a toda a rede.",
+    "B": "Uma opção recomendável para a implementação de VLANs seriam switches que implementem o protocolo IEEE 802.1q.",
+    "C": "Caso seja necessário, é possível configurar dois switches localizados em salas distintas para operar na mesma VLAN.",
+    "D": "É possível implementar VLANs que levem em consideração os dispositivos ou os usuários que estão autenticados.",
+    "E": "É necessário adquirir um modelo de equipamento que seja capaz de operar na camada 3 do modelo OSI para manter as VLANs funcionando."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O serviço de QoS (Quality of Service) utiliza métricas como latência, largura de banda e jitter para avaliar a performance da rede.\n\nSobre elas, é correto afirmar que",
+   "alternativas": {
+    "A": "largura de banda é a única métrica relevante quando desejamos avaliar a qualidade de um serviço de VoIP.",
+    "B": "jitter é uma métrica que mede o percentual de utilização do circuito em relação a largura de banda.",
+    "C": "a latência avalia quanto tempo serviço ficou inacessível.",
+    "D": "enquanto latência avalia o tempo que um determinado pacote leva para ser transmitido, jitter avalia a variação da latência.",
+    "E": "o jitter pode ser calculado como latência dividido pela largura de banda."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O padrão 802.11ax, também conhecido como Wifi 6, possui diversas melhorias com relação aos padrões anteriores.\n\nSobre ele, é incorreto afirmar que",
+   "alternativas": {
+    "A": "foi o primeiro a implementar tecnologia MU-MIMO.",
+    "B": "utiliza a tecnologia OFDMA para reduzir a sobrecarga e a latência.",
+    "C": "é compatível com padrões antigos do 802.11.",
+    "D": "implementa a tecnologia Target Wake Time ou TWT, que permite a economia de energia de dispositivos.",
+    "E": "implementa a tecnologia BSS color visando a reduzir a interferência de outros dispositivos no sinal."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assuma que os equipamentos listados anteriormente compõem a rede da empresa fictícia Empresa A. Mediante as novas demandas do mercado por segurança, os executivos da Empresa A contrataram uma consultoria para fazer um levantamento de riscos.\n\nUm dos riscos indicados foi a possível interrupção do negócio mediante comprometimento do ambiente.\n\nA esse respeito, assinale a opção que não apresenta um controle presente no Guia De Aperfeiçoamento Da Segurança Cibernética Para Infraestrutura Crítica V1.1 que pode ajudar a prevenir este risco.",
+   "alternativas": {
+    "A": "PR.AC-4: Permissões de acesso e autorizações são gerenciadas, incorporando os princípios de menor privilégio e divisão de tarefas.",
+    "B": "PR.PT-4: Redes de comunicação e controle são protegidas.",
+    "C": "RS.CO-1: Os colaboradores conhecem seus papéis e a sequência de operações quando uma resposta é necessária.",
+    "D": "PR.PT-2: As mídias removíveis são protegidas e seu uso é restrito de acordo com a política.",
+    "E": "PR.AT-1: Todos os utilizadores são informados a respeito e treinados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um analista percebe o seguinte alerta em suas rotinas de monitoramento:\ndate=2022-10-11 time=09:18:45 id=7153228199 itime=2022-10-11\n09:18:46 euid=3 epid=101 dsteuid=3 dstepid=101 type=utm\nsubtype=ips level=alert action=dropped sessionid=154334\nsrcip=85.31.46.204 dstip=200.212.123.2 srcport=40344\ndstport=80 attackid=43619 severity=critical proto=6 logid=0419\nservice=HTTP eventtime=1665490726227096323 policyid=24\nincidentserialno=17789 crscore=50 craction=4096\ncrlevel=critical srcintfrole=wan dstintfrole=lan\ndirection=outgoing profile=SRV-WEB srcintf=port1 dstintf=port2\nref=https://fortiguard.fortinet.com/encyclopedia/ips/43619\nattack=TrueOnline.ZyXEL.P660HN.V1.Unauthenticated.Command.Inje\nction eventtype=signature hostname=127.0.0.1 url=/cgi-\nbin/ViewLog.asp srccountry=Netherlands msg=applications3:\nTrueOnline.ZyXEL.P660HN.V1.Unauthenticated.Command.Injection,\ntz=-0300 devid=FGT1KD3917800474 vd=root dtime=2022-10-11\n09:18:45 itime_t=1665490726 cve=CVE-2017-18368\nAssumindo que a rede é a representada na Figura 1, e que ela não possui outros servidores, assumindo também que o firewall não possui serviços http ou https e, além disso, sabendo que o log foi gerado pelo firewall, é correto concluir que",
+   "alternativas": {
+    "A": "um atacante proveniente da Holanda executou um ataque ao firewall que foi bloqueado.",
+    "B": "um atacante proveniente do IP: 85.31.46.204 executou, com sucesso, um ataque ao Servidor 1.",
+    "C": "um atacante proveniente do IP: 85.31.46.204 executou um ataque ao firewall com sucesso.",
+    "D": "um atacante proveniente do IP: 85.31.46.204 executou um ataque, que foi bloqueado, ao Servidor 2.",
+    "E": "um atacante proveniente do IP: 85.31.46.204 executou um ataque, que foi bloqueado, ao Servidor 1."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os executivos responsáveis por uma empresa decidiram, recentemente, migrar toda sua força de trabalho para o modelo de home-office. Para facilitar essa migração, os serviços de diretório de identidades e armazenamento de arquivos foram migrados para provedores de serviços externos (nuvem pública), onde os usuários têm acesso diretamente aos serviços sem necessidade de estar na rede da empresa.\n\nNesse sentido, assinale a opção que indica a ação efetiva para:\n\n- Prover visibilidade sobre o uso dos serviços externos.\n- Controle sobre os cumprimentos das políticas de segurança da informação.\n- Proteção contra vazamento de identidades.",
+   "alternativas": {
+    "A": "Implementar uma ferramenta de DLP no firewall da empresa e uma ferramenta de controle de contas com acesso privilegiado.",
+    "B": "Implementar uma ferramenta de CASB, uma ferramenta de controle de contas com acesso privilegiado e uma ferramenta de login centralizado (SSO) com uso de um segundo fator de autenticação.",
+    "C": "Implementar uma ferramenta de controle de configurações, implementar monitoramento na VPN corporativa.",
+    "D": "Implementar política solicitando que os usuários criptografem os dados antes de utilizarem os serviços externos.",
+    "E": "Implementar uma ferramenta de antivírus com sandboxing em todas as estações da rede da empresa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O particionamento em um SGBD geralmente é empregado em tabelas com grande volume de dados. Como resultado desse processo são gerados conjuntos menores de dados. Essa configuração pode contribuir para melhor desempenho de consultas.\n\nConsidere que no banco de dados do sistema financeiro da empresa XPTO exista uma tabela chamada Fatura. Essa tabela possui bilhões de tuplas e não está particionada. O Analista de banco de dados propõe particionar a tabela Fatura utilizando a coluna Ano.\n\nO SGBD utilizado para gerenciar o banco de dados do sistema é o SQL Server. Com relação aos itens que devem ser cumpridos para realizar o particionamento da tabela, analise os itens a seguir:\n\nI. Os componentes fundamentais para particionar a tabela são:\nelaborar uma função de partição, criar um esquema de partição, especificar novo grupo de arquivos no banco de dados, criar arquivos de dados para cada ano e criar índice clusterizado contendo a coluna utilizada para o particionamento.\nII. A função de partição com RANGE RIGHT sobre uma coluna\n   datetime ou datetime2 indica que as tuplas registradas\nmeia noite ficaram em outra partição, ou seja, sendo o primeiro elemento da fragmentação seguinte.\nIII. A função de partição não permite parâmetro de input dos\n   tipos de dados varchar ou nvarchar.\nIV. Se não for especificado o método adotado para criar os intervalos de fragmentação na função de partição por padrão\n   é adotado o RANGE LEFT.\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, III e IV, apenas.",
+    "B": "I, apenas.",
+    "C": "III e IV, apenas.",
+    "D": "II, apenas.",
+    "E": "III, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  }
+ ]
+}

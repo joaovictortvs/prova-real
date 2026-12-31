@@ -15,9 +15,12 @@ Plataforma de estudo para concursos públicos: questões de provas reais com fil
 
 ## O que há no banco de questões
 
-**2.220 questões reais de 27 provas do Exame de Ordem (OAB), de 2010 a 2018**, com as 2.220 respostas conferidas com os gabaritos oficiais em PDF. É o que vem no repositório.
+**5.662 questões reais de 107 provas**, com gabaritos lidos dos PDFs oficiais:
 
-Há também um acervo adicional de **3.530 questões de 80 provas da FGV (2021 a 2026)**, de tribunais, Ministérios Públicos, assembleias, órgãos federais e prefeituras. Ele não está no repositório, porque a banca não declara licença aberta. Coloque os arquivos JSON em `data/extras/` e `npm run db:semear` os carrega junto.
+- **2.220 do Exame de Ordem (OAB)**, de 2010 a 2018, em `data/oab`.
+- **3.442 da FGV**, de 2021 a 2026, em `data/fgv`: cargos de TI de tribunais, Ministérios Públicos, assembleias, órgãos federais e prefeituras. A banca não declara licença aberta; leia [data/fgv/LEIA-ME.md](data/fgv/LEIA-ME.md) antes de reutilizar.
+
+Para carregar provas suas sem publicá-las, coloque os JSON em `data/extras/`, que o Git ignora.
 
 Ainda **não há** questões de Polícia Civil, Militar, Federal ou Rodoviária Federal. Leia [docs/FONTES.md](docs/FONTES.md).
 
@@ -30,7 +33,7 @@ cp .env.example .env
 docker compose up -d        # pule se já tiver um PostgreSQL e ajuste DATABASE_URL
 npm install
 npm run db:migrar           # cria as tabelas
-npm run db:semear           # carrega bancas, estados e as 2.220 questões
+npm run db:semear           # carrega bancas, estados e as 5.662 questões
 npm run dev                 # http://localhost:3000
 ```
 

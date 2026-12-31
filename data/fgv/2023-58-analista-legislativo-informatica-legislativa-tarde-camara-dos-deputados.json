@@ -1,0 +1,1151 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "Câmara 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Câmara dos Deputados",
+   "sigla": "Câmara",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "Câmara 2023 – Analista Legislativo - Informática Legislativa (tarde)",
+  "cargo": "Analista Legislativo - Informática Legislativa",
+  "ano": 2023,
+  "dataAplicacao": "2023-12-03",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o trecho de código Java exibido a seguir.\npublic class Main {\nstatic int m1(int x, int y) {\nreturn x + y;\n}\nstatic double m1(double x, double y) {\nreturn x * y;\n}\npublic static void main(String[] args) {\nint a = m1(20, 3);\ndouble b = m1(3.56, 1.01);\nSystem.out.println(\"int: \" + a);\nSystem.out.println(\"double: \" + b);\n}\n}\nA execução desse código produz",
+   "alternativas": {
+    "A": "um erro de sintaxe, pois há dois métodos com o mesmo nome.",
+    "B": "um erro de execução, pois há incompatibilidade de tipos.",
+    "C": "a exibição das linhas\n   double: 23.0\n   double: 3.5956",
+    "D": "a exibição das linhas\n   int: 23\n   int: 4",
+    "E": "a exibição das linhas\n   int: 23\n   double: 3.5956"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Java a seguir, exibido com um trecho omitido.\nimport java.util.ArrayList;\npublic class Main {\npublic static void main(String[] args) {\nArrayList<Integer> x = new ArrayList<Integer>();\nx.add(100); x.add(200); x.add(300);\nx.forEach( -------------------- );\n}\n}\nQuando executado, esse código deve exibir as linhas a seguir.\n\n100\n\n200\n\n300\n\nAssinale a expressão lambda que deve substituir o trecho tracejado para produzir esse resultado.",
+   "alternativas": {
+    "A": "def f(n) -> { System.out.println(n); }",
+    "B": "(n) -> { System.out.println(n); }",
+    "C": "f(n) { System.out.println(n); }",
+    "D": "n >> { System.out.println(n); }",
+    "E": "f(n) >> { System.out.println(n); }"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale o método JavaScript que retorna o número de caracteres em uma string.",
+   "alternativas": {
+    "A": "charAt()",
+    "B": "count",
+    "C": "len()",
+    "D": "length",
+    "E": "size"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise as operações bitwise do JavaScript, exibidas a seguir.\n4 & 1\n7 | 2\n~ -5\n9 >> 2\n9 >>> 1\nOs valores de cada uma dessas expressões, na ordem, são:",
+   "alternativas": {
+    "A": "0; 7; 5; 1; 2.",
+    "B": "1; 9; 5; 1; 2.",
+    "C": "0; 7; 4; 2; 4.",
+    "D": "0; 9; 4; 0; 4.",
+    "E": "1; 1; -5; 4; 2."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o script JavaScript a seguir.\nfunction f(f) { return (f*f); }\nlet value1 = f;\nalert(value1);\nlet value2 = f(100);\nalert(value2);\nlet value3 = f;\nalert(value3(100));\nAssinale os valores exibidos na execução do script acima, na ordem.",
+   "alternativas": {
+    "A": "function f(f) { return (f*f); }\n   10000\n   10000",
+    "B": "function f(f) { return (f*f); }\n   10000\n   undefined",
+    "C": "undefined\n   10000\n   undefined",
+    "D": "10000",
+    "E": "undefined\n   undefined\n   undefined"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o documento HTML exibido a seguir.\n<!DOCTYPE html>\n<html>\n<body>\n<h2>EXEMPLO</h2>\n<xxx src=\"https://www.estadao.com.br/\"\nheight=\"400\" width=\"600\" title=\"Exemplo\"></xxx>\n</body>\n</html>\nAssinale a tag que substitui as duas ocorrências do símbolo xxx\nno script acima, de modo que o site referenciado seja exibido corretamente.",
+   "alternativas": {
+    "A": "canvas",
+    "B": "div",
+    "C": "iframe",
+    "D": "img",
+    "E": "site"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de recursos utilizados na construção de projetos Web, analise as afirmativas a seguir.\n\nI. Angular é um framework e plataforma baseada em TypeScript.\nII. React é uma library baseada em JavaScript.\nIII. Angular e React são open source.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do NodeJS, considere o script a seguir.\nvar http = require('http');\nhttp.createServer(function (req, res) {\nres.writeHead(200, {'Content-Type': 'text/html'});\nres.write(req.url);\nres.end();\n}).listen(8080);\nSobre esse script, analise as afirmativas a seguir.\n\nI. Esse script é executado pelo browser, no lado do cliente.\nII. A função passada no createServer recebe o argumento req na forma de um objeto http.IncomingMessage object.\nIII. A Query String da requisição pode ser acessada pela propriedade url do argumento req.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "II, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de bancos de dados NoSQL, sobre o uso de índices analise as afirmativas a seguir.\n\nI. O suporte a índices secundários é frequente nas implementações NoSQL mais amplamente usadas, como, por exemplo, MongoBD.\nII. Índices implementados em tabelas hash em bancos dados NoSQL permitem consultas por intervalos (range) com complexidade O(1).\nIII. Em contraste aos bancos relacionais, árvores B constituem o tipo de índice mais utilizado em bancos NoSQL.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A sigla ETL, originária do inglês, denota, no contexto da análise e exploração de dados, o processo de",
+   "alternativas": {
+    "A": "modelagem conceitual, lógica e física.",
+    "B": "extração, transformação e carga de dados.",
+    "C": "padronização, agregação e limpeza de dados.",
+    "D": "estruturação, seleção e combinação de dados.",
+    "E": "exploração, tratamento e disponibilização de dados."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No âmbito da arquitetura do Hibernate, assinale o objeto que estabelece uma conexão física com um banco de dados e é projetado para ser instanciado a cada vez que seja necessária uma interação com o mesmo.",
+   "alternativas": {
+    "A": "Criteria object.",
+    "B": "Query object.",
+    "C": "Session object.",
+    "D": "SessionFactory object.",
+    "E": "Transaction object."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que indica o padrão de projeto GoF ('Gang of Four') que, com finalidade comportamental, sem violar o encapsulamento, captura e externaliza um estado interno de um objeto, de modo que o mesmo possa posteriormente ser restaurado para este estado.",
+   "alternativas": {
+    "A": "bridge.",
+    "B": "facade.",
+    "C": "flyweight.",
+    "D": "memento.",
+    "E": "visitor."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Padrões GRASP comunicam princípios fundamentais de atribuição de responsabilidades em um projeto orientado a objetos e oferecem soluções idiomáticas que guiam os projetistas na criação de software.\n\nDe acordo com esses padrões, um princípio fundamental, segundo o qual as responsabilidades são atribuídas em projetos orientado a objetos, é",
+   "alternativas": {
+    "A": "atribuir responsabilidade de maneira que o acoplamento entre classes permaneça forte.",
+    "B": "atribuir responsabilidade à classe que tem a informação necessária para satisfazer a responsabilidade.",
+    "C": "atribuir responsabilidades de forma que a coesão das classes permanece baixa.",
+    "D": "atribuir a responsabilidade do tratamento dos eventos de sistema de um mesmo caso de uso a múltiplas classes.",
+    "E": "atribuir um conjunto de responsabilidades sem coesão a uma classe artificial para permitir a reutilização."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O HTTP/2 é uma revisão importante do protocolo de rede HTTP amplamente utilizado pela World Wide Web.\n\nSobre o HTTP/2, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Permite multiplexar várias solicitações de recursos dentro de uma mesma conexão TCP.",
+    "B": "Usa os esquemas de URI nos formatos \"h2p://\" e \"h2ps://\" em detrimento do \"http://\" e \"https://\".",
+    "C": "É uma especificação alternativa que modifica, aprimora e obsoleta a sintaxe do HTTP/1.",
+    "D": "Opera por padrão sobre a porta 88 e não mais na porta 80 conforme versões anteriores deste protocolo.",
+    "E": "Aumenta a latência na web ao impedir a compactação de cabeçalhos HTTP para manter a retrocompatibilidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O padrão Saga é uma maneira de gerenciar a consistência de dados entre microsserviços em cenários de transações distribuída.\n\nSobre esse padrão, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Uma saga é uma transação de estilo ACID no nível da própria saga mesmo havendo múltiplos microsserviços.",
+    "B": "Como os microsserviços participantes de uma saga não colaboram entre sim, não há risco de dependência cíclica.",
+    "C": "As sagas coreografadas causam maior acoplamento entre microsserviços do que as sagas orquestradas.",
+    "D": "As transações de compensação são iguais a rollback em banco de dados, desfaz tudo como se nada tivessem ocorrido.",
+    "E": "As sagas orquestradas usam um coordenador centralizado para definir a ordem de execução dos microsserviços."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "GraphQL (Graph Query Language) é uma linguagem muito útil para busca de dados.\n\nSobre a sintaxe da linguagem GraphQL, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Ela possui um esquema de tipos escalares e enumerações, sem suporte a tipos abstratos.",
+    "B": "A indentação por meio de espaços em branco é a maneira de agrupar os campos dos objetos definidos para consulta.",
+    "C": "Ela define um conjunto de operações para consultar dados, mas não oferece meios para modificá-los no lado do servidor.",
+    "D": "As consultas são estruturadas hierarquicamente e têm o mesmo formato dos dados que elas retornam.",
+    "E": "O formato XML deve ser usado para serialização das consultas e respostas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Márcia está usando os métodos utilitários do módulo Júpiter do framework JUnit 5 para criar testes automatizados.\n\nPara verificar as condições de teste quanto à igualdade entre dois objetos, Márcia gostaria de usar um único método utilitário que comparasse dois parâmetros fornecidos do tipo objeto e que esses objetos sejam considerados iguais, caso ambos sejam nulos.\n\nAssinale a opção que indica o método que Márcia deve usar.",
+   "alternativas": {
+    "A": "assertEquals().",
+    "B": "assertIdentical().",
+    "C": "assertNull().",
+    "D": "assertThrowsExactly().",
+    "E": "assertTrue()."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O framework Cucumber é comumente utilizado por equipes de desenvolvimento para automatizar testes de software.\n\nEste framework lê especificações executáveis escritas em texto simples e estruturado, conforme regras gramaticais da linguagem Gherkin.\n\nDe acordo com esta linguagem, assinale a opção que apresenta a palavra-chave que deve ser utilizada para descrever o contexto inicial e as pré-condições de um cenário de teste.",
+   "alternativas": {
+    "A": "Before.",
+    "B": "Feature.",
+    "C": "Given.",
+    "D": "Rule.",
+    "E": "Setup."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O OAuth2 é um protocolo de autorização amplamente utilizado em seviços da web. Neste protocolo, a autorização é expressa na forma de uma concessão de autorização (authorization grant), que a aplicação cliente utiliza para solicitar o token de acesso.\n\nSão tipos de concessão de autorização definidos no OAuth2:",
+   "alternativas": {
+    "A": "application grant e authorization code grant.",
+    "B": "application grant e resource owner grant.",
+    "C": "authorization code grant e user system grant.",
+    "D": "client credentials grant e implicit grant.",
+    "E": "user credentials grant e system resource grant."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria quer enviar uma mensagem para João por meio de um canal inseguro e escolheu um método de criptografia assimétrica para garantir o sigilo de modo que somente João possa ler o conteúdo da mensagem original.\n\nNesse contexto, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Uma única cifra de transposição deve ser usada para cifrar e decifrar a mensagem.",
+    "B": "Uma única cifra de substituição deve ser usada para cifrar e decifrar a mensagem.",
+    "C": "Uma função hash deve ser usada para cifrar e decifrar a mensagem.",
+    "D": "Uma única chave secreta deve ser usada para cifrar e decifrar a mensagem.",
+    "E": "Uma chave pública deve ser usada para cifrar e uma chave privada para decifrar a mensagem."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Apache Kafka é um sistema de mensageria altamente escalável, que usa tópicos e partições para enfileiramento de mensagens.\n\nSobre os componentes arquitetônicos do Kafka, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "As partições são divididas em tópicos que os consumidores assinam para receber mensagens.",
+    "B": "Um tópico pode ter apenas um produtor que escreve eventos nele, porém pode ter muitos consumidores que o assinam.",
+    "C": "Os eventos no tópico são imutáveis, o que significa que não podem ser modificados depois de escritos.",
+    "D": "Os produtores atribuem uma chave a cada mensagem e o Kafka a armazena no tópico principal da partição mais vazia.",
+    "E": "Os consumidores sempre recebem as mensagens na ordem em que foram enviadas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As solicitações de mudança em um projeto podem requerer novas estimativas e exigir ajustes no plano de gerenciamento do projeto.\n\nDe acordo com o Guia PMBok, a técnica de estimativa de custos ou duração que aplica uma média ponderada das estimativas otimistas, pessimistas e mais prováveis, quando existe incerteza em relação às estimativas da atividade em questão, é denominada",
+   "alternativas": {
+    "A": "análoga.",
+    "B": "bottom-up.",
+    "C": "equilibrada.",
+    "D": "paramétrica.",
+    "E": "três pontos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os objetivos de governança e gestão no COBIT 2019 estão agrupados em domínios bem definidos. Controlar todos os ativos de informação e tecnologia para otimizar o valor fornecido pelo seu uso, é um objetivo de gestão do domínio",
+   "alternativas": {
+    "A": "avaliar, orientar e monitorar.",
+    "B": "alinhar, planejar e organizar.",
+    "C": "construir, adquirir e implementar.",
+    "D": "entregar serviço e suporte.",
+    "E": "monitorar, avaliar e analisar."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Norma NBR ISO 31000:2018 fornece orientações sobre as características da gestão de riscos eficaz e eficiente.\n\nDe acordo com esta norma, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A gestão de riscos é parte integrante de todas as atividades organizacionais.",
+    "B": "O processo de gestão de riscos é rígido, padronizado e centrado no contexto interno da organização.",
+    "C": "Os riscos podem emergir e mudar diante do efeito da incerteza nos objetivos, mas não podem desaparecer.",
+    "D": "O comportamento humano e a cultura da empresa têm pouca influência na gestão de riscos.",
+    "E": "Uma abordagem abrangente para a gestão de riscos contribui para resultados inconsistentes e incomparáveis."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte código em Kotlin:\nfun main() {\nval list = listOf(1, 2, 3, 5, 8)\nval result = list.map { it * 2 }.filter { it > 4 }\nprintln(result)\n}\nAssinale a opção que indica a saída do terminal após a execução do código acima.",
+   "alternativas": {
+    "A": "[1, 2, 3]",
+    "B": "[5, 8]",
+    "C": "[4, 6, 10]",
+    "D": "[6, 10, 16]",
+    "E": "[8, 12, 20]"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte código em Swift:\nvar nome = \"João\"\nlet closure = { [nome] in print(\"Olá \\(nome)\")}\nnome = \"Maria\"\nclosure()\nAssinale a opção que indica a saída do terminal após a execução do código acima.",
+   "alternativas": {
+    "A": "A saída do código será \"Olá \" (uma saída vazia sem o nome).",
+    "B": "A saída do código será \"Olá João Maria\".",
+    "C": "A saída do código será \"Olá João\".",
+    "D": "A saída do código será \"Olá Maria\".",
+    "E": "O código retornará um erro."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto das ferramentas e conceitos relacionados à análise de logs e ao monitoramento de desempenho, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "Logstash é uma ferramenta de processamento de logs que pode coletar, transformar e encaminhar dados para vários destinos.",
+    "B": "Kibana é uma plataforma de visualização de dados que permite aos usuários criar dashboards personalizados para visualizar dados de logs e métricas.",
+    "C": "Logstash suporta uma variedade de plugins de entrada, filtros e saídas, permitindo a personalização do processamento de logs.",
+    "D": "Kibana permite a realização de pesquisas avançadas, análise de dados e visualização de dados em tempo real.",
+    "E": "Logstash e Kibana são utilizados exclusivamente para análise de logs e não podem ser integrados com outras ferramentas de monitoramento e observabilidade."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere um contêiner Docker de ID ‘123abc456def’ em execução em sua máquina local.\n\nAssinale a opção que apresenta o comando apropriado para acessar o terminal interno desse contêiner para executar comandos diretamente dentro dele.",
+   "alternativas": {
+    "A": "‘docker run -it 123abc456def /bin/bash’",
+    "B": "‘docker exec -it 123abc456def /bin/sh’",
+    "C": "‘docker attach 123abc456def’",
+    "D": "‘docker start -it 123abc456def’",
+    "E": "‘docker container -it 123abc456def’"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João está trabalhando com um cluster Kubernetes e precisa criar um novo pod que hospedará um contêiner com uma aplicação web. O pod deve ser configurado para ser reiniciado automaticamente em caso de falha, e você também deseja que ele seja acessível internamente no cluster através do nome web-app.\n\nA imagem Docker da aplicação web está hospedada em um repositório e pode ser acessada através do nome ‘minhaapp/web:1.0’.\n\nCom base nessas informações, assinale a opção que indica o comando e os argumentos necessários para criar o pod no Kubernetes.",
+   "alternativas": {
+    "A": "kubectl run web-app --image=minhaapp/web:1.0 --restart=Always",
+    "B": "kubectl create pod web-app --image=minhaapp/web:1.0 --restart=Always",
+    "C": "kubectl apply -f pod.yaml",
+    "D": "kubectl create deployment web-app --image=minhaapp/web:1.0",
+    "E": "kubectl expose pod web-app --port=80 --target-port=8080"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do padrão WCAG 2.1, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "WCAG 2.1 é uma atualização do WCAG 2.0 que remove muitos dos critérios de sucesso anteriores para simplificar o padrão.",
+    "B": "WCAG 2.1 foca exclusivamente na acessibilidade para usuários com deficiência visual, ignorando outras deficiências.",
+    "C": "A conformidade com WCAG 2.1 é opcional e não é reconhecida internacionalmente como um padrão de acessibilidade.",
+    "D": "WCAG 2.1 introduz novos critérios de sucesso, ampliando a abordagem do WCAG 2.0 para incluir considerações sobre dispositivos móveis e usuários com deficiências cognitivas.",
+    "E": "O padrão WCAG 2.1 sugere que a semântica do HTML seja ignorada em favor de soluções baseadas em JavaScript para melhorar a acessibilidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto das práticas de design de UX e UI, assinale a opção que apresenta corretamente uma justificativa para a utilização dos Mapas de Calor (Heatmaps).",
+   "alternativas": {
+    "A": "Garantem que o contraste entre texto e fundo seja suficiente em todas as partes do site ou do aplicativo.",
+    "B": "Otimizam a carga de trabalho dos servidores, assegurando que o site ou o aplicativo tenha um desempenho melhor.",
+    "C": "Obtêm insights visuais sobre como os usuários interagem com diferentes áreas da interface, identificando pontos de alto e baixo engajamento.",
+    "D": "Providenciam descrições textuais detalhadas para todos os elementos visuais, incluindo imagens e vídeos.",
+    "E": "Garantem uma navegação intuitiva e acessível, assegurando que todos os elementos de interface estejam ao alcance de usuários com diversas capacidades."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto dos métodos e técnicas de aprendizado de máquina, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "O algoritmo K-Means é uma técnica de aprendizado não supervisionado usada para clustering.",
+    "B": "A Análise de Componentes Principais (PCA) é um método de redução de dimensionalidade.",
+    "C": "SVM (Support Vector Machine) é um algoritmo de aprendizado de máquina usado para classificação e regressão.",
+    "D": "Random Forest é um algoritmo de aprendizado profundo, amplamente utilizado em reconhecimento de fala.",
+    "E": "A Regressão Logística é comumente usada para problemas de classificação binária."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joselito é um desenvolvedor especializado em inteligência artificial e trabalha para uma renomada indústria.\n\nRecentemente, ele finalizou o treinamento de um modelo de visão computacional, cujo objetivo é identificar se os colaboradores estão utilizando capacetes enquanto circulam pelo chão de fábrica, visando a assegurar o cumprimento das normas de segurança. Durante a apresentação do projeto para a equipe de liderança, o modelo demonstrou alta acurácia na maioria das situações.\n\nEntretanto, houve um padrão atípico de erro: o chefe de Joselito, que é calvo, foi consistentemente identificado pelo modelo como estando de capacete, ainda que estivesse sem capacete.\n\nCom base nessas informações, assinale a opção que indica a causa mais provável do comportamento anômalo observado no modelo de Joselito.",
+   "alternativas": {
+    "A": "O modelo foi treinado com um conjunto de dados desbalanceado tendo muito mais exemplos de pessoas usando capacetes do que sem.",
+    "B": "O chefe de Joselito tem características faciais únicas que o modelo não conseguiu aprender corretamente durante o treinamento.",
+    "C": "O modelo está superajustado (overfitting), capturando detalhes muito específicos do conjunto de treinamento que não generalizam bem para dados não vistos.",
+    "D": "O conjunto de dados de treinamento não tinha uma quantidade balanceada de pessoas calvas sem utilizar o capacete, fazendo o modelo associar erroneamente a calvície com o uso de capacete.",
+    "E": "A resolução da câmera utilizada durante a demonstração era significativamente inferior à usada para coletar imagens do conjunto de dados de treinamento, levando o modelo a interpretar incorretamente características faciais."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A evolução das redes neurais impulsionou significativamente o avanço da inteligência artificial, resultando em arquiteturas inovadoras.\n\nEntre elas, uma se sobressai por sua habilidade em gerenciar sequências de tamanho variável, eficiência em treinamentos com grandes volumes de dados e pela implementação do mecanismo de atenção, o que possibilita uma análise ponderada e dinâmica das entradas.\n\nEssa arquitetura é denominada",
+   "alternativas": {
+    "A": "Transformer.",
+    "B": "Rede Neural Convolucional (CNN).",
+    "C": "Perceptron Multicamadas (MLP).",
+    "D": "Rede Neural Recorrente (RNN).",
+    "E": "Rede Neural de Memória Longa de Curto Prazo (LSTM)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere um modelo de classificação que produziu os seguintes resultados:\n\nVerdadeiros Positivos (VP): 80\n\nFalsos Negativos (FN): 20\n\nVerdadeiros Negativos (VN):70\n\nFalsos Positivos (FP): 30\n\nCom base nessas informações, a revocação (recall) do modelo será, aproximadamente,",
+   "alternativas": {
+    "A": "0,72.",
+    "B": "0,76.",
+    "C": "0,79.",
+    "D": "0,80.",
+    "E": "0,89."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o código em Python que utiliza a biblioteca NLTK\n(Natural Language Toolkit) a seguir.\nimport nltk\nfrom nltk.tokenize import word_tokenize\nnltk.download('punkt')\ntexto = \"Processamento de Linguagem Natural é uma área\nda inteligência artificial que lida com a interação\nentre computadores e linguagem humana.\"\ntokens = word_tokenize(texto)\nprint(tokens)\nAssinale a opção que corresponde ao propósito do código apresentado.",
+   "alternativas": {
+    "A": "Realizar a tradução automática de um texto de um idioma para outro.",
+    "B": "Analisar a estrutura gramatical de um texto.",
+    "C": "Extrair informações relevantes de um texto, como entidades nomeadas.",
+    "D": "Sintetizar um texto a partir de um conjunto de palavras-\nchave.",
+    "E": "Realizar a tokenização do texto, ou seja, dividir o texto em palavras ou unidades significativas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o trecho de código em Python a seguir, que define uma rede neural usando TensorFlow e Keras.\nimport tensorflow as tf\nfrom tensorflow.keras import layers, models\nmodelo = models.Sequential()\nmodelo.add(layers.Conv2D(32, (3, 3),\nactivation='relu', input_shape=(64, 64, 3)))\nmodelo.add(layers.MaxPooling2D((2, 2)))\nmodelo.add(layers.Conv2D(64, (3, 3),\nactivation='relu'))\nmodelo.add(layers.MaxPooling2D((2, 2)))\nmodelo.add(layers.Conv2D(64, (3, 3),\nactivation='relu'))\nmodelo.add(layers.Flatten())\nmodelo.add(layers.Dense(64, activation='relu'))\nmodelo.add(layers.Dense(10, activation='softmax'))\nCom base no código apresentado, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "A rede neural definida no código é do tipo convolucional (CNN).",
+    "B": "O código define uma arquitetura de rede neural para realizar classificação de imagens em duas classes.",
+    "C": "A entrada para a rede deve ser uma imagem de dimensões 64 x 64 pixels com 3 canais de cor.",
+    "D": "A camada de saída da rede possui 10 unidades e utiliza a função de ativação softmax.",
+    "E": "Todas as camadas convolucionais utilizam filtros de tamanho 3 x 3 e função de ativação ReLU."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta a sintaxe correta do comando Power Shell que exibe o valor do parâmetro WindowsProductId no Windows 10.",
+   "alternativas": {
+    "A": "Get-ComputerInfo | -filter \"*ProductId*\"",
+    "B": "Get-ComputerInfo | Out-String | include Product",
+    "C": "Get-ComputerInfo include \"Product\"",
+    "D": "Get-ComputerInfo -Property WindowsProductId",
+    "E": "Get-ComputerInfo Where-Object \"*WindosProductId*\""
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de script Bash, considere os comandos a seguir num ambiente Linux like operando com as configurações usuais.\n1.\necho \"Texto de exemplo 1.\" > saida1.txt\n2.\necho \"Texto de exemplo 2.\" >> saida2.txt\nSobre esses comandos, é correto afirmar que",
+   "alternativas": {
+    "A": "o primeiro falha quando o arquivo saida1.txt já existe.",
+    "B": "o segundo falha quando o arquivo saida2.txt já existe.",
+    "C": "o segundo falha quando o arquivo saida2.txt não existe.",
+    "D": "os dois são funcionalmente equivalentes em qualquer circunstância.",
+    "E": "os dois são funcionalmente equivalentes quando o arquivo\n   saida2.txt não existe."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de uma instalação do MS SQL Server, a configuração inicial do server collation (Agrupamento do servidor, em português), analise as afirmativas a seguir.\n\nI. Não é possível criar bancos de dados com um valor do parâmetro Agrupamento diferente daquele adotado na instalação do SQL Server.\nII. A escolha do Agrupamento pode ter impacto nas comparações entre strings em comandos SQL.\nIII. A escolha do Agrupamento não tem impacto na ordenação (order by) em comandos SQL.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "II, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Numa instalação de bancos de dados Oracle, as tabelas do tipo Index-Organized permitem",
+   "alternativas": {
+    "A": "a participação num grupo de tabelas (table cluster).",
+    "B": "a supressão da cláusula primary key.",
+    "C": "o acesso às linhas da tabela em certa ordem num full scan.",
+    "D": "o uso de colunas do tipo long.",
+    "E": "o uso de colunas virtuais (virtual columns)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma das características da utilização de bancos de dados NoSQL é a escalabilidade horizontal, oferecida por meio da fragmentação entre servidores (nós). Nesse cenário de distribuição, contudo, é importante analisar os modelos de coerência (consistency) oferecidos em cada implementação.\n\nAssinale a premissa fundamental do nível de coerência forte em um cenário de particionamento de dados em um network.",
+   "alternativas": {
+    "A": "Toda operação de read recebe o valor mais recentemente gravado no network, ou um erro.",
+    "B": "Toda operação de read recebe o valor mais recentemente gravado no nó de origem da requisição.",
+    "C": "Toda operação de read recebe o valor mais recentemente gravado no nó central do network.",
+    "D": "Toda operação de write é disseminada para todos os nós do network.",
+    "E": "Toda operação de write é replicada no nó central do network."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "NoSQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre as tecnologias de storage comumente utilizadas pelas organizações, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "DAS é diretamente conectado à rede local.",
+    "B": "NAS possui sistema operacional próprio.",
+    "C": "SAN utiliza exclusivamente unidades de estado sólido.",
+    "D": "DAS e NAS utilizam armazenamento em bloco.",
+    "E": "NAS e SAN precisam estar conectados ao servidor host."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Aline, diretora de TI de uma empresa, precisa implementar uma estratégia para retenção mais longa possível das cópias de segurança de um ambiente e com um número limitado de três conjuntos de mídias de backup.\n\nPara isso, ela escolheu uma estratégia de rotação de modo que o primeiro conjunto de mídia é usado em dias alternados iniciando no primeiro dia, o segundo conjunto é usado no 2º e 6º dias e, o terceiro conjunto é usado no 4º e 8º dias. A partir do 9º dia este ciclo se repete.\n\nA estratégia de backup utilizada por Aline chama-se",
+   "alternativas": {
+    "A": "fifo.",
+    "B": "gfs.",
+    "C": "rpo.",
+    "D": "round robin.",
+    "E": "torre de Hanoi."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O movimento DevOps introduziu princípios e práticas para desenvolver software com qualidade de forma mais rápida e confiável.\n\nAssinale a opção que indica um princípio central do movimento DevOps.",
+   "alternativas": {
+    "A": "As equipes de desenvolvimento e de operações devem trabalhar em silos independentes.",
+    "B": "Crie um processo adaptativo, flexível e irrepetível para entrega contínua de software.",
+    "C": "Mantenha tudo o que é necessário para criar, testar, implantar e lançar o software em um sistema de controle de versões.",
+    "D": "A integração é uma atividade laboriosa e deve ser adiada até o início da etapa de testes funcionais.",
+    "E": "Evite automatizar testes porque eles deterioram com o tempo e é mais fácil fazê-los manualmente."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Marcos trabalha em uma equipe de desenvolvimento de software que utiliza o Git como plataforma de gestão de configuração.\n\nUm membro da equipe, no entanto, fez um commit que introduziu, de maneira não intencional, um código com comportamento errático.\n\nAssinale a opção que indica o comando do Git que Marcos utilizou para fazer uma pesquisa binária para descobrir qual commit, no histórico do seu projeto, introduziu esse problema.",
+   "alternativas": {
+    "A": "bisect.",
+    "B": "fetch.",
+    "C": "find.",
+    "D": "locate.",
+    "E": "rebase."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Kubernetes é uma plataforma open-source de orquestração de contêineres.\n\nSobre esta plataforma, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Executa cargas de trabalho colocando pods em contêineres para execução em nodes.",
+    "B": "Nodes são as menores unidades de computação implantáveis que é possível criar e gerenciar no Kubernetes.",
+    "C": "Uma imagem de contêiner é um pacote de software leve sem as dependências necessárias para executar o aplicativo.",
+    "D": "Um node pode ser uma máquina virtual ou física e contém os serviços necessários para executar os pods.",
+    "E": "A execução de um contêiner é decomposta em um grupo de um ou mais kubelets com armazenamento efêmero."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para configurar o servidor web NGINX para balancear a carga do tráfego HTTP entre um grupo de servidores, é necessário definir este grupo por meio da diretiva",
+   "alternativas": {
+    "A": "alias.",
+    "B": "upstream.",
+    "C": "servers.",
+    "D": "sticky.",
+    "E": "balance."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Kibana Query Language (KQL) é uma linguagem de consulta simples baseada em texto para filtrar dados.\n\nDe acordo com essa linguagem, para encontrar os documentos que possuem um campo http.request.method com valor diferente de GET, deve ser utilizada a seguinte sintaxe:",
+   "alternativas": {
+    "A": "NOT http.request.method: GET",
+    "B": "http.request.method <> 'GET'",
+    "C": "http.request.method != GET",
+    "D": "! http.request.method: GET",
+    "E": "http.request.method NOT “GET”"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere uma sub-rede IPv4 - 192.168.10.24/29.\n\nNesse caso, é correto afirmar que",
+   "alternativas": {
+    "A": "a máscara de sub-rede é 255.255.255.224.",
+    "B": "o endereço de broadcast desta sub-rede é 192.168.10.32.",
+    "C": "o endereço 192.168.10.29 é o endereço de rede.",
+    "D": "esta sub-rede permite até 6 endereços IP válidos para hosts.",
+    "E": "o endereço 192.168.10.31 pode ser atribuído a um host."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto das Redes sem Fio (wireless), assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "BLE (Bluetooth Low Energy) é uma versão do Bluetooth otimizada para baixo consumo de energia.",
+    "B": "Wi-Fi 6, também conhecido como 802.11ax, é a mais recente geração de tecnologia Wi-Fi que oferece melhor desempenho em comparação com o Wi-Fi 5 (802.11ac).",
+    "C": "ZigBee é uma tecnologia utilizada principalmente para automação residencial e industrial, com baixo consumo de energia e operando na faixa ISM (Industrial, Scientific, and Medical).",
+    "D": "LoRA é uma tecnologia de longo alcance que utiliza uma modulação especial para permitir comunicações a longas distâncias, sendo adequada para aplicações de Internet das Coisas (IoT).",
+    "E": "NFC (Near Field Communication) é uma tecnologia de comunicação de curto alcance usada exclusivamente em transações financeiras."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação às Redes Definidas por Software (SDN – Software Defined Networking), assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A SDN separa o plano de controle do plano de dados, permitindo que o roteamento e a comutação sejam gerenciados de forma centralizada.",
+    "B": "Em uma arquitetura SDN, os dispositivos de rede, como switches e roteadores, são responsáveis por tomar decisões de encaminhamento com base em políticas e regras locais.",
+    "C": "Em uma arquitetura SDN, o plano de controle e o plano de dados são fortemente acoplados, operando sempre no mesmo dispositivo de rede, como switches e roteadores.",
+    "D": "O OpenFlow é um protocolo amplamente utilizado para comunicação entre os planos de controle e de dados em uma arquitetura SDN, mas não permite a programação de dispositivos de rede.",
+    "E": "Em uma arquitetura SDN, o plano de dados é responsável pela tomada de decisões relacionadas ao roteamento e encaminhamento de pacotes, enquanto o plano de controle desempenha um papel passivo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de padrões e normativas para sistemas de cabeamento estruturado e infraestrutura de redes, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O padrão TIA/EIA-568-A é exclusivamente empregado na confecção de cabos crossover, ao passo que o padrão TIA/EIA-568-B é restrito à criação de cabos diretos.",
+    "B": "A adoção de padrões distintos em cada extremidade do cabo resulta na formação de um cabo direto.",
+    "C": "Cabos criados com o padrão TIA/EIA 568A em uma extremidade e, TIA/EIA 568B, na outra, são conhecidos como cabos crossover.",
+    "D": "As duas normas são totalmente incompatíveis entre si, e a utilização de uma em uma extremidade do cabo e a outra na extremidade oposta resultará em falha de comunicação em todos os casos.",
+    "E": "A norma TIA/EIA-568-A é exclusivamente adotada na Europa, enquanto a norma TIA/EIA-568-B é licenciada para uso no território brasileiro."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do Microsoft Active Directory, as ferramentas “Resultant Set of Policy” (RSoP) e “gpresult” são utilizadas para",
+   "alternativas": {
+    "A": "criar e aplicar novas Group Policies Objects (GPOs).",
+    "B": "diagnosticar e identificar problemas na aplicação de GPOs.",
+    "C": "reiniciar os serviços do Active Directory.",
+    "D": "criar e gerenciar contas de usuário e grupos de segurança.",
+    "E": "realizar backups regulares das configurações do Active Directory e dos dados dos usuários."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto da criptografia simétrica e assimétrica, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A criptografia assimétrica utiliza um par de chaves: uma chave pública e uma chave privada.\n( ) O protocolo TLS usa uma combinação de criptografia simétrica e assimétrica para fornecer confidencialidade, integridade e autenticidade nas comunicações pela Internet.\n( ) A criptografia assimétrica é geralmente mais rápida que a criptografia simétrica, sendo frequentemente utilizada para cifrar grandes volumes de dados.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – V – F.",
+    "B": "F – V – V.",
+    "C": "V – F – F.",
+    "D": "V – V – F.",
+    "E": "F – F – V."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Governança, transparência e controle",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise as seguintes afirmações relacionadas às soluções para Segurança da Informação:\n\nI. O Firewall é uma solução de segurança projetada para monitorar e filtrar o tráfego de rede, permitindo ou bloqueando a comunicação com base em um conjunto de regras de segurança.\nII. Sistemas de Prevenção de Intrusão (Intrusion Prevention System ou IPS) são capazes de detectar atividades suspeitas ou maliciosas na rede, mas necessitam de intervenção humana para bloquear o tráfego suspeito.\nIII. Sistemas de Detecção de Intrusão (IDS) têm como principal função prevenir atividades maliciosas na rede, bloqueando automaticamente o tráfego suspeito.\nIV. Um Security Information and Event Management (SIEM) consolida logs e eventos de diversas fontes, proporcionando análise e correlação para identificar comportamentos anormais.\n\nEstá correto apenas o que se afirma em",
+   "alternativas": {
+    "A": "I e II.",
+    "B": "I, II e III.",
+    "C": "II e IV.",
+    "D": "I, III e IV.",
+    "E": "I e IV."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto da gestão de riscos em segurança da informação e avaliação de segurança de produtos de TI, a ISO/IEC 27005 e a ISO/IEC 15408 são normas internacionalmente reconhecidas.\n\nEm relação ao tema, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A ISO/IEC 27005 é uma norma que fornece diretrizes para o processo de gestão de riscos em segurança da informação, incluindo a identificação, análise e tratamento de riscos.\n( ) A ISO/IEC 15408, também conhecida como Critérios Comuns (Common Criteria), é uma norma que estabelece um framework para a avaliação da segurança de produtos de software, mas não inclui hardware em seu escopo.\n( ) Ambas as normas, ISO/IEC 27005 e ISO/IEC 15408, fornecem critérios específicos para a certificação de produtos e serviços em segurança da informação.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – F.",
+    "B": "V – V – F.",
+    "C": "F – V – F.",
+    "D": "F – V – V.",
+    "E": "F – F – V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Planejamento, gestão e qualidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Injeção de SQL, ou SQL Injection, está entre as vulnerabilidades mais críticas em aplicações Web.\n\nDe acordo com a OWASP, a melhor maneira de prevenir essa vulnerabilidade é",
+   "alternativas": {
+    "A": "utilizar uma política de senha forte.",
+    "B": "desativar mensagens de erro detalhadas.",
+    "C": "usar um firewall de aplicativo web (WAF).",
+    "D": "usar consultas parametrizadas ou Prepared Statements.",
+    "E": "restringir o acesso à base de dados apenas ao IP do servidor."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana é a CISO de uma grande empresa e está avaliando a implementação de um sistema MFA (Múltiplos Fatores de Autenticação) robusto. Ela deseja garantir que os usuários sejam autenticados por meio de algo que saibam, algo que tenham e algo que sejam, respectivamente.\n\nA seguinte combinação de métodos de autenticação atenderia às necessidades de Joana:",
+   "alternativas": {
+    "A": "senha, token de hardware e reconhecimento facial.",
+    "B": "impressão digital, cartão inteligente e pergunta de segurança.",
+    "C": "token OTP por SMS, impressão digital e senha.",
+    "D": "senha, localização geográfica e reconhecimento de voz.",
+    "E": "pergunta de segurança, token de software e biometria de retina."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Políticas públicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

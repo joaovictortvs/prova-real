@@ -1,0 +1,353 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TCE-PA 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Contas do Estado do Pará",
+   "sigla": "TCE-PA",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "PA",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TCE-PA 2024 – Auditor de Controle Externo - Área de Informática Analista de Segurança",
+  "cargo": "Auditor de Controle Externo - Área de Informática Analista de Segurança",
+  "ano": 2024,
+  "dataAplicacao": "2024-08-11",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Sistema de Gestão de Segurança da Informação (SGSI) é um conjunto de políticas, procedimentos, diretrizes e recursos associados, que são utilizados para proteger a informação dentro de uma organização.\n\nAssinale, entre as normas da International Organization for Standardization (ISO) e/ou International Electrotechnical Commission (IEC) apresentadas a seguir, aquela que oferece estrutura abrangente para a implantação de um SGSI.",
+   "alternativas": {
+    "A": "9001 (Ano 2015).",
+    "B": "14001 (Ano 2015).",
+    "C": "27001 (Ano 2022).",
+    "D": "45001 (Ano 2018).",
+    "E": "50001 (Ano 2018)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na criptografia, o conceito de força de uma cifra representa a dificuldade para se encontrar a chave em um processo de busca exaustiva. Este conceito permite comparar sistemas criptográficos bastante distintos através de um número em comum. Normalmente a força de uma cifra é representada em número de bits.\n\nNesse contexto, é correto afirmar que",
+   "alternativas": {
+    "A": "as cifras assimétricas sempre possuem força maior que cifras simétricas.",
+    "B": "uma cifra RSA de 1024bits é 4 vezes mais forte que uma cifra AES 256bits.",
+    "C": "uma cifra é matematicamente indecifrável apenas quando sua força é infinita.",
+    "D": "uma cifra tipo One Time Pad é considerada teoricamente segura segundo a teoria da informação.",
+    "E": "a força de uma cifra assimétrica é igual à dificuldade de se descobrir sua chave pública."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa hipotética configurou SPF, DKIM e DMARC para proteger seus domínios de e-mail. Ao revisar as políticas DMARC, o administrador de TI percebe que a política está definida como \"none\". Ele está considerando atualizar as configurações SPF, DKIM e DMARC para aumentar a segurança e confiabilidade dos e-mails.\n\nConsiderando o cenário descrito acima, assinale a opção que melhor descreve a ação que o administrador de TI deve tomar para configurar a política de tal forma que as mensagens suspeitas continuem sendo entregues, mas sejam marcadas como spam.",
+   "alternativas": {
+    "A": "Manter a política DMARC como \"none\" e monitorar os relatórios.",
+    "B": "Atualizar a política DKIM para \"reject\".",
+    "C": "Atualizar a política DMARC para \"quarantine\" e monitorar os relatórios.",
+    "D": "Desativar DKIM e manter apenas SPF.",
+    "E": "Adicionar mais servidores à política SPF."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o cenário onde uma organização deseja implementar uma solução robusta para garantir que apenas e-mails legítimos, enviados de servidores autorizados, sejam entregues aos destinatários. Esta solução também deve permitir a detecção e prevenção de e-mails falsificados, além de fornecer relatórios detalhados sobre as tentativas de envio de e-mails fraudulentos.\n\nAssinale a opção que melhor descreve o método de autenticação de e-mails que cumpre todas essas exigências ao integrar SPF e DKIM, fornecendo políticas de autenticação e relatórios.",
+   "alternativas": {
+    "A": "SSL.",
+    "B": "DKIM.",
+    "C": "TLS.",
+    "D": "DMARC.",
+    "E": "VCM."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um servidor de páginas web, Ubuntu Server, publicou na internet um portal de notícias com uma vulnerabilidade. Ela permite que os clientes maliciosos deste servidor tenham acesso a sua estrutura de arquivos e diretórios por meio da manipulação das informações demandadas por uma variável PHP apresentada na URL de acesso desta página web.\n\nAssinale, entre as opções abaixo, aquela que apresenta o tipo de vulnerabilidade presente nesta página web.",
+   "alternativas": {
+    "A": "LFI – Local File Inclusion.",
+    "B": "RFI – Remote File Inclusion.",
+    "C": "XSS – Cross-Site Scripting.",
+    "D": "SQL Injection.",
+    "E": "FPD – Full Path Disclosure."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa teve as credenciais de acesso a seus sistemas corporativos vazadas. Durante a etapa de investigação desse incidente, identificou-se que um malware foi difundido entre os colaboradores da empresa por meio do anexo de um e-mail. Esse malware monitorava a atividade computacional dos colaboradores, coletava informações sensíveis e as enviava para o atacante na internet.\n\nAssinale a opção que identifica corretamente o tipo de malware de atacou esta empresa.",
+   "alternativas": {
+    "A": "Adware.",
+    "B": "Virus.",
+    "C": "Ransomware.",
+    "D": "Botnet.",
+    "E": "Spyware."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 81,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um analista de segurança foi nomeado para realizar a perícia forense em um dispositivo de armazenamento de dados do tipo HardDisk (HD). Para trabalhar nessa perícia ele realizou a duplicação forense dos dados existentes nesse HD.\n\nA duplicação forense de mídias computacionais é realizada na seguinte fase do exame pericial",
+   "alternativas": {
+    "A": "Identificação.",
+    "B": "Preservação.",
+    "C": "Extração de dados.",
+    "D": "Análise.",
+    "E": "Apresentação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 82,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação ao tratamento de incidentes, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) Um incidente de página desfigurada representa grande risco pois envolve uma intrusão de difícil detecção e que pode levar a maiores prejuízos.\n( ) Um incidente de DoS representa um vazamento grave de dados dos usuários, incluindo possivelmente dados de autenticação, o que deve ser prontamente informado aos usuários afetados.\n( ) Ao ocorrer um incidente, o primeiro passo do seu tratamento é a triagem (ou classificação) e eventualmente resulta na notificação do incidente aos interessados.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – F.",
+    "B": "F – F – V.",
+    "C": "V – V – V.",
+    "D": "V – F – V.",
+    "E": "F – V – V."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 83,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Guia de Aperfeiçoamento da Segurança Cibernética para Infraestrutura Crítica publicado pelo NIST provê uma orientação geral para a melhoria da governança de segurança cibernética para organizações que compõem a rede de infraestruturas críticas do país, como geração e distribuição de energia, distribuição de água entre outras.\n\nEsse Guia estabelece níveis de implementação da estrutura de gestão da segurança cibernética, criando uma contextualização geral de como determinada organização trata o risco de segurança cibernética e os seus processos atualmente instalados para o gerenciamento desse risco.\n\nNesse contexto, é correto afirmar que",
+   "alternativas": {
+    "A": "no nível 1 (Parcial), as práticas de gerenciamento de risco já estão consolidadas.",
+    "B": "no nível 2 (Risco Informado), a organização ainda não possui processos estabelecidos para gerenciamento de risco.",
+    "C": "no nível 3 (Reproduzível), as políticas de gerenciamento de risco estão aprovadas e publicadas como Política.",
+    "D": "no nível 4 (Adaptável), a empresa ignora os relatos de novas ameaças, construindo sua própria base de ameaças mais completa.",
+    "E": "no nível 5 (Consolidada), a empresa já se antecipa aos novos riscos, tendo inclusive capacidade de resistir aos Zero Day Attacks."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 86,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Common Vulnerabilities and Exposure CVE-2017-0144 permite que invasores remotos executem códigos arbitrários por meio de uma vulnerabilidade do protocolo de compartilhamento de arquivos de algumas versões do sistema operacional Windows.\n\nAssinale a opção que apresenta o protocolo de compartilhamento utilizado, por padrão, pelos sistemas operacionais Windows vulneráveis e que fora alvo da vulnerabilidade CVE-2017-0144.",
+   "alternativas": {
+    "A": "FTP (File Transfer Protocol).",
+    "B": "SFTP (Secure File Tranfer Protocol).",
+    "C": "SMB (Server Message Block).",
+    "D": "SCP (Secure Copy Protocol).",
+    "E": "NFS (Network File System)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 87,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador de rede deseja realizar a autenticação de usuários que se conectam a uma rede sem fio, do tipo wifi, com o auxílio de um servidor de autenticação.\n\nO protocolo adequado para essa autenticação é",
+   "alternativas": {
+    "A": "IEEE 802.1q",
+    "B": "IEEE 802.15",
+    "C": "IEEE 802.1p",
+    "D": "IEEE 802.11b",
+    "E": "IEEE 802.1x"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 88,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um administrador de rede deseja instalar um servidor Syslog na rede de sua empresa. Esse servidor será protegido por um dispositivo de segurança do tipo firewall. Durante a configuração desse servidor, o administrador de rede optou por utilizar o protocolo sem necessidade de conexão dentre os protocolos TCP e UDP disponíveis.\n\nCom relação ao assunto, avalie as afirmativas a seguir:\n\nI. O firewall deverá permitir que os pacotes do tipo UDP com porta de destinado 514 acessem o servidor Syslog.\nII. O protocolo Syslog possui níveis de severidade de mensagens, que vão de 0 (Emergency) a 7 (Debug).\nIII. O servidor Syslog poderá armazenar mensagens de diversos ativos de rede da empresa.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 89,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A segurança de dados em dispositivos móveis é cada vez mais importante devido ao crescente uso deste tipo de dispositivos para atividades pessoais e profissionais.\n\nCorrelacione as boas práticas ou tecnologias apresentadas a seguir com os respectivos riscos à segurança da informação que elas mitigam neste tipo de dispositivo.\n\n1. Usar senhas fortes e biometria\n2. Realizar atualizações regulares de software\n3. Utilizar antivírus e antimalware\n4. Evitar de usar redes Wi-Fi públicas não seguras\n( ) Correção de vulnerabilidades de segurança conhecidas.\n( ) Proteger contra ameaças conhecidas.\n( ) Protege o acesso ao dispositivo.\n( ) Evita ataques providos por servidores de rede não confiáveis, como DHCP, PROXY etc.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "4 – 2 – 3 – 1.",
+    "C": "1 – 4 – 3 – 2.",
+    "D": "2 – 3 – 1 – 4.",
+    "E": "4 – 3 – 2 – 1."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 93,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Muitos ataques cibernéticos não exploram vulnerabilidades de sites, aplicações ou serviços, mas na verdade exploram a dimensão humana, realizando a chamada engenharia social, para enganar o usuário visando roubar credenciais de acesso, coletar informações, injetar malwares, etc. Um desses ataques utiliza e-mail, SMS ou chamadas telefônicas para atacar uma lista restrita de alvos sobre os quais os criminosos realizaram pesquisa específica para a elaboração do ataque.\n\nO ataque supramencionado é chamado de",
+   "alternativas": {
+    "A": "port scan.",
+    "B": "Advanced Persistent Threat (APT).",
+    "C": "ataques de dicionário.",
+    "D": "DDoS.",
+    "E": "spear phishing."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 96,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Correlacione os modelos de implementação de computação em nuvem e suas respectivas definições, aplicações ou explicações.\n\n1. Nuvem Pública\n2. Nuvem Privada\n3. Nuvem Hibrida\n( ) Os serviços de computação são fornecidos por meio de datacenters corporativos.\n( ) Os serviços de computação são providos tanto por provedores de computação em nuvem terceirizados, como por meio de datacenters corporativos.\n( ) Os serviços de computação são fornecidos por um provedor de nuvem terceirizado e são acessíveis pela internet.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3.",
+    "B": "2 – 3 – 1.",
+    "C": "1 – 3 – 2.",
+    "D": "2 – 1 – 3.",
+    "E": "3 – 2 – 1."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 97,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "SSL (Secure Sockets Layer) e TLS (Transport Layer Security) são protocolos criptográficos fundamentais para a segurança na internet. A confidencialidade, a integridade e a autenticidade são base da segurança da informação.\n\nNeste sentido, correlacione os princípios da confidencialidade, da integridade e da autenticidade com os respectivos protocolos apresentados.\n\n1. Confidencialidade\n2. Integridade\n3. Autenticidade\n( ) SHA (Secure Hash Algorithm)\n( ) PSK (Pre-Shared Key)\n( ) AES (Advanced Encryption Standard)\n( ) RSA (Rivest-Shamir-Adleman)\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 1.",
+    "B": "2 – 1 – 2 – 3.",
+    "C": "3 – 1 – 2 – 1.",
+    "D": "1 – 2 – 3 – 2.",
+    "E": "2 – 3 – 1 – 3."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 100,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O auditor de controle externo Amon foi encarregado de configurar um contêiner para a plataforma Grafana, especializada em análise e visualização de dados. Ele precisa criar e iniciar um novo contêiner Docker a partir da imagem grafana/grafana, executando-o em segundo plano. Além disso, Amon deseja nomear o contêiner como grafanatce e mapear as portas entre o contêiner e o host, onde a porta 3000 do contêiner será mapeada para a porta 8080 do host (sua máquina local).\n\nAssinale a opção que apresenta os comandos que atendem à essas especificações.",
+   "alternativas": {
+    "A": "docker run -d --name=grafanatce -P 8080:3000\n   grafana/grafana",
+    "B": "docker run -d --name= grafanatce -p 3000:8080\n   grafana/grafana",
+    "C": "docker run -D --name= grafanatce -p 3000: 8080\n   grafana/grafana",
+    "D": "docker run -d --name= grafanatce -p 8080:3000\n   grafana/grafana",
+    "E": "docker run -d --name= grafanatce -P 3000:8080\n   grafana/grafana"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  }
+ ]
+}

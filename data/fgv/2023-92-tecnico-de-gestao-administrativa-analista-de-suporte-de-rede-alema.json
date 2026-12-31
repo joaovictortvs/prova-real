@@ -1,0 +1,505 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "ALEMA 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Assembleia Legislativa do Estado do Maranhão",
+   "sigla": "ALEMA",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "MA",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "ALEMA 2023 – Técnico de Gestão Administrativa - Analista de Suporte de Rede",
+  "cargo": "Técnico de Gestão Administrativa - Analista de Suporte de Rede",
+  "ano": 2023,
+  "dataAplicacao": "2023-08-21",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que corresponde ao valor binário resultante da conversão do endereço IP 192.168.10.50:",
+   "alternativas": {
+    "A": "11000010.10101000.00001010.00110010",
+    "B": "11000010.10101010.00001010.00110010",
+    "C": "11000000.10101000.00001010.00110011",
+    "D": "11000000.10101000.00001010.00110010",
+    "E": "11000000.10101010.00001010.00110011"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O prompt de comando (cmd.exe) no sistema operacional Windows (ou superior) é o meio pelo qual podemos executar tarefas sem o uso da interface gráfica.\n\nAssinale o comando utilizado para visualizar as configurações de rede.",
+   "alternativas": {
+    "A": "ifconfig",
+    "B": "netconfig",
+    "C": "format",
+    "D": "systeminfo",
+    "E": "ipconfig"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um analista de suporte realiza a instalação do sistema operacional Windows ou superior, exceto a 11, em um computador com um processador de 64bits e 8Gb de memória RAM; ao fim da instalação notou-se que aproximadamente 4Gb de memória RAM foram reconhecidos pelo sistema operacional, considerando que não há nenhum problema de hardware.\n\nAssinale a opção que indica o procedimento que o analista de suporte deverá fazer para que o sistema operacional reconheça os 8Gb de memória RAM.",
+   "alternativas": {
+    "A": "Instalar novamente o sistema operacional Windows na versão 64 bits.",
+    "B": "Realizar uma atualização do sistema operacional no Windows Update.",
+    "C": "Realizar uma mudança de configuração no BIOS do computador.",
+    "D": "Após uma mudança configuração no BIOS, reinstalar o sistema operacional.",
+    "E": "Retirar a memória excedente para evitar problemas no funcionamento do Windows."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um ambiente computacional com o sistema operacional Linux em funcionamento, a opção que caracteriza corretamente a função do comando sudo é",
+   "alternativas": {
+    "A": "realizar o gerenciamento de permissões de contas de usuário.",
+    "B": "efetuar elevação de privilégios para execução de comandos como super usuário, ou outro usuário.",
+    "C": "remover arquivos de softwares após sua instalação.",
+    "D": "configurar idiomas do teclado após a instalação do sistema operacional.",
+    "E": "buscar atualizações do sistema operacional no repositório de softwares."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto da organização e arquitetura de computadores, está correto somente o que se afirma em",
+   "alternativas": {
+    "A": "a arquitetura von Neumann é baseada no princípio da separação de dados e instruções em duas memórias distintas.",
+    "B": "o protocolo MESI possui quatro estados: Modificada, Escrita, Sincronizada e Inválida.",
+    "C": "a segmentação de instruções ou “pipelining” é uma técnica em que múltiplas instruções são sobrepostas na execução.",
+    "D": "as GPUs (Graphics Processing Units) são exclusivamente utilizadas para processamento gráfico.",
+    "E": "os processadores baseados na arquitetura ARM utilizam o conjunto de instruções CISC (Complete Instruction Set Computer)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto dos dispositivos de armazenamento e sistemas de arquivo, assinale a opção que descreve corretamente a principal vantagem do alinhamento 4k.",
+   "alternativas": {
+    "A": "O alinhamento 4K permite um acesso mais rápido aos dados armazenados, resultando em velocidades de leitura e gravação mais altas.",
+    "B": "O alinhamento 4k aumenta a capacidade de armazenamento dos dispositivos.",
+    "C": "O alinhamento 4K melhora a durabilidade e vida útil das unidades de armazenamento SSD, reduzindo o desgaste durante as operações de leitura e gravação.",
+    "D": "O alinhamento 4K é uma técnica exclusiva dos discos rígidos mecânicos, não sendo aplicável às unidades de armazenamento SSD.",
+    "E": "O alinhamento 4K é uma prática de segurança que protege os dados armazenados em unidades SSD contra acessos não autorizados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere um arquivo de texto chamado \"dados.txt\" com o seguinte conteúdo:\n\nNome: Joselito Idade: 30\nProfissão: Engenheiro Salário: 8000\n\nAssinale o comando que irá procurar pela linha que contém “Salário” e, em seguida, imprimir o valor do salário somado a 1000:",
+   "alternativas": {
+    "A": "awk '/Salário:/ {s = $4} END {print s + 1000}' dados.txt",
+    "B": "awk '/Salário:/ {s = $0} END {print s + 1000}' dados.txt",
+    "C": "awk '/Salário:/ {print $2 + 1000}' dados.txt",
+    "D": "awk '/Salário:/ {print $3 + 1000}' dados.txt",
+    "E": "awk '/Salário:/ {print $4 + 1000}' < dados.txt"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Acerca dos sistemas de numeração, assinale a opção que corresponde ao valor hexadecimal para o número decimal 4096.",
+   "alternativas": {
+    "A": "F100",
+    "B": "F0",
+    "C": "1F0",
+    "D": "1000",
+    "E": "FFF"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A virtualização desempenha um papel fundamental na infraestrutura de TI moderna, oferecendo uma série de benefícios e vantagens. A importância da virtualização reside principalmente na capacidade de otimizar o uso de recursos de hardware, simplificar a administração de sistemas e fornecer maior flexibilidade e escalabilidade.\n\nNesse contexto, assinale a opção que descreve corretamente a diferença entre um hipervisor tipo 1 e um hipervisor tipo 2.",
+   "alternativas": {
+    "A": "Um hipervisor tipo 1 é executado diretamente no hardware físico, enquanto um hipervisor tipo 2 é executado como um aplicativo em cima de um sistema operacional hospedeiro.",
+    "B": "Um hipervisor tipo 2 é executado diretamente no hardware físico, enquanto um hipervisor tipo 1 é executado como um aplicativo em cima de um sistema operacional hospedeiro.",
+    "C": "Um hipervisor tipo 1 é projetado exclusivamente para virtualizar servidores, enquanto um hipervisor tipo 2 é projetado para virtualizar desktops e laptops.",
+    "D": "Um hipervisor tipo 1 suporta apenas virtualização completa, enquanto um hipervisor tipo 2 suporta apenas virtualização parcial.",
+    "E": "Um hipervisor tipo 2 pode suportar paravirtualização enquanto o hipervisor tipo 1 não é capaz."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O RAID (Redundant Array of Independent Disks) é uma tecnologia utilizada para melhorar o desempenho, confiabilidade e capacidade de armazenamento de sistemas de armazenamento de dados.\n\nAssinale a opção que contém o número mínimo de discos necessários para implementar um arranjo RAID 5.",
+   "alternativas": {
+    "A": "1 disco",
+    "B": "2 discos",
+    "C": "3 discos",
+    "D": "4 discos",
+    "E": "5 discos"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O backup é a cópia de segurança dos dados, essencial para proteger informações contra perdas e garantir a recuperação em caso de falhas ou desastres.\n\nNesse contexto, assinale a opção que representa corretamente a política de backup completo.",
+   "alternativas": {
+    "A": "A política de backup completo copia apenas os arquivos modificados desde o último backup incremental.",
+    "B": "A política de backup completo envolve a cópia de todos os dados selecionados em cada execução, independentemente de terem sido modificados ou não.",
+    "C": "A política de backup completo copia apenas os arquivos modificados desde o último backup diferencial.",
+    "D": "A política de backup completo copia apenas os arquivos mais recentes desde o último backup completo.",
+    "E": "A política de backup completo copia apenas os arquivos mais antigos desde o último backup completo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que representa o comando mais adequado para conceder permissão de execução às permissões existentes do arquivo “teste.sh” em um ambiente Linux.",
+   "alternativas": {
+    "A": "chmod +x teste.sh",
+    "B": "chmod 644 teste.sh",
+    "C": "chmod +e teste.sh",
+    "D": "chmod 664 teste.sh",
+    "E": "chmod -c teste.sh"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um endereço IPv6 é formado por oito grupos de quatro dígitos hexadecimais. Com base nessa informação, assinale a opção que indica a quantidade em bits de um endereço IPv6.",
+   "alternativas": {
+    "A": "128 bits",
+    "B": "256 bits",
+    "C": "32 bits",
+    "D": "64 bits",
+    "E": "16 bits"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um administrador de redes trabalha em uma corporação que possui em seu escritório sede, uma rede configurada com endereços IPv4 na sub-rede 192.168.10.0/24, sendo que os endereços 192.168.10.0 e 192.168.10.255 são reservados para identificação da rede e para broadcast, respectivamente.\n\nNesse contexto, a forma correta de fornecer endereços IPv4\ndisponíveis de forma automática aos dispositivos conectados a esta rede é por meio de um servidor:",
+   "alternativas": {
+    "A": "NAT.",
+    "B": "DNS.",
+    "C": "FTP.",
+    "D": "HTTP.",
+    "E": "DHCP."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma corporação possui uma rede local em funcionamento com a faixa de endereços IPv4 192.168.10.0/24 - 192.168.10.255/24, sendo fixado o endereço 192.168.10.1 para o endereço do gateway e servidor DHCP. Um analista de suporte precisa de 5\nendereços de rede desse intervalo para dedicá-los a 3 impressoras de rede e 2 servidores, sendo um servidor de FTP e outro para DNS.\n\nA solução a ser adotada pelo analista de suporte de forma que os endereços IPv4 continuem sendo distribuídos de forma dinâmica é",
+   "alternativas": {
+    "A": "reservar uma faixa de endereços IPv4 com o mínimo de 5\nendereços na configuração do servidor DHCP, com intervalo entre 192.168.10.2/24 e 192.168.10.254/24.",
+    "B": "reservar uma faixa de endereços IPv4 com o mínimo de 6\nendereços na configuração do servidor DHCP, com intervalo entre 192.168.10.0/24 e 192.168.10.255/24.",
+    "C": "não utilizar mais o serviço de DHCP e distribui-los de forma estática.",
+    "D": "reservar uma faixa de endereços IPv4 com o mínimo de 5\nendereços na configuração do servidor DHCP, utilizando somente endereços entre 192.168.10.240/24 e 192.168.10.254/24.",
+    "E": "realizar a instalação e configuração de um servidor NAT para fazer a reserva de 5 endereços IPv4."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O modelo OSI (Open System Interconnection) é um modelo de referência que descreve como os sistemas de rede devem se comunicar entre si. Ele define sete camadas que organizam as diferentes funções de comunicação em uma rede. Sua importância reside em fornecer uma estrutura padronizada que permite a interoperabilidade entre diferentes dispositivos e protocolos, facilitando o desenvolvimento, implementação e solução de problemas em redes de computadores.\n\nNesse contexto, roteadores, hubs e switches são equipamentos que pertencem, respectivamente, às seguintes camadas do modelo OSI:",
+   "alternativas": {
+    "A": "Camada 2, Camada 1, Camada 3.",
+    "B": "Camada 1, Camada 2, Camada 3.",
+    "C": "Camada 2, Camada 3, Camada 1.",
+    "D": "Camada 3, Camada 2, Camada 1.",
+    "E": "Camada 3, Camada 1, Camada 2."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Modelo TCP/IP é um conjunto de protocolos de comunicação usado para interconectar dispositivos em redes de computadores amplamente utilizado. Em comparação com o modelo de referência OSI, o modelo TCP/IP possui apenas 4 camadas.\n\nA camada do modelo TCP/IP que engloba as camadas de sessão, apresentação e aplicação do modelo OSI é a camada",
+   "alternativas": {
+    "A": "enlace.",
+    "B": "transporte.",
+    "C": "rede.",
+    "D": "aplicação.",
+    "E": "internet."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As redes de computadores que possuem uma área geográfica extensa, como países ou até mesmo uma extensão global, são classificadas como",
+   "alternativas": {
+    "A": "LANs.",
+    "B": "WANs.",
+    "C": "PANs.",
+    "D": "MANs.",
+    "E": "SANs."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a norma NBR 14.565, o comprimento máximo admitido para o cabeamento metálico é de",
+   "alternativas": {
+    "A": "100m.",
+    "B": "200m.",
+    "C": "400m.",
+    "D": "90m.",
+    "E": "2000m."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As taxas de transmissão das redes Ethernet, Fast Ethernet e Gigabit Ethernet são, respectivamente,",
+   "alternativas": {
+    "A": "100 Mbps; 1 Gbps; 10 Gbps.",
+    "B": "100 Gbps; 1 Gbps; 100 Gbps.",
+    "C": "10 Mbps; 100 Mbps; 1 Gbps.",
+    "D": "1 Gbps; 10 Gbps; 100 Gbps.",
+    "E": "10 Mbps; 10 Gbps; 10 Gbps."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de roteamento em redes de computadores, assinale a opção que descreve a diferença fundamental entre roteamento estático e roteamento dinâmico.",
+   "alternativas": {
+    "A": "O roteamento estático utiliza tabelas de roteamento atualizadas automaticamente, enquanto o roteamento dinâmico requer atualizações manuais.",
+    "B": "O roteamento estático possui a habilidade de se adaptar dinamicamente às mudanças na topologia da rede, ao passo que o roteamento dinâmico requer uma configuração fixa dos roteadores.",
+    "C": "No roteamento estático, as rotas são configuradas manualmente pelos administradores de rede, enquanto no roteamento dinâmico, as rotas são aprendidas e ajustadas automaticamente por um protocolo de roteamento.",
+    "D": "O roteamento estático utiliza algoritmos de roteamento avançados, enquanto o roteamento dinâmico é baseado em listas de endereços pré-configuradas.",
+    "E": "O roteamento estático é exclusivamente empregado em redes de grande escala, enquanto o roteamento dinâmico é mais adequado para redes de pequena escala com topologia estável."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após configurar o IP 220.42.17.6/29 na interface do seu roteador, juntamente com o gateway padrão (default gateway) configurado como 220.42.17.7, você percebe que o roteador não consegue fazer ping para nenhum dispositivo remoto.\n\nCom base no cenário apresentado, assinale a opção que melhor descreve o que está impedindo o roteador de fazer ping em dispositivos remotos.",
+   "alternativas": {
+    "A": "O endereço IP da interface do roteador está incorreto.",
+    "B": "O endereço IP do gateway padrão (default gateway) não faz parte da mesma sub-rede.",
+    "C": "O endereço de IP do gateway padrão (default gateway) é o endereço de broadcast desta sub-rede.",
+    "D": "O provedor de serviços de internet está bloqueando o tráfego de saída.",
+    "E": "O roteador está com defeito e precisa ser substituído."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "José é administrador de um servidor web Apache e percebeu que os visitantes podem visualizar a lista de diretórios disponíveis ao acessar a URL raiz do site.\n\nCom base nesse contexto, a diretiva do Apache que deve ser configurada para desativar a exibição dos diretórios é:",
+   "alternativas": {
+    "A": "Options +Indexes",
+    "B": "Options -Indexes",
+    "C": "DisableIndexes ON",
+    "D": "DisableIndexes OFF",
+    "E": "DenyIndexes"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que melhor descreve a função principal do protocolo ARP (Address Resolution Protocol) em uma rede de comunicação de dados.",
+   "alternativas": {
+    "A": "Estabelecer conexões seguras entre redes locais (LANs) e redes de longa distância (WANs).",
+    "B": "Gerenciar o tráfego de rede e otimizar o desempenho das transmissões de dados.",
+    "C": "Fornecer serviços de compartilhamento de arquivos e impressoras em uma rede local (LAN).",
+    "D": "Converter endereços IP em endereços físicos (MAC) para possibilitar a comunicação entre dispositivos na mesma rede local (LAN).",
+    "E": "Controlar o acesso à Internet e proteger a rede contra ataques externos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na linguagem de programação HTML 5, o atributo que pode ser incluído no elemento <input> para indicar que o usuário não pode editar o conteúdo deste elemento é:",
+   "alternativas": {
+    "A": "autocomplete=“off”.",
+    "B": "placeholder.",
+    "C": "readonly.",
+    "D": "required.",
+    "E": "size=“0”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  }
+ ]
+}

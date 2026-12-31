@@ -1,0 +1,391 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "DPE-RS 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "sigla": "DPE-RS",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "RS",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "DPE-RS 2023 – Analista - Área de Apoio Especializado - Tecnologia da Informação - Banco de Dados",
+  "cargo": "Analista - Área de Apoio Especializado - Tecnologia da Informação - Banco de Dados",
+  "ano": 2023,
+  "dataAplicacao": "2023-07-09",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na fase de projeto de um banco de dados relacional, é comum que seja construído um modelo E-R, pois isso permite uma compreensão lógica das entidades envolvidas e suas respectivas propriedades.\nUma das vantagens desses modelos é a identificação imediata da lista de:",
+   "alternativas": {
+    "A": "chaves estrangeiras a serem estabelecidas;",
+    "B": "índices auxiliares para as eventuais buscas;",
+    "C": "permissões de acesso a serem concedidas;",
+    "D": "triggers a serem implementados;",
+    "E": "tipos de dados adequados a cada um dos atributos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A primeira forma normal, utilizada no processo de normalização de um banco de dados relacional, estabelece que:",
+   "alternativas": {
+    "A": "não haja linhas duplicadas numa tabela;",
+    "B": "não haja colunas idênticas numa tabela;",
+    "C": "em nenhuma das linhas de uma tabela haja valores múltiplos armazenados na mesma coluna;",
+    "D": "em qualquer tabela deve haver uma coluna que possa ser declarada como chave primária;",
+    "E": "não haja transitividade de dependências funcionais entre as colunas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Modelagem e normalização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Depois de assumir uma função de gestão dos bancos de dados SQL Server, João decidiu levantar os logins correntes na sua instalação.\nPara tanto, com seu login “sa” executou o comando:",
+   "alternativas": {
+    "A": "select * from dba.logins",
+    "B": "select * from information_schema.login",
+    "C": "select * from master..logins",
+    "D": "select * from sys.syslogins",
+    "E": "select * from system"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na criação de um banco de dados no SQL Server há um importante parâmetro a ser definido, denominado Agrupamento (Collation, em inglês), cuja escolha tem impacto, principalmente, nas:",
+   "alternativas": {
+    "A": "ações de autenticação de usuários;",
+    "B": "operações de backup do banco de dados;",
+    "C": "operações de comparação e ordenamento de dados;",
+    "D": "operações de login/logout;",
+    "E": "strings de conexão com instâncias remotas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre a utilização de views, em bancos de dados como MySQL, SQL Server, analise as afirmativas a seguir.\nI. Views servem para construir e armazenar o conteúdo de consultas complexas de uso frequente.\nII. Os principais SGBD não permitem o uso de operações de update/delete sobre views.\nIII. Em geral, as views não podem ser referenciadas na cláusula FROM em outras consultas SQL.\nEstá correto somente o que se afirma em:",
+   "alternativas": {
+    "A": "I;",
+    "B": "II;",
+    "C": "III;",
+    "D": "I e II;",
+    "E": "II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O comando correto de administração numa instalação SQL Server que concede a permissão de execução de uma stored procedure X num esquema (schema) Y para um papel (role) Z é:",
+   "alternativas": {
+    "A": "ALLOW EXECUTE(X) FOR Y.Z;",
+    "B": "CALL EXECUTE_PERMISSION X(Y.X);",
+    "C": "FOR X IN Y ALLOW EXECUTE TO Z;",
+    "D": "GRANT EXECUTE ON OBJECT::Y.X TO Z;",
+    "E": "GRANT USER Z EXEC X UNDER Y."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre o uso do tipo de dados varchar(MAX) na criação de uma tabela relacional, analise as afirmativas a seguir.\nI. Define colunas de caracteres com tamanho fixo, de acordo com o parâmetro MAX estabelecido por ocasião da instalação do SQL Server.\nII. Colunas assim definidas podem ser usadas na chave primária, mas não podem ser especificadas numa chave estrangeira.\nIII. Colunas assim definidas são armazenadas juntamente com as demais colunas da tabela.\nSobre essas afirmativas, é correto afirmar que:",
+   "alternativas": {
+    "A": "nenhuma é verdadeira;",
+    "B": "somente I é verdadeira;",
+    "C": "somente II é verdadeira;",
+    "D": "somente III é verdadeira;",
+    "E": "todas são verdadeiras."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Modelagem e normalização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Num comando de criação de um trigger no MySQL, nas recentes edições, há um conjunto de elementos sintáticos que podem ser utilizados para determinar quando os procedimentos devem ser acionados e quais são esses procedimentos.\nAs possíveis combinações de “quando x procedimento” válidas para triggers de transações são:",
+   "alternativas": {
+    "A": "AFTER/BEFORE combinados com DELETE/INSERT/UPDATE;",
+    "B": "CREATION/REMOTION combinados com READ/WRITE;",
+    "C": "IN/OUT combinados com CREATION/REMOTION;",
+    "D": "INIT/END combinados com INPUT/OUTPUT;",
+    "E": "STARTING/FINISHING combinados com READ/\nREWRITE/WRITE."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o esquema relacional a seguir.\n      create table X1(\n      A1 int not null primary key,\n      B1 int)\n      create table X2(\n      A2 int not null primary key,\n      B2 int)\n      create table X3(\n      A1 int not null unique,\n      A2 int,\n      B3 int,\n      foreign key(A1) references X1(A1),\n      foreign key(A2) references X2(A2)\n      )\nSobre esse esquema, analise as afirmativas a seguir.\nI. Cada elemento de X1 pode estar relacionado, via X3, a zero, um ou mais elementos de X2.\nII. Cada elemento de X1 pode estar relacionado a zero, um ou mais elementos de X3.\nIII. Cada elemento de X2 pode estar relacionado a zero ou apenas um elemento de X3.\nEstá correto somente o que se afirma em:",
+   "alternativas": {
+    "A": "I;",
+    "B": "II;",
+    "C": "III;",
+    "D": "I e II;",
+    "E": "II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Tanto no SQL Server como no MySQL, a aplicação do comando\n                    drop table T\ndestina-se a:",
+   "alternativas": {
+    "A": "remover T;",
+    "B": "remover todos os índices de T;",
+    "C": "colocar T no estado read only;",
+    "D": "recuperar T a partir de arquivos de backup;",
+    "E": "desconectar T do banco de dados atual, e transformá-la numa tabela temporária."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria criou um banco de dados no qual há uma tabela com uma coluna X que não aceita valores nulos. Entretanto, como o sistema que mantém essa tabela é novo, na carga inicial dos dados essa coluna não existe.\nComo Maria não quer abrir mão do impedimento de valores nulos, Maria poderia carregar as linhas incompletas desde que, na coluna X, usasse a cláusula:",
+   "alternativas": {
+    "A": "skip;",
+    "B": "check;",
+    "C": "default;",
+    "D": "float;",
+    "E": "case when ... then ... end."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Júlia é a administradora do banco de dados da empresa KASA, onde será implantado o novo sistema estratégico da empresa, para fornecimento de relatórios gerenciais em tempo real. No sistema antigo, o perfil GERENTE permitia acesso aos dados operacionais, para que eles fossem tratados em planilhas, mas agora os relatórios serão gerados a partir de visualizações específicas, diretamente na nova ferramenta.\nPara impedir o acesso aos dados operacionais e permitir o acesso às novas visualizações, Júlia utilizou, respectivamente, os comandos:",
+   "alternativas": {
+    "A": "Drop e Create;",
+    "B": "Delete e Insert;",
+    "C": "Rollback e Commit;",
+    "D": "Revoke e Grant;",
+    "E": "Alter e Use."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Bancos de dados Big Data podem armazenar petabytes de informações heterogêneas e são caracterizados por:",
+   "alternativas": {
+    "A": "garantirem as operações ACID para controlarem as múltiplas transações concorrentes em tempo real;",
+    "B": "permitirem o armazenamento mono-model para evitar que grandes volumes de dados sejam corrompidos ao serem transferidos pela rede;",
+    "C": "possuírem esquemas não rígidos no qual os dados podem ser armazenados para o esquema ser definido posteriormente e dinamicamente;",
+    "D": "utilizarem linguagem de consulta estruturada para recuperar e processar seus dados com múltiplas consultas concorrentes em grandes volumes de dados;",
+    "E": "armazenarem dados estruturados em tabelas indexadas com esquemas que precisam ser definidos a priori para melhorar o desempenho das consultas complexas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte script de concessão de privilégios em MYSQL:\nCREATE DATABASE db;\nCREATE TABLE db.t1 (c INT);\nINSERT INTO db.t1 VALUES ROW (1);\nCREATE TABLE db.t2 (c INT);\nINSERT INTO db.t2 VALUES ROW (1);\nCREATE USER u1;\nGRANT SELECT, UPDATE ON db.t1 TO u1 WITH GRANT\nOPTION;\nCREATE USER u2;\nGRANT SELECT, INSERT ON db.t2 TO u2;\nCREATE USER u3;\nGRANT ALL ON db.* TO u3;\nREVOKE INSERT ON db.t2 FROM u2;\nApós a execução do script apresentado, é correto afirmar que:",
+   "alternativas": {
+    "A": "os usuários u2 e u3 poderão executar a instrução INSERT INTO db.t2 VALUES ROW (2);",
+    "B": "os usuários u1 e u3 poderão executar a instrução UPDATE db.t2 SET c=2;",
+    "C": "o usuário u2 poderá conceder o privilégio de INSERT para o usuário u1;",
+    "D": "os usuários u1 e u3 poderão executar a instrução DELETE FROM db.t1;",
+    "E": "o usuário u1 poderá conceder o privilégio de UPDATE para o usuário u2."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em banco de dados, uma transação é uma unidade lógica de trabalho. Observe o seguinte script de uma transação implementada no MYSQL:\nCREATE TABLE cliente (id INT, nome CHAR (50),\nINDEX (id));\nSTART TRANSACTION;\nINSERT INTO cliente VALUES (1, 'LUCAS');\nCOMMIT;\nSET autocommit = 0;\nINSERT INTO cliente VALUES (2, 'MARCOS');\nINSERT INTO cliente VALUES (3, 'PAULO');\nUPDATE cliente SET nome='TIAGO' WHERE id=3;\nDELETE FROM cliente WHERE nome='LUCAS';\nROLLBACK;\nSELECT * FROM cliente;\nApós a execução do script apresentado, a consulta retornará as colunas id e nome com os valores:",
+   "alternativas": {
+    "A": "1 LUCAS",
+    "B": "1 LUCAS\n2 MARCOS\n3 PAULO",
+    "C": "1 LUCAS\n2 MARCOS\n3 TIAGO",
+    "D": "2 MARCOS\n3 TIAGO",
+    "E": "null null"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação ao mecanismo de armazenamento, o padrão utilizado no MySQL, que suporta transação segura, compatível com a propriedade ACID (Atomicidade, Consistência, Isolamento e Durabilidade), bloqueio em nível de linha e restrições de integridade referencial, é:",
+   "alternativas": {
+    "A": "MyISAM;",
+    "B": "InnoDB;",
+    "C": "Memory;",
+    "D": "Archive;",
+    "E": "NDB."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere a execução dos seguintes comandos em SQL:\n\nCREATE TABLE vendas (\nid INT UNSIGNED NOT NULL\nAUTO_INCREMENT PRIMARY KEY, dat_venda DATETIME NOT NULL\nDEFAULT CURRENT_TIMESTAMP, vendedor VARCHAR(15) NOT NULL, cliente VARCHAR(15) NOT NULL, uf CHAR(2) NOT NULL DEFAULT 'RJ', produto VARCHAR(15) NOT NULL\nDEFAULT 'PROD1', qtde INT NOT NULL, valor_unitario FLOAT DEFAULT NULL);\nINSERT INTO vendas (\ndat_venda, vendedor, cliente, uf, produto, qtde, valor_unitario) VALUES ('2023-01-01', 'VEND001', 'CLI001', 'SP', 'PROD3', 2, 20);\nINSERT INTO vendas (\ndat_venda, vendedor, cliente, uf, produto, qtde, valor_unitario) VALUES ('2023-01-02', 'VEND001', 'CLI001', 'SP', 'PROD3', 3, 20);\nINSERT INTO vendas (\ndat_venda, vendedor, cliente, uf, produto, qtde, valor_unitario) VALUES ('2023-01-01', 'VEND002', 'CLI002', 'RJ', 'PROD1', 20, 5);\nINSERT INTO vendas (\ndat_venda, vendedor, cliente, uf, produto, qtde, valor_unitario) VALUES ('2023-01-05', 'VEND001', 'CLI001', 'SC', 'PROD3', 2, 20);\nINSERT INTO vendas (\ndat_venda, vendedor, cliente, uf, produto, qtde, valor_unitario) VALUES ('2023-01-06', 'VEND002', 'CLI002', 'MG', 'PROD2', 5, 10);\nINSERT INTO vendas (\ndat_venda, vendedor, cliente, uf, produto, qtde, valor_unitario) VALUES ('2023-01-05', 'VEND003', 'CLI004', 'RJ', 'PROD3', 2, 20);\nINSERT INTO vendas (\ndat_venda, vendedor, cliente, uf, produto, qtde, valor_unitario) VALUES ('2023-01-04', 'VEND003', 'CLI003', 'SC', 'PROD4', 10, 3);\n\nSELECT V1.vendedor, V1.uf, COUNT(*) AS qtde_vendas, SUM(V1.qtde*V1.valor_unitario) AS total_venda, V2.media_venda FROM vendas V1\nINNER JOIN\n(SELECT vendedor, AVG(qtde* valor_unitario) AS media_venda FROM vendas GROUP BY vendedor ) V2\nON V2.vendedor = V1.vendedor WHERE V1.dat_venda BETWEEN '2023-01-01' AND '2023-01-04'\nGROUP BY V1.vendedor, V1.uf HAVING SUM(V1.qtde*V1.valor_unitario) > V2.media_venda ORDER BY V1.vendedor;\n\nApós a execução dos comandos apresentados, a quantidade de linhas que a consulta irá retornar é:",
+   "alternativas": {
+    "A": "2;",
+    "B": "3;",
+    "C": "4;",
+    "D": "6;",
+    "E": "7."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em administração de banco de dados MySQL, os recursos disponíveis para auxiliar na identificação de problemas relacionados à lentidão em um aplicativo são:",
+   "alternativas": {
+    "A": "log de erros (Error log) e esquema de desempenho (performance schema);",
+    "B": "log de consultas lentas (slow query log) e esquema de desempenho (performance schema);",
+    "C": "esquema de desempenho (performance schema) e log binário (binary log);",
+    "D": "declaração GET DIAGNOSTICS e log de consultas lentas (slow query log);",
+    "E": "log binário (binary log) e lista de índices desatualizados."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": "O Brasil perdeu, nos últimos quatro anos, mais de 4,6 milhões de leitores, segundo dados da pesquisa Retratos da Leitura no Brasil. De 2015 para 2019, a porcentagem de leitores no Brasil caiu de 56% para 52%. Já os não leitores, ou seja, brasileiros com mais de 5 anos que não leram nenhum livro, nem mesmo em parte, nos últimos três meses, representam 48% da população, o equivalente a cerca de 93 milhões de um total de 193 milhões de brasileiros.\nAs maiores quedas no percentual de leitores foram observadas entre as pessoas com ensino superior – passando de 82% em 2015 para 68% em 2019 – , e entre os mais ricos. Na classe A, o percentual de leitores passou de 76% para 67%.\nO brasileiro lê, em média, cinco livros por ano, sendo aproximadamente 2,4 livros lidos apenas em parte e, 2,5, inteiros. A Bíblia é apontada como o tipo de livro mais lido pelos entrevistados e também como o mais marcante.\nEsta é a 5ª edição da pesquisa Retratos da Leitura no Brasil, realizada pelo Instituto Pró-Livro em parceria com o Itaú Cultural. Foram feitas 8.076 entrevistas em 208 municípios entre outubro de 2019 e janeiro de 2020. A coleta de dados foi encomendada ao Ibope Inteligência. A pesquisa foi feita antes da pandemia do novo coronavírus, não refletindo, portanto, os impactos da emergência sanitária na leitura no país. (Agência Brasil, 20/04/2023)\nSegundo os jornais, o número de livrarias no país está diminuindo com muita velocidade; os jornais impressos estão sendo substituídos pelos noticiários televisivos e alguns já desapareceram do mercado; as revistas semanais, antigamente tão famosas, sumiram das bancas, e as próprias bancas estão sendo modificadas para minimercados; e as escolas reduziram drasticamente o número de livros para leitura obrigatória. O que está acontecendo com a leitura? Por que diminui tanto o número de leitores? A leitura ainda é uma atividade necessária?\n\nRedija um texto dissertativo-argumentativo sobre o tema – A crise na leitura – em linguagem culta, com no mínimo 20 e no máximo 30 linhas, defendendo suas opiniões com argumentos convincentes.",
+   "enunciado": "No MySQL, o backup lógico guarda as informações representadas como estrutura lógica de banco de dados (CREATE) e conteúdo (INSERT ou arquivos de texto delimitado) em um arquivo. Nesse sentido, o comando que realiza o backup lógico completo de cada banco de dados é:",
+   "alternativas": {
+    "A": "mysqldump -u root -p --all-databases > backup.sql",
+    "B": "mybackup -u root -p --all-databases > backup.sql",
+    "C": "mysqldump -u root -p --backup-all-databases > backup.sql",
+    "D": "mybackup -u root -p --full-backup > backup.sql",
+    "E": "mydump -u root -p --all-databases > backup.sql"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  }
+ ]
+}

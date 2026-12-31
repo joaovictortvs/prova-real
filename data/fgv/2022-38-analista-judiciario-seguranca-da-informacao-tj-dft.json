@@ -1,0 +1,638 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJDFT 2022",
+  "ano": 2022,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça do Distrito Federal e dos Territórios",
+   "sigla": "TJDFT",
+   "categoria": "tribunal",
+   "esfera": "federal",
+   "uf": "DF",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJDFT 2022 – Analista Judiciário - Segurança da Informação",
+  "cargo": "Analista Judiciário - Segurança da Informação",
+  "ano": 2022,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça contratou a empresa Rede X para efetuar a troca dos cabos coaxiais antigos usados no tráfego de rede. A Rede X informou que conseguiria entregar a velocidade de 1 Gigabit por segundo (Gbps) com menor custo utilizando cabos que transmitem a partir da diferença de potencial elétrico e possuem boa imunidade a ruído com um bom desempenho.\n\nPara entregar o serviço, a empresa fará uso de cabo:",
+   "alternativas": {
+    "A": "de condução pela rede elétrica;",
+    "B": "de fibra óptica monomodo;",
+    "C": "de fibra óptica multimodo;",
+    "D": "coaxial categoria 3;",
+    "E": "par trançado categoria 5."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A divisão de conectividade está implementando um novo segmento de rede local para um novo departamento que está sendo criado no Tribunal de Justiça. Durante esse processo foi alocado o endereço 10.9.80.0/20 para a rede do novo departamento.\n\nPara que a divisão de conectividade termine sua tarefa, os endereços do último host válido e seu endereço de broadcast são, respectivamente:",
+   "alternativas": {
+    "A": "10.9.93.254 - 10.9.93.255;",
+    "B": "10.9.94.254 - 10.9.94.255;",
+    "C": "10.9.95.254 - 10.9.95.255;",
+    "D": "10.9.96.254 - 10.9.96.255;",
+    "E": "10.9.97.254 - 10.9.97.255;"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Renan trabalha na infraestrutura de um posto avançado do Tribunal de Justiça do Distrito Federal e precisa efetuar a conexão com a rede local do tribunal. Ao buscar informações sobre as redes, Renan identificou que a arquitetura utilizada é o modelo OSI em ambos os lados, porém os protocolos, endereçamentos e tamanhos de pacotes que trafegam nas redes são diferentes.\n\nPara permitir que essas redes heterogêneas sejam interconectadas, Renan deve tratar essa conexão na camada de:",
+   "alternativas": {
+    "A": "redes;",
+    "B": "enlace;",
+    "C": "física;",
+    "D": "apresentação;",
+    "E": "aplicação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador de rede local do Tribunal de Justiça (TJ) está executando um processo licitatório de forma a obter uma consultoria sobre a arquitetura da sua rede. O objetivo do certame é identificar os problemas existentes na arquitetura em uso e o modelo utilizado. A consultoria notou que o modelo da arquitetura não consegue descrever outra pilha de protocolo senão a existente, não faz distinção entre as camadas físicas e de enlace de dados, e não diferencia claramente os conceitos de serviço, interface e protocolo.\n\nA consultoria identificou que o modelo de rede do TJ é o:",
+   "alternativas": {
+    "A": "TCP/IP;",
+    "B": "OSI;",
+    "C": "bluetooh;",
+    "D": "X.25;",
+    "E": "UDP/IP."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa Velote X foi contratada para mensurar o tráfego e identificar a rede local do Tribunal de Justiça. Na verificação das informações, a contratada identificou um serviço de dados de longo alcance de alta velocidade oferecido por operadoras de longa distância, o qual é projetado para dados. Ela também identificou uma interface de hardware especial usada para conectar computadores à rede, que a rede opera a velocidades superiores a 1 Mbit/s e restringe cada pacote para conter até 9.188 bytes de dados.\n\nA conclusão chegada pela contratada é a de que a rede é uma wan do tipo:",
+   "alternativas": {
+    "A": "ATM (Assynchronous Transfer Mode);",
+    "B": "frame relay;",
+    "C": "SMDS (Switched Multimegabit Data Service);",
+    "D": "X.25;",
+    "E": "ISDN (Integrated Services Digital Network)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Kátia é uma web designer contratada para fazer uma página web para o Tribunal de Justiça. Ela fará uso do protocolo HTTP, pois este é um protocolo da camada de aplicação, o qual executa sob o TCP e associado à web. As operações nesse protocolo são chamadas de métodos. Kátia, então, testa o envio da página pelo servidor, cria uma coleção de páginas web em um servidor remoto e instrui o servidor a enviar de volta a solicitação.\n\nPara implementar a página web, Kátia deve usar, respectivamente, os métodos:",
+   "alternativas": {
+    "A": "POST, HEAD, DELETE;",
+    "B": "GET, CONNECT, TRACE;",
+    "C": "PUT, CONNECT, OPTIONS;",
+    "D": "POST, HEAD, OPTIONS;",
+    "E": "GET, PUT, TRACE."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O site do Tribunal de Justiça está na fase de pré-produção, ou seja, faltam apenas pequenos ajustes para disponibilizá-lo. Durante os últimos testes foi verificado que não estava conseguindo cadastrar o serviço de DNS para o site, pois o tráfego do protocolo UDP estava com alguns problemas.\n\nPara que o protocolo funcione corretamente, a equipe de rede deve implementar a funcionalidade de:",
+   "alternativas": {
+    "A": "envio de uma quantidade de mensagens maior que o TCP;",
+    "B": "checksum do cabeçalho, dos dados e de um pseudocabeçalho conceituais do IP;",
+    "C": "controle de congestionamento a partir do protocolo de janela deslizante;",
+    "D": "controle de retransmissão utilizando o jitter em sua verificação;",
+    "E": "controle de fluxo para que não haja a perda de pacotes e que, caso ocorra, solicite a retransmissão."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após ser aceita em uma licitação do Tribunal de Justiça, a empresa Seg X foi contratada para implementar a segurança na rede sem fio existente. A empresa identificou que a rede sem fio utilizava o padrão 802.11 com o protocolo WPA2 (wi-fi Protected Access 2) e forneceu, como solução, a utilização do protocolo de segurança CCMP (Counter Mode with Cipher Block Chaining Message Authentication Code Protocol).\n\nA partir do uso do protocolo CCMP, a rede do Tribunal de Justiça obterá:",
+   "alternativas": {
+    "A": "criptografia com AES com bloco e chave de 128 bits e garantia de integridade com o modo de encadeamento de blocos de cifras;",
+    "B": "codificação de dados por confidencialidade, realizando um XOR com a saída de um fluxo de cifras;",
+    "C": "verificação de integridade das mensagens baseada em um CRC de 32 bits;",
+    "D": "criptografia com 3DES com chave de 128 bits e autenticação a partir do código de autenticação de mensagens;",
+    "E": "criptografia com o DES com chave de 56 bits no modo de operação ECB (Eletronic Code Book)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça está mudando a sua sede para um novo endereço. Nesse processo, a equipe de redes está distribuindo os endereços IPs de forma que fiquem com a mesma quantidade por departamento. Foi fornecido o endereço 10.210.114.0/20 para a nova sede.\n\nPara cumprir seu objetivo e atender aos 16 departamentos, a equipe de redes necessita da máscara:",
+   "alternativas": {
+    "A": "255.255.254.0;",
+    "B": "255.255.255.128;",
+    "C": "255.255.252.0;",
+    "D": "255.255.255.192;",
+    "E": "255.255.255.0."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa World Coorp está com problemas de alocação de endereços IPs em sua rede local. A intenção é reduzir o número de IPs sendo utilizado e a técnica selecionada foi o NAT (Network Address Translation). Isso permite que uma máquina da rede local tenha um endereço privado, também conhecido como não roteável que, ao sair para a Internet, deve ser convertido para um endereço roteável.\n\nPara que a empresa possa utilizar o NAT, a faixa de endereços da rede interna deve ser:",
+   "alternativas": {
+    "A": "127.0.0.1/16;",
+    "B": "169.254.0.0/16;",
+    "C": "186.45.123.69/24;",
+    "D": "192.168.0.0/16;",
+    "E": "198.133.219.25/24."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Marina recebeu uma ligação de um suposto funcionário que dizia estar fazendo uma pesquisa sanitária sobre uma pandemia. Marina passou suas informações pessoais e profissionais, que permitiram ao falso funcionário acessar um sistema com suas credenciais.\n\nA técnica empregada pelo falso funcionário para conseguir as informações de Marina é:",
+   "alternativas": {
+    "A": "poisoning;",
+    "B": "flooding;",
+    "C": "engenharia social;",
+    "D": "suborno;",
+    "E": "sniffer."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Carlos recebeu um e-mail que parecia pertencer ao seu banco e, sem perceber, baixou e instalou um software malicioso no seu computador. A partir desse software, um criminoso cibernético passou a ter o controle do computador de Carlos.\n\nO software malicioso instalado no computador de Carlos é:",
+   "alternativas": {
+    "A": "phishing;",
+    "B": "DoS;",
+    "C": "ransomware;",
+    "D": "rootkit;",
+    "E": "sandbox."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os analistas de segurança da informação estão pesquisando como mitigar riscos e monitorar ameaças que podem surgir no futuro.\n\nNo modelo de ameaças STRIDE, a ameaça que tenta violar o princípio da confidencialidade é:",
+   "alternativas": {
+    "A": "spoofing;",
+    "B": "tampering;",
+    "C": "repudiation;",
+    "D": "information disclosure;",
+    "E": "elevation of privilege."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Marcelo está elaborando a política de segurança em seu órgão e incluiu orientações sobre criação de senhas fortes para acesso aos sistemas, principalmente aqueles acessados pela internet. A orientação do Marcelo visa proteger seus usuários contra ataques de hackers que utilizam software automático para descobrir senhas fracas.\n\nA técnica para obtenção de senhas da qual Marcelo está tentando proteger seus usuários é:",
+   "alternativas": {
+    "A": "man-in-the-middle;",
+    "B": "brute force;",
+    "C": "backdoors;",
+    "D": "session hijacking;",
+    "E": "XSS."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um novo sistema operacional foi instalado nos servidores de um Centro de Dados, e a equipe de segurança recebeu a informação de que o novo sistema pode ter uma vulnerabilidade dia-zero. As vulnerabilidades dia-zero são perigosas porque são desconhecidas e suas correções ainda não foram produzidas. Durante o período de espera pela correção, os usuários ficam sujeitos às tentativas de explorações dessas vulnerabilidades pelos hackers.\n\nUma das formas utilizadas pelos hackers para a descoberta das vulnerabilidades dia-zero é o fuzzing, cujo processo de funcionamento consiste em:",
+   "alternativas": {
+    "A": "inserir muitos dados em intervalos diferentes e verificar como um programa responde;",
+    "B": "adaptar vulnerabilidades anteriores a novos programas;",
+    "C": "roubar a identidade de um desenvolvedor para ter acesso ao código-fonte do programa;",
+    "D": "confundir um roteador a fim de se passar por um ativo da rede;",
+    "E": "enviar um código malicioso através de uma porta aberta na aplicação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ameaças persistentes avançadas (APT) utilizam múltiplos vetores de ataque em explorações personalizadas e complexas. A principal característica desse tipo de ameaça é a persistência de forma oculta por um longo período de tempo, com o objetivo de exfiltrar dados ou conduzir interrupção sustentada das operações de negócios de um alvo.\n\nPode ser considerada uma técnica de persistência:",
+   "alternativas": {
+    "A": "Criar uma conta;",
+    "B": "Alternate Data Streams (ADS);",
+    "C": "Exploit;",
+    "D": "Program packing;",
+    "E": "Codificação de dados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de segurança de um órgão público detectou em seus sistemas de monitoramento a seguinte requisição em direção a um site do órgão:\n\nhttp://www.site.gov.br/index.php?username=1'%20or%20'1'%20 =%20'1'))/*&amp;password=t&$t3.\n\nO tipo e a técnica de ataque detectados são, respectivamente:",
+   "alternativas": {
+    "A": "HTML injection, com o objetivo de alterar a página de login;",
+    "B": "SQL injection, com o objetivo de bypassar a página de login;",
+    "C": "SQL injection, com o objetivo de forçar o banco de dados a gerar um erro;",
+    "D": "Command injection, com o objetivo de realizar a execução de código na página de login;",
+    "E": "Command injection, com o objetivo de forçar o banco de dados a gerar um erro."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de segurança de um órgão público foi designada para realizar testes de penetração no âmbito do Tribunal de Justiça do Distrito Federal e dos Territórios. Como parte da etapa de coleta de informações, a seguinte busca foi realizada em fontes abertas https://www.google.com/search?q=site:tjdft.jus.br.\n\nA requisição retornará páginas:",
+   "alternativas": {
+    "A": "que contêm o link tjdft.jus.br;",
+    "B": "com a url tjdft.jus.br;",
+    "C": "que contêm endereços de e-mail tjdft.jus.br;",
+    "D": "que contêm o título tjdft.jus.br;",
+    "E": "dentro do domínio tjdft.jus.br."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de segurança de um órgão público designada para realizar testes de penetração conseguiu obter um arquivo de senhas pré-computadas em seus hashes correspondentes de um servidor de banco de dados.\n\nO tipo de ataque mais efetivo para descobrir as senhas a partir desses hashes é o:",
+   "alternativas": {
+    "A": "Pass the hash;",
+    "B": "Rainbow Table;",
+    "C": "Ataque de força bruta;",
+    "D": "Hashcat;",
+    "E": "Password Spraying."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de Tecnologia da Informação (TI) de um órgão público recebeu uma solicitação para implementar um backup de uma máquina virtual hospedada em seu cluster de virtualização. O cliente solicitou que fossem realizadas cópias diárias dos dados alterados em relação ao último backup completo da pasta\n/importante.\nO tipo de backup a ser implementado pela equipe de TI para atender a solicitação do cliente é:",
+   "alternativas": {
+    "A": "imagem da máquina virtual;",
+    "B": "diferencial;",
+    "C": "completo;",
+    "D": "incremental;",
+    "E": "offline."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão do Poder Judiciário está realizando a análise de impacto em seu negócio, identificando os efeitos de uma interrupção das suas atividades, a fim de subsidiar o seu processo de gestão de continuidade de negócios.\nUma das atividades a ser executada pelo órgão durante o seu processo de análise de impacto de negócio é:",
+   "alternativas": {
+    "A": "identificar as atividades internas de seus colaboradores, desconsiderando os relacionamentos com os fornecedores;",
+    "B": "identificar os requisitos para continuar e recuperar as atividades priorizadas dentro do prazo e na capacidade aceitável;",
+    "C": "implementar e manter uma estrutura de respostas que permita aviso e comunicação oportuna às partes do órgão atingido pela disrupção;",
+    "D": "identificar o período máximo tolerável de disrupção para as atividades do órgão;",
+    "E": "estabelecer prazo padrão para recuperação das atividades identificadas na análise."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão público que possui instalações em vários estados do Brasil instituiu a sua Equipe de Tratamento e Resposta a Incidentes (ETIR), de acordo com Norma Complementar nº 05/IN01/DSIC/GSIPR, para gerenciar e tratar seus incidentes de segurança da informação. O órgão implementou a sua estrutura da seguinte forma: estabeleceu uma ETIR central que funciona na sede do órgão em Brasília e várias ETIRs secundárias distribuídas nas outras instalações dos órgãos nos outros estados. A ETIR principal define as estratégias, gerencia os serviços ofertados, centraliza os incidentes ocorridos e é responsável pela comunicação com o CTIR Gov, enquanto as secundárias implementam as estratégias e atuam dentro do escopo de seus estados, notificando seus incidentes sempre à ETIR principal.\n\nO modelo de ETIR implementado pelo órgão é:",
+   "alternativas": {
+    "A": "1 – utilizando a equipe de tecnologia da informação;",
+    "B": "2 – centralizado;",
+    "C": "3 – descentralizado;",
+    "D": "4 – combinado ou misto;",
+    "E": "5 – distribuído."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Comitê de Segurança Cibernética do Poder Judiciário instituiu o Protocolo de Prevenção a Incidentes Cibernéticos do Poder Judiciário (PPINC-PJ) com diretrizes para a prevenção a incidentes cibernéticos em seu mais alto nível. O PPINC-PJ baseia-se em um conjunto de boas práticas de segurança cibernéticas para melhor detectar, conter e eliminar ataques cibernéticos, minimizando eventuais impactos na operação das atividades dos órgãos.\n\nDe acordo com o Anexo I, da Portaria CNJ nº 162/2021, o princípio crítico da PPINC-PJ que tem foco na formação, na revisão de controles/acessos, nos processos e na disseminação da cultura de segurança cibernética é:",
+   "alternativas": {
+    "A": "priorização;",
+    "B": "diagnóstico contínuo;",
+    "C": "formação, capacitação e conscientização;",
+    "D": "automação;",
+    "E": "resiliência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador de redes de um órgão público implementou uma ferramenta para registrar os eventos (logs) críticos de seus sistemas e ativos, coletando-os e gerenciando-os de forma centralizada. A ferramenta é baseada no padrão Syslog, em conformidade com a RFC 5424 (The Syslog Protocol).\n\nConsiderando as especificações técnicas da RFC 5424 para o protocolo Syslog, a ferramenta para registro de logs atende o requisito:",
+   "alternativas": {
+    "A": "arquitetura em 2 camadas: conteúdo e aplicação;",
+    "B": "entrega confiável de mensagens baseada no protocolo de transporte TCP;",
+    "C": "envio de mensagens Syslog dos dispositivos (originator) para mais de um coletor;",
+    "D": "originator, relay e collector não podendo operar no mesmo servidor por questão de segurança;",
+    "E": "as mensagens Syslog são informativas, não possuindo níveis diferentes de severidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Empresas privadas e órgãos públicos vêm adequando seus processos de coleta, armazenamento e manipulação dos dados pessoais a fim de operarem em conformidade com os requisitos legais da Lei Geral de Proteção de Dados (LGPD). A LGPD define vários agentes com distintas responsabilidades para o tratamento dos dados pessoais. O titular do dado pessoal tem assegurado direitos diante desses agentes para garantir que seus dados sejam tratados corretamente enquanto se mantiver a necessidade de seu tratamento. De acordo com a LGPD e os “Guias operacionais para adequação à LGPD da Secretaria de Governo Digital”, o titular de dados pode solicitar alguns direitos sobre seus dados pessoais à administração pública.\n\nUm dos direitos do titular dos dados relacionado no Art. 18 da Lei, cujas instruções encontram-se no Guia de Boas Práticas relacionado à Lei Geral de Proteção de Dados é:",
+   "alternativas": {
+    "A": "tratamento de seus dados para fins exclusivos de segurança do Estado;",
+    "B": "transferência da titularidade de seus dados de saúde para seu médico;",
+    "C": "dessensibilização de seus dados pessoais sensíveis para igualar o tratamento de seus dados pessoais;",
+    "D": "anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto na LGPD;",
+    "E": "transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro por transferência de sede organizacional."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação às ações de hardening de ambiente Linux, analise as afirmativas a seguir.\n\nI. AppArmor é um conjunto de patches no kernel do Linux para aprimorar a sua segurança, e não faz uso do framework Linux Security Module (LSM).\n\nII. O uso de SELinux aumenta consideravelmente a segurança de um ambiente Linux, mas o ambiente final continua sendo baseado em um sistema de controle discricionário.\n\nIII. A habilitação do Kernel Page-Table Isolation (KPTI) para hardening do Linux permite a mitigação da exploração das vulnerabilidades conhecidas como Meltdown e Spectre.\n\nEstá correto somente o que se afirma em:",
+   "alternativas": {
+    "A": "I;",
+    "B": "II;",
+    "C": "III;",
+    "D": "I e II;",
+    "E": "I e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um ataque perigoso para aplicações web é o clickjacking, uma técnica maliciosa que induz o usuário a clicar em algo diferente do que ele enxerga, potencialmente podendo causar ações indesejadas ou revelar informações confidenciais.\n\nUma forma de a aplicação web tentar evitar que esse ataque ocorra é pelo uso do(a):",
+   "alternativas": {
+    "A": "extensão Expect-CT;",
+    "B": "cabeçalho X-Frame-Options;",
+    "C": "protocolo Strict-Transport-Security;",
+    "D": "atributo Secure em cookies;",
+    "E": "cabeçalho X-Xss-Protection."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com os princípios que norteiam o COBIT 2019, um sistema de governança de tecnologia de informação empresarial deve:",
+   "alternativas": {
+    "A": "unificar as estruturas de governança e gestão para evitar responsabilidades divididas entre diferentes colaboradores;",
+    "B": "concentrar-se apenas nas funções de TI para garantir que cumpram seus deveres e atendam as áreas de negócio;",
+    "C": "ser estático e imutável, visto que mudanças na estratégia tecnológica da empresa são previsíveis;",
+    "D": "satisfazer as necessidades dos stakeholders e gerar valor a partir do uso da informação e da tecnologia;",
+    "E": "seguir as práticas do framework de referência, sem modificações em função de peculiaridades de cada empresa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A prática do ITIL versão 4 que tem por objetivo minimizar o impacto negativo de uma interrupção não planejada de um serviço, restaurando a operação normal do serviço o mais rápido possível, é o gerenciamento de:",
+   "alternativas": {
+    "A": "ativos;",
+    "B": "configuração;",
+    "C": "incidentes;",
+    "D": "release;",
+    "E": "risco."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João administra uma rede de computadores com muitos sistemas de informação cujas operações são de acesso restrito, pois contém informações confidenciais. Nos últimos meses, João recebeu diversos relatos de ataques de keylogger e screenlog. Diante desse cenário, João deve proteger a sua rede de ataques do tipo:",
+   "alternativas": {
+    "A": "worm;",
+    "B": "spyware;",
+    "C": "botnet;",
+    "D": "zumbi;",
+    "E": "remote access trojan."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a composição da ANPD (Autoridade Nacional de Proteção de Dados) prevista na LGPD (Lei Geral de Proteção de Dados Pessoais), disseminar o conhecimento sobre a proteção de dados pessoais e da privacidade à população é uma atribuição do(a):",
+   "alternativas": {
+    "A": "Conselho Diretor;",
+    "B": "Unidades especializadas;",
+    "C": "Unidades administrativas;",
+    "D": "Coordenação-Geral de Administração;",
+    "E": "Conselho Nacional de Proteção de Dados Pessoais e da Privacidade."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com o Art. 37 da LGPD (Lei Geral de Proteção de Dados Pessoais), as operações de tratamento realizadas nos dados pessoais devem ser registradas. Para isso, o controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem.\n\nO registro das operações é realizado por meio do:",
+   "alternativas": {
+    "A": "inventário de dados pessoais;",
+    "B": "catálogo de base de dados;",
+    "C": "relatório de impacto à proteção de dados pessoais;",
+    "D": "serviços notariais e de registro;",
+    "E": "termo de consentimento."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

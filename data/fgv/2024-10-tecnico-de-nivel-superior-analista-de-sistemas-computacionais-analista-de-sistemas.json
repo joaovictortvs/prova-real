@@ -1,0 +1,752 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-MS 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Mato Grosso do Sul",
+   "sigla": "TJ-MS",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "MS",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-MS 2024 – Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Sistemas",
+  "cargo": "Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Sistemas",
+  "ano": 2024,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a Portaria nº 2.100, de 04.08.2021, a Secretaria do Tribunal de Justiça do Estado de Mato Grosso do Sul tem por finalidade realizar os serviços auxiliares indispensáveis ao pleno desempenho das atividades jurisdicionais e administrativas do órgão de cúpula do Poder Judiciário. A referida Secretaria é integrada pela Presidência, Vice-Presidência, Corregedoria Geral de Justiça e Conselho Superior da Magistratura.\n\nÀ luz do mencionado ato normativo, é correto afirmar que está na estrutura da Presidência:",
+   "alternativas": {
+    "A": "o Departamento de Precatórios;",
+    "B": "o Núcleo de Monitoramento do Perfil de Demandas;",
+    "C": "o Núcleo de Repercussão Geral e Recursos Repetitivos;",
+    "D": "o Conselho de Supervisão dos Juizados Especiais;",
+    "E": "o Núcleo Permanente de Métodos Consensuais de Solução de Conflitos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MS",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Marcelino foi aprovado no concurso de Técnico Judiciário do Tribunal de Justiça do Estado do Mato Grosso do Sul, de modo que, no ato da posse, firmou compromisso de cumprimento das normas de conduta ética.\n\nÀ luz do Código de Ética dos Servidores do Poder Judiciário do Estado de Mato Grosso do Sul (Resolução nº 252, de 21.07.2021), é correto afirmar que ele assumiu o compromisso de:",
+   "alternativas": {
+    "A": "atuar com assertividade e apreço pela verdade, salvo se tal atuação for contrária à pessoa interessada ou à administração;",
+    "B": "manifestar-se em nome do Poder Judiciário de Mato Grosso do Sul, mesmo que sem permissão da autoridade competente;",
+    "C": "evitar assumir posição de intransigência, respeitando os posicionamentos e as ideias divergentes, sem prejuízo do dever de representar contra irregularidades;",
+    "D": "buscar o desenvolvimento profissional e a aplicação das inovações surgidas na área de sua atuação, evitando, contudo, disseminar no ambiente de trabalho informações e conhecimentos obtidos em razão de treinamentos ou de exercício profissional;",
+    "E": "observar os princípios e normas estabelecidos no aludido Código no âmbito de sua atuação funcional, de modo que não precisa atentar para tanto em sua atuação particular, ainda que isso possa comprometer o exercício de suas atribuições."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MS",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As autoridades competentes no âmbito do Poder Judiciário do Estado de Mato Grosso do Sul estão analisando a viabilidade de criação, elevação, rebaixamento e extinção de comarcas.\n\nNesse contexto, considerando o disposto no Código de Organização e Divisão Judiciárias (Lei nº 1.511/1994), é correto afirmar que é requisito essencial para a criação e instalação de uma nova comarca:",
+   "alternativas": {
+    "A": "extensão territorial mínima de oitocentos quilômetros quadrados;",
+    "B": "mínimo de cinco mil eleitores inscritos;",
+    "C": "movimento forense não inferior a quatrocentos feitos judiciais;",
+    "D": "população mínima de cinquenta mil habitantes;",
+    "E": "trezentas casas na sede, pelo menos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MS",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Diante da notícia acerca da reformulação de determinada carreira no âmbito do Poder Judiciário do Estado de Mato Grosso do Sul, Nayara ficou muito preocupada com a sua situação funcional, considerando ser servidora estável de um dos cargos que devem ser extintos.\n\nEm razão disso, Nayara passou a perquirir as normas do Estatuto dos Servidores Públicos do Poder Judiciário do Estado de Mato Grosso do Sul (Lei nº 3.310, de 14.12.2006) acerca do tema, vindo a concluir corretamente que a extinção do cargo por ela ocupado:",
+   "alternativas": {
+    "A": "deverá importar em sua exoneração, pois ela não cometeu qualquer falta funcional que pudesse ensejar a sua demissão;",
+    "B": "não poderá importar em sua disponibilidade, por essa se tratar de penalidade aplicável a servidor que cometeu falta funcional;",
+    "C": "deverá importar em seu aproveitamento em cargo ou padrão superior ao que ocupava anteriormente;",
+    "D": "poderá importar em seu aproveitamento, sendo viável que esse se dê em cargo de padrão inferior ao que ocupava, situação em que ela terá direito à diferença salarial correspondente;",
+    "E": "poderá importar em sua disponibilidade, com a mesma remuneração que percebia, independentemente de seu tempo de contribuição para a aposentadoria."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MS",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joyce, estagiária junto ao Poder Judiciário do Estado de Mato Grosso do Sul, perguntou a Mariana, servidora ocupante exclusivamente de cargo em comissão, que trabalha no mesmo órgão, sobre a possibilidade de receber brindes e presentes no exercício de sua atividade.\n\nDiante dessa situação hipotética, à luz do disposto na Portaria nº\n2.121, de 08.11.2021, Mariana respondeu corretamente que:",
+   "alternativas": {
+    "A": "a vedação relacionada ao recebimento de brindes e presentes não se aplica aos estagiários, enquanto colaboradores do Poder Judiciário de Mato Grosso do Sul;",
+    "B": "é vedado o recebimento de quaisquer brindes ou presentes, ainda que não tenham valor comercial ou que sejam distribuídos por entidades sem fins lucrativos a título de divulgação;",
+    "C": "é vedado o recebimento de brindes ou presentes, mas, caso não seja possível a devolução sem custos para o recebedor ou constrangimento perante a pessoa concedente, é necessário comunicar o fato aos órgãos competentes, para promover a doação para entidades sem fins lucrativos;",
+    "D": "a vedação de recebimento de brindes ou presentes não se aplica àqueles que forem distribuídos por entidade de qualquer natureza por ocasião de eventos especiais ou datas comemorativas, desde que não ultrapassem o valor de 1 (um)\nsalário-mínimo;",
+    "E": "é vedado o recebimento de brindes ou presentes, mas, se por qualquer razão, esses não puderem ser recusados, o fato deve ser comunicado ao gestor da unidade ou comitê de compliance, a fim de que sejam adotadas as providências pertinentes para tanto."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MS",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um analista do TJMS está atualmente engajado na elaboração de um sistema de criptografia. Esse sistema é notável por sua utilização de representações de dados em binário, hexadecimal e decimal, juntamente com a implementação de operações de aritmética computacional. Ao conduzir um teste, o analista identificou um padrão específico para a codificação de mensagens, descrito da seguinte forma:\n\n1. inicialmente, um número na forma decimal é convertido para sua equivalência binária;\n\n2. posteriormente, esse número binário é transformado para o formato hexadecimal;\n\n3. como etapa final, adiciona-se 17 (em decimal) ao resultado hexadecimal obtido.\n\nConsiderando o número decimal de partida como 254, e levando em conta as transformações para binário e depois para hexadecimal, seguidas pela adição antes da última etapa, o resultado final encontrado pelo analista é:",
+   "alternativas": {
+    "A": "0x11B;",
+    "B": "0x10F;",
+    "C": "0x121;",
+    "D": "0x117;",
+    "E": "0x10A."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Adam está avaliando a implementação de um novo Sistema Operacional (SO) para aprimorar a infraestrutura tecnológica do sistema judiciário. Ele precisa escolher um sistema que ofereça robustez em termos de gerenciamento de memória e processos, além de suportar multitarefa eficiente.\n\nConsiderando esses requisitos, o tipo de SO que Adam deve escolher é o:",
+   "alternativas": {
+    "A": "em lote, que executa tarefas em sequência sem intervenção do usuário;",
+    "B": "de tempo real, que garante a execução de tarefas críticas dentro de um prazo específico;",
+    "C": "multithreads, focado na execução de uma tarefa por vez e com processador escalar;",
+    "D": "multiusuário e multitarefa, capaz de gerenciar eficientemente múltiplas tarefas e usuários simultaneamente;",
+    "E": "de rede, projetado principalmente para facilitar o compartilhamento de recursos em uma rede."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Zudinha está engajada na tarefa de otimizar um sistema operacional para aprimorar seu desempenho global. Com o intuito de alcançar esse objetivo, ela opta pela implementação de estratégias de multiprocessamento. Apoiada em seu profundo conhecimento sobre multiprocessamento simétrico (SMP) e assimétrico (AMP), Zudinha elabora uma proposta que prevê a alocação equânime de cargas de trabalho entre os processadores disponíveis no sistema.\n\nConsiderando a abordagem de Zudinha, o multiprocessamento utilizado é o:",
+   "alternativas": {
+    "A": "assimétrico, pois distribui tarefas de forma desigual entre os processadores;",
+    "B": "simétrico, pois divide tarefas igualmente entre todos os processadores;",
+    "C": "assimétrico, pois utiliza um processador mestre para controlar os processadores escravos;",
+    "D": "simétrico, pois utiliza um único processador para todas as tarefas;",
+    "E": "assimétrico, pois promove a utilização de múltiplos processadores operando de forma cooperativa, sem designar um processador mestre."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analisando os processos de negócio do TJMS, o analista Fausto verificou que alguns fluxos são compostos por atividades executadas por diferentes unidades organizacionais. Para automatizar esses fluxos de trabalho, Fausto começou a modelar o respectivo sistema de informação.\n\nUtilizando o Diagrama de Atividades da UML para modelar as atividades, particionando em grupos representando as diferentes unidades organizacionais, Fausto deve usar um(a):",
+   "alternativas": {
+    "A": "Join;",
+    "B": "Fork;",
+    "C": "Swimlane;",
+    "D": "Decision Node;",
+    "E": "Control Flow."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os seguintes números serão inseridos, nessa ordem, em uma árvore AVL: 3, 13, 17, 23, 7, 9, 21, 25, 2.\n\nO quinto elemento da árvore a ser visitado, quando é realizada uma busca em pré-ordem, é o número:",
+   "alternativas": {
+    "A": "2;",
+    "B": "9;",
+    "C": "13;",
+    "D": "17;",
+    "E": "25."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere a seguinte função na linguagem Java:\n\npublic static int funcao(int x, int y) {\n\nif (y == 0)\n\nreturn x;\n\nelse\n\nreturn funcao(y, x % y);\n\n}\n\nO retorno da chamada funcao(49, 72) é:",
+   "alternativas": {
+    "A": "1;",
+    "B": "2;",
+    "C": "3;",
+    "D": "7;",
+    "E": "9."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma estrutura de seleção realiza o teste lógico da expressão C = not(A and not(B)) or (A and B).\n\nSendo A e B expressões lógicas, a expressão equivalente a C é:",
+   "alternativas": {
+    "A": "(A or not(B));",
+    "B": "(A and not(B));",
+    "C": "(not(A) and B);",
+    "D": "(not(A) or not(B));",
+    "E": "not(A and not(B))."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No sistema operacional Ubuntu, Antônio, analista do TJ-MS, deseja alterar o proprietário da pasta “novo_sistema” e de todos os seus arquivos para o usuário “root”, assim como mudar o grupo da pasta e dos arquivos para “www-data”.\n\nSupondo que ele já esteja com o prompt na pasta adequada, Antônio executa o comando:",
+   "alternativas": {
+    "A": "sudo chown -r root:www-data novo_sistema;",
+    "B": "sudo chown -R root:www-data novo_sistema;",
+    "C": "sudo chown -R www-data:root novo_sistema;",
+    "D": "sudo chowner -r root:www-data novo_sistema;",
+    "E": "sudo chowner -R root:www-data novo_sistema."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A testabilidade é um fator importante para o desenvolvimento e a implementação de um software. Uma característica de um software testável é que os estados do software devem ser visíveis e podem ser consultados durante a execução.\n\nEssa característica é chamada de:",
+   "alternativas": {
+    "A": "compreensibilidade;",
+    "B": "controlabilidade;",
+    "C": "estabilidade;",
+    "D": "observabilidade;",
+    "E": "operabilidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um servidor web Apache, o administrador de um host virtual, cujo conteúdo está no diretório “/var/www/html/meusistema/”, utiliza o e-mail admin@meusistema.com.br. O host virtual serve de conteúdo para o domínio meusistema.com.br.\n\nNo arquivo de configuração do host virtual, essas informações são definidas a partir dos seguintes parâmetros:",
+   "alternativas": {
+    "A": "EmailAdmin admin@meusistema.com.br DocumentRoot /var/www/html/meusistema/\nServerName meusistema.com.br;",
+    "B": "EmailAdmin admin@meusistema.com.br DirectoryRoot /var/www/html/meusistema/\nDomainName meusistema.com.br;",
+    "C": "ServerAdmin admin@meusistema.com.br DirectoryRoot /var/www/html/meusistema/\nServerName meusistema.com.br;",
+    "D": "ServerAdmin admin@meusistema.com.br DocumentRoot /var/www/html/meusistema/\nDomainName meusistema.com.br;",
+    "E": "ServerAdmin admin@meusistema.com.br DocumentRoot /var/www/html/meusistema/\nServerName meusistema.com.br."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No framework Spring MVC, o tipo de bean especial no WebApplicationContext que tem o objetivo de auxiliar o DispatcherServlet a invocar um manipulador mapeado para uma solicitação é o:",
+   "alternativas": {
+    "A": "FlashMapManager;",
+    "B": "HandlerAdapter;",
+    "C": "HandlerMapping;",
+    "D": "LocaleResolver;",
+    "E": "MultipartResolver."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Luana criou o aplicativo JustNotifica, para dispositivos Android. Em horários determinados, o aplicativo envia notificações locais ao usuário por meio de alarms do Android.\nCaso o dispositivo seja reiniciado, o aplicativo reagenda o envio das notificações locais de forma transparente ao usuário.\n\nA fim de automatizar o reagendamento de alarms logo após o reinício do dispositivo, o JustNotifica deve possuir a seguinte permissão do Android:",
+   "alternativas": {
+    "A": "QUICKBOOT_POWERON;",
+    "B": "ACTION_BOOT_COMPLETED;",
+    "C": "LOCKED_BOOT_COMPLETED;",
+    "D": "RECEIVE_BOOT_COMPLETED;",
+    "E": "ACTION_LOCKED_BOOT_COMPLETED."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista José desenvolveu a versão para iOS do aplicativo JustNotifica. Mediante o uso do recurso Universal Link do iOS, ele implementou o caso de uso no qual o JustNotifica é acionado por outros aplicativos de forma direta.\n\nAo ser acionado por meio de um Universal Link, o JustNotifica deve receber do iOS um objeto do tipo:",
+   "alternativas": {
+    "A": "UIApplication;",
+    "B": "NSUserActivity;",
+    "C": "NSURLQueryItem;",
+    "D": "NSURLComponents;",
+    "E": "UIUserActivityRestoring."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Laura está configurando o log de um servidor Tomcat.\nEla optou por utilizar a implementação de log padrão do Tomcat, que é baseada em loggers e handlers. Optou ainda por concentrar toda a configuração no arquivo global de configuração de log. Os requisitos de log passados para a analista exigem que determinada classe de handler apresente duas instâncias com configurações diferentes.\n\nPara configurar de forma distinta dois handlers de uma mesma classe, Laura deve:",
+   "alternativas": {
+    "A": "habilitar o atributo global useParentHandlers;",
+    "B": "adicionar aos nomes dos handlers o prefixo “multi”;",
+    "C": "adicionar ao nome de cada handler um prefixo diferente;",
+    "D": "definir em cada handler um valor diferente para o atributo level;",
+    "E": "definir em cada handler um valor diferente para o atributo prefix."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Lucas está desenvolvendo o sistema orientado a objeto JustiSul. Em determinado módulo do JustiSul, o sistema instancia um objeto da classe Terceirizado de forma dinâmica, em tempo de execução, por meio da interface I3rd. A classe Terceirizado pertence a uma biblioteca proprietária externa, de forma que o JustiSul conhece apenas a especificação de I3rd, e não a de Terceirizado. Dentro de outro módulo, o sistema precisa instanciar um segundo objeto Terceirizado. Devido ao alto custo de uma nova inicialização dinâmica, Lucas optou por chamar o método cp3rd do objeto Terceirizado já criado. O cp3rd, declarado em I3rd e implementado na classe Terceirizado, retorna uma nova instância da classe, com um estado idêntico ao do objeto chamador.\n\nAo permitir a criação de novas instâncias pelo método cp3rd de uma instância existente, Terceirizado implementa o padrão de projeto:",
+   "alternativas": {
+    "A": "builder;",
+    "B": "singleton;",
+    "C": "prototype;",
+    "D": "factory method;",
+    "E": "abstract factory."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista José administra o Docker Swarm do TJMS. José adicionou ao Swarm um novo elemento, do tipo declarativo, que especifica uma determinada imagem de container e os comandos que devem ser executados ao instanciar a imagem.\n\nJosé adicionou ao Swarm um novo:",
+   "alternativas": {
+    "A": "env;",
+    "B": "task;",
+    "C": "node;",
+    "D": "replica;",
+    "E": "service."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Fábio administra os servidores web do TJMS. Utilizando o nginx, Fábio configurou um balanceamento de carga entre os servidores web serv1, serv2 e serv3. O balanceamento foi configurado para operar de forma a não depender de atributos dos clientes ou de métricas dinâmicas dos servidores. A cada quatro requisições feitas via nginx, duas seguem para o serv2, uma segue para o serv1 e outra segue para o serv3.\n\nPara aplicar o comportamento especificado, Fábio utilizou como base o seguinte método de balanceamento de carga do nginx:",
+   "alternativas": {
+    "A": "ip-hash;",
+    "B": "random;",
+    "C": "round-robin;",
+    "D": "generic-hash;",
+    "E": "least-connected."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A DeSoftware é uma organização que tem buscado a melhoria de seus processos atinentes à gerência e desenvolvimento de projetos de software. Recentemente, essa organização estabeleceu e institucionalizou seus processos de gerência de projetos e engenharia de requisitos, além do processo organizacional de gerência de configuração.\n\nAssim, com base no Modelo de Referência do MPS.BR, após a avaliação por instituição autorizada, a DeSoftware poderá alcançar, no máximo, o nível:",
+   "alternativas": {
+    "A": "G - parcialmente gerenciado;",
+    "B": "F - parcialmente definido;",
+    "C": "E - gerenciado e definido;",
+    "D": "D - totalmente gerenciado;",
+    "E": "C - totalmente definido."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O sistema Web SouDIGITAL está sendo medido por meio da Análise de Pontos de Função (APF). O SouDIGITAL possui funcionalidades de cadastro que armazenam dados em quatro Arquivos Lógicos Internos (ALI) distintos. O sistema possibilita que todos os dados cadastrados sejam apresentados ao usuário, diretamente na sua interface, a título de conferência, a partir da seleção de um conjunto de critérios de busca informados pelos usuários autorizados.\n\nCom base na APF, a funcionalidade que apresenta todos os dados cadastrados para conferência deve ser contada como:",
+   "alternativas": {
+    "A": "duas Consultas Externas (CE) e duas Saídas Externas (SE);",
+    "B": "quatro Consultas Externas (CE);",
+    "C": "quatro Saídas Externas (SE);",
+    "D": "uma Consulta Externa (CE);",
+    "E": "uma Saída Externa (SE)."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O e-MAG (Modelo de Acessibilidade em Governo Eletrônico) recomenda que links adjacentes sejam separados por mais do que simples espaços para que não fiquem confusos, em especial para usuários que utilizam leitor de tela.\n\nO trecho de código que gera um resultado aderente à recomendação supracitada, de modo a ser lido corretamente por um leitor de tela, é:",
+   "alternativas": {
+    "A": "<table><th>menu</th>\n<tr><a href=\"https://www.m1.com/pt-br/menu1\">menu 1</a></tr>\n<tr><a href=\"https://www.m2.com/pt-br/menu2\">menu 2</a></tr>\n<tr><a href=\"https://www.m3.com/pt-br/menu3\">menu 3</a></tr>\n</table>",
+    "B": "<p id=\"menu\">\n<a href=\"https://www.m1.com/pt-br/menu1\">Menu 1</a> <a href=\"https://www.m2.com/pt-br/menu2\">Menu 2</a> <a href=\"https://www.m3.com/pt-br/menu3\">Menu 3</a> </p>",
+    "C": "<tr id=\"menu\">\n<td><a href=\"https://www.m1.com/pt-br/menu1\">Menu 1</a></td>\n<td><a href=\"https://www.m2.com/pt-br/menu2\">Menu 2</a></td>\n<td><a href=\"https://www.m3.com/pt-br/menu3\">Menu 3</a></td>\n</tr>",
+    "D": "<div class=\"menu\">\n<ul>\n<li><a href=\"https://www.m1.com/pt-br/menu1\">Menu 1</a></li>\n<li><a href=\"https://www.m2.com/pt-br/menu2\">Menu 2</a></li>\n<li><a href=\"https://www.m3.com/pt-br/menu3\">Menu 3</a></li>\n</ul>\n</div>",
+    "E": "<label for=\"menu\">menu</label>\n<select id=\"menu\">\n<option value=<a href=\"https://www.m1.com/pt-br/menu1\">Menu 1</a></option>\n<option value=<a href=\"https://www.m2.com/pt-br/menu2\">Menu 2</a></option>\n<option value=<a href=\"https://www.m3.com/pt-br/menu3\">Menu 3</a></option>\n</select>"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao prover um serviço público por meio eletrônico, deve-se considerar que o público-alvo são cidadãos com diferentes vivências. Nesse sentido, a Cartilha de Usabilidade dos Padrões Web em Governo Eletrônico propõe uma série de diretrizes de usabilidade.\n\nUma recomendação a ser seguida para atender à diretriz \"contexto e navegação\" está relacionada à:",
+   "alternativas": {
+    "A": "apresentação de uma ferramenta de busca na página principal do site;",
+    "B": "indicação de páginas “em construção” como forma de informação para futuros serviços aos cidadãos;",
+    "C": "abertura de nova janela a partir de links que levem a formulários para entrada de dados;",
+    "D": "apresentação com destaque de números de protocolos para serviços solicitados de modo que o cidadão faça sua própria cópia para futuras interações de acompanhamento;",
+    "E": "apresentação dos resultados de buscas para que eles considerem as palavras-chave mais frequentes colocadas pelos cidadãos, mesmo que essas palavras não pertençam à terminologia oficial da instituição."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O patrocinador de um projeto de alta complexidade determinou ao gerente que, além das áreas de conhecimento em gerenciamento de projetos, previstas no PMBOK 6ª Edição, empregue áreas de conhecimento adicionais, que são exigidas em virtude das necessidades específicas do projeto.\n\nNesse cenário, e de acordo como PMBOK 6ª edição, o gerente do projeto deve:",
+   "alternativas": {
+    "A": "acatar a determinação do patrocinador, mas informar que não há necessidade, pois as áreas de conhecimento previstas são muito abrangentes;",
+    "B": "acatar a determinação do patrocinador, pois as necessidades de um projeto específico podem exigir uma ou mais áreas de conhecimento adicionais;",
+    "C": "não aceitar a determinação do patrocinador e informar que todas as 10 áreas de conhecimento em gerenciamento de projetos devem ser utilizadas, sem supressões ou adições;",
+    "D": "não aceitar a determinação do patrocinador, pois as áreas de conhecimento somente podem ser suprimidas, desde que em projetos mais simples e nunca adicionadas;",
+    "E": "acatar a determinação do patrocinador, pois as áreas de conhecimento em gerenciamento de projetos são somente uma referência e poucos projetos as utilizam."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "Durante o desenvolvimento de um sistema de gestão de estoque para uma empresa de varejo, o desenvolvedor se depara com uma situação desafiadora. O sistema deve garantir que os produtos em estoque nunca tenham uma quantidade negativa, pois isso pode causar problemas sérios de integridade de dados e impactar as operações da empresa. No entanto, enquanto revisava o código do procedimento PL/SQL responsável por atualizar a quantidade de produtos em estoque após uma venda, o desenvolvedor percebeu que não havia tratamento de exceções para o caso em que a quantidade vendida fosse maior que a quantidade disponível em estoque. Diante dessa situação, o desenvolvedor precisa criar uma exceção específica, associá-la a um código de erro personalizado e garantir que o sistema use a nova exceção criada.\n\nPara atingir esse objetivo, o desenvolvedor deverá:",
+   "alternativas": {
+    "A": "definir uma variável do tipo EXCEPTION, associar um código de erro específico à exceção usando PRAGMA\nEXCEPTION_INIT e usar RAISE para lançar a exceção personalizada no procedimento PL/SQL;",
+    "B": "utilizar uma declaração EXCEPTION para definir a exceção personalizada e associar um código de erro específico diretamente no RAISE, dentro do procedimento PL/SQL;",
+    "C": "utilizar uma declaração EXCEPTION para definir a exceção personalizada e lançar a exceção diretamente no procedimento PL/SQL, sem associar um código de erro específico;",
+    "D": "utilizar uma declaração EXCEPTION para definir a exceção personalizada e associar um código de erro específico usando PRAGMA EXCEPTION_INIT, mas não utilizar RAISE no procedimento PL/SQL;",
+    "E": "usar as exceções embutidas já fornecidas pelo Oracle, o que torna desnecessário criar uma exceção personalizada."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "Carlos, analista de sistemas, servidor do TJMS, foi designado para integrar a equipe de planejamento da contratação, cujo objetivo é a contratação de uma ferramenta de low code para o desenvolvimento de sistemas na linguagem PHP.\n\nNa condição de integrante técnico dessa equipe, Carlos será responsável pelo conjunto de:",
+   "alternativas": {
+    "A": "especificações funcionais de negócio e técnicas necessárias para se definir a solução de tecnologia da informação e comunicação a ser contratada;",
+    "B": "requisitos relevantes, vinculados aos objetivos de negócio e ligados diretamente às reais necessidades dos usuários finais, que deverão compor a solução desejada;",
+    "C": "todos os artefatos e documentos produzidos durante todo o ciclo de vida de uma contratação de solução de tecnologia da informação e comunicação;",
+    "D": "orientações administrativas a serem sugeridas para a contratação da solução de tecnologia da informação e comunicação;",
+    "E": "requisitos tecnológicos a serem observados na contratação da solução de tecnologia da informação e comunicação, necessários para garantir o pleno atendimento das funcionalidades requeridas pela Área Demandante."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "A Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) visa a integrar todos os tribunais brasileiros, de acordo com a política pública para a governança e gestão de processo judicial eletrônico, instituída pela Resolução CNJ nº 335/2020.\n\nUm dos objetivos da PDPJ-Br é:",
+   "alternativas": {
+    "A": "instituir plataforma única para publicação e disponibilização de aplicações, microsserviços e modelos de inteligência artificial (I.A.), por meio de computação em nuvem;",
+    "B": "integrar e consolidar os principais sistemas eletrônicos do Judiciário brasileiro em um ambiente padronizado e distribuído entre os tribunais para assegurar a alta disponibilidade dos sistemas;",
+    "C": "funcionar como modelo de convergência para o provimento de um repositório de soluções que estará disponível para uso por todos os sistemas de processo judicial eletrônico do Poder Judiciário brasileiro;",
+    "D": "padronizar a contratação de qualquer novo sistema, módulo ou funcionalidade privados que cause dependência tecnológica do respectivo fornecedor, permitindo o compartilhamento da solução na PDPJ-Br;",
+    "E": "reduzir a taxa de congestionamento dos processos e significativa melhora na qualidade dos serviços prestados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "A Estratégia Nacional de Segurança da Informação e Cibernética do Poder Judiciário (ENSEC-PJ) tem o objetivo de aprimorar o nível de maturidade em segurança cibernética nos órgãos do Poder Judiciário.\n\nConforme estabelecido na ENSEC-PJ, é um objetivo da Rede de Cooperação do Judiciário na área de segurança cibernética:",
+   "alternativas": {
+    "A": "promover ações de capacitação e profissionalização dos recursos humanos em temas relacionados à segurança da informação;",
+    "B": "promover troca de informações e experiências com os comitês gestores de segurança da informação dos outros Poderes e com a sociedade;",
+    "C": "fortalecer o Centro de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos (CPTRIC-PJ) do Conselho Nacional de Justiça;",
+    "D": "consolidar e analisar os resultados dos trabalhos de auditoria sobre a gestão da segurança da informação;",
+    "E": "elaborar e implementar programas sobre segurança da informação destinados à conscientização e à capacitação dos servidores do Poder Judiciário."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "A Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) tem como principal objetivo incentivar o desenvolvimento colaborativo entre os tribunais, preservando os sistemas públicos em produção, mas consolidando pragmaticamente a política para a gestão e expansão do Processo Judicial Eletrônico – PJe.\n\nOs serviços e aplicações integrados à Plataforma que implementam as funcionalidades essenciais básicas para um sistema de processo judicial de tramitação eletrônica, bem como os serviços necessários à integração, à coreografia e à interoperabilidade entre os serviços e soluções que compõem a Plataforma, são classificados como serviços:",
+   "alternativas": {
+    "A": "de nuvem;",
+    "B": "de comunidade externa;",
+    "C": "de integração;",
+    "D": "negocial;",
+    "E": "estruturantes."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "João foi acusado, pelo Ministério Público, da prática de crime contra o patrimônio, sendo-lhe aplicada pena restritiva de direitos, além da imposição do dever de reparar o dano que causara. Pouco após o trânsito em julgado da sentença penal condenatória, João faleceu sem deixar patrimônio para os seus dois filhos.\n\nÀ luz da sistemática constitucional, é correto afirmar que os dois filhos de João:",
+   "alternativas": {
+    "A": "devem cumprir a pena restritiva de direitos, além de ressarcir o dano;",
+    "B": "devem apenas ressarcir o dano, sem cumprir a pena restritiva de direitos;",
+    "C": "devem cumprir apenas a pena restritiva de direitos, sem ressarcir o dano;",
+    "D": "não devem nem cumprir a pena restritiva de direitos nem ressarcir o dano;",
+    "E": "não devem cumprir a pena restritiva de direitos, e somente devem ressarcir o valor principal do dano, sem juros."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "No processo de registro de candidaturas para determinada eleição, foi identificado que: (I) João não preencheu as condições de elegibilidade exigidas; (II) Maria foi alcançada por uma causa de inelegibilidade; e (III) Ana estava com os seus direitos políticos suspensos.\n\nNa situação descrita na narrativa, é correto afirmar que:",
+   "alternativas": {
+    "A": "em I, a cidadania está ineficaz;",
+    "B": "em todas as situações, a cidadania foi afetada apenas em sua acepção ativa;",
+    "C": "tanto em I como em II, a cidadania foi afetada em suas acepções ativa e passiva;",
+    "D": "em III, a cidadania foi afetada tanto em sua acepção ativa como em sua acepção passiva;",
+    "E": "em III, foi reconhecida a perda de nacionalidade, que comprometeu o alistamento eleitoral."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "Determinada temática está sujeita à competência legislativa concorrente da União, dos estados e do Distrito Federal. Ao realizar essa constatação, Ana, deputada estadual que pretendia apresentar uma proposição legislativa sobre a referida temática, concluiu corretamente que:",
+   "alternativas": {
+    "A": "as normas específicas editadas pelo estado preponderam sobre as normas nacionais editadas pela União;",
+    "B": "os municípios não podem incursionar na temática, mesmo para suplementar normas da União ou do estado;",
+    "C": "os entes federativos podem legislar livremente sobre a temática, que irá viger no respectivo nível federativo;",
+    "D": "a superveniência de norma geral da União, que colida com norma estadual, não revoga esta última, apenas suspende a sua eficácia;",
+    "E": "as normas gerais editadas pelo estado devem ser observadas pelos municípios situados em seu território, mas são preteridas pelas normas gerais da União."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "No âmbito do município Alfa, estavam sendo realizados estudos visando à reforma administrativa municipal, sendo aventadas três possibilidades: (I) criar órgãos públicos despersonalizados, com competência para atuar em certas áreas; (II) ampliar o número de entes da Administração Pública indireta; e (III) criar novas secretarias municipais.\n\nAs possibilidades alvitradas nos itens I a III devem ser classificadas como exemplos, em ordem, de:",
+   "alternativas": {
+    "A": "unipessoalidade, desconcentração e descentralização;",
+    "B": "desconcentração, descentralização e desconcentração;",
+    "C": "desconcentração, multipessoalidade e despersonalização política;",
+    "D": "descentralização, desconcentração e multipessoalidade personalizada;",
+    "E": "multipessoalidade despersonalizada, descentralização e despersonalização política."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "Ana, servidora pública ocupante de cargo de provimento efetivo no âmbito do Poder Judiciário do Estado de Mato Grosso do Sul, foi acometida de grave patologia e, em consequência, aposentada por incapacidade para o trabalho. Algum tempo depois, perícia médica atestou a plena recuperação de Ana, que estaria apta a exercer as mesmas funções que exercia anteriormente.\n\nNesse caso, é correto afirmar que:",
+   "alternativas": {
+    "A": "Ana foi regularmente aposentada, daí decorrendo o ato jurídico perfeito, com a definitividade do ato de aposentadoria;",
+    "B": "é hipótese de aproveitamento de Ana, caso haja vaga e a aposentadoria tenha ocorrido há menos de cinco anos;",
+    "C": "ocorrerá a reversão de Ana, considerando a insubsistência dos motivos determinantes da aposentadoria;",
+    "D": "Ana será readaptada, considerando a alteração da situação fática que motivou a sua aposentadoria;",
+    "E": "Ana será reconduzida ao cargo ocupado em momento anterior à aposentadoria."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": "idFuncionario SERIAL PRIMARY KEY, nome VARCHAR (100) NOT NULL, cargo VARCHAR (100), idSupervisor INT NOT NULL, FOREIGN KEY (idSupervisor) REFERENCES Funcionario (idFuncionario));",
+   "enunciado": "Marta, servidora ocupante de cargo de provimento efetivo no estado Alfa, estava conduzindo o veículo da repartição quando, agindo com imperícia, ingressou em local proibido e atropelou Ana.\n\nConsiderando os balizamentos oferecidos pela narrativa, é correto afirmar, caso Ana almeje ingressar com a ação cabível para a reparação dos danos, que:",
+   "alternativas": {
+    "A": "apenas o estado Alfa deve ser responsabilizado, devendo ser provada a culpa de Marta;",
+    "B": "somente Marta pode ser responsabilizada, considerando o caráter culposo de sua conduta;",
+    "C": "o estado Alfa e Marta devem ser solidariamente responsabilizados, sendo exigida a prova da culpa desta última;",
+    "D": "pode-se optar pela responsabilização do estado Alfa ou de Marta, devendo ser demonstrada a culpa desta última no exercício funcional;",
+    "E": "apenas o estado Alfa deve ser responsabilizado, independente da demonstração da culpa de Marta, cabendo ação regressiva contra esta última."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

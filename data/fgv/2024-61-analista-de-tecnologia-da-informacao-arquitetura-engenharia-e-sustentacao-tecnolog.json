@@ -1,0 +1,486 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "Dataprev 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Empresa de Tecnologia e Informações da Previdência",
+   "sigla": "Dataprev",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "Dataprev 2024 – Analista de Tecnologia da Informação - Arquitetura, Engenharia e Sustentação Tecnológica",
+  "cargo": "Analista de Tecnologia da Informação - Arquitetura, Engenharia e Sustentação Tecnológica",
+  "ano": 2024,
+  "dataAplicacao": "2024-11-17",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre topologias de redes de computadores, assinale a opção indica uma escolha topológica que apresenta como desvantagem a possibilidade de indisponibilidade de toda a rede, na hipótese de falha de uma estação crítica.",
+   "alternativas": {
+    "A": "Barra.",
+    "B": "Concorrente.",
+    "C": "Paralela.",
+    "D": "Estrela.",
+    "E": "Totalmente ligada."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Protocolo de Transferência de Arquivos (FTP) é um dos métodos amplamente utilizados para transferir arquivos entre dispositivos em uma rede.\n\nO protocolo FTP apresenta diversas características listadas a seguir, exceto uma. Assinale-a.",
+   "alternativas": {
+    "A": "Implementar o modelo cliente-servidor.",
+    "B": "Inserir endereços IP no corpo do pacote para uso do receptor.",
+    "C": "Oferecer confidencialidade no envio de informações.",
+    "D": "Ser derivado do protocolo HTTPS.",
+    "E": "Utilizar duas portas para estabelecer a comunicação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O padrão IEEE 802.11a é utilizado em ambientes que demandam redes sem fio de alto desempenho, como empresas e indústrias. Ele é útil em locais onde há muitos dispositivos conectados ao mesmo tempo, garantindo uma conexão estável e rápida.\n\nSobre o padrão IEEE 802.11a, observa-se como uma de suas características",
+   "alternativas": {
+    "A": "apresentar um alcance maior que o método IEEE 802.11b.",
+    "B": "experimentar mais interferência na banda de 5 GHz.",
+    "C": "montar um quadro que dispensa bits de sincronização.",
+    "D": "operar em taxas mais lentas que o método IEEE 802.11b.",
+    "E": "utilizar multiplexação que resiste a degradações do sinal sem fio."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O projeto de redes locais virtuais (VLANs – Virtual LANs) envolve um conjunto de questões de projeto, tendo em vista a sua definição e operação.\n\nNesse contexto, uma possível solução para uma questão arquitetural é conhecida como “trucking”, que trata",
+   "alternativas": {
+    "A": "da alocação de canal dinâmico.",
+    "B": "do aprendizado reverso.",
+    "C": "da interconexão de VLANs.",
+    "D": "da ocorrência de loops.",
+    "E": "do salto de frequência."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do sistema gerenciador de banco de dados PostgreSQL, versão 16.4, a função da visão pg_stat_slru é a de fornecer informações sobre o funcionamento",
+   "alternativas": {
+    "A": "da atividade de prefetching durante o processo de recuperação de um banco de dados.",
+    "B": "da atividade de uma componente que garante a durabilidade e a consistência dos dados.",
+    "C": "das conexões ativas no banco de dados, monitorando detalhes nas conexões entre o cliente e o servidor.",
+    "D": "das estruturas de armazenamento usadas para gerenciar tabelas de controle de transações.",
+    "E": "do uso de entrada e saída de disco para todas as sequências de números únicos do banco de dados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os sistemas de bancos de dados são fundamentados por um conjunto de conceitos básicos que orientam as decisões de sua construção.\n\nNesse contexto, é correto afirmar que",
+   "alternativas": {
+    "A": "a independência de dados é definida como a possibilidade de modificação do esquema de um nível da arquitetura de três esquemas, sem alterar o esquema do nível mais alto adjacente.",
+    "B": "esquema de um banco de dados representa o conjunto de tuplas existentes em um determinado instante.",
+    "C": "metadados refere-se à capacidade de generalização de um conjunto de dados que possuem características similares.",
+    "D": "o modelo de banco de dados de um sistema gerenciador representa o número máximo de usuários suportados pelo sistema.",
+    "E": "o nível lógico de usuário da arquitetura de três esquemas descreve a estrutura completa do banco de dados para uma comunidade de usuários.\nATENÇÃO:"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "É correto afirmar que Gherkin é uma linguagem",
+   "alternativas": {
+    "A": "de programação, muito utilizada quando se deseja alto desempenho.",
+    "B": "de automação de testes, muito utilizada com a técnica de Test Driven Development.",
+    "C": "utilizada para validar a prototipação do comportamento do usuário.",
+    "D": "de domínio para descrever o comportamento do software de maneira legível.",
+    "E": "de programação utilizada para implementação de Behavior Driven Development, garantindo que as funcionalidades do software estejam adequadas ao requisito."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando as afirmativas a seguir, assinale a opção que indica aquelas que descrevem as vantagens da prototipação.\n\nI. Prototipação permite que as partes interessadas tenham uma visão clara do produto final antes do início do desenvolvimento.\nII. A prototipação ajuda a identificar problemas de usabilidade no início do processo de design.\nIII. A prototipação garante que o produto final será desenvolvido sem precisar de ajustes ou correções.\nIV. A prototipação permite que funcionalidades sejam testadas de forma incremental antes da implementação completa.\nV. A prototipação elimina a necessidade de revisões ou alterações posteriores no ciclo de desenvolvimento.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, III e IV.",
+    "B": "II, IV e V.",
+    "C": "I, II e IV.",
+    "D": "II, III e V.",
+    "E": "Todas estão corretas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um ambiente de rede de computadores, no qual se deseja trabalhar com virtualização, há a necessidade de se instalar no hardware físico um software para abstrair os recursos da máquina, visando disponibilizar esse ambiente virtual.\n\nEsse tipo de software é o",
+   "alternativas": {
+    "A": "automatizador.",
+    "B": "controlador.",
+    "C": "hipervisor.",
+    "D": "manipulador.",
+    "E": "radiador."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma empresa, está se iniciando a prática de IaC (Infraestrutura como Código em português). No caso dessa empresa, está sendo utilizada, para esse IaC, uma abordagem imperativa.\n\nIsso significa que",
+   "alternativas": {
+    "A": "definem-se os estados desejados do sistema, com uma lista dos recursos necessários e todas propriedades que eles devem assumir.",
+    "B": "definem-se os comandos específicos e necessários para atingir a configuração desejada, executando esses comandos em uma ordem fixa e própria.",
+    "C": "quando forem executadas alterações no estado desejado do sistema, uma ferramenta vai identificá-las, assumi-las e aplicá-las.",
+    "D": "vai ser mantida uma lista do estado atual dos objetos do sistema, de modo a simplificar a gerência e controle das ações de desativação da infraestrutura.",
+    "E": "o conjunto total de comandos IaC de uma ferramenta será inserido no sistema e essa ferramenta irá escolher dinamicamente quais serão executados para configurar o sistema."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma empresa de TI, instalou-se o VMware Cloud Director voltado para suporte a um tipo de rede dessa arquitetura denominada Rede Externa.\n\nO suporte para esse tipo de rede oferece como característica",
+   "alternativas": {
+    "A": "conectar vários tipos de centro de dados com um ambiente NSX.",
+    "B": "gerenciar um conjunto de máquinas virtuais da empresa, de modo que elas possam verificar o estado uma da outra e permitir troca de mensagens.",
+    "C": "gerenciar uma rede lógica com base em um grupo de portas do vSphere, sendo que somente administradores do sistema podem criar esse tipo de rede.",
+    "D": "permitir que todas as máquinas virtuais da empresa possam se conectar a um centro de dados único, verificando cada usuário conectado.",
+    "E": "permitir acesso a vários tipos de aplicações virtuais, desde que seja possível estabelecer comunicação via IPv6 entre eles e que essa rede virtual não possa ser acessada por usuários não autorizados pela empresa."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um ambiente de rede de computadores foi instalado o Harbor para proteger os artefatos através de políticas e controle de acesso baseado em função. Para atender essa característica, é necessário que se gerencie as imagens que vão conter todos os binários e dependências das aplicações.\n\nO Harbor cumpre essa função porque ele funciona como um",
+   "alternativas": {
+    "A": "easy Yaml configuration.",
+    "B": "multi-container manager.",
+    "C": "orchestration compose.",
+    "D": "registry open source.",
+    "E": "virtual program Installer."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na Lei nº 13.709/2018 (LGPD – Lei Geral de Proteção de Dados Pessoais), os dados sensíveis recebem uma proteção especial devido à sua natureza mais delicada, que pode expor os titulares a discriminações ou violações graves de direitos. A proteção desses dados visa assegurar maior segurança e privacidade aos indivíduos.\n\nNo âmbito da LGPD, considera-se um exemplo de dado pessoal sensível de uma pessoa física o",
+   "alternativas": {
+    "A": "dado biométrico.",
+    "B": "endereço IP de computador pessoal.",
+    "C": "nome social da pessoa física.",
+    "D": "número de telefone.",
+    "E": "número do cadastro de pessoas físicas (CPF)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A criptografia simétrica, ou criptografia convencional, apresenta elementos fundamentais em seu modelo.\n\nNesse contexto, um esquema de criptografia simétrica apresenta como componente, exceto",
+   "alternativas": {
+    "A": "algoritmo de criptografia.",
+    "B": "chave secreta.",
+    "C": "criptoanálise.",
+    "D": "texto cifrado.",
+    "E": "texto claro."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A certificação digital é um mecanismo essencial para garantir a segurança em transações eletrônicas. Através da certificação, é possível garantir a identidade das partes envolvidas e assegurar a integridade das informações trocadas, evitando fraudes e falsificações.\n\nAssim, as certificações digitais",
+   "alternativas": {
+    "A": "equivalem a assinaturas digitalizadas.",
+    "B": "permitem seu uso apenas durante o prazo de validade.",
+    "C": "pertencem ao Comitê Gestor da ICP-Brasil e à Autoridade Certificadora.",
+    "D": "são definidas como serviço público, de responsabilidade do governo.",
+    "E": "tornam sigiloso o documento eletrônico assinado."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Lei Geral de Proteção de Dados – LGPD (Lei nº 13.709/2018), em sua Seção II – Do Tratamento de Dados Sensíveis, aborda o conceito de pseudonimização de dados em seu Art. 13, § 4º.\n\nTal conceito refere-se ao tratamento que inviabiliza a identificação de um indivíduo por associação a um dado, a menos por uso de informação adicional mantido separadamente, em ambiente controlado e seguro, e atribui essa responsabilidade de manutenção ao",
+   "alternativas": {
+    "A": "controlador.",
+    "B": "encarregado.",
+    "C": "executor.",
+    "D": "operador.",
+    "E": "titular."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Memórias cache são componentes importantes em arquiteturas de computadores, projetadas para aumentar a velocidade de acesso aos dados frequentemente utilizados pela CPU.\n\nSobre os princípios e elementos de projeto de memórias cache, é correto afirmar que",
+   "alternativas": {
+    "A": "a cache considera que a memória principal é organizada em blocos de tamanho variável em função do tipo de dado acessado.",
+    "B": "a unidade de gerenciamento de memória (MMU – Memory Management Unit) traduz endereços da memória principal para a memória cache, e vice-versa.",
+    "C": "na política de escrita write through, operações de escrita refletem-se apenas nas linhas da cache.",
+    "D": "o mapeamento direto em caches dispensa a aplicação de algoritmos de substituição de blocos.",
+    "E": "um bloco da memória principal pode ser carregado em qualquer linha da cache no mapeamento associativo por conjuntos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os sistemas de armazenamento de dados baseados em software desempenham um papel importante na gestão e acesso a grandes volumes de informações em diferentes ambientes. Eles oferecem soluções flexíveis e adaptáveis, dependendo das necessidades específicas de desempenho, escalabilidade e acesso aos dados.\n\nNesse contexto, assinale a opção que corretamente associa o sistema de armazenamento baseado em software com sua característica.",
+   "alternativas": {
+    "A": "A autenticação de clientes no sistema de arquivos NFS é possível mesmo sem a coincidência de identificador de usuário, dada a característica de ciframento do protocolo.",
+    "B": "CIFS oferece um recurso de bloqueio para compartilhamento de arquivos entre hosts via NAS que não está disponível para NFS, diferenciando as duas soluções.",
+    "C": "No storage baseado em blocos, toda a manipulação de dados é realizada com o seu identificador de objetos, associando-o a um volume de armazenamento físico.",
+    "D": "O protocolo NFS aliado ao sistema de armazenamento NAS cria uma arquitetura um-para-muitos no modelo cliente-servidor, com cada máquina exercendo um papel específico.",
+    "E": "Sistemas baseados em objetos escalam horizontalmente, aumentando sua capacidade de armazenamento pela adição de mais unidades de disco ao pool de armazenamento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa está trabalhando com ambiente Kubernetes para orquestração de containers.\n\nNesse caso, significa que esse ambiente vai ter como característica",
+   "alternativas": {
+    "A": "a automatização e simplificação do provisionamento, implementação e gerenciamento de aplicações em contêineres.",
+    "B": "a criação de scripts, desde a instalação de um sistema operacional até a instalação e configuração de todos os serviços da rede.",
+    "C": "a configuração da infraestrutura de TI, através de testes funcionais, para anteceder problemas dos serviços em produção.",
+    "D": "o processamento dos diversos tipos de tarefas, que serão executadas com base no sucesso das tarefas anteriores, formando um fluxo.",
+    "E": "o registro de todas as alterações de arquivos ao longo do tempo, de forma a possibilitar a recuperação de versões específicas dos mesmos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um empreendimento de sistemas de informação vai trabalhar com metodologias que sejam compatíveis com práticas e cultura DevOps, visando aumentar a sua capacidade de distribuir aplicativos e serviços de forma mais rápida. Para isso, ela vai aplicar as fases do ciclo de vida DevOps, sendo que vai se focar mais na fase que exige que os desenvolvedores incorporem o seu código em um repositório compartilhado, com check-in e compilação diários, permitindo detectar problemas de forma imediata, garantindo que o código principal seja sempre viável e pronto para a produção.\n\nNesse caso, essa fase é identificada como sendo a de",
+   "alternativas": {
+    "A": "feedback contínuo.",
+    "B": "integração contínua.",
+    "C": "introdução contínua.",
+    "D": "monitoramento contínuo.",
+    "E": "operações contínuas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um empreendimento de TI vai disponibilizar serviços de Nuvem do tipo IaaS.\n\nPara o empreendimento disponibilizar esse tipo de serviço em ambiente de nuvem vai ser necessário um conjunto de recursos, entre os quais destacam-se",
+   "alternativas": {
+    "A": "Data centers globais físicos e Contêineres.",
+    "B": "Dispositivos móveis configuráveis e Aplicativos de escritório.",
+    "C": "Servidor de E-mail e Aplicativo de Calendário.",
+    "D": "Software aplicativo geral de código aberto e Compilador.",
+    "E": "Navegador Web e Servidor de Banco de Dados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A detecção de outliers é uma tarefa importante que integra tanto a etapa de pré-processamento do processo de mineração de dados quanto a análise exploratória de dados em aprendizado de máquina. Outliers são valores atípicos que podem fornecer informações importantes ou, em alguns casos, distorcer análises de dados. Eles são classificados em diferentes tipos, dependendo de suas características e do contexto em que aparecem.\n\nConsidere um cenário em que uma sequência de vendas de um produto permanece constante durante uma promoção que normalmente gera picos de vendas, retornando aos patamares normais ao final da promoção.\n\nNessas condições, o tipo de outlier observado nessa sequência de vendas é o",
+   "alternativas": {
+    "A": "coletivo.",
+    "B": "contextual.",
+    "C": "global.",
+    "D": "intencional.",
+    "E": "multivariado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O método Karhunen-Loeve é amplamente utilizado na modelagem e solução de problemas específicos de aprendizado de máquina.\n\nO objetivo geral desse algoritmo em um conjunto de dados é",
+   "alternativas": {
+    "A": "criar agrupamentos hierárquicos de dados.",
+    "B": "detectar conceitos drift.",
+    "C": "gerar classificadores ensemble.",
+    "D": "produzir regras de associação.",
+    "E": "reduzir sua dimensionalidade."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de arquiteturas de aplicações, cada abordagem tem características próprias que determinam seu uso em diferentes cenários. Associe corretamente os tipos de arquitetura com suas respectivas características e exemplos de aplicação.\n\nI. Cliente/Servidor\nII. N Camadas\nIII. Arquitetura Orientada a Serviços (SOA)\nIV. Distribuída\nV. Peer-to-Peer (P2P)\n\nCaracterísticas:\n\n( ) Estrutura composta por diferentes camadas, como apresentação, lógica de negócios e dados, facilitando a manutenção e a escalabilidade, especialmente em sistemas web.\n( ) Utiliza uma centralização de recursos, onde o servidor responde às requisições dos clientes conectados, sendo comum em sistemas de gestão empresarial.\n( ) Arquitetura voltada à integração e reutilização de serviços, promovendo interoperabilidade entre sistemas legados e novos, muito usada em corporações.\n( ) Os nós da rede agem tanto como cliente quanto como servidor, sendo comum em redes de compartilhamento de arquivos e aplicações descentralizadas.\n( ) Componentes espalhados geograficamente interagem entre si, possibilitando a execução de tarefas de forma distribuída, como ocorre em soluções de computação em nuvem.\n\nA sequência correta da lista de caraterísticas é",
+   "alternativas": {
+    "A": "II – I – III – V – IV",
+    "B": "I – III – II – V – IV",
+    "C": "IV – II – V – III – I",
+    "D": "V – III – I – IV – II",
+    "E": "II – V – IV – I – III"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

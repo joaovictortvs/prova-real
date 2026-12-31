@@ -1,0 +1,562 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "DPE-RO 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Defensoria Pública do Estado de Rondônia",
+   "sigla": "DPE-RO",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "RO",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "DPE-RO 2025 – Analista de Redes e Comunicação de Dados - Classe B",
+  "cargo": "Analista de Redes e Comunicação de Dados - Classe B",
+  "ano": 2025,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os endereços IP virtuais oferecem flexibilidade, escalabilidade e alta disponibilidade em redes de computadores.\n\nCom relação aos endereços IP virtuais, analise os itens a seguir.\n\nI. Um endereço IP virtual pode ser compartilhado entre vários domínios ou vários servidores.\nII. O endereçamento IP virtual permite que um endereço IP seja usado quando vários sites são hospedados em um mesmo servidor. IPs virtuais também são amplamente usados para balancear o tráfego de entrada para vários servidores.\nIII. Os pacotes de entrada são enviados para o IP virtual e encaminhados para o endereço IP real de um servidor.\nEstá correto, o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A quantidade de bits utilizados na parte do endereçamento de redes em um endereço IPv4 de classe A é igual a",
+   "alternativas": {
+    "A": "7.",
+    "B": "8.",
+    "C": "16.",
+    "D": "21.",
+    "E": "32."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O IPv6 possui uma variedade de tipos de endereços para otimizar a comunicação em redes.\n\nOs tipos válidos de endereços IPv6 são",
+   "alternativas": {
+    "A": "unicast e policast, apenas.",
+    "B": "monocast e omnicast, apenas.",
+    "C": "anycast, unicast e multicast, apenas.",
+    "D": "unicast, omnicast e broadcast apenas.",
+    "E": "multicast, omnicast e anycast, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os endereços IPv4 e o IPv6 não são diretamente compatíveis. Com relação as técnicas de transição de endereçamento utilizadas pelos protocolos que usam tais endereços, analise os itens a seguir\n\nI. A técnica da pilha dupla consiste na convivência do IPv4 e do IPv6 de forma nativa e simultânea nos mesmos equipamentos. Essa técnica é a padrão escolhida para a transição para IPv6 na Internet e deve ser usada sempre que possível.\nII. A técnica de tunelamento permite que diferentes redes IPv4 comuniquem-se através de uma rede IPv6, ou vice-versa.\nIII. A técnica da tradução permite que equipamentos usando IPv6 comuniquem-se com outros que usam IPv4, por meio da conversão dos pacotes.\nIV. A técnica da substituição permite que equipamentos antigos usando IPv4 comuniquem-se com outros que usam IPv6, por meio da adição de novas interfaces de rede.\nEstá correto, o que se afirma em",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "II e III, apenas.",
+    "C": "III e IV, apenas.",
+    "D": "I, II e III, apenas.",
+    "E": "I, II e IV, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A otimização de consultas SQL desempenha um papel crucial no desempenho dos SGBDs. O PostgreSQL 17.4 cria um plano de consulta para cada consulta SQL que processa. Logo, a escolha do plano mais adequado para combinar com a estrutura da consulta e as propriedades dos dados é absolutamente crítico para um bom desempenho do SGBD.\n\nO comando para exibir o plano de execução de uma consulta gerado pelo PostgreSQL planner é o",
+   "alternativas": {
+    "A": "show plan.",
+    "B": "optimize.",
+    "C": "compile.",
+    "D": "analyze.",
+    "E": "explain."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Atualmente existem diversos meios de transmissão guiados. Com relação as propriedades e vantagens de utilização dos cabos de fibras óticas em relação a outros meios guiados, analise os itens a seguir.\n\nI. A fibras óticas tem atenuação baixa. Curiosamente a atenuação foi o principal problema para utilização das fibras óticas, porém atualmente consegue-se atenuações menores de 0.1 dB/Km, que permitem a colocação de repetidores com intervalos de 50 a 100 Km.\nII. As fibras óticas sofrem baixa interferências de ruídos e possuem excelente imunidade termomagnética. Por serem construídas utilizando apenas materiais dielétricos elas não sofrem interferência termomagnética. Além disso, não existe problema de aterramento no interfaceamento dos transceptores. O rompimento de uma fibra ótica não provoca faíscas, permitindo sua utilização em ambientes explosivos, como indústria de petróleo. Como não sofrem as interferências de ruídos não há risco com a proximidade de motores ou sofrer com descargas atmosféricas, possibilitando sua instalação junto às linhas de transmissão de energia elétrica ou leito de ferrovias.\nIII. As fibras possuem peso e larguras reduzidas. A elevada densidade da fibra quando comparada aos equivalentes metálicos e a grande banda passante possibilitam a construção de cabos significativamente menores e mais leves. Apesar, do excelente confinamento do sinal luminoso que permite a construção de cabos com múltiplas fibras, quando aterradas as fibras são inumes às interferências termomagnética.\nEstá correto, o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere os protocolos da camada de transporte do modelo de referência TCP/IP.\n\nO protocolo que oferece um meio para as aplicações enviarem datagramas IP encapsulados sem que seja necessário estabelecer uma conexão é conhecido por",
+   "alternativas": {
+    "A": "HTTP.",
+    "B": "RTP.",
+    "C": "UDP.",
+    "D": "TCP.",
+    "E": "IP."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "IDS pode ser produtos de hardware ou software. Eles coletam e analisam informações de um computador ou de uma rede com a finalidade de detectar e fornecer alertas em tempo real sobre tentativas de acesso ou ataques aos recursos dos sistemas.\n\nCom relação às melhores práticas nos IDS que devem ser adotadas por um administrador de segurança de redes, analise os itens a seguir\n\nI. Garantir que as comunicações de gerenciamento do IDS sejam adequadamente protegidas, como por exemplo, por meio de criptografia ou transmissões de dados por uma rede física ou logicamente segmentada.\nII. Fazer backup das configurações do IDS periodicamente antes de aplicar novas atualizações para garantir que as configurações existentes não são perdidas.\nIII. Criar contas para grupos de usuários ou comunidades de administrador do IDS e restringir o acesso da rede apenas aos componentes dos grupos e comunidades de segurança.\nIV. Criar alertas com uma determinada prioridade que devem ser enviados diretamente ao administrador para que os ataques e outros eventos que exijam atenção sejam rapidamente reconhecidos. Para reduzir o volume, definir apenas os alertas para os riscos com os quais a empresa mais se preocupa. Está correto, o que se afirma em",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "II e III, apenas.",
+    "C": "I, III e IV, apenas.",
+    "D": "I, II e IV, apenas.",
+    "E": "II, III e IV, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um analista necessita fazer um backup completo no MS SQL Server 2022.\n\nO procedimento armazenado que auxiliará o analista a estimar o tamanho de um backup de banco de dados do tipo completo é o",
+   "alternativas": {
+    "A": "sp_showsize.",
+    "B": "sp_dump_bkp.",
+    "C": "sp_db_spaces.",
+    "D": "sp_spaceused.",
+    "E": "sp_updatstats."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante a instalação do Oracle23ai, o administrador deve escolher o charset a ser utilizado pelo SGBD.\n\nCom relação ao charset, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Alterar o charset após um banco de dados ser criado é muito caro em termos de tempo e consumo de recursos. Tais operações podem exigir a conversão de todos os dados de caracteres exportando todo o banco de dados e importando-o de volta.\n( ) Oracle não usa o charset em dados armazenados do tipos número (FLOAT, INT, NUMERIC e DOUBLE) e data (DATE, DATETIME, TIMESTAMP, TIME). Usa o charset apenas recursos que envolvam literais, tais como em nomes de tabelas, nomes de colunas e variáveis PL/SQL e nos código-fonte SQL e PL/SQL, incluindo literais de texto incorporados nos códigos.\n( ) O charset padrão dos bancos de dados é o AL64UTF8 do tipo unicode. Trata-se de uma codificação byte único que consome pouco tempo de CPU para processamento de textos em comparação o charset WE8MSWIN1252 de múltiplos bytes.\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "V – F – F.",
+    "C": "F – V – V.",
+    "D": "F – F – V.",
+    "E": "F – V – F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Existem várias formas de configurar e otimizar as estruturas de bancos de dados no MySQL 9.0.\n\nO limite rígido, número máximo, de colunas por tabela suportado é igual a",
+   "alternativas": {
+    "A": "256.",
+    "B": "512.",
+    "C": "1.024.",
+    "D": "4.096.",
+    "E": "8.192."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O MySQL 9.0 utiliza diversos tipos de logs, cada tipo contém informações sobre determinadas atividades executadas pelo SGBD\ne que podem ser úteis em atividade de auditoria.\n\nO log que mantém informações sobre consultas que demoravam mais que um determinado tempo estipulado pela variável de sistema “long_query_time” (medida em segundos) para serem executadas é o",
+   "alternativas": {
+    "A": "ddl log.",
+    "B": "error log.",
+    "C": "slow query log.",
+    "D": "long query log.",
+    "E": "general query log."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Neo4J é um banco de dados NoSQL que oferece diversos tipos de índices.\n\nCom relação aos índices semânticos deste SBGD, analise os itens a seguir.\n\nI. Os índices de texto completo permitem a pesquisa no conteúdo das propriedades string e comparações de similaridade entre strings de consulta e valores string armazenados no banco de dados.\nII. Os índices de pontos permitem pesquisas de similaridade e consultas analíticas complexas ao representar nós ou propriedades como vetores em um espaço multidimensional.\nIII. Os índices de pesquisa de token resolvem apenas predicados de rótulo de nó e tipo de relacionamento, ou seja, eles podem resolver predicados filtrando-os por propriedades semânticas.\n\nEstá correto, o que se afirma em",
+   "alternativas": {
+    "A": "II e III, apenas.",
+    "B": "I e III, apenas.",
+    "C": "III, apenas.",
+    "D": "II, apenas.",
+    "E": "I, apenas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Nos SGBDs, o isolamento das transações garante que as alterações de uma transação T1 não afetem outras transações Tn até que a T1 seja concluída. Considerando que o PostgreSQL 17 define quatro níveis distintos de isolamento de transações e que cada nível possui um grau de rigor próprio.\n\nO nível de isolamento mais rigoroso é o",
+   "alternativas": {
+    "A": "write uncommitted.",
+    "B": "write committed.",
+    "C": "read committed.",
+    "D": "repeatable read.",
+    "E": "serializable."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O MS SQL Server 2022 admite o uso de diversos procedimentos armazenados.\n\nCom relação aos tipos de procedimentos armazenados e os benefícios da sua utilização, analise os itens a seguir.\n\nI. Os comandos de um procedimento armazenado são executados como um único bloco de código, reduzindo significativamente o tráfego de dados da rede entre a máquina cliente e o servidor pois ocorre uma única chamada para executar o procedimento sem esse encapsulamento de código, cada linha individual de código teria de trafegar a rede.\nII. Quando um aplicativo chama um procedimento armazenado através da rede, a chamada e outras informações para executar o procedimento ficarão visíveis na rede. Portanto, usuários mal-intencionados podem consultar nomes de tabelas e objetos de banco de dados, inserir instruções Transact-SQL próprias e pesquisar para obter dados críticos.\nIII. Por padrão, um procedimento armazenado será compilado todas as vezes que for executado, mas criam-se planos de execução que podem ser reutilizados em execuções subsequentes. Como o processador de consulta não precisa criar um plano a cada execução, o tempo de processar um procedimento é reduzido. Se houver alterações significantes nas tabelas ou dados referenciados pelo procedimento armazenado, o plano de execução poderá fazer com que o procedimento execute mais lentamente. Neste caso, recompilará o procedimento e forçará um novo plano de execução para melhorar o desempenho.\nIV. Os tipos de procedimentos armazenados suportados pelo SGBD são: os definidos pelo usuário, os procedimentos de sistema, os temporários e as extensões definidas pelo usuário.\nEsse último tipo permite criar rotinas externas em uma linguagem de programação. Além disso, eles são DLLs que uma instância do MS SQL Server pode carregar e executar dinamicamente.\nEstá correto, o que se afirma em:",
+   "alternativas": {
+    "A": "II e IV, apenas.",
+    "B": "II e III, apenas.",
+    "C": "I e IV, apenas.",
+    "D": "I e III, apenas.",
+    "E": "III e IV, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Protocolos de rede são conjuntos de regras e padrões que permitem a comunicação entre dispositivos em uma rede.\n\nRelacione os protocolos de rede com suas respectivas características.\n\n1. FTP (File Transfer Protocol)\n2. SSH (Secure Shell)\n3. DNS (Domain Name System)\n4. HTTPS (Hypertext Transfer Protocol Secure)\n( ) Utilizado para a download e upload de arquivos entre sistemas, empregando as portas padrão números 20 (dados) e 21 (controle).\n( ) Responsável por traduzir nomes de domínio em endereços IP, empregando a porta padrão número 53\n( ) Protocolo para acesso remoto seguro a sistemas, que emprega a porta padrão número 22\n( ) Utilizado para a comunicação entre navegadores web e servidores empregando criptografia para proteger os dados transmitidos, pela porta padrão número 443.\nAssinale a opção que indica a relação correta na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 3 – 2 – 4.",
+    "B": "1 – 2 – 3 – 4.",
+    "C": "4 – 1 – 3 – 2.",
+    "D": "3 – 2 – 1 – 4.",
+    "E": "1 – 2 – 4 – 3."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O modelo OSI e o modelo TCP/IP são modelos de referência para redes de computadores que descrevem as camadas e funções de comunicação entre computadores.\n\nCom relação aos modelos de referência OSI e TCP/IP para redes de computadores, analise os itens a seguir.\n\nI. O modelo OSI possui 7 camadas e é uma abstração teórica que deu origem a vários modelos que são utilizados na prática (incluindo o TCP/IP).\nII. No modelo TCP/IP a camada de transporte possui o mesmo papel da camada transporte do modelo OSI, enquanto a camada de aplicação do modelo TCP/IP possui as responsabilidades das camadas sessão, apresentação e aplicação do modelo OSI.\nIII. O modelo TCP/IP é mais simples e reduzido que o modelo OSI, podendo ser representado pela versão com 4 camadas (que possui as camadas Enlace e Física separadas) ou pela versão com 5 camadas (que possui as camadas Enlace e Física unificadas, tal qual no modelo OSI).\nEstá correto o que se afirma em.",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os protocolos são essenciais para a comunicação eficiente em redes locais, garantindo que os dispositivos possam se comunicar corretamente. As mensagens ARP (Address Resolution Protocol) e RARP (Reverse Address Resolution Protocol) são utilizadas para mapear endereços IP (Internet Protocol) para endereços físicos (MAC, Media Access Control)) e vice-versa.\n\nCom relação aos protocolos ARP e RARP, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Os pacotes ARP possuem cabeçalhos de formato fixo e o protocolo ARP é usado para associar um endereço IP (Internet Protocol) a um endereço físico (MAC).\n( ) O RARP associa um endereço MAC a um endereço IP, ou seja, converte endereços de hardware exclusivos em endereços da Internet no adaptador de rede local (LAN)\n( ) No protocolo RARP o protocolo Ethernet padrão é suportado, entretanto, apresenta dentre as restrições que o servidor usa apenas entradas permanentes da tabela ARP e o servidor não responde automaticamente por si mesmo.\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "F – V – F.",
+    "C": "V – F – F.",
+    "D": "F – V – V.",
+    "E": "F – F – F."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O protocolo RADIUS (Remote Authentication Dial-In User Service) fornece autenticação, autorização e contabilização (AAA) para usuários que se conectam a uma rede.\n\nCom relação ao serviço e ao protocolo RADIUS, analise os itens a seguir.\n\nI. O servidor RADIUS baseia sua operação no protocolo de datagrama do usuário (User Datagram Protocol, UDP) e opera nas portas números 1812 e 1813.\nII. Realiza autenticação pois autoriza dispositivos ou usuários, permitindo que eles usem serviços específicos na rede.\nIII. Representa uma solução escalável que se integra à maioria dos sistemas de segurança, como protocolo ponto a ponto (PPP), protocolo de autenticação de senha (PAP) ou login UNIX. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "II, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Interfaces físicas são os pontos de conexão em dispositivos de rede utilizados para permitir a comunicação. Estas interfaces estão na camada mais baixa tanto no modelo TCP/IP (Transmission Control Protocol/Internet Protocol) quanto no modelo OSI (Open Systems Interconnection).\n\nCom relação às Interfaces físicas, analise os itens a seguir.\n\nI. No modelo TCP/IP, a Camada de Acesso à Rede (também conhecida como Camada de Interface de Rede) é equivalente à camada de rede do modelo OSI.\nII. No modelo OSI, a Camada Física (Camada 1) é responsável pela transmissão de bits através de um meio físico.\nIII. Alguns exemplos de interfaces físicas responsáveis pela transmissão de dados nos meios físicos, podem ser guiados ou não.\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Roteamento de rede é o processo de seleção do melhor caminho para que os pacotes de dados viajem de sua origem até seu destino em uma rede. Dentre os diversos protocolos de Roteamento, destacam-se o protocolo de informações de roteamento (ou RIP, Routing Information Protocol) e o Protocolo de Gateway da Borda (ou BGP, Border Gateway Protocol).\n\nCom relação aos protocolos de roteamento RIP e o BGP, analise os itens a seguir.\n\nI. O RIP é um protocolo de estado de enlace destinado a redes pequenas e relativamente homogêneas, que não escala bem para uma implementação de rede maior\nII. O BGP é utilizado para roteamento entre sistemas autônomos (ou AS, Autonomous systems) na internet, sendo o único protocolo de gateway externo.\nIII. RIP usa os temporizadores de atualização, tempo limite e lixo para regular seu desempenho, enquanto o BGP realiza o envio de informações de acessibilidade negativas ou positivas e a verificação de que os pares e a conexão de rede entre eles estão funcionando corretamente.\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "II e III, apenas.",
+    "C": "I e III, apenas.",
+    "D": "III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O switching de rótulos multiprotocolo (MPLS, Multiprotocol Label Switching) é um protocolo projetado para levar pacotes de dados para seus destinos de forma rápida e eficiente.\n\nO \"Label switching\" no MPLS se refere",
+   "alternativas": {
+    "A": "a comutação de células que utiliza etiquetas para encaminhar pequenas células de dados em redes de alta velocidade.",
+    "B": "a comutação de pacotes que utiliza etiquetas para encaminhar quadros de dados em redes de longa distância.",
+    "C": "ao fato de que os roteadores do sistema formam um caminho comutado por rótulos (LSP), que é um caminho predeterminado que roteia o tráfego dentro da rede.",
+    "D": "um caminho dedicado era estabelecido entre os pontos de comunicação, que promove a rede por meio da comutação de circuitos.",
+    "E": "A comutação de etiquetas pode referir-se ao uso de etiquetas VLAN (Virtual LAN) para segmentar e gerenciar o tráfego em Redes de Comutação de Circuitos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Redes WAN (Wide Area Networks) abrangem grandes áreas geográficas, utilizam diferentes tecnologias para conectar redes locais e geralmente dependem de infraestrutura de rede externa.\n\nRelacione as tecnologias e protocolos empregados em redes WAN com suas respectivas características.\n\n1. MPLS\n2. LAN-to-LAN\n3. SD-WAN\n4. SDN\n( ) Utiliza software para gerenciar e otimizar a rede que conecta múltiplas redes locais sobre grandes distâncias.\n( ) Permite que o controle da rede seja gerenciado por software, possibilitando uma abordagem de rede que separa o plano de controle do plano de dados.\n( ) Utiliza etiquetas para direcionar pacotes em vez de depender exclusivamente de endereços IP, sendo amplamente utilizado para criar redes privadas virtuais (VPNs) e garantir qualidade de serviço (QoS) para diferentes tipos de tráfego.\n( ) Permite que dispositivos em diferentes locais se comuniquem, através de uma rede de longa distância, como se estivessem na mesma rede local.\nAssinale a opção que indica a relação correta na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 3 – 4 – 2.",
+    "B": "4 – 2 – 3 – 1.",
+    "C": "2 – 1 – 4 – 3.",
+    "D": "3 – 4 – 1 – 2.",
+    "E": "3 – 1 – 4 – 2."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As redes IPv4 são classificadas em 5 classes, cada uma com uma faixa específica de endereços IP e uma máscara de sub-rede padrão.\n\nA máscara padrão de uma sub-rede classe C é",
+   "alternativas": {
+    "A": "255.0.0.0.",
+    "B": "255.255.0.0.",
+    "C": "255.255.255.0.",
+    "D": "255.255.0.255.",
+    "E": "255.0.255.255."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Wi-Fi 6, também conhecido como padrão IEEE 802.11ax, tem como taxa de transferência máxima em vários canais o valor nominal de até",
+   "alternativas": {
+    "A": "2.4 Gbps.",
+    "B": "3.5 Gbps.",
+    "C": "5.0 Gbps.",
+    "D": "9.6 Gbps.",
+    "E": "19.2 Gbps."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "SIP é um protocolo cuja especificação formal está disponível na RFC 6261. É um protocolo de controle para criação, modificando e encerrando sessões com um ou mais participantes. As sessões incluem chamadas telefónicas pela Internet, multimédia distribuição e conferências multimídia. Considerando o modelo de referência TCP/IP, é correto afirmar que SIP é um protocolo de camada de",
+   "alternativas": {
+    "A": "IP.",
+    "B": "rede.",
+    "C": "sessão.",
+    "D": "aplicação.",
+    "E": "transporte."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O protocolo que permite que os usuários naveguem na Internet usando nomes de host em vez de endereços IP numéricos se chama.",
+   "alternativas": {
+    "A": "FTP.",
+    "B": "DNS.",
+    "C": "SMTP.",
+    "D": "HTTP.",
+    "E": "H.323."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O codec Opus foi projetado para transmissão interativa de fala e áudio pela Internet. Ele foi desenvolvido pelo IETF Codec Working Group e incorpora tecnologia dos codec SILK do Skype e do codec CELT da Xiph.Org.\n\nCom relação Opus, analise os itens a seguir.\n\nI. Foi projetado para lidar com uma ampla gama de áudio interativo aplicações, incluindo voz sobre IP, videoconferência, jogos, bate-papo e até mesmo apresentações musicais ao vivo.\nII. Pode ser dimensionado de baixas bit-rates de 6 kbit/s para aplicações de voz até aplicações de músicas em estéreo de altíssima qualidade com bit-rates de até 510 kbit/s.\nIII. Usa predição Linear (LP) e Transformata Discreta de Cosseno Modificada (MDCT) para obter boa compressão de dados de tanto em aplicações de fala quanto da música.\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "II e III, apenas.",
+    "C": "III, apenas.",
+    "D": "II, apenas.",
+    "E": "I, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

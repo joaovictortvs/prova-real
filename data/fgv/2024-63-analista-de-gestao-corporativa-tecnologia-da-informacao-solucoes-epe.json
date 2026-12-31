@@ -1,0 +1,486 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "EPE 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Empresa de Pesquisa Energética",
+   "sigla": "EPE",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "EPE 2024 – Analista de Gestão Corporativa – Tecnologia da Informação Perfil 2: Soluções",
+  "cargo": "Analista de Gestão Corporativa – Tecnologia da Informação Perfil 2: Soluções",
+  "ano": 2024,
+  "dataAplicacao": "2024-09-01",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A metodologia de desenvolvimento ágil eXtreme Programming (XP) visa à qualidade do software e à capacidade de resposta às mudanças de requisitos do cliente.\n\nAssinale a opção que apresenta práticas típicas da metodologia XP.",
+   "alternativas": {
+    "A": "Pair programming, sprint planning e continuous integration.",
+    "B": "refactoring, continuous integration e pair programming.",
+    "C": "user stories, burndown charts e test-driven development.",
+    "D": "test-driven development, retrospectives e daily stand-ups.",
+    "E": "planning poker, refactoring e backlog grooming."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A DevOps integra desenvolvimento e operações de TI, de modo a melhorar a colaboração e a produtividade.\n\nCom o intuito de efetuar o backup dos servidores de uma empresa, observando os princípios da DevOps, o administrador deve",
+   "alternativas": {
+    "A": "implementar scripts para realizar backups periódicos e solicitar à equipe de TI que execute tais scripts periodicamente.",
+    "B": "configurar ferramentas de backup e designar membros da equipe para monitorar o processo de backup.",
+    "C": "usar scripts para programar backups periódicos e verificar automaticamente sua integridade.",
+    "D": "designar um responsável por executar os procedimentos de backup e mover os dados para um local de armazenamento seguro periodicamente.",
+    "E": "empregar ferramentas de automatização para programar backups periódicos, e designar uma equipe para verificar sua integridade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Desenvolvimento Orientado por Comportamento (BDD) facilita a colaboração entre as partes interessadas e desenvolvedores ao usar uma linguagem comum para descrever o comportamento do sistema.\n\nSobre o BDD, analise as afirmativas a seguir.\n\nI. No BDD, os novos comportamentos são adicionados e testados em pequenos ciclos contínuos, sendo assim um método iterativo, mas não incremental.\nII. No BDD, a documentação é atualizada automaticamente a cada ciclo.\nIII. A prática de escrever testes antes do desenvolvimento do código é um elemento essencial do BDD.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com o objetivo de atender às necessidades específicas de processamento, acesso e análise de informações, diferentes tecnologias podem ser empregadas para o armazenamento de dados.\n\nNesse contexto, é correto afirmar que Data Warehouses",
+   "alternativas": {
+    "A": "são ideais para armazenar grandes volumes de dados estruturados e não estruturados.",
+    "B": "separam os dados em zonas, de acordo com o nível de processamento, do mais bruto ao mais refinado.",
+    "C": "empregam o método ELT (Extract, Load, Transform) no processo ingestão de dados.",
+    "D": "são ineficazes para a realização de consultas complexas em grandes volumes de dados estruturados.",
+    "E": "são otimizados para a geração de relatórios de dados estruturados, provenientes de diversas fontes."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A respeito dos conceitos de DevOps, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Uma das práticas da Integração Contínua é estimular que a equipe de desenvolvimento agregue código em um repositório compartilhado várias vezes ao dia.\n( ) Executar casos de teste automatizados e compilar o código-fonte são tarefas de ferramentas de automação de build, como Cucumber, Travis CI e Zabbix.\n( ) Configuration Management é eficiente quando nem todas as instalações e modificações são aplicadas novamente aos servidores, atualizando apenas o comportamento alterado.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – F.",
+    "B": "V – F – V.",
+    "C": "F – V – V.",
+    "D": "V – F – F.",
+    "E": "F – F – V."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Desenvolvimento seguro é um conjunto de práticas que visam incorporar a segurança em todas as fases do ciclo de vida do desenvolvimento de software. As técnicas de análise de segurança de aplicações desempenham um papel crucial na identificação e mitigação de vulnerabilidades.\n\nAssinale a opção que indica a técnica usada para analisar o código-fonte de uma aplicação em busca de vulnerabilidades, sem executar essa aplicação.",
+   "alternativas": {
+    "A": "DAST (Dynamic Application Security Testing).",
+    "B": "SAST (Static Application Security Testing).",
+    "C": "IAST (Interactive Application Security Testing).",
+    "D": "Black Box Testing.",
+    "E": "Fuzz Testing."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O design thinking consiste em uma abordagem inovadora para a resolução de problemas, fundamentada em uma série de conceitos.\n\nNo contexto do design thinking, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os mapas de empatia analisam a experiência do usuário ao longo do tempo para identificar suas emoções e necessidades.",
+    "B": "Para possibilitar a realização de testes eficazes, é fundamental desenvolver um MVP (Produto Mínimo Viável) durante a fase de prototipagem.",
+    "C": "Concentra-se no brainstorming durante todo o processo, com o objetivo de estimular a criatividade.",
+    "D": "Baseia-se apenas em dados qualitativos para tomar decisões e solucionar problemas.",
+    "E": "Possibilita a melhoria contínua das soluções por meio da interação entre suas etapas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Histórias de usuários são fundamentais para capturar requisitos centrados no usuário em projetos ágeis.\n\nAssinale a opção que indica um exemplo de história de usuário escrito corretamente do ponto de vista da sintaxe.",
+   "alternativas": {
+    "A": "O sistema deve permitir que o usuário redefina a senha quando solicitado.",
+    "B": "Como cliente, eu quero um botão de leitura em voz alta na tela inicial para que pessoas com necessidades possam navegar com mais facilidade.",
+    "C": "Como gerente de projetos, eu quero visualizar o progresso das tarefas para que possa monitorar o andamento do projeto.",
+    "D": "Como cliente, eu quero acessar o sistema de pagamentos.",
+    "E": "Como administrador, eu quero que os clientes possam ver suas transações para aumentar sua satisfação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No desenvolvimento centrado no usuário, tanto o conceito de MVP (Minimum Viable Product) quanto o de protótipo são essenciais.\n\nAcerca desse assunto, analise as afirmativas a seguir.\n\nI. O protótipo permite testar ideias de produto no mercado real, reduzindo riscos financeiros ao evitar investimentos pesados antes de comprovar o interesse dos usuários.\nII. O MVP deve apresentar o maior número possível de funcionalidades, de modo a avaliar corretamente o seu valor para o usuário.\nIII. Na engenharia de requisitos, os protótipos são empregados nas etapas de especificação, enquanto o MVP é empregado na validação.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Nas aplicações baseadas na nuvem, os componentes do sistema geralmente necessitam fornecer informações a outros entes, conforme a ocorrência de eventos.\n\nNessa conjuntura, assinale a opção que apresenta a arquitetura de software que permite a um aplicativo anunciar eventos para vários consumidores de seu interesse, de forma assíncrona, e sem acoplamento entre remetentes e destinatários.",
+   "alternativas": {
+    "A": "Injeção de Dependência.",
+    "B": "Publisher-Subscriber.",
+    "C": "Valet Key.",
+    "D": "Abstract Factory.",
+    "E": "Back-end for front-end."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura MVC (Model-View-Controller) sugere a divisão de aplicações em três principais grupos de componentes: Models, Views e Controllers, o que ajuda a atingir a separação de interesses.\n\nEm relação aos Controllers, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Atua como ponto de entrada inicial, sendo responsável por escolher os Models que serão empregados na execução bem como qual View será renderizada.\n( ) Caso a lógica do Controller esteja muito complexa, é recomendável mover lógica de negócios para fora do mesmo, insira-a no modelo de domínio, por exemplo.\n( ) Caso um Controller execute com frequência os mesmos tipos de ações, é uma boa prática mover essas ações comuns para filtros.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "V – V – F.",
+    "C": "F – V – F.",
+    "D": "F – F – V.",
+    "E": "V – V – V."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Acerca de conceitos, frameworks e boas práticas no contexto de arquiteturas de sistemas, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Normalmente, conexões do tipo SOAP são mais rápidas e fáceis de usar do que as provenientes de APIs REST.",
+    "B": "O Princípio da Substituição de Liskov afirma que os sistemas mais flexíveis são aqueles nos quais as dependências do código-fonte se referem apenas a abstrações.",
+    "C": "O Entity Framework Core é o ORM da plataforma .NET, o qual elimina a necessidade da maioria do código de acesso a dados que os desenvolvedores geralmente precisam escrever.",
+    "D": "O padrão Strangler permite que desenvolvedores criem e suportem um tipo de back-end por interface de usuário.",
+    "E": "Usar códigos de retorno ao invés de exceções e não utilizar verbos como nomes para classes são boas práticas de design de software."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação ao algoritmo de garbage collection (coleta de lixo) chamado mark-sweep (ou mark-and-sweep), analise as afirmativas a seguir.\n\nI. Na fase de marcar (mark), o coletor percorre o grafo de objetos e marca todos aqueles que são alcançáveis.\nII. Na fase de varrer (sweep), a memória ocupada pelos objetos marcados (na fase de marcação) é liberada.\nIII. Os objetos marcados (na fase de marcação) são realocados.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação à linguagem de programação JavaScript, analise as afirmativas a seguir.\n\nI. Set é uma coleção de valores que não permite elementos repetidos.\nII. Todos os objetos são criados por meio do construtor JSON (JavaScript Object Notation).\nIII. A sintaxe para uma declaração de função com dois parâmetros (p0 e p1) é:\n   function nome_da_função(p0, p1) {\n   corpo_da_função\n   }\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o código a seguir, escrito na linguagem de programação Python (versão 3.11.3).\n<1> x = {i: i ** 2 for i in range(10,0,-1)}\n<2> y = sorted(x)\n<3> z = (x[1], y[0], y[1])\nAssinale a opção que indica o valor que z recebe na linha <3>.",
+   "alternativas": {
+    "A": "(0, 0, 1)",
+    "B": "(0, 1, 2)",
+    "C": "(1, 0, 1)",
+    "D": "(1, 0, 2)",
+    "E": "(1, 1, 2)"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o código a seguir, escrito na linguagem de programação Python (versão 3.11.3).\n<1> x = []\n<2> for i in range(1,10,2):\n<3> x.append(i)\n<4> y = x\n<5> x[1] = 0\n<6> z = y[1]\nAssinale a opção que indica o valor que z recebe na linha <6>.",
+   "alternativas": {
+    "A": "0",
+    "B": "1",
+    "C": "3",
+    "D": "[0, 0, 0, 0, 0]",
+    "E": "[0]"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A produção e a disseminação de dados corporativos cresceram muito rapidamente, o que requer tecnologias de função analítica adequadas ao volume de dados envolvidos, visando extrair informações úteis e viabilizar a criação de relatórios analíticos.\n\nAs tecnologias descritas recebem, na literatura, o nome de",
+   "alternativas": {
+    "A": "Big Data.",
+    "B": "Data Warehouse.",
+    "C": "Map Reduce.",
+    "D": "Online Analytical Processing (OLAP).",
+    "E": "Online Transaction Processing (OLTP)."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A execução de um projeto demanda a aquisição de diferentes dados, incluindo vídeos (I), fotos georreferenciadas (II), tabelas relacionais (III) e documentos (IV), que servirão de insumos para a análise e a tomada de decisão.\n\nSobre os dados listados acima, os dados estruturados estão sinalizados com o(s) número(s)",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "III, apenas.",
+    "D": "IV, apenas.",
+    "E": "II e IV, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa decidiu utilizar o Power BI para poder gerenciar melhor os seus dados. Dessa forma, contratou um especialista para criar um dashboard com o objetivo de melhorar a visualização de seus negócios.\n\nSobre as a construção de dashboards, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Pode ter uma ou mais páginas.",
+    "B": "Está disponível no Power BI Desktop.",
+    "C": "Não se pode definir alertas.",
+    "D": "Não se pode assinar um dashboard.",
+    "E": "Permitem realizar consultas de linguagem natural (P e R)."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o algoritmo a seguir, escrito em pseudocódigo, para inserir um novo valor z em uma árvore de busca binária A com n nós e altura h.\n1 y = NULL\n2 x = A.raiz\n3 ENQUANTO x ≠ NULL FAÇA:\n4 y = x\n5 SE z.chave < x.chave: x = x.esquerda\n6 SE NÃO: x = x.direita\n7 z.p = y\n8 SE y = NULL: A.raiz = z\n9 SE NÃO:\n10 SE z.chave < y.chave: y.esquerda = z\n11 SE NÃO: y.direita = z\nO algoritmo acima é executado no tempo",
+   "alternativas": {
+    "A": "O(n)",
+    "B": "O(log n)",
+    "C": "O(n log n)",
+    "D": "O(h)",
+    "E": "O(log h)"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação às estruturas de dados em listas, analise as afirmativas a seguir.\n\nI. Em uma lista não ordenada, os elementos devem estar organizados em ordem decrescente das respectivas chaves.\nII. Uma lista encadeada é uma estrutura de dados, na qual os objetos estão organizados em ordem linear.\nIII. Em uma lista duplamente encadeada, cada elemento deve apontar para o elemento anterior e para o próximo.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de desenvolvimento de software, code smells são sinais de possíveis problemas típicos no código.\n\nSobre esse conceito, analise as afirmativas a seguir.\n\nI. Dividir métodos longos em partes menores pode ser uma solução para o caso de bloaters.\nII. Usar grupos idênticos de variáveis que se repetem ao longo do código pode melhorar a legibilidade e a consistência do código, sendo considerada uma boa prática.\nIII. Recomenda-se refatorar o código quando um método acessa excessivamente os dados de outra classe, o que indica a presença do code smell conhecido como Feature Envy.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após uma atualização, para garantir que partes do sistema que não foram diretamente modificadas continuem funcionando, e que o teste deve utilizar informações do código-fonte para garantir a cobertura de todas as áreas relevantes, devemos realizar testes",
+   "alternativas": {
+    "A": "de regressão com abordagem de caixa branca.",
+    "B": "de integração com abordagem de caixa preta.",
+    "C": "de integração com abordagem de caixa branca.",
+    "D": "unitários com abordagem de caixa branca.",
+    "E": "de regressão com abordagem de caixa preta."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As métricas de qualidade de software são medidas quantitativas que auxiliam na análise e medição de diversos aspectos.\n\nNesse contexto, considere a seguinte função:\n         função processarDados(entrada) {\n         resultado = 0\n         i = 1\n         se entrada > 0 {\n         resultado = resultado + 1 }\n         senão se entrada < 0 {\n         resultado = resultado - 1}\n         senão {\n         resultado = resultado }\n         enquanto i < 4 {\n         se i == entrada {\n         resultado = resultado * 2}\n         i = i + 1\n         }\n         retornar resultado\n         }\nA complexidade ciclomática da função acima vale",
+   "alternativas": {
+    "A": "3.",
+    "B": "4.",
+    "C": "5.",
+    "D": "6.",
+    "E": "7."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  }
+ ]
+}

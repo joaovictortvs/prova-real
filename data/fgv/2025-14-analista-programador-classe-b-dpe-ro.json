@@ -1,0 +1,1189 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "DPE-RO 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Defensoria Pública do Estado de Rondônia",
+   "sigla": "DPE-RO",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "RO",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "DPE-RO 2025 – Analista Programador - Classe B",
+  "cargo": "Analista Programador - Classe B",
+  "ano": 2025,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe a seguinte descrição e assinale a opção correta sobre sua estruturação ou significação:\n\n“A biblioteca do mestre se localizava em um dos cômodos da casa, transformado em escritório. Havia um conjunto de prateleiras onde se alinhavam os livros, muito bem arrumados; cada livro possuía uma etiqueta identificadora para facilitar a consulta.\nPequenas estantes ao lado das prateleiras recebiam outras obras, talvez menos importantes.”",
+   "alternativas": {
+    "A": "A ordem da descrição parte de dentro para fora.",
+    "B": "A trajetória descritiva sai do geral para o particular.",
+    "C": "A descrição aborda a quantidade e a qualidade de objetos.",
+    "D": "O termo “obras” substitui “livros”, sendo seu sinônimo.",
+    "E": "O observador domina inteiramente o tema da descrição."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Cada uma das opções a seguir fala da língua escrita e alude a uma de suas funções.\n\nAssinale a frase que se refere à função de transferência do ato comunicativo para outro tempo ou lugar.",
+   "alternativas": {
+    "A": "O espírito mais autêntico de um povo está em sua língua.",
+    "B": "As bibliotecas estão cheias de livros monumentais.",
+    "C": "Ainda hoje a linguagem de Guimarães Rosa emociona.",
+    "D": "Dom Casmurro é uma obra-prima de linguagem.",
+    "E": "Não deixe de anotar seus compromissos na agenda."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale o segmento textual a seguir que pertence ao tipo textual didático, cuja função principal é a de ensinar algo útil para a educação do indivíduo.",
+   "alternativas": {
+    "A": "As escolas primárias tendem a aumentar seu período diário de aulas em função da situação escolar deficiente.",
+    "B": "Os professores continuam com baixos salários, apesar de todos saberem de sua importância social.",
+    "C": "Os adjetivos, como explicam os professores, podem exprimir qualidades, estados e características, além de relações.",
+    "D": "Muitos livros didáticos se destinam a temas demasiadamente específicos e, por isso, ganham poucos leitores.",
+    "E": "O governo vai pagar os estudos de muitos alunos que ficaram sem vagas nas escolas públicas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Tipos e gêneros textuais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção abaixo que mostra corretamente a ordem de premissa + conclusão na frase.",
+   "alternativas": {
+    "A": "Alguém está querendo falar conosco / o celular tocou na sala de jantar.",
+    "B": "Alguns fatos importantes ocorreram ontem / os jornais televisivos estão mais extensos.",
+    "C": "Já deve ser noite alta / todas as luzes das casas estão apagadas.",
+    "D": "Os livros ficaram abertos sobre as carteiras / os alunos certamente saíram com pressa.",
+    "E": "O professor enxerga mal / o professor usa óculos de lentes grossas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Conectores e relações lógicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte texto:\n\n“Como já afirmou um ex-ministro da educação, o Brasil necessita urgentemente de um novo currículo escolar, que procure mais contato com as necessidades atuais dos alunos, o que contribuiria para mais interesse da parte deles e diminuiria a evasão escolar”.\n\nNesse caso, a observação mais completa e acertada é:",
+   "alternativas": {
+    "A": "O argumentador só apresenta a sua opinião, sem detalhes.",
+    "B": "O argumentador apresenta a sua opinião como geral.",
+    "C": "O argumentador apresenta uma opinião alheia.",
+    "D": "O argumentador apresenta e comenta uma opinião alheia.",
+    "E": "O argumentador confronta diversas opiniões."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todos os segmentos a seguir expressam opiniões.\n\nAssinale o segmento em que a opinião expressa está erradamente atribuída a alguém.",
+   "alternativas": {
+    "A": "Os comentaristas do programa disseram que, para combater a desordem nas ruas, seria importante formar-se uma comissão de segurança. / comissão de segurança.",
+    "B": "Não há dúvida de que esse filme, segundo a minha visão do problema, trará grandes prejuízos aos diretores, pois o público não comparece às salas de projeção. / público.",
+    "C": "Os empregados da empresa e seus advogados defendem a ideia de que se faça o pagamento de salários atrasados. / os empregados da empresa.",
+    "D": "Pode-se afirmar que há duas espécies de livros: os que são vendidos e os que ficam nas prateleiras. / os livreiros.",
+    "E": "Os jornais afirmaram que as manifestações foram impressionantes, pois havia público em toda a praia, segundo os institutos de pesquisa. / os jornais."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase argumentativa a seguir cuja premissa de raciocínio é feita à base de um julgamento opinativo.",
+   "alternativas": {
+    "A": "Uma pesquisa indicou que grande parte da população brasileira vê a insegurança como seu maior problema.",
+    "B": "As pesquisas eleitorais mostram que a população se encontra dividida entre candidatos de ideologia oposta.",
+    "C": "Muitos acidentes ocorrem por estarem alcoolizados os motoristas, como mostra a fiscalização da Lei Seca.",
+    "D": "É muito mais agradável ir para o campo do que para a praia nas próximas férias.",
+    "E": "Muitas rodovias apresentam maior número de acidentes que outras, o que nos leva a crer que há necessidade de melhor sinalização."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte raciocínio:\n\nAlgumas pessoas ganham muito pouco.\n\nAlgumas pessoas decidiram apelar para o crime.\n\nNesse raciocínio ocorre o seguinte problema:",
+   "alternativas": {
+    "A": "A premissa não é verdadeira.",
+    "B": "A conclusão não decorre logicamente da premissa.",
+    "C": "A conclusão apresenta a correta solução de um problema.",
+    "D": "A premissa indica uma opinião do emissor.",
+    "E": "A premissa é, na verdade, a conclusão do raciocínio."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Conectores e relações lógicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sempre que passamos de uma premissa diretamente a uma conclusão, assumimos como verdadeira alguma ideia intermediária.\n\nAssinale a opção a seguir em que essa ideia intermediária está erradamente identificada.",
+   "alternativas": {
+    "A": "O motorista do carro em nossa frente está fazendo curvas irregulares; é melhor manter distância / o motorista do carro da frente mostra ter algum problema.",
+    "B": "A resposta do atual advogado é a mesma do advogado anterior; vamos segui-la / a resposta está certa.",
+    "C": "O sinal da fábrica já está tocando; meu marido vai chegar atrasado ao trabalho / o sinal da fábrica está tocando na hora certa.",
+    "D": "O policial o viu assaltando um transeunte; ele vai ser preso brevemente / o policial estava de plantão.",
+    "E": "Ela me abraçou fortemente; acho que ainda me ama / o abraço forte é sinal de afeto."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte argumento:\n\n“– Sr Governador, o senhor não deve preocupar-se tanto com o déficit orçamentário do estado, pois com a sua reeleição nas próximas eleições do fim do ano, o senhor terá mais tempo para resolver o problema”.\n\nNesse raciocínio há uma falácia, que é:",
+   "alternativas": {
+    "A": "Apresentar uma possibilidade como certeza.",
+    "B": "Fugir do assunto principal.",
+    "C": "Citar um princípio autoritário.",
+    "D": "Apelar para a sedução do interlocutor.",
+    "E": "Produzir um círculo vicioso."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que a ambiguidade é fruto da polissemia de um vocábulo.",
+   "alternativas": {
+    "A": "Encontrei com Mário em sua empresa.",
+    "B": "Maria e João se casaram ontem.",
+    "C": "Suas ações iam trazer benefícios para a empresa.",
+    "D": "A demissão do gerente foi repentina.",
+    "E": "Vi de novo a foto daquela jornalista."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Foram realizados estudos, no âmbito da Defensoria Pública do Estado de Rondônia, com o objetivo de aperfeiçoar a política remuneratória afeta aos membros da Instituição. Nesses estudos, foi analisada a possibilidade de ser instituída gratificação de produtividade, bem como se haveria um limite estipendial a ser observado.\n\nAo fim dos estudos, concluiu-se corretamente, à luz da Constituição do Estado de Rondônia, que",
+   "alternativas": {
+    "A": "a referida gratificação, uma vez instituída, não pode ser utilizada como base de cálculo de outras gratificações.",
+    "B": "o total dos estipêndios, incluindo a referida gratificação, não pode superar o valor recebido pelos Ministros do Supremo Tribunal Federal.",
+    "C": "a referida gratificação não pode ser instituída, ainda que, somada ao estipêndio regular, não ultrapasse o teto remuneratório.",
+    "D": "o total dos estipêndios, incluindo a referida gratificação, não pode superar o valor recebido pelos Desembargadores do Tribunal de Justiça de Rondônia.",
+    "E": "a referida gratificação, uma vez instituída, não pode se incorporar aos estipêndios regulares, devendo cessar tão logo cesse o fato que ensejou a sua percepção."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após regular tramitação interna, Ana, servidora da Defensoria Pública do Estado de Rondônia, encaminhou determinado expediente ao órgão com atribuição para instaurar processo disciplinar contra membros da Defensoria Pública.\n\nÀ luz da Lei Complementar nº 117/1994, esse órgão é",
+   "alternativas": {
+    "A": "o Defensor Público-Geral.",
+    "B": "o Colégio de Defensores Públicos.",
+    "C": "a Comissão Permanente de Inquérito.",
+    "D": "o Conselho Superior da Defensoria Pública.",
+    "E": "a Corregedoria-Geral da Defensoria Pública."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, após regular aprovação em concurso público, foi nomeada para ocupar cargo de provimento efetivo no quadro de servidores da Defensoria Pública do Estado de Rondônia. Um mês depois, foi informada que João, ocupante anterior do cargo e que fora demitido, teve sua demissão invalidada por decisão administrativa.\n\nNa situação descrita, é correto afirmar que João deve ser",
+   "alternativas": {
+    "A": "posto em disponibilidade até que Maria deixe o cargo.",
+    "B": "reconduzido ao cargo de origem, e Maria pode ser aproveitada em outro cargo.",
+    "C": "reintegrado ao cargo de origem, e Maria pode ser posta em disponibilidade.",
+    "D": "readaptado em outro cargo, com remuneração e atribuições similares ao cargo de origem.",
+    "E": "aproveitado em outro cargo, considerando que o cargo que ocupava foi provido com a nomeação de Maria."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro, servidor ocupante de cargo de provimento efetivo no âmbito da Defensoria Pública do Estado de Rondônia, tinha dúvidas em relação à possibilidade de obter a promoção vertical na carreira, o que lhe propiciaria um incremento remuneratório. A dúvida decorrida da ocorrência de certos fatos em sua situação funcional que poderiam obstar essa promoção.\n\nAo analisar a sistemática da Lei Complementar nº 703/2013, Pedro concluiu corretamente que o único fato que obsta a promoção alvitrada é",
+   "alternativas": {
+    "A": "ter menos de dez anos de carreira.",
+    "B": "o efetivo exercício apenas nas unidades da Defensoria Pública.",
+    "C": "ter quinze meses de efetivo exercício no último padrão da classe em que se encontra.",
+    "D": "a existência de cinco faltas injustificadas, por exercício, referentes ao período avaliado.",
+    "E": "ter conceito de 50% dos pontos possíveis nos procedimentos de avaliação periódica de desempenho."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana, servidora pública, foi incumbida por seu superior hierárquico de analisar a possibilidade de serem utilizados meios técnicos razoáveis e disponíveis, para que os dados pessoais dos usuários de determinado serviço público percam a possibilidade de associação, direta ou indireta, aos indivíduos a que se referem, de modo que sejam utilizados para uma pesquisa que subsidiaria a realização de publicidade institucional.\n\nApós consultar a Lei nº 13.709/2018, Joana concluiu corretamente que a realização do objetivo alvitrado por seu superior hierárquico",
+   "alternativas": {
+    "A": "depende de consentimento expresso dos indivíduos a que se referem as informações.",
+    "B": "somente depende de consentimento expresso dos indivíduos a que se referem as informações, caso tenham a natureza de dados pessoais sensíveis.",
+    "C": "somente depende de consentimento expresso dos indivíduos a que se referem as informações, caso tenham negado, de modo expresso, a possibilidade de tratamento.",
+    "D": "não depende de consentimento dos indivíduos a que se referem as informações, o que decorre da impossibilidade de associação, ainda que o fim seja a publicidade institucional.",
+    "E": "o tratamento de dados pessoais, por órgãos e entes públicos, sempre apresenta uma finalidade de interesse público, logo, não depende de consentimento, o mesmo ocorrendo na situação descrita."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em razão de uma diversidade de problemas que assolaram sua esfera jurídica, João decidiu ingressar com quatro ações constitucionais perante os juízos competentes. Essas ações estão inseridas no rol dos direitos fundamentais. No entanto, tinha receio do impacto que as custas judiciais poderiam ocasionar em sua esfera econômica. Afinal, apesar de ter uma ótima situação econômica, não tencionava adiar viagens ou a aquisição de bens de consumo.\n\nJoão obteve a seguinte informação correta:",
+   "alternativas": {
+    "A": "apenas a ação de habeas corpus é gratuita.",
+    "B": "apenas a ação de mandado de segurança é gratuita.",
+    "C": "as ações de habeas corpus e habeas data são gratuitas.",
+    "D": "as ações de mandado de segurança e de mandado de injunção são gratuitas.",
+    "E": "as referidas ações somente serão gratuitas caso João seja assistido pela Defensoria Pública."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Defensoria Pública do Estado Alfa foi procurada por um assistido, o qual relatou a má qualidade do serviço local de gás canalizado, o que vinha causando sérios embaraços na rotina de sua família.\n\nCom o objetivo de verificar as medidas a serem adotadas, o Defensor Público com atribuição decidiu identificar o ente federativo responsável pela prestação do referido serviço, tendo concluído corretamente que é",
+   "alternativas": {
+    "A": "o Estado.",
+    "B": "o Município.",
+    "C": "a União, sendo vedada a prestação indireta.",
+    "D": "a União, sendo permitida a prestação indireta.",
+    "E": "o Município, caso tenham recebido delegação da União."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, agente socioeducativa no âmbito do Estado Alfa, compareceu à Defensoria Pública e formulou consulta jurídica em relação à possibilidade, ou não, de ser alcançada por critérios diferenciados no regime próprio de previdência social, com tempo de contribuição e idade distintos, considerando a regra geral aplicada aos servidores públicos.\n\nCom base na disciplina estabelecida pela Constituição da República, o Defensor Público, esclareceu corretamente, que",
+   "alternativas": {
+    "A": "Alfa pode estabelecer esses critérios na Constituição Estadual.",
+    "B": "Alfa pode estabelecer esses critérios por meio de lei ordinária.",
+    "C": "apenas uma lei nacional pode estabelecer critérios diferenciados.",
+    "D": "Alfa pode estabelecer esses critérios por meio de lei complementar.",
+    "E": "é vedado o estabelecimento de critérios diferenciados, pois isto afrontaria a isonomia."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana é investigada pela prática de ato doloso de improbidade administrativa que teria causado prejuízo ao erário. Em conversa com a Defensora Pública Maria, a investigada demonstrou interesse em celebrar, com o Ministério Público, um acordo de não persecução cível.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº 8.429/1992, analise as afirmativas a seguir.\n\nI. Oitiva do juízo competente, em momento anterior ou posterior à propositura da ação.\nII. Aprovação, no prazo de até sessenta dias, pelo órgão do Ministério Público competente para apreciar as promoções de arquivamento de inquéritos civis, se anterior ao ajuizamento da ação.\nIII. Homologação pelo ente federativo lesado, independentemente de o acordo ocorrer antes ou depois do ajuizamento da ação de improbidade administrativa.\n\nA celebração do acordo de não persecução cível dependerá da observância do(s) requisito(s) elencado(s) em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, ocupante de um cargo em comissão em um órgão da administração direta, aceitou promessa de vantagem do empresário Carlos. As partes combinaram que o referido agente público proferiria decisão favorável aos interesses do particular em um determinado processo administrativo em tramitação. Como contrapartida, João receberia, por interposta pessoa, uma potente motocicleta. Contudo, antes da prolação da decisão por parte do servidor público, os fatos foram descobertos pelas autoridades públicas, dando-se conhecimento ao Ministério Público.\n\nNesse cenário, considerando as disposições do Código Penal, é correto afirmar que João responderá pelo crime de",
+   "alternativas": {
+    "A": "advocacia administrativa qualificada, por ser ocupante de cargo em comissão em órgão da administração direta, sem a incidência de causas de aumento de pena.",
+    "B": "corrupção passiva simples, com a incidência de uma causa de aumento de pena, por ser titular de cargo em comissão em órgão da administração direta.",
+    "C": "corrupção passiva qualificada, por ser ocupante de cargo em comissão em órgão da administração direta, sem a incidência de causas de aumento de pena.",
+    "D": "exercício funcional ilegalmente antecipado simples, sem a incidência de causa de aumento de pena.",
+    "E": "advocacia administrativa simples, sem a incidência de causa de aumento de pena."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Aplicação da pena",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os novos servidores da Defensoria Pública do Estado de Rondônia participaram de uma palestra, na sede da referida instituição, com o objetivo de melhor conhecerem a Administração Pública local.\nDesta forma, durante a exposição, os servidores foram informados sobre a existência de uma Secretaria Estadual e de uma autarquia, ambas destinadas a tutelar os indivíduos vulneráveis e hipossuficientes econômicos.\n\nNesse cenário hipotético, considerando o entendimento doutrinário e jurisprudencial dominantes, é correto afirmar que a",
+   "alternativas": {
+    "A": "Secretaria Estadual, integrante da Administração Pública Indireta, é fruto da descentralização administrativa. Lado outro, a autarquia, integrante da Administração Pública Direta, é uma manifestação da desconcentração administrativa.",
+    "B": "Secretaria Estadual, integrante da Administração Pública Direta, é fruto da desconcentração administrativa. Lado outro, a autarquia, integrante da Administração Pública Indireta, é uma manifestação da descentralização administrativa.",
+    "C": "Secretaria Estadual, integrante da Administração Pública Direta, é fruto da descentralização administrativa. Lado outro, a autarquia, integrante da Administração Pública Indireta, é uma manifestação da desconcentração administrativa.",
+    "D": "Secretaria Estadual e a autarquia, integrantes da Administração Pública Direta, são fruto da desconcentração administrativa.",
+    "E": "Secretaria Estadual e a autarquia, integrantes da Administração Pública Indireta, são fruto da descentralização administrativa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em observância à disciplina legal, o processo de contratação direta, que compreende os casos de inexigibilidade e de dispensa de licitação, deverá ser instruído, dentre outros, com documentos que versem sobre a razão da escolha do contratado, justificativa de preço e autorização da autoridade competente.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº\n14.133/2021, analise as afirmativas a seguir.\n\nI. Para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de um ano, quando se verificar que naquela licitação não surgiram licitantes interessados ou não foram apresentadas propostas válidas.\nII. Para contratação que tenha por objeto aquisição de medicamentos destinados exclusivamente ao tratamento de doenças raras definidas pelo Ministério da Saúde.\nIII. Aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.\n\nÉ dispensável a licitação na(s) hipótese(s) elencada(s) em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de DPE-RO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Caio, servidor público no Estado Alfa, estava, embriagado, na condução de um veículo automotor oficial, pertencente ao referido ente federativo, encaminhando-se à repartição pública em que trabalha, ocasião em que, por imprudência e negligência, avançou um sinal vermelho, atropelando um transeunte.\n\nNesse cenário, considerando as disposições da Constituição Federal e o entendimento doutrinário e jurisprudencial dominantes, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A responsabilidade civil do Estado Alfa, no caso narrado, tem natureza subjetiva, sendo desnecessário comprovar o dolo ou a culpa do servidor público.\n( ) Caio, na qualidade de servidor público, responderá objetivamente pelos danos que causou ao particular.\n( ) Por se tratar de responsabilidade civil imputável ao Estado Alfa à luz da teoria do risco integral, não se admite a alegação de excludentes do nexo de causalidade entre a conduta e o dano causado ao particular.\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – F – F.",
+    "B": "V – F – V.",
+    "C": "F – V – F.",
+    "D": "V – V – F.",
+    "E": "V – V – V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Responsabilidade civil do Estado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após complexa operação policial, que culminou na arrecadação de milhares de reais e joias, os bens apreendidos foram colocados no cofre da Delegacia de Polícia do Município Alfa. Nesse contexto, Caio, policial civil, embora não tivesse a posse dos valores pecuniários e das joias, os subtraiu, em proveito próprio, valendo-se de facilidade que a qualidade de funcionário lhe proporcionou para acessar o local onde os bens estavam guardados.\n\nNesse cenário, considerando as disposições do Código Penal, é correto afirmar que Caio responderá pelo crime de",
+   "alternativas": {
+    "A": "condescendência criminosa.",
+    "B": "excesso de exação.",
+    "C": "prevaricação.",
+    "D": "concussão.",
+    "E": "peculato."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Matheus, agente público no Estado Alfa, prevalecendo-se do seu cargo, falsificou, em parte, determinado livro mercantil que lhe foi apresentado. Contudo, após uma denúncia anônima, os fatos chegaram ao conhecimento do Ministério Público e das autoridades policiais. Preocupado com as repercussões, Matheus procurou a Defensoria Pública, com o objetivo de ser adequadamente informado e assistido.\n\nNesse cenário, considerando as disposições do Código Penal, é correto afirmar que Matheus responderá pelo crime de",
+   "alternativas": {
+    "A": "falsificação de documento particular na modalidade simples, com a incidência de uma causa de aumento de pena.",
+    "B": "falsificação de documento público na modalidade simples, com a incidência de uma causa de aumento de pena.",
+    "C": "falsificação de documento público na modalidade qualificada, sem a incidência de causa de aumento de pena.",
+    "D": "falsidade ideológica na modalidade qualificada, sem a incidência de causa de aumento de pena.",
+    "E": "falsidade ideológica na modalidade simples, com a incidência de uma causa de aumento de pena."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Aplicação da pena",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Segundo o antropólogo Darcy Ribeiro, a inovação do pensamento do marechal Cândido Rondon foi “o estabelecimento pioneiro do princípio, só hoje reconhecido internacionalmente, do direito à diferença”.\n\nEssa afirmação se baseia",
+   "alternativas": {
+    "A": "na implementação de um contato progressivo com os indígenas, garantindo sua adaptação gradual à sociedade nacional por meio da introdução dos valores civilizados.",
+    "B": "na formulação de uma política para conciliar o desenvolvimento técnico do Estado brasileiro e a mínima interação possível com os povos indígenas.",
+    "C": "no reconhecimento da importância dos indígenas como parte da identidade nacional, impondo sua participação na construção do projeto republicano brasileiro.",
+    "D": "na concepção de um plano de ocupação territorial da Amazônia, no qual os indígenas seriam mobilizados na integração das fronteiras ao restante do país.",
+    "E": "na defesa de uma política de contato pacífico e proteção territorial dos indígenas, garantindo sua autonomia dentro do Estado brasileiro."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O acoplamento entre a extração e a coagulação do látex da Hevea brasiliensis na Amazônia e a demanda crescente pelo produto devido à emergente Revolução Industrial nos EUA e na Europa Ocidental deu início ao Ciclo da Borracha. O auge desse mercado exportador ocorreu entre os anos de 1879 e 1912, quando então se iniciou sua derrocada.\n\nEntre os motivos da falência do ciclo, é correto indicar",
+   "alternativas": {
+    "A": "a imposição de pesadas tarifas pelos países consumidores, tornando a exportação da borracha amazônica economicamente inviável.",
+    "B": "o esgotamento das seringueiras na Amazônia devido à exploração predatória, que inviabilizou a continuidade da produção de borracha na região.",
+    "C": "a concorrência da borracha produzida em plantações na Ásia, onde o cultivo em larga escala reduziu os custos e suplantou o produto amazônico.",
+    "D": "o fim da demanda por borracha natural, substituída totalmente por polímeros sintéticos desenvolvidos no início do século XX.",
+    "E": "a decisão protecionista do governo brasileiro de proibir a exportação da matéria-prima, priorizando o abastecimento do mercado interno."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Real Forte Príncipe da Beira foi edificado pelos portugueses às margens do Rio Guaporé no século XVIII. Situava-se na então Capitania de Mato Grosso, a oeste da demarcação do Tratado de Tordesilhas.\n\nSua principal finalidade foi",
+   "alternativas": {
+    "A": "servir como entreposto comercial para o escoamento de ouro e diamantes extraídos na região, fortalecendo a economia da colônia.",
+    "B": "estabelecer uma missão religiosa jesuítica, com o objetivo de converter e integrar os povos amazônicos à sociedade colonial portuguesa.",
+    "C": "proteger as fronteiras contra as incursões de corsários franceses e ingleses, que ameaçavam a soberania portuguesa na Amazônia.",
+    "D": "garantir a soberania portuguesa sobre a região fronteiriça e impedir avanços espanhóis, consolidando o domínio lusitano na área.",
+    "E": "controlar e fiscalizar o fluxo de escravos indígenas e africanos no interior da colônia, assegurando o abastecimento de mão de obra para as fazendas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação aos aspectos físicos da geografia do estado de Rondônia, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) A maior parte do estado se encontra sobre o Planalto Residual do Guaporé, formação geológica de altitude média.\n( ) O estado abriga zonas de várzeas fluviais e baixas altitudes, como a Depressão da Amazônia Ocidental.\n( ) O norte do estado é marcado pela Serra dos Pacaás Novos, cadeia montanhosa elevada que integra um parque nacional.\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – V – F.",
+    "B": "F – V – V.",
+    "C": "V – F – F.",
+    "D": "V – V – F.",
+    "E": "F – F – V."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em 2021, uma menina indígena de Rondônia ganhou notoriedade ao discursar na abertura oficial da Conferência da Cúpula do Clima (COP26), denunciando a ameaça das mudanças climáticas e o papel dos povos indígenas.\n\nEla é uma liderança do povo",
+   "alternativas": {
+    "A": "Suruí.",
+    "B": "Tupari.",
+    "C": "Jabuti.",
+    "D": "Puruborá.",
+    "E": "Wari’."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Rondônia apresenta uma diversidade ambiental singular, marcada pela interação entre distintas formações naturais.\n\nO bioma de maior território no estado é",
+   "alternativas": {
+    "A": "a Amazônia.",
+    "B": "o Cerrado.",
+    "C": "a Mata Atlântica.",
+    "D": "o Pantanal.",
+    "E": "a Caatinga."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação à Bacia do Rio Madeira, analise os itens a seguir.\n\nI. É o rio de maior vazão do estado de Rondônia e um dos mais caudalosos do mundo, destacando-se como principal afluente meridional do Rio Amazonas.\nII. Separa Rondônia da Bolívia e atua como principal via de transporte inter-regional, conectando áreas remotas ao sistema logístico da Amazônia.\nIII. Abriga os complexos hidrelétricos de Santo Antônio e Jirau, integrantes do Sistema Interligado Nacional, que fornecem energia para várias regiões do Brasil.\n\nEm relação ao Rio Madeira, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "III, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Rondônia desempenha papel estratégico em exportações, potencializado por sua localização geográfica privilegiada, aliada a corredores logísticos dinâmicos e uma rede multimodal de transporte.\n\nA principal commodity exportada pelo estado é",
+   "alternativas": {
+    "A": "a soja.",
+    "B": "a madeira serrada.",
+    "C": "o milho.",
+    "D": "a carne bovina.",
+    "E": "o tambaqui."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com o avanço da abordagem DevOps nas organizações e com o aumento da colaboração entre administradores de sistema e desenvolvedores, diversas ferramentas têm evoluído para tentar padronizar o gerenciamento automatizado de infraestrutura e suas configurações.\n\nSelecione a alternativa que indica ferramentas usadas exclusivamente no gerenciamento de configurações.",
+   "alternativas": {
+    "A": "Ansible e go2.",
+    "B": "Salt e pepper.",
+    "C": "Nagios e chief.",
+    "D": "Puppet e pallet.",
+    "E": "Confops e bamboo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um workflow no github é um processo automatizado e configurável capaz de executar jobs.\n\nCom relação aos componentes básicos presentes nos workflows, analise os itens a seguir.\n\nI. Event é uma atividade específica em um repositório que aciona a execução do workflow. Por exemplo, uma atividade pode se originar do GitHub quando um usuário cria uma solicitação de pull ou envia um commit para um repositório.\nII. Job é um conjunto de tarefas que são executadas em um workflow por um ou mais hosts. Cada tarefa é uma ação ou shell script a ser executado na ordem em que foram definidos, sendo dependentes umas das outras.\nIII. Host é um servidor que executa os workflows quando são acionados pelos usuários. Cada host pode executar vários jobs de modo concorrente. O GitHub fornece hosts no Ubuntu Linux, Windows e MacOS.\nEstá correto, o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A capacidade de sistemas informatizados se comunicarem com outros sistemas, por meio do compartilhamento de dados chama-\nse interoperabilidade.\n\nO padrão de interoperabilidade que define o conjunto mínimo de premissas, políticas e especificações técnicas que regulamentam a utilização da Tecnologia de Informação e Comunicação no Poder Executivo Federal e que estabelece as condições de interação com os demais Poderes e esferas de governo e com a sociedade em geral se chama",
+   "alternativas": {
+    "A": "open data.",
+    "B": "sougov.",
+    "C": "eping.",
+    "D": "inda.",
+    "E": "lgpd."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "XSLT 2.0 é uma linguagem baseada em folhas de estilo capazes de transformar documentos XML em outros documentos XML. Os modelos de dados usados pelo XSLT 2.0 são",
+   "alternativas": {
+    "A": "CSS, XML e JSON.",
+    "B": "XHTML 5.0 e SVG 3.0.",
+    "C": "SQL, NewSQL e NoSQL.",
+    "D": "XPath 2.0 e XQuery 1.0.",
+    "E": "CSS 2.0 e XMLSchema 1.0."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura orientada a serviços é uma abordagem de design de software que se concentra na construção de sistemas de software funcionais, modulares e escaláveis a partir de componentes individuais.\n\nCom relação às vantagens dessa arquitetura em comparação com a abordagem monolítica de desenvolvimento de software, analise os itens a seguir.\n\nI. Manutenção simplificada - A baixa integração e reutilização de serviços faz com que seja mais seguro desenvolver novas aplicações. Os desenvolvedores precisam sempre criar serviços do zero assim como nas aplicações monolíticas.\nII. Adaptabilidade - Preserva a compatibilidade de antigas versões dos serviços e facilita o planejamento serviços futuros.\nOs desenvolvedores podem trazer serviços mais antigos para um ambiente operacional mais novo, até mesmo substituir serviços desatualizados por versões mais recentes que aproveitam hardwares atualizados.\nIII. Escalabilidade - Como os serviços são autossuficientes e independentes podem ser monitorados pela camada de gerenciamento do SOA, se o desempenho de um serviço cair devido ao aumento da demanda, novas instâncias poderão ser iniciadas. As aplicações que utilizam o serviço não saberão sobre as novas instâncias, apenas perceberão que os SLA\npermanecem aceitáveis.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Swagger é composto por um conjunto de ferramentas de código aberto criadas em torno da especificação OpenAPI que podem ajudar os desenvolvedores a construírem, documentarem e consumirem APIs REST.\n\nCom relação às ferramentas do Swagger, avalie as afirmativas a seguir e assinale (V) para a afirmativa e (F) para a falsa.\n\n( ) Swagger Parser - É uma biblioteca autônoma para analisar definições OpenAPI no formato JSON ou YAML.\n( ) Swagger APIDom - Fornece uma estrutura única e unificadora para descrever APIs em várias linguagens, por exemplo, RAML, API Blueprint, e formatos de serialização, como por exemplo XML, YAML ou JSON.\n( ) Swagger SourceGen - Faz a geração automática de bibliotecas de cliente de APIs e stubs de servidor a partir de uma definição OpenAPI.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – F.",
+    "B": "V – V – F.",
+    "C": "F – F – V.",
+    "D": "F – V – V.",
+    "E": "F – V – F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Método Kanban é uma metodologia de desenvolvimento ágil. Com relação ao Kanban, analise os itens a seguir.\n\nI. O método foi projetado para maximizar o impacto inicial das mudanças e reduzir a resistência à adoção das mudanças organizações. Adotar o método deve mudar a cultura da organização e ajudar a torná-la mais madura.\nII. Quando os analistas implementam o Kanban pela primeira vez eles estão procurando otimizar a criação dos novos processos, alterar a cultura organizacional e substituir os processos existentes por outros que podem fornecer melhorias econômicas dramáticas.\nIII. O Kanban acelera a obtenção dos altos níveis de maturidade organizacional e capacidade em áreas de processo de alta maturidade fundamentais tais como Análise Causal e Resolução e Inovação Organizacional e Implantação. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "II e III, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "III, apenas.",
+    "E": "II, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Existem métodos de UX que podem ser utilizados durante a etapa criativa de um projeto. Em geral, esses métodos ajudam na coleta de ideias de todos os membros do time e a garantir que eles estejam alinhados em relação ao que o produto está começando a se tornar.\n\nO processo coletivo de geração de ideias, sem restrições, que respondem a um determinado brief criativo e que ajuda o time a visualizar uma grande variedade de soluções de design antes de efetivamente decidirem com qual opção eles seguirão em frente é conhecido por",
+   "alternativas": {
+    "A": "sketching.",
+    "B": "eyetracking.",
+    "C": "storyboarding.",
+    "D": "moodboarding.",
+    "E": "brainstorming."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Blockchain é uma tecnologia emergente que armazena transações em blocos interligados.\n\nCom relação às blockchain de camada 1 e 2, avalie as afirmativas a seguir e assinale (V) para a afirmativa e (F) para a falsa.\n\n( ) As blockchains de camada 2 surgiram recentemente como uma solução para superar os problemas de segurança das blockchains clássicas de camada 1 tais como Polygon e Secret Networks.\n( ) Atualmente existem muitas soluções tecnológicas de camada 2, como por exemplo, cadeias laterais, rollups de conhecimento zero, drilldown otimistas, cadeias de plasma e lightweight networks. Essas soluções não usam a camada 1\ncomo uma camada base para consenso e liquidação.\n( ) Existem outros dois tipos de arquiteturas para classificar as blockchain. Uma blockchain de camada 1 é uma arquitetura monolítica, apenas uma camada base responsável por todas as operações, como por exemplo a Polkadot. Blockchain de camada 2 são chamadas de arquitetura polilítica de múltiplos usos, pois é composta de múltiplas cadeias como por exemplo a Bitcoin.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "V – V – F.",
+    "C": "V – V – V.",
+    "D": "F – F – F.",
+    "E": "F – V – F."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sistemas de Gestão de Conteúdo (CMS) facilitam a criação, edição e organização de conteúdo online, sem a necessidade de conhecimentos técnicos em programação. Joomla é um CMS\ngratuito, de código aberto e muito popular em várias organizações públicas. Considere a versão 1.5 desse CMS e o cenário onde um administrador deseja restringir o acesso a um artigo.\n\nCom relação aos passo-a-passo a ser executado pelo administrador, analise os itens a seguir.\n\nI. Efetuar login no back-end como administrador e selecionar “Conteúdo > Gerenciador de Artigos”. Lá o administrador verá uma lista de todos os artigos criados.\nII. O administrador poderá ver as permissões para cada artigo na coluna “Access Level”. Por padrão, os artigos são salvos com permissões de acesso “Public”.\nIII. Caso o administrador queira alterar as permissões de acesso (por exemplo, negar acesso a um artigo para usuários não registrados), ele tem dois caminhos possíveis: a) Clicar no link da coluna “Nível de acesso” para alterá-lo de “Público” ou para “Registrado” ou “Especial”, e em seguida “Salvar” as alterações. Ou b) Clicar no título do artigo escolhido para visualizar o conteúdo e alterar o nível de acesso em “Parâmetros (artigo) > Nível de acesso”, não sendo necessário salvar as alterações.\n\nEstá correto, o que se afirma em",
+   "alternativas": {
+    "A": "II e III, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "III, apenas.",
+    "E": "II, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em Inteligência Artificial existem diversos tipos de aprendizado sendo que cada um possui características e aplicações.\n\nCom relação aos tipos de aprendizado, analise os itens a seguir.\n\nI. No aprendizado não supervisionado, o agente aprende a partir de padrões na entrada, mesmo que nenhum feedback explícito tenha sido fornecido anteriormente, sendo empregadas como as técnicas mais comuns a regressão e a classificação.\nII. No aprendizado acelerado, o agente usa grandes modelos de linguagens pré-existentes e aprende a partir de série de contribuições de uma rede semântica composta por conceitos, recompensas ou punições. Por exemplo, a falta de gorjeta no final da viagem dá ao agente uma indicação de que fez algo errado, cabe ao agente decidir quais das ações anteriores a contribuição foram mais responsáveis por ele.\nIII. No aprendizado supervisionado, o agente observa e analisa alguns pares de dados rotulados de entrada-saída como exemplo e aprende uma função que faz o mapeamento da entrada para a saída.\n\nEstá correto, o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Atualmente existem várias técnicas de aprendizado de máquina. A técnica que usa uma função que recebe como entrada um vetor de valores de atributos e retorna um único resultado como valor de saída, sendo que os valores de entrada e saída podem ser discretos ou contínuo e para cada elemento do vetor será classificado como verdadeira (um exemplo positivo) ou falso (um exemplo negativo).\n\nEssa técnica é conhecida como",
+   "alternativas": {
+    "A": "detecção de anomalias.",
+    "B": "árvore de decisão.",
+    "C": "k-means.",
+    "D": "dbscan.",
+    "E": "pca."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A codificação de software é o processo de escrever código fonte para criar programas de computador.\n\nRelacione os elementos de codificação de software com suas respectivas definições.\n\n1. Codificação de software transacional\n2. Codificação de software analítico\n3. Codificação de software mobile\n4. Codificação de API (Application Programming Interfaces)\n( ) Envolve a criação de sistemas que garantem a integridade e a consistência dos dados durante operações que podem envolver múltiplas etapas ou interações com diferentes componentes, tendo como exemplos de ferramentas e tecnologias aplicadas: JDBC, SQLAlchemy e Spring Transaction Management.\n( ) Envolve o uso de linguagens de programação e ferramentas específicas para cada plataforma, tendo como exemplos de ferramentas de teste: Appium, Firebase Test Lab e XCTest\n( ) Envolve a criação de interfaces que permitem que diferentes sistemas de software se comuniquem entre si, tendo como Ferramentas e Tecnologias: Postman, Swagger/OpenAPI, Jest e PyTest.\n( ) Envolve a criação de sistemas que processam e analisam grandes volumes de dados para extrair informações úteis e apoiar a tomada de decisões, tendo como principais conceitos: Data Warehousing, ETL (Extract, Transform, Load), Data Mining e OLAP (Online Analytical Processing).\n\nAssinale a opção que indica a relação correta na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "4 – 3 – 2 – 1.",
+    "C": "3 – 1 – 4 – 2.",
+    "D": "1 – 3 – 4 – 2.",
+    "E": "2 – 4 – 1 – 3."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Diversas técnicas e métricas foram desenvolvidas para estimar o tamanho de um projeto de software.\n\nCom relação à metodologia de Ponto de Função e Story Points, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Pontos de Função devem necessariamente ser utilizados para medir a qualidade e a produtividade de um projeto, permitindo comparar diferentes projetos e equipes de desenvolvimento\n( ) Story Points representa uma métrica mais formal, utilizada principalmente em métodos ágeis de desenvolvimento de software, como Scrum e XP.\n( ) Os Pontos de Função são mais adequados para projetos ágeis e adaptativos, enquanto os Story Points são mais indicados para projetos que exigem estimativas detalhadas e padronizadas.\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – F – V.",
+    "B": "F – F – F.",
+    "C": "F – V – V.",
+    "D": "V – V – F.",
+    "E": "V – F – V."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Engenharia de Requisitos garante que o produto final atenda às necessidades dos usuários e stakeholders, correspondendo a uma disciplina fundamental no desenvolvimento de software, focada na definição, documentação e manutenção dos requisitos de um sistema. Existem dois tipos fundamentais de requisitos: os Requisitos Funcionais e os Requisitos Não Funcionais.\n\nCom relação aos requisitos, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Requisitos Funcionais permitem que as equipes de projeto compreendam o que precisa ser implementado e validado, servindo como orientação clara para o desenvolvimento e teste do sistema.\n( ) Os Requisitos Funcionais geralmente têm um grau de criticidade maior do que os Requisitos Não Funcionais isolados.\n( ) Enquanto os Requisitos Não Funcionais especificam o modo como essas funções devem ser executadas, os Requisitos Funcionais delineiam as ações que um sistema de software deve realizar.\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – V – F.",
+    "B": "V – V – F.",
+    "C": "F – F – F.",
+    "D": "V – F – V.",
+    "E": "F – V – V."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "HTTPS (Hypertext Transfer Protocol Secure) é essencial para garantir a segurança e a privacidade das comunicações na web, sendo uma extensão do HTTP (Hypertext Transfer Protocol) que adiciona uma camada de segurança através da criptografia SSL/TLS.\n\nRelacione as quatro ações dos protocolos http e https com suas respectivas definições.\n\n1. POST\n2. GET\n3. PUT\n4. DELETE\n( ) Atualizar o valor de um recurso.\n( ) Ler o valor de um recurso e retorná-lo ao solicitante na representação especificada, que pode ser apresentada em um navegador web.\n( ) Apagar o recurso.\n( ) Criar um recurso Assinale a opção que indica a relação correta na ordem apresentada.",
+   "alternativas": {
+    "A": "2 – 4 – 1 – 3.",
+    "B": "2 – 1 – 4 – 3.",
+    "C": "3 – 2 – 4 – 1.",
+    "D": "4 – 1 – 2 – 3.",
+    "E": "1 – 3 – 4 – 2."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A infraestrutura blockchain mantém cadeias de blocos, que representam a construção básica na infraestrutura. Estes blocos são constituídos de cabeçalho e corpo.\n\nNo cabeçalho de um bloco o componente (ou estrutura de campo) Nbits representa",
+   "alternativas": {
+    "A": "o hash criptográfico do bloco anterior na cadeia",
+    "B": "um campo que representa a dificuldade de mineração.",
+    "C": "uma estrutura de dados usada para resumir todas as transações no bloco de forma eficiente e segura",
+    "D": "uma marca temporal que indica quando o bloco foi minerado",
+    "E": "um valor que os mineradores ajustam para tentar encontrar um hash válido para o bloco."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O design de software é uma etapa crucial no desenvolvimento de sistemas de software, pois define a estrutura e a arquitetura do sistema antes da implementação.\n\nCom relação aos conceitos e práticas importantes no design de software analise os itens a seguir.\n\nI. Modelagem UML (Unified Modeling Language, ou Linguagem de Modelagem Unificada) é usada para visualizar e documentar o design do software através de diagramas como diagramas de classes, diagramas de sequência e diagramas de casos de uso.\nII. Design Orientado a Domínio (ou domain-driven design, DDD) é uma abordagem que foca na modelagem que pode levar a abstrações de software chamadas modelos de domínio.\nIII. Design Responsivo e Escalável busca garantir que o software possa lidar com diferentes cargas de trabalho e se adaptar a diferentes dispositivos e tamanhos de tela.\nEstá correto o que se afirma em.",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A orquestração de serviços é usada para gerenciar e automatizar a implantação, o dimensionamento e a operação de aplicações em containers. Os containers são uma forma de empacotar uma aplicação e suas dependências de maneira que ela possa ser executada de forma consistente em qualquer ambiente.\n\nCom relação a orquestração de serviços e o uso de containers, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Ferramentas como Kubernetes e Docker Swarm são populares para orquestração de serviços, pois permitem gerenciar, coordenar e programar contêineres em grande escala.\n( ) Um API Gateway atua como um proxy reverso, ficando entre os aplicativos cliente e os microsserviços, fornecendo um único ponto de entrada para todas as requisições de clientes a um conjunto de serviços.\n( ) Nos microsserviços o software consiste em pequenos serviços integrados e dependentes, que se comunicam usando APIs bem definidas, onde cada serviço realiza uma única função. As afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – F.",
+    "B": "V – V – F.",
+    "C": "F – F – V.",
+    "D": "F – V – V.",
+    "E": "V – F – V."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Python a seguir.\n\ninc = 0\n\nwhile(inc < 10):\n\njunk = 2\n\nwhile(junk <= (inc/junk)):\n\nif not(inc%junk): break\n\njunk = junk + 1\n\nif (junk > inc/junk) : print (inc)\n\ninc = inc + 1\n\nAo executar o código, a quantidade de vezes que a função print(inc) é acionada é igual a",
+   "alternativas": {
+    "A": "10.",
+    "B": "7.",
+    "C": "6.",
+    "D": "5.",
+    "E": "0."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código PHP a seguir\n\n<!DOCTYPE html>\n\n<html>\n\n<body>\n\n<pre>\n\n<?php\n\n$b = 5.34; $c = 0; $f = \"hello\";\n\n$g = \"\"; $i = NULL;\n\n$b = (int) $b; $c = (float) $c;\n\n$f = (bool) $f; $g = (string) $g;\n\n$i = (bool) $i;\n\nvar_dump($b); var_dump($c);\n\nvar_dump($f); var_dump($g);\n\nvar_dump($i);\n\n?>\n\n</pre>\n\n</body>\n\n</html>\n\nAo executar o código em um navegador, as saídas são respectivamente",
+   "alternativas": {
+    "A": "bool(true)\nbool(false)\nbool(true)\nbool(false)\nbool(true)",
+    "B": "float(5)\nint(0)\nbool(true)\nstring(0) \"\"\nbool(true)",
+    "C": "int(5)\nfloat(0)\nbool(true)\nstring(0) \"\"\nbool(false)",
+    "D": "float(5.4)\nint(0)\nbool(true)\nstring(NULL) \"\"\nbool(true)",
+    "E": "float(5.4)\nint(0)\nbool(false)\nstring(“”)\nbool(false)"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No Django 5.1, existem vários comandos que os desenvolvedores podem utilizar para interagir com migrações e manipulação dos esquemas de banco de dados.\n\nO comando que exibe as instruções SQL para uma migração é o",
+   "alternativas": {
+    "A": "showmigration.",
+    "B": "viewmigration.",
+    "C": "sqlmigration.",
+    "D": "sqlmigrate.",
+    "E": "migrate."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A propriedade border-style do CSS possui diversos estilos de bordas, sendo que cada um deles permite que o desenvolvedor desenvolva uma página site que especifique o tipo de borda a ser utilizada no elemento HTML.\n\nO valor de border-style que define uma borda ranhurada 3D é",
+   "alternativas": {
+    "A": "dotted.",
+    "B": "3dsolid.",
+    "C": "groove.",
+    "D": "3doutset.",
+    "E": "3dinset."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "VueJS é um framework utilizado para construir interfaces de usuário.\n\nCom relação aos recursos do framework, avalie as afirmativas a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Ele é construído sobre HTML, CSS e JavaScript padrão e fornece um modelo de programação declarativo baseado em componentes que ajudam o analista-programador a desenvolver eficientemente interfaces de usuário de qualquer complexidade.\n( ) Ele pode ser usado de diferentes maneiras, por exemplo, para melhorar HTML estático sem uma etapa de construção; Incorporar componentes da Web em qualquer página; desenvolver aplicações SPA e renderizar Fullstack/Server-Side.\n( ) Os componentes do VueJS podem ser criados a partir de três diferentes estilos de API, a saber: API de opções, API de adaptação de dispositivo e API de composição.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – F.",
+    "B": "V – F – V.",
+    "C": "V – F – F.",
+    "D": "F – V – V.",
+    "E": "F – F – V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "PWA são aplicativos que usam tecnologias web e que podem ser instalados e executados em todos os dispositivos.\n\nCom relação aos principais benefícios do PWA, analise os itens a seguir.\n\nI. Têm um custo de desenvolvimento multiplataforma menor do que os aplicativos compilados que exigem uma base de código específica e separada para cada plataforma, como por exemplo Android, iOS e cada sistema operacional de desktop.\nII. São criados usando código HTML, CSS e JavaScript hospedados em servidores da Web e executados em mecanismos de navegador da Web. Podem ser usados diretamente em um navegador, como um site, ou instalados em um dispositivo de uma loja de aplicativos ou usando o recurso de instalação de aplicativo de um navegador compatível.\nIII. PWA também têm acesso a capacidades avançadas. Por exemplo, eles podem continuar funcionando quando o dispositivo estiver offline. Oferecem suporte a notificações push; podem executar atualizações periódicas mesmo quando o aplicativo não está em execução e podem acessar recursos de hardware.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código a seguir.\n\n<!DOCTYPE html>\n\n<html>\n\n<body>\n\n<p id=\"demo\"></p>\n\n<script>\n\ndocument.getElementById(\"demo\").innerHTML = ~ 5;\n\n</script>\n\n</body>\n\n</html>\n\nAo executar o código, o resultado do processamento do Javascript compatível com o ECMAS 2021 é:",
+   "alternativas": {
+    "A": "6.",
+    "B": "~5.",
+    "C": "-6.",
+    "D": "-5.",
+    "E": "NaN."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Laravel é um framework muito utilizado com a linguagem PHP, ele oferece aos desenvolvedores diversos recursos para controlar sessões.\n\nOs mecanismos utilizados para recuperar dados de uma sessão são",
+   "alternativas": {
+    "A": "session data retriever e session controler, apenas.",
+    "B": "controller session e local instance, apenas.",
+    "C": "put request, load response e get response, apenas.",
+    "D": "redirect session e local session helper, apenas.",
+    "E": "global session helper e request instance, apenas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  }
+ ]
+}

@@ -1,0 +1,1265 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-RR 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Roraima",
+   "sigla": "TJ-RR",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "RR",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-RR 2024 – Analista Judiciário - Desenvolvimento de Sistema",
+  "cargo": "Analista Judiciário - Desenvolvimento de Sistema",
+  "ano": 2024,
+  "dataAplicacao": "2024-12-17",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase a seguir em que a comparação realizada não aparece explicada, como nas demais frases.",
+   "alternativas": {
+    "A": "A vida é como um balão: quando nos deparamos com ventos fortes, a solução não é lutar contra eles, mas procurar novas altitudes, novos ventos que levem na direção certa.",
+    "B": "A vida é como um jogo de cartas. A mão que as distribui representa determinismo. A forma como você joga é o livre arbítrio.",
+    "C": "A vida é como um cobertor curto. Se você puxa para cima, seus dedos ficam descobertos, se você cobre os pés, descobre seus ombros.",
+    "D": "A vida é como uma grande tela: jogue toda a tinta que puder e aproveite cada espaço para fazer bons quadros, dando bons exemplos.",
+    "E": "O jogo da vida é como o jogo de bumerangue. Nossos pensamentos, realizações e palavras voltam para nós mais cedo ou mais tarde, com uma precisão impressionante."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe a seguinte frase:\n\nSe disser algo errado, poderá dizê-lo de novo. Se escrever algo errado, poderá reescrevê-lo. Se fizer algo errado, o erro ficará com você para sempre.\n\nSobre a estruturação ou a significação dessa frase, é correto afirmar que",
+   "alternativas": {
+    "A": "os pronomes “lo” usados na frase não possuem antecedente expresso.",
+    "B": "as ações de “dizer”, “escrever” e “fazer” mostram uma progressão ascendente de gravidade nos três termos.",
+    "C": "os períodos que formam a frase mostram certo paralelismo sintático.",
+    "D": "os segmentos “Se disser”, “Se escrever” e “Se fizer” mostram três formas de infinitivo dos verbos.",
+    "E": "o termo “o erro” não tem antecedente expresso na frase."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um espectador de um programa televisivo comentou:\n\nGosto dos comentários desse repórter, pois ele sabe que o tempo deve ser curto e seleciona o que é mais importante.\n\nNesse caso, o conceito de boa expressão de linguagem é a de que se expressa de forma",
+   "alternativas": {
+    "A": "gramaticalmente correta.",
+    "B": "culta e elaborada.",
+    "C": "popular.",
+    "D": "adequada à situação.",
+    "E": "literária."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma marca que mostra um traço da língua falada e não da língua escrita, é",
+   "alternativas": {
+    "A": "a predominância de frases complexas.",
+    "B": "o uso frequente da voz passiva.",
+    "C": "o uso de interrupções para melhoria da expressão.",
+    "D": "o apelo a variadas estratégias de produção textual.",
+    "E": "a continuidade na expressão textual."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A contracapa do Minidicionário da Língua Portuguesa, de autoria de Evanildo Bechara, traz o seguinte:\n\nElaborado pelo prof. Evanildo Bechara, o único representante da ABL no novo Acordo Ortográfico.\n\nMuito fácil de consultar.\n\nTodas as palavras alteradas pela Reforma Ortográfica vêm assinaladas.\n\nMais de 30 mil palavras e locuções.\n\nRegionalismos, estrangeirismos e siglas.\n\nAssinale a opção que não mostra uma vantagem que está explícita ou implicitamente aí indicada.",
+   "alternativas": {
+    "A": "Grande número de vocábulos incluídos na obra.",
+    "B": "Classificação gramatical dos vocábulos.",
+    "C": "Facilidade de acesso à obra.",
+    "D": "Informações de qualidade diferenciada.",
+    "E": "Informações atuais sobre palavras."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Ortografia e acentuação",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um anúncio de produtos eletrônicos dizia:\n\nTem coisas que nem o Papai Noel faz pra você: uma lista de presentes para este Natal – Philco cinema, DVD portátil Adventure e Micro System PH671.\n\nAssinale a observação correta sobre esse pequeno texto.",
+   "alternativas": {
+    "A": "A referência a Papai Noel se deve ao fato de ele ser o autor de muitas listas de presentes.",
+    "B": "O anúncio mostra interferência da língua falada com o intuito de aproximação social com os leitores.",
+    "C": "O pronome de tratamento “você” se refere no texto a um receptor específico.",
+    "D": "Os produtos referidos no texto servem para mostrar a alta qualidade do que é anunciado.",
+    "E": "O anúncio procura lembrar aos leitores a necessidade de dar bons presentes no Natal."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Num dos quadrinhos da Turma da Mônica, em história que ocorre na zona rural do país, há um diálogo entre um menino e sua mãe:\n\nMenino – Mãe, tenho uma coisa boa e uma coisa ruim pra contá pra sinhora!\n\nMãe – Qual é a boa?\n\nMenino – No ano qui vem vou usá os mermo livros deste ano!\n\nAssinale a afirmação correta sobre esse pequeno diálogo.",
+   "alternativas": {
+    "A": "No diálogo não ocorre perfeito entendimento entre os personagens dos quadrinhos.",
+    "B": "Os dois personagens dos quadrinhos empregam a mesma variação linguística.",
+    "C": "A variação linguística mostrada pelo menino intensifica o efeito humorístico da história narrada.",
+    "D": "A variação linguística do menino mostra exclusivamente trocas de pronúncia nas vogais.",
+    "E": "A notícia boa era a permanência do menino na mesma escola."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Variação linguística",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um jornal português trazia o seguinte texto:\nAterrar nas lojas antes de levantar voo. A nova zona comercial do aeroporto de Lisboa está maior e mais bonita. Ana Garcia Martins não foi de viagem, mas foi visitá-la. Ir de viagem e não comprar perfumes e chocolates ne aeroporto é mais ou menos a mesma coisa que ir a Roma e não ver o Papa.\nAssinale a afirmação inadequada sobre esse texto.",
+   "alternativas": {
+    "A": "A utilização do verbo “aterrar” em lugar de “aterrissar” indica uma preferência vocabular dos portugueses.",
+    "B": "O texto deve ser enquadrado como publicitário, tendo por objeto o comércio nas lojas do aeroporto de Lisboa.",
+    "C": "A pessoa citada, no texto, mostra uma atitude que deveria ser copiada por outras pessoas.",
+    "D": "O pronome “la” se refere à zona comercial do aeroporto.",
+    "E": "A comparação final do texto é feita para mostrar o absurdo que é ir a Roma e não ver o Papa."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que predomina a função metalinguística de linguagem.",
+   "alternativas": {
+    "A": "O ouro não é tudo. Também existem diamantes.",
+    "B": "Estou vivendo a experiência de ficar sem dinheiro.",
+    "C": "O que aprendemos com o passado é que raramente aprendemos com o passado.",
+    "D": "A diferença entre pê e pé não é só no acento gráfico.",
+    "E": "A verdadeira constituição das coisas gosta de ocultar-se."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Figuras e funções da linguagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe este anúncio publicitário:\n\nNovo Nokia N85. Fotografe. Filme. Crie. Jogue. Encontre. Conectado.\nSempre.\n\nAssinale a afirmação correta sobre esse texto.",
+   "alternativas": {
+    "A": "Os períodos do texto mostram paralelismo sintático.",
+    "B": "O principal objetivo desse texto é convencer o leitor.",
+    "C": "O texto concentra sua atenção no produto anunciado.",
+    "D": "O emprego do imperativo neste caso indica ordem.",
+    "E": "Predomina no texto a função emotiva."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que a relação lógica entre os segmentos da frase se encontra corretamente indicada.",
+   "alternativas": {
+    "A": "Cave no local em que o ouro está enterrado, / a não ser que você só esteja precisando de exercício – relação de conformidade.",
+    "B": "A fé remove montanhas, / mas os ecologistas são contra. – relação de explicação.",
+    "C": "Quando a última árvore for cortada / os homens vão perceber que dinheiro não alimenta. / relação de tempo.",
+    "D": "Há flores em todas as estações, / assim como loucuras em todas as idades. - relação de modo.",
+    "E": "Os bichos não são tão burros / como se pensa. – relação de causa."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que não mostra traço de intertextualidade.",
+   "alternativas": {
+    "A": "A queda desse fiscal é uma crônica anunciada, pois ele vendia licenças.",
+    "B": "Dizem que devagar se vai ao longe, mas quando se chega atrasado, tudo já foi vendido.",
+    "C": "A Bíblia tinha razão, pois encontraram a Arca de Noé soterrada em um deserto.",
+    "D": "Se conversa mole fosse avião, o Brasil teria a maior força aérea do mundo.",
+    "E": "O futuro a Deus pertence e, quando a gente é ministro, pertence também ao Presidente."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Cada frase abaixo mostra uma inferência (algo deduzido do que foi expresso).\n\nAssinale a frase em que a inferência é inadequada.",
+   "alternativas": {
+    "A": "Se meu médico me disser que tenho somente um dia de vida, não vou ficar remoendo. Redigirei as obras mais rapidamente. Inferência: o emissor é escritor.",
+    "B": "Pretendo viver para sempre. Até agora, tudo bem. Inferência: o emissor já morreu.",
+    "C": "É praticamente impossível olhar para um pinguim e sentir raiva. Inferência: a imagem do pinguim é agradável.",
+    "D": "Queria ter 25 ou 32 anos. Como não tenho, não digo a minha idade. Inferência: o emissor da frase é mais velho.",
+    "E": "O limão é uma laranja de mau humor. Inferência: o gosto do limão é amargo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No exercício de suas atribuições como analista do Tribunal de Justiça do Estado de Roraima, Geraldino opôs resistência injustificada ao andamento de determinado processo, sendo certo que nunca havia violado dever funcional anteriormente, razão pela qual foi instaurada sindicância para fins de apuração da mencionada infração.\n\nAcerca da penalidade aplicável a Geraldino na situação descrita e da sindicância, à luz do Regime Jurídico dos Servidores Públicos Civis do Estado de Roraima (Lei Complementar Estadual nº 53/2001), é correto afirmar que",
+   "alternativas": {
+    "A": "caso não se justifique a aplicação de penalidade mais grave à a Geraldino, a sanção de advertência pode resultar da sindicância, mediante a ampla defesa e o contraditório.",
+    "B": "a penalidade mais leve prevista para a situação em comento é a suspensão de Geraldino por sessenta dias, que pode resultar da sindicância, independentemente da ampla defesa e contraditório.",
+    "C": "pode ser aplicada à a Geraldino a sanção de advertência, suspensão ou demissão, que, em qualquer caso, poderá resultar da sindicância, que não exige a observância da ampla defesa e do contraditório.",
+    "D": "ainda que se conclua que a penalidade aplicável à a Geraldino deve ser a advertência, a imposição da sanção não pode resultar da sindicância, diante da necessidade de ampla defesa e contraditório.",
+    "E": "a infração cometida por Geraldino está elencada dentre aquelas que justificam a penalidade de demissão, de modo que deve ser instaurado o processo administrativo disciplinar, não podendo resultar da sindicância."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-RR",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao analisar o ciclo da gestão de desempenho por competências delineado na Resolução TJRR/TP nº 28/2023, João concluiu corretamente que",
+   "alternativas": {
+    "A": "o planejamento anual das qualificações a serem oferecidas pela Escola do Poder Judiciário deverá contemplar o conteúdo dos planos de desenvolvimento individual (PDI).",
+    "B": "a gestão de desempenho por competências é realizada em ciclos mensais, composto das seguintes fases: acordo de desempenho, avaliação do desempenho, feedback pós-avaliação; e planos de desenvolvimento.",
+    "C": "o feedback poderá ser realizado de forma individual ou por grupo de servidores sob a mesma chefia, sendo vedada a alteração das notas inicialmente atribuídas na avaliação de desempenho.",
+    "D": "os planos de desenvolvimento consistem em compromissos firmados entre servidor e chefia imediata quanto aos resultados e comportamentos esperados no período a ser avaliado.",
+    "E": "a avaliação de desempenho é a aferição sistemática das competências das pessoas, expressadas pelo conjunto de aptidões e conhecimentos demonstrados no ambiente de trabalho, não podendo ser composta da autoavaliação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-RR",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Entre os compromissos de conduta ética previstos na Resolução TJRR/TP nº 73/2022 (Código de Ética dos Servidores do Tribunal de Justiça do Estado de Roraima), encontramos o seguinte:",
+   "alternativas": {
+    "A": "atuar com neutralidade no cumprimento de suas atribuições, sendo possível, contudo, manifestar suas influências político-partidária, religiosa ou ideológica no exercício de suas atribuições.",
+    "B": "zelar pelo uso correto e eficiente do patrimônio institucional, adotando práticas de economicidade e sustentabilidade, o que não abarca o combate ao desperdício de materiais utilizados no âmbito do Tribunal ou de sua missão institucional.",
+    "C": "tratar autoridades, superiores hierárquicos, jurisdicionados, advogados, demais servidores, terceirizados, estagiários e outros colaboradores com respeito, cordialidade, disponibilidade e senso de cooperação e justiça, inclusive quanto às limitações pessoais.",
+    "D": "utilizar com responsabilidade os recursos e ferramentas de Tecnologia da Informação e Comunicação, observando as normas internas, autorizando-se a utilização desses recursos para propagação e divulgação de conteúdo mesmo que atente contra a moralidade administrativa.",
+    "E": "representar de imediato à autoridade competente todo e qualquer ato ou fato que seja contrário ao interesse público, salvo quanto à denúncia de pressões de superiores hierárquicos que visem a obter vantagens indevidas em decorrência de ações ou omissões imorais, ilegais ou antiéticas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-RR",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando os impedimentos e incompatibilidades dos Magistrados e dos Servidores da Justiça previstos no Novo Código de Organização Judiciária do Estado de Roraima (Lei Complementar Estadual nº 221/2014 - COJERR), é correto afirmar que",
+   "alternativas": {
+    "A": "nenhum Servidor da Justiça, em qualquer categoria, poderá funcionar juntamente com o cônjuge ou parente, consanguíneo ou afim, em linha reta ou colateral até o terceiro grau na mesma Comarca, mesmo que não haja dependência hierárquica entre as funções dos respectivos cargos.",
+    "B": "o impedimento relativo ao funcionamento de servidores da Justiça de atuar no mesmo feito com cônjuges e parentes não pode ser aplicado quando alguma das partes, seu procurador ou o agente do Ministério Público, mantiver com o servidor idêntica relação de parentesco, consanguíneo ou afim.",
+    "C": "na hipótese de verificação de impedimento do servidor da Justiça em razão da atuação de seu com o cônjuge ou parente, consanguíneo ou afim, em linha reta ou colateral até o terceiro grau na mesma Comarca, será afastado o primeiro nomeado.",
+    "D": "exceto em atos ou processos administrativos ou de jurisdição graciosa do Tribunal de Justiça, não poderão funcionar conjuntamente como Juízes, no Tribunal Pleno, cônjuges e parentes consanguíneos ou afins em linha reta, ou colateral até o terceiro grau.",
+    "E": "são válidas e eficazes as remoções de Magistrados feitas a pedido que motivarem impedimento entre Magistrados ou entre Magistrado e o membro do Ministério Público ou Auxiliar de Justiça, em razão de ser o cônjuge ou parente, consanguíneo ou afim, em linha reta ou colateral até o terceiro grau."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-RR",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em decorrência de erro médico cometido em determinado hospital público estadual, Meire, maior e capaz, ajuizou ação em face do Estado de Roraima, para fins de responsabilização Civil pelo aludido evento, na Comarca de Boa Vista.\n\nTendo em conta o disposto no Regimento Interno do Tribunal de Justiça do Estado de Roraima (Resolução TJRR/TP nº 27/2023), é correto afirmar que o Juízo especializado para a aludida demanda é",
+   "alternativas": {
+    "A": "o Terceiro Juizado Especial Cível.",
+    "B": "a Sexta Vara Cível.",
+    "C": "a Turma Recursal.",
+    "D": "a Vara de Execução Fiscal.",
+    "E": "a Primeira Vara de Fazenda Pública."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-RR",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Diante de sua regular investidura no cargo de Analista do Tribunal de Justiça do Estado de Roraima, Renato decidiu verificar quais parcelas de sua remuneração estão incluídas no teto remuneratório, de acordo com o disposto no Regime Jurídico dos Servidores Públicos Civis do Estado de Roraima (Lei Complementar Estadual nº 53/2001, com as alterações supervenientes), vindo a concluir corretamente que entre elas pode ser apontada",
+   "alternativas": {
+    "A": "a gratificação natalina.",
+    "B": "o adicional de férias.",
+    "C": "o adicional noturno.",
+    "D": "o adicional pela prestação de serviços extraordinários.",
+    "E": "a retribuição pelo exercício de função de direção, chefia e assessoramento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-RR",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os órgãos do Poder Judiciário devem realizar a gestão do respectivo Plano de Logística Sustentável (PLS). O PLS deverá ser composto, no mínimo, pelos indicadores de desempenho relacionados aos seguintes temas, à exceção de um. Assinale-o.",
+   "alternativas": {
+    "A": "Logística reversa.",
+    "B": "Energia elétrica.",
+    "C": "Água e esgoto.",
+    "D": "Gestão de resíduos.",
+    "E": "Qualidade de vida no ambiente de trabalho."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Sustentabilidade",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os princípios da Gestão Estratégica de Processos não incluem",
+   "alternativas": {
+    "A": "a visão estratégica.",
+    "B": "a seletividade.",
+    "C": "o gerenciamento intensivo.",
+    "D": "a padronização de processos.",
+    "E": "o aprendizado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os princípios da gestão de qualidade incluem os seguintes, à exceção de um. Assinale-o.",
+   "alternativas": {
+    "A": "Liderança.",
+    "B": "Foco no cliente.",
+    "C": "Envolvimento das pessoas.",
+    "D": "Abordagem de processo.",
+    "E": "Inovação estratégica."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Segundo a Resolução nº 400 de 16/06/2021 do Conselho Nacional de Justiça, os órgãos do Poder Judiciário devem adotar modelos de gestão organizacional com processos estruturados que promovam a sustentabilidade, com base em ações ambientalmente corretas, economicamente viáveis e socialmente justas e inclusivas, culturalmente diversas e pautadas na integridade, em busca de um desenvolvimento nacional sustentável.\n\nDe acordo com a referida norma é correto afirmar que",
+   "alternativas": {
+    "A": "contratações compartilhadas são práticas institucionais que tenham como objetivo a promoção de comportamentos éticos e que contribuam para o desenvolvimento ambiental, social, cultural e econômico, melhorando, simultaneamente, o meio ambiente e a qualidade de vida do quadro de pessoal e auxiliar do Poder Judiciário.",
+    "B": "as ações socialmente justas e inclusivas têm como objetivo respeitar a variedade e a convivência entre ideias, características, gêneros e regionalismos no ambiente de trabalho.",
+    "C": "as ações ambientalmente corretas devem ter como objetivo a redução do impacto no meio ambiente, tendo como premissas o aumento do consumo, com o reaproveitamento e reciclagem de materiais e a observância aos modelos de padrão de consumo.",
+    "D": "as ações economicamente viáveis devem buscar critérios de eficiência contínua dos gastos, levando em consideração a real necessidade da compra/contratação dentre as propostas mais vantajosas (análise custo-benefício) para sustentação da instituição, tendo em vista as inovações nos processos de trabalho.",
+    "E": "as ações culturalmente diversas devem fomentar na instituição e em ações externas a adoção de comportamentos que promovam o equilíbrio e o bem-estar no ambiente de trabalho, por meio de atividades voltadas ao cuidado preventivo com a saúde, acessibilidade e inclusão social dos quadros de pessoal e auxiliar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A unidade de sustentabilidade prevista na resolução nº 400/21 deve, preferencialmente, ser subordinada diretamente à Presidência, à Secretária-Geral ou à Diretoria-Geral do órgão do Poder Judiciário.\n\nA seguinte lotação mínima deverá ser observada na unidade de sustentabilidade:",
+   "alternativas": {
+    "A": "10 (dez) servidores(as), nos tribunais que possuam mais de 5.000 servidores do quadro de pessoal.",
+    "B": "3 (três) servidores(as), nos tribunais que possuam mais de 5.000 servidores do quadro de pessoal.",
+    "C": "4 (quatro) servidores(as), nos tribunais cuja quantidade de servidores seja inferior ao quantitativo de 5.000 servidores do quadro de pessoal.",
+    "D": "3 (três) servidores(as), nos tribunais cuja quantidade de servidores seja inferior ao quantitativo de 5.000 servidores do quadro de pessoal.",
+    "E": "6 (seis) servidores(as), nos tribunais que possuam mais de 5.000 servidores do quadro de pessoal."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Mentalidade de risco, na ISO 9001, é a habilidade de identificar fatores que possam levar a desvios em relação aos objetivos dos processos e do próprio Sistema de Gestão de Qualidade, assim como de adotar as medidas cabíveis para prevenir que esses desvios aconteçam.\n\nDiante do exposto, avalie se os princípios da gestão de risco incluem:\n\nI. Estabelecimento do Contexto.\nII. Identificação dos Riscos.\nIII. Análise dos Riscos.\nIV. Avaliação dos Riscos.\n\nEstão corretos os itens",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "III e IV, apenas.",
+    "C": "I, II e III, apenas.",
+    "D": "II, III e IV, apenas.",
+    "E": "I, II, III e IV."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os Guias de Contratações Sustentáveis devem observar a legislação vigente e as normas técnicas para aferição e garantia da aplicação dos requisitos mínimos de qualidade, utilidade, resistência, segurança e acessibilidade dos materiais utilizados de acordo com as orientações dos seguintes órgãos competentes, à exceção de um.\nAssinale-o.",
+   "alternativas": {
+    "A": "Agência Nacional de Saúde Suplementar (ANS).",
+    "B": "Instituto Brasileiro do Meio Ambiente e Recursos (Ibama).",
+    "C": "Associação Brasileira de Normas Técnicas (ABNT NBR).",
+    "D": "Sistema Brasileiro de Avaliação de Conformidade (SBAC).",
+    "E": "Agência Nacional do Petróleo (ANP)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre o Mapa Estratégico do Poder Judiciário 2021/2026 avalie se as afirmativas a seguir estão corretas.\n\nI. O aperfeiçoamento da gestão orçamentária e financeira refere-\nse à utilização de mecanismos para alinhar as necessidades orçamentárias de custeio, investimentos e pessoal ao aprimoramento da prestação jurisdicional, atendendo aos princípios constitucionais da administração pública.\nII. O aperfeiçoamento da gestão da justiça criminal refere-se à adoção de medidas preventivas à criminalidade e ao aprimoramento do sistema criminal, por meio de maior aplicação de penas e medidas alternativas, investimento na justiça restaurativa e aperfeiçoamento do sistema penitenciário.\nIII. A prevenção de litígios e adoção de soluções consensuais para conflitos se referem ao fomento de meios extrajudiciais para prevenção e para resolução negociada de conflitos, com a participação ativa do cidadão.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A República Federativa do Brasil rege-se, em suas relações internacionais, pelos seguintes princípios, com exceção de um. Assinale-o.",
+   "alternativas": {
+    "A": "Intervenção consentida.",
+    "B": "Repúdio ao terrorismo e ao racismo.",
+    "C": "Independência nacional.",
+    "D": "Prevalência dos direitos humanos.",
+    "E": "Igualdade entre os Estados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "São brasileiros natos",
+   "alternativas": {
+    "A": "os estrangeiros de qualquer nacionalidade, residentes na República Federativa do Brasil há mais de trinta anos ininterruptos e sem condenação penal, desde que requeiram a nacionalidade brasileira.",
+    "B": "os que, na forma da lei, adquiram a nacionalidade brasileira, exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral.",
+    "C": "os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que venham a residir na República Federativa do Brasil e optem, em qualquer tempo, pela nacionalidade brasileira.",
+    "D": "os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que sejam registrados em repartição brasileira competente, ou venham a residir na República Federativa do Brasil antes da maioridade e, alcançada esta, optem, em qualquer tempo, pela nacionalidade brasileira.",
+    "E": "os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente ou venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Constituição, em regra, veda a acumulação de cargos públicos, com algumas exceções. Diante do exposto, desde que haja compatibilidade de horários, é permitida a acumulação de",
+   "alternativas": {
+    "A": "um cargo de professor universitário com dois cargos de médicos.",
+    "B": "três cargos de médicos.",
+    "C": "dois cargos de professores.",
+    "D": "dois cargos de profissionais da área de educação.",
+    "E": "um cargo de médico com outro técnico ou científico."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos, admitida 1 (uma) recondução.\n\nAs opções a seguir apresentam membros que participam desse Conselho, à exceção de uma. Assinale-a.",
+   "alternativas": {
+    "A": "Um juiz de Tribunal Regional Federal, indicado pelo Superior Tribunal de Justiça.",
+    "B": "Um juiz de Tribunal Regional do Trabalho, indicado pelo Tribunal Superior do Trabalho.",
+    "C": "Dois cidadãos, de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal.",
+    "D": "Um juiz do Tribunal Regional Eleitoral, indicado pelo Supremo Tribunal Federal.",
+    "E": "Um membro do Ministério Público estadual, escolhido pelo Procurador-Geral da República dentre os nomes indicados pelo órgão competente de cada instituição estadual."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A nova lei de licitações (Lei nº 14.133/21) instituiu uma nova modalidade de licitação denominada",
+   "alternativas": {
+    "A": "pregão.",
+    "B": "tomada de preços.",
+    "C": "leilão.",
+    "D": "cotação prévia.",
+    "E": "diálogo competitivo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando a linguagem de programação Python, analise os itens I, II e III a seguir. Os códigos foram escritos na versão 3.10.12.\n\nI. Após a execução das linhas de código abaixo, o valor atribuído a y será zero.\n<1> x = {x : x ** 2 for x in range(10) if x%2}\n<2> y = x.pop(0)\nII. Considerando as linhas de código abaixo, pode-se afirmar que a atribuição na linha <7> não será executada.\n<1> x = 1\n<2> while x < 100:\n<3> x = x + 1\n<4> if not x // 3:\n<5> break\n<6> else:\n<7> y = x\nIII. Considere o código abaixo.\n<1> def f(n):\n<2> if n==1:\n<3> return 1\n<4> else:\n<5> return f(n-1)*n\nA expressão f(5) retorna 120.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A maioria dos projetos de computadores modernos baseia-se em conceitos desenvolvidos por John Von Neumann. Para a execução de uma instrução, diversos componentes do sistema computacional são envolvidos, tais como processadores, barramentos, operadores lógicos e memórias. O ciclo de execução de uma instrução pode abranger várias operações, dependendo da natureza da instrução.\n\nA seguir, são apresentadas quatro etapas do ciclo de execução de uma instrução.\n\nI. A busca do código de operação na memória principal, localizado no endereço indicado pelo Ciclo de Instrução, e seu armazenamento no Registrador de Instrução.\nII. A Unidade de Controle comanda a execução da instrução e, se necessário, processa os dados disponíveis nos registradores.\nIII. Caso a instrução exija, a Unidade de Controle busca o(s) dado(s) na memória e os armazena nos registradores. Esta fase se repete até que todos os dados necessários à execução sejam transferidos.\nIV. O Decodificador de Instrução decodifica o código de operação contido no Registrador de Instrução.\n\nA sequência correta dessas etapas, desde o início até a execução da instrução, é dada por",
+   "alternativas": {
+    "A": "III, I, IV e II.",
+    "B": "I, III, IV e II.",
+    "C": "I, IV, III e II.",
+    "D": "III, I, II e IV.",
+    "E": "III, IV, I e II."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em sistemas computacionais, diversos componentes desempenham funções essenciais e interagem para assegurar o funcionamento eficiente do sistema. A compreensão de como esses elementos se conectam e colaboram é fundamental para entender o funcionamento do hardware.\n\nNesse contexto, analise as seguintes afirmações.\n\nI. O barramento é o canal de comunicação responsável por interligar os componentes, viabilizando a troca de dados entre os diversos dispositivos. Ele pode ser utilizado para a transmissão de sinais de controle, instruções e dados.\nII. O componente responsável por coordenar e gerenciar toda a atividade de um processador é a Unidade Lógica e Aritmética.\nIII. Os registradores são memórias de média velocidade e alta capacidade de armazenamento, porém seu uso é limitado devido ao alto custo.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura TCP/IP surgiu em conjunto com a rede de pesquisa que interligava centenas de universidades e centros de pesquisa americanos. Essa rede se chamava ARPANET e foi o embrião para a Internet mundial.\n\nCom base na arquitetura TCP, analise as afirmações a seguir.\n\nI. A arquitetura TCP/IP possui quatro camadas.\nII. A camada física é a primeira camada do modelo TCP/IP.\nIII. Os protocolos de terminal virtual TELNET e transferência de arquivos (FTP) estão localizados na camada de aplicação da arquitetura TCP/IP.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação aos tipos de redes de computadores e suas arquiteturas, avalie as afirmativas a seguir.\n\nI. Uma rede LAN e uma rede WAN se diferenciam apenas pelo fato de a WAN ser uma rede sem fio.\nII. As WAN costumam usar meios físicos apropriados para longas distâncias, como fibras óticas, pois os enlaces entre dois nós podem ter que cobrir distâncias grandes.\nIII. A topologia em estrela minimiza o tamanho do cabeamento necessário em uma rede de mais de 8 nós regularmente espaçados pela área de uma WAN.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os protocolos FTPS e SFTP são variações do protocolo FTP, com ênfase na segurança. Sobre esses protocolos, analise as afirmativas a seguir.\n\nI. Em geral, o FTPS é mais fácil de configurar do que o SFTP, especialmente em relação à gestão de firewalls e portas.\nII. O SFTP pode enfrentar desafios com NAT devido à necessidade de abrir múltiplas portas para a conexão de dados e controle.\nIII. O FTPS emprega certificados SSL para garantir a segurança, enquanto o SFTP trabalha com SSH.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Relacione os níveis de maturidade do Capability Maturity Model Integration (CMMI) a seguir apresentados com suas respectivas características.\n\n1. Inicial\n2. Gerenciado\n3. Definido\n4. Quantitativamente Gerenciado\n( ) Padrões de toda a instituição provêm orientação em projetos, programas e portfólios.\n( ) O trabalho é finalizado, mas por vezes atrasa, extrapolando o orçamento.\n( ) A organização é guiada por dados com objetivos quantitativos de melhoria de desempenho.\n( ) Há planejamento, execução, medição e controle de projetos.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "3 – 4 – 2 – 1.",
+    "B": "4 – 1 – 3 – 2.",
+    "C": "1 – 2 – 4 – 3.",
+    "D": "3 – 1 – 4 – 2.",
+    "E": "2 – 3 – 1 – 4."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um bom diagrama pode ajudar a comunicar ideias sobre um sistema, principalmente quando deseja-se evitar muitos detalhes. Na UML, uma ferramenta recomendada para esse fim é o Caso de Uso.\n\nAcerca dos diagramas de casos de uso, avalie as afirmativas a seguir e marque (V) para a verdadeira e (F) para a falsa.\n\n( ) Casos de uso são uma técnica para capturar os requisitos não funcionais de um software.\n( ) Casos de uso representam uma visão externa do sistema, logo não deve haver correlação com as classes internas do sistema.\n( ) Raias, atores e transições são elementos comuns em casos de uso.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – V – F.",
+    "B": "V – V – F.",
+    "C": "F – V – V.",
+    "D": "F – F – V.",
+    "E": "V – F – F."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando a aplicação de metodologias ágeis a projetos de desenvolvimento de software, analise as afirmativas a seguir.\n\nI. Documentação abrangente mais que software em funcionamento é um dos valores propostos pelo manifesto ágil.\nII. A limitação do número de tarefas em execução, conhecida como WIP (Work In Progress), favorece um ritmo sustentável para a equipe de desenvolvimento sem impedir o fluxo de trabalho.\nIII. O tempo transcorrido desde o momento em que uma tarefa entra em um quadro Kanban até ser finalizada é conhecido como lead time.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Modelo de Processo de Software Brasileiro (MPS.BR) tem por objetivo promover a melhoria contínua dos processos de desenvolvimento e gestão de software nas organizações brasileiras, ajudando-as a alcançar maior eficiência, qualidade e competitividade.\n\nO Modelo de Referência MPS para Software de 2023 (MR-MPS-\nSW:2023) define níveis de maturidade que são uma combinação entre processos e sua capacidade. Nesse sentido, correlacione os níveis de maturidade apresentados abaixo com as respectivas descrições ou explicações.\n\n1. Nível A.\n2. Nível F.\n3. Nível G.\n( ) Neste nível de capacidade, processos selecionados e previsíveis são continuamente objeto de melhorias e estão alinhados aos objetivos organizacionais.\n( ) Neste nível de capacidade, a execução do processo é gerenciada.\n( ) Neste nível de capacidade, a execução do processo e os produtos de trabalhos são gerenciados.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3.",
+    "B": "2 – 3 – 1.",
+    "C": "3 – 1 – 2.",
+    "D": "2 – 1 – 3.",
+    "E": "1 – 3 – 2."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um técnico de TI é responsável pela manutenção e gestão de um repositório Git para uma equipe de desenvolvimento. Nesse sentido, é essencial que ele compreenda o funcionamento dos comandos básicos do Git para garantir o fluxo de trabalho e uma boa colaboração entre os membros dessa equipe.\n\nSobre o tema, avalie as afirmativas a seguir.\n\nI. O comando “git add” é usado para adicionar alterações ao índice, preparando-as para o próximo commit.\nII. O comando “git commit” envia as alterações do índice para o repositório remoto.\nIII. O comando “git push” envia commits locais para o repositório remoto.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O OWASP Top 10 é uma lista bastante renomada sobre os riscos de segurança mais impactantes para aplicações web. Em sua última edição, o item Quebra de Controle de Acesso, que se refere à criação de políticas para que os usuários não possam agir fora de suas permissões pretendidas, ficou em 1º lugar.\n\nAssinale a opção a seguir que não corresponde a uma ação de prevenção para Quebra de Controle de Acesso.",
+   "alternativas": {
+    "A": "Minimizar o uso de Cross-Origin Resource Sharing (CORS).",
+    "B": "Os tokens JWT sem estado devem ter vida curta e, para os de longa duração, é recomendável seguir os padrões OAuth para revogar o acesso.",
+    "C": "Desabilitar redirecionamentos de HTTP.",
+    "D": "Desativar a listagem de diretórios do servidor web.",
+    "E": "Implementar mecanismos de controle de acesso uma vez e reutilizá-los por toda a aplicação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao projetar um banco de dados, espera-se atualizar valores de alguns campos de uma tabela a cada vez que um novo registro é inserido em outra tabela.\n\nPara que isso aconteça sem a intervenção do usuário, deve ser implementada, em SQL, a estrutura denominada",
+   "alternativas": {
+    "A": "FUNCTION.",
+    "B": "SCHEMA.",
+    "C": "TRIGGER.",
+    "D": "UPDATE.",
+    "E": "VIEW."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Dados são importantes elementos de apoio à tomada de decisão, sendo que algumas aplicações geram quantidade massiva e heterogênea de dados com alta velocidade.\n\nPara lidar com esse cenário, foi desenvolvido um modelo de programação que consiste em dividir, processar e combinar os dados em paralelo, de forma a acelerar o processamento e garantir a confiabilidade dos resultados.\n\nEstamos falando do modelo",
+   "alternativas": {
+    "A": "Data Warehousing.",
+    "B": "Elastic Search.",
+    "C": "Hadoop.",
+    "D": "MapReduce.",
+    "E": "NoSQL."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A mineração de dados está inserida no processo de descoberta de conhecimento em bases de dados, empregando diversas técnicas e métodos na execução de diferentes tarefas.\n\nSelecione a opção que contém apenas tarefas de mineração de dados.",
+   "alternativas": {
+    "A": "Árvore de Decisão e Análise de Associação.",
+    "B": "Classificação e Análise de Associação.",
+    "C": "Classificação e Redes Neurais.",
+    "D": "Floresta Aleatória e k Vizinhos mais Próximos.",
+    "E": "Regressão e k-Médias."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A abordagem BPM (Business Process Management) busca melhorar e otimizar processos de negócios, aumentando eficiência e desempenho organizacional.\n\nNesse contexto, é correto afirmar que",
+   "alternativas": {
+    "A": "a análise AS IS tem como função avaliar o estado atual do negócio, sendo parte da fase de modelagem, enquanto a análise TO BE, sendo aplicada ao futuro, é executada na fase de monitoramento.",
+    "B": "o Diagrama de Casos de Uso se concentra em representar a interação entre atores e casos de uso, organizando as responsabilidades em raias.",
+    "C": "KPI's (Key Performance Indicators) são utilizados para medir diversos aspectos de desempenho de maneira estritamente quantitativa.",
+    "D": "BPMS buscam integrar completamente o ambiente operacional de uma organização, abrangendo seus processos, pessoas e informações de forma coesa.",
+    "E": "A taxonomia em portais corporativos é responsável pela criação automática de workflows, classificando tarefas hierarquicamente com base na estrutura organizacional."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Mais do que uma simples abordagem operacional, a gestão de processos constitui uma ferramenta importante para líderes de variados níveis hierárquicos, fornecendo subsídios para a tomada de decisão e a implantação de melhorias impactantes em diversos setores das instituições e na geração de valor público.\n\nNesse contexto, assinale a afirmativa correta acerca de gestão de processos.",
+   "alternativas": {
+    "A": "Cadeia de valor encontra-se em um nível intermediário na estratégia de uma organização.",
+    "B": "Uma tarefa é um conjunto de atividades e comportamentos executados por pessoas ou máquinas cujo objetivo é alcançar um ou mais resultados organizacionais.",
+    "C": "O Ciclo BPM possui etapas como: planejar, analisar, desenhar, implantar e monitorar os processos.",
+    "D": "Processos de suporte são associados às atividades-fim da organização ou diretamente envolvidos no atendimento às necessidades dos seus usuários finais.",
+    "E": "Um processo é uma agregação de tarefas necessárias para entregar uma parte específica e definível de um produto ou serviço."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Modelo de Acessibilidade e-MAG do Governo Brasileiro busca promover a inclusão digital e facilitar o acesso à informação e serviços públicos.\n\nSobre as recomendações contidas no e-MAG, é correto afirmar que",
+   "alternativas": {
+    "A": "deve-se assegurar que o usuário tenha a capacidade de acessar todos os recursos do site utilizando exclusivamente o mouse.",
+    "B": "conteúdos que apresentam alterações ao longo do tempo devem oferecer opções de controle, como ajuste de velocidade, reinício e pausa.",
+    "C": "imagens devem vir sempre com descrições detalhadas, em especial as que possuem caráter decorativo.",
+    "D": "todos os elementos da interface devem apresentar contraste de cor e brilho adequados, permitindo que sejam diferenciados apenas pelo uso da cor.",
+    "E": "é recomendada a utilização de conteúdos com efeitos piscantes e animações, com o intuito de direcionar a atenção do usuário."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Poder Judiciário adotou o modelo centralizado de governança na segurança cibernética, de acordo com a Resolução nº 396 de 07/06/2021, que instituiu a Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ).\n\nNesse modelo, o órgão central que coordena as ações para viabilizar a governança na segurança cibernética é",
+   "alternativas": {
+    "A": "o Conselho Nacional de Justiça (CNJ).",
+    "B": "o Comitê Gestor de Segurança da Informação do Poder Judiciário (CGSI-PJ).",
+    "C": "o Centro de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos do Poder Judiciário (CPTRIC-PJ).",
+    "D": "a Equipe de Tratamento e Resposta a Incidentes de Segurança Cibernética (ETIR).",
+    "E": "o Sistema de Gestão de Segurança da Informação do Poder Judiciário (SGSI-PJ)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os Manuais e Protocolos criados pela Resolução CNJ nº 396/2021, que instituiu a Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ) e aprovados pela Portaria nº 162 de 10/06/2021, normatizam diversas atividades na área de segurança cibernética a serem implantadas pelos diversos órgãos do Poder Judiciário.\n\nCom base nos Manuais e Protocolos aprovados pela Portaria nº 162 de 10/06/2021, analise as afirmações a seguir.\n\nI. Os Protocolos e Manuais serão atualizados a qualquer tempo por indicação do Comitê Gestor de Segurança Cibernética do Poder Judiciário.\nII. O Protocolo de Investigação de Ilícitos Cibernéticos do Poder Judiciário (PIILC-PJ) deverá ser implementado por todos os órgãos do Poder Judiciário, com exceção do Supremo Tribunal Federal.\nIII. O Manual de Proteção de Infraestruturas de TIC descreve as ações responsivas a serem colocadas em prática quando ficar evidente que um incidente de segurança cibernética não será mitigado rapidamente.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Modelo de Requisitos para Sistemas Informatizados de Gestão de Processos e Documentos do Poder Judiciário (MoReq-Jus), em sua 2ª edição, foi elaborado com o objetivo de especificar requisitos funcionais e não funcionais aos quais devem aderir os sistemas informatizados de gestão de processos e documentos utilizados em atividades judiciais e administrativas dos órgãos integrantes do Poder Judiciário.\n\nSelecione a opção que contém um exemplo de requisito não funcional especificado pelo MoReq-Jus.",
+   "alternativas": {
+    "A": "Classificar todos os documentos de acordo com o Plano de Classificação.",
+    "B": "Interoperar com outros sistemas, permitindo a importação e exportação de documentos.",
+    "C": "Permitir avaliação periódica dos direitos de acesso dos usuários do sistema.",
+    "D": "Registrar a tramitação de todos os documentos no processo.",
+    "E": "Impedir a eliminação de documentos definidos como de guarda permanente pela política de gestão documental."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) foi criada com o intuito de integrar todos os tribunais brasileiros no que tange à gestão de processo judicial eletrônico.\n\nEntre as diretrizes relacionadas ao processo de desenvolvimento de módulos e serviços na PDPJ-Br, cabe salientar o emprego preferencial da linguagem de programação",
+   "alternativas": {
+    "A": "Java.",
+    "B": "Julia.",
+    "C": "PHP.",
+    "D": "Python.",
+    "E": "Ruby."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Envers é um módulo presente no Hibernate ORM que proporciona uma forma fácil de auditar suas classes entidades.\n\nNesse contexto, avalie se cada afirmativa a seguir, acerca do Envers, é verdadeira (V) ou falsa (F).\n\n( ) É necessário adicionar a dependência hibernate-envers ao classpath.\n( ) Bem como controladores de versão do código-fonte, o Envers emprega um conceito de revisões.\n( ) Para que uma entidade ou propriedades de entidade sejam auditadas, é preciso anotá-las com @Audited.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – V.",
+    "B": "V – V – F.",
+    "C": "F – F – V.",
+    "D": "V – F – F.",
+    "E": "F – V – V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma API REST (Representational State Transfer) é uma interface que permite a comunicação entre sistemas utilizando um determinado protocolo, em que os recursos são acessados e manipulados por meio de requisições padrão como GET, POST, PUT e DELETE, seguindo princípios de simplicidade, escalabilidade e independência de plataforma.\n\nIsso posto, marque a opção correta a seguir sobre API REST.",
+   "alternativas": {
+    "A": "Normalmente, uma solicitação PUT cria um novo registro.",
+    "B": "Nenhum dado do cliente é armazenado no servidor entre as solicitações e toda solicitação é separada e desconectada.",
+    "C": "Não há a possibilidade de utilização de cache.",
+    "D": "Utiliza WSDL como linguagem de descrição de serviços web.",
+    "E": "É um protocolo com requisitos específicos, como a mensageria XML."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "PostgreSQL 16 suporta tanto Views (Visões) quanto Materialized Views (Visões Materializadas).\n\nConsidere as seguintes afirmações relacionadas a esses conceitos.\n\nI. Tanto uma Materialized View como uma View são apenas cópias virtuais, sem que haja um armazenamento físico dos dados (resultados da consulta).\nII. O comando REFRESH MATERIALIZED VIEW nome_da_visao_materializada; substitui completamente o conteúdo da Materialized View, descartando os dados antigos.\nIII. A utilização da cláusula WITH NO DATA, no comando de criação de uma Materialized View, faz com que sua estrutura seja criada, mas sem preenchê-la, isto é, sem popular com dados no momento da criação.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O H2 Database é um sistema de gerenciamento de banco de dados relacional open source desenvolvido em Java.\n\nA respeito de características do H2 Database, avalie as afirmativas a seguir.\n\nI. O modo incorporado é mais lento que o modo servidor.\nII. No modo servidor, uma aplicação abre um banco de dados remotamente por meio da API JDBC ou ODBC.\nIII. Não é possível combinar conexões locais e remotas ao mesmo tempo.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "II, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "III, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Disponibilizado inicialmente em 2012, o OAuth2 é um protocolo de autorização cujo objetivo é permitir que os usuários deem acesso aos seus recursos hospedados por um provedor de serviços, sem apresentar credenciais.\n\nA respeito do OAuth2, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Ao contrário dos tokens de acesso, os tokens de atualização são destinados ao uso somente com servidores de autorização e nunca são enviados aos servidores de recursos.",
+    "B": "Os clientes não precisam registrar seus redirecionamentos de URI antes de usá-los em um fluxo de autorização.",
+    "C": "O servidor de recursos emite tokens de acesso ao cliente após autenticar o proprietário do recurso com sucesso e obter autorização.",
+    "D": "Os tokens de atualização devem ser enviados diretamente ao cliente para autenticação, sem necessidade de proteção adicional.",
+    "E": "Só existe um tipo de cliente, o confidencial, aquele capaz de manter a confidencialidade de suas credenciais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando os conceitos e ferramentas relacionados a serviços de autenticação/autorização, webhooks e message brokers, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) Um dos principais objetivos do SAML é proporcionar Single-Sign On (SSO), isto é, permitir que um usuário se autentique uma vez e tenha acesso a outros sistemas sem a necessidade de fornecer novamente suas credenciais.\n( ) No protocolo MQTT do RabbitMQ, a publicação de mensagens acontece dentro do contexto de um link.\n( ) Keycloak permite a implementação de Single-Sign On (SSO) e fornece suporte para OpenID Connect e OAuth 2.0.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V, F e F.",
+    "B": "V, F e V.",
+    "C": "V, V e F.",
+    "D": "F, F e V.",
+    "E": "F, V e V."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise as seguintes afirmações sobre conteinerização e orquestração de contêineres:\n\nI. Em sistemas conteinerizados, é recomendado que todos os contêineres compartilhem o mesmo sistema de arquivos e ambiente de rede para garantir consistência entre os serviços.\nII. Em ferramentas de orquestração como Kubernetes, a comunicação entre contêineres pode ser gerenciada por uma rede de sobreposição, que permite a comunicação direta entre contêineres em diferentes nós, sem expor seus endereços IP ao ambiente externo.\nIII. A principal vantagem da conteinerização em relação à virtualização tradicional é a capacidade de compartilhar o kernel do sistema operacional host, o que garante isolamento total entre contêineres, como em máquinas virtuais.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um contêiner, um ambiente de software no qual é possível instalar uma aplicação ou microsserviço, contém todas as dependências da biblioteca, os binários e uma configuração básica necessária para a sua execução.\n\nEm relação ao uso de contêineres, analise as afirmativas a seguir.\n\nI. Permite uma capacidade de carga muito maior, a diminuição de custos e a facilidade de manuseio.\nII. Padroniza o ambiente de execução da aplicação e facilita a implantação (deploy) de forma independente.\nIII. Permite o isolamento da aplicação, dependências e recursos como em uma máquina virtual, mas de maneira mais custosa.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No Kubernetes, há duas formas de aplicar mudanças na configuração de uma aplicação: imperativa e declarativa.\n\nConsidere os dois comandos a seguir:\n\n1:\n\nkubectl create -f exemplo.yaml\n\n2:\n\nkubectl apply -f exemplo-deployment.yaml\n\nNesse caso, é correto afirmar que",
+   "alternativas": {
+    "A": "1 é um exemplo de comando declarativo, em que o kubectl especifica a operação que se deseja aplicar.",
+    "B": "2 é um exemplo de comando imperativo, em que o kubectl especifica a operação que se deseja aplicar.",
+    "C": "2 é um exemplo de comando imperativo, em que o usuário não define que operações serão executadas.",
+    "D": "1 é um exemplo de comando declarativo, em que o sistema do Kubernetes decidirá a melhor forma de aplicá-lo.",
+    "E": "2 é um exemplo de comando declarativo, em que o sistema do Kubernetes decidirá a melhor forma de aplicá-lo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte fragmento de código XML:\n\n<livro xmlns:ficcao=\"http://exemplo.com/ficcao\" xmlns:didatico=\"http://exemplo.com/didatico\">\n\n<ficcao:titulo>O Conto Fantástico</ficcao:titulo>\n\n<didatico:titulo>Guia de Estudos</didatico:titulo>\n\n</livro>\n\nNo exemplo acima, ficcao e didatico são exemplos de",
+   "alternativas": {
+    "A": "elementos XML.",
+    "B": "atributos XML.",
+    "C": "prefixos de namespace.",
+    "D": "entidades XML.",
+    "E": "instruções de processamento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em muitas linguagens de programação, o bloco try-catch é uma estrutura fundamental para o tratamento de exceções.\n\nNo Javascript, para tratar múltiplas exceções dentro de um mesmo bloco try-catch, podemos",
+   "alternativas": {
+    "A": "utilizar múltiplos blocos catch após o mesmo bloco try, cada um para uma exceção específica.",
+    "B": "especificar os diferentes tipos de exceção na cláusula catch, separados por vírgulas.",
+    "C": "utilizar o bloco finally para capturar exceções adicionais não tratadas pelo bloco catch.",
+    "D": "usar um único bloco catch e, dentro dele, diferenciar as exceções usando estruturas condicionais como if ou switch.",
+    "E": "declarar os tipos de exceção diretamente no bloco try usando parâmetros específicos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  }
+ ]
+}

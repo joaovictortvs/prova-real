@@ -1,0 +1,1075 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "PGM-RJ 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Procuradoria-Geral do Município do Rio de Janeiro",
+   "sigla": "PGM-RJ",
+   "categoria": "prefeitura",
+   "esfera": "municipal",
+   "uf": "RJ",
+   "municipio": "Rio de Janeiro"
+  }
+ },
+ "prova": {
+  "nome": "PGM-RJ 2023 – Analista de Tecnologia da Informação",
+  "cargo": "Analista de Tecnologia da Informação",
+  "ano": 2023,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Numerosas situações da vida cotidiana ou profissional nos levam a contestar ou a defender um ponto de vista, logo, a produzir uma argumentação.\nTodas as opções abaixo mostram sugestões de temas para textos argumentativos; a opção em que é proposta uma estruturação com base em duas teses possíveis, é:",
+   "alternativas": {
+    "A": "Como será o sistema de trabalho no futuro?",
+    "B": "Os jornais falados e escritos estão em franca disputa por leitores; qual dos dois modelos vai triunfar?",
+    "C": "Alguns especialistas consideram que o turismo de aventura será a coqueluche do próximo século. Como você imagina esse tipo de turismo?",
+    "D": "Os ritmos musicais estão ligados a um instrumento básico. A\nbossa-nova só poderia ser composta no violão, assim como a valsa só poderia ser composta a partir do piano. Você considera válido esse ponto de vista?",
+    "E": "Como julgar as aulas pela internet? São bastante úteis, sobretudo para os que não dispõem de tempo ou, carecendo da presença física do professor, deixam sempre a desejar?"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe como foi construído o humor na seguinte frase: “A maneira mais segura de você dobrar o seu dinheiro, é pegar as notas, dobrá-las e guardá-las no bolso”.\nComo sabemos, o humor é construído pela quebra de uma expectativa; nesse caso, essa quebra provém:",
+   "alternativas": {
+    "A": "da inutilidade de ensinar-se como dobrar o dinheiro;",
+    "B": "do destaque dado a uma situação que é feita por todos;",
+    "C": "dos sentidos diversos do verbo “dobrar”;",
+    "D": "da impossibilidade de dobrar o dinheiro, pondo-o no bolso;",
+    "E": "da proposta inviável contida na frase."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em todas as opções abaixo mostra-se um substantivo, acompanhado de dois adjetivos derivados dele.\nAquela opção em que esses adjetivos possuem significados perfeitamente idênticos, é:",
+   "alternativas": {
+    "A": "agricultura / atividade agrícola, atividade agrária;",
+    "B": "poeira / local poeirento, local empoeirado;",
+    "C": "alimento / produto alimentar, produto alimentício;",
+    "D": "dia / trabalho diário, trabalho diurno;",
+    "E": "luxúria / aspecto luxuriante, aspecto luxurioso."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Classes de palavras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o texto argumentativo a seguir.\n“Os dicionários, como muitos dizem, são ‘os pais dos burros’, já que todos os consultam quando desconhecem o significado de alguma palavra, mas nossos dicionários ainda têm muito o que aprender, desde a apresentação de informações mais precisas, até a inclusão da etimologia das palavras, sua datação e exemplos dos múltiplos significados indicados. Assim, eles passarão a ser ‘os pais dos inteligentes’.”\nO plano de estruturação argumentativa desse texto é:",
+   "alternativas": {
+    "A": "apresentação de uma tese própria, seguida de argumentos contrários à tese oposta;",
+    "B": "apresentação de uma listagem de argumentos favoráveis a uma tese própria do argumentador, explicitada ao final;",
+    "C": "apresentação da tese oposta, seguida de argumentos e da tese própria;",
+    "D": "apresentação de uma listagem de argumentos favoráveis à tese oposta, sem a explicitação da tese própria;",
+    "E": "apresentação da tese própria, seguida da tese oposta, com uma listagem de argumentos que defendem aquela."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o texto a seguir.\n“Você acha que os homens chegarão a acabar com as guerras? É possível que os habitantes do planeta tenham sucesso na tarefa de fazer desaparecer os conflitos armados?”\nNo desenvolvimento textual desse fragmento, o processo empregado é o de:",
+   "alternativas": {
+    "A": "reformular o enunciado;",
+    "B": "transformar o modelo básico da frase;",
+    "C": "acrescentar novas ideias ao já formulado;",
+    "D": "exemplificar o que já foi expresso;",
+    "E": "multiplicar os pontos de vista."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Há distintas maneiras de interrogar; a opção abaixo em que a pergunta feita (numa entrevista de emprego) exige uma resposta mais longa e mais pessoal, é:",
+   "alternativas": {
+    "A": "O que o senhor sabe de nossa empresa?",
+    "B": "Que tipo de função o senhor pretende ocupar?",
+    "C": "O senhor sabe usar seu poder de sedução?",
+    "D": "Em que disciplinas universitárias o senhor era melhor?",
+    "E": "O senhor possui um relacionamento fraterno com os outros?"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O tema de todas as introduções textuais abaixo é o analfabetismo; o tipo de introdução que está adequadamente caracterizado, é:",
+   "alternativas": {
+    "A": "introdução por enumeração: A consulta a agendas, preenchimento de cheques, ler pequenos anúncios de emprego são situações cotidianas que mostram a importância de saber ler;",
+    "B": "introdução por informação surpreendente: Para reduzir o número de analfabetos, o Exército decidiu criar um plano de estudo de leitura para os recrutados;",
+    "C": "introdução por um relato: Para a edificação dos fiéis, e para o bem de sua alma, nós proibimos a leitura de qualquer livro, dizia o filósofo Voltaire com ironia;",
+    "D": "introdução por divisão: Quase dois milhões de brasileiros ainda mostram dificuldades graves de leitura;",
+    "E": "introdução por citação: O pior aspecto do analfabetismo é o chamado “analfabetismo funcional”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A citação, enquadrada entre aspas, mostra sempre ao leitor que ela é a expressão de outro. O pensador alemão Walter Benjamin disse certa vez: “As citações em meu trabalho são como bandidos de beira de estrada que repentinamente surgem armados e tomam de assalto as convicções dos passantes”.\nNesse caso, as citações de Benjamin teriam a seguinte função:",
+   "alternativas": {
+    "A": "elevar o nível cultural do texto produzido;",
+    "B": "trazer ao texto um intervalo de distração;",
+    "C": "convencer os leitores de forma definitiva;",
+    "D": "corroborar na defesa de ideias;",
+    "E": "servir de prova de algo que foi afirmado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em todas as frases abaixo há a supressão intencional de um ou mais vocábulos (elipse), que podem ser inferidos pelos vocábulos restantes.\nA frase abaixo que se mostra completa, sem qualquer elipse, é:",
+   "alternativas": {
+    "A": "Domar o tempo não é matá-lo, é vivê-lo;",
+    "B": "Um dia, ora é mãe, ora é madrasta;",
+    "C": "Impossível mudar o passado;",
+    "D": "As memórias de amanhã dependem de sua atitude hoje;",
+    "E": "A economia só resolve um problema antigo, gerando dois ou mais, novos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em todas as opções abaixo há a presença de comparações ou metáforas; o motivo de tais comparações só está adequadamente identificado em:",
+   "alternativas": {
+    "A": "O prazer é o deus do mundo / o prazer estar em todos os lugares;",
+    "B": "Sexo e morte são as molas das emoções humanas / as molas podem promover muita ou pouca propulsão;",
+    "C": "Todo homem é um herói para alguém / que serve de apoio nos problemas;",
+    "D": "A imaginação é a louca da casa / a imaginação vista como oposta à razão;",
+    "E": "A fama, o crédito e a honra são como nuvens no céu / distantes do ser humano."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Figuras e funções da linguagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A frase abaixo que exemplifica a função metalinguística da linguagem, é:",
+   "alternativas": {
+    "A": "Os homens ilustres têm a terra inteira como sepultura;",
+    "B": "Se a obra não é útil, a glória é uma estupidez;",
+    "C": "Facilite uma boa ação, pois é o mesmo que praticá-la;",
+    "D": "Ele é um pensador: isto é, ele sabe como tornar as coisas mais simples do que elas são;",
+    "E": "As coisas são exatamente o que aparentam ser e atrás delas... não há nada."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Figuras e funções da linguagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“O ouro: nesse pequeno substantivo se acumulam muitíssimas evocações onde se misturam lenda e realidade. Nada do que se refere ao ouro nos deixa indiferentes. No curso dos séculos, construiu-se em torno desse nome um edifício prodigioso cuja fachada brilhante denuncia esplendores, mas oculta as misérias.” (PUF, 1958)\nEsse fragmento exemplifica o seguinte tipo textual:",
+   "alternativas": {
+    "A": "texto explicativo: procura informar e tornar mais claro um tema, com função pedagógica;",
+    "B": "texto narrativo: relata um fato ou um acontecimento, situando-o em seu desenvolvimento no tempo e no espaço;",
+    "C": "texto argumentativo: pretende convencer o leitor da correção de uma ideia, apoiando-se em argumentos ou exemplos;",
+    "D": "texto descritivo: traduz um esforço de evocar uma realidade por meio de palavras;",
+    "E": "texto injuntivo: manifesta uma intenção sobre o outro, por meio de avisos, conselhos, proibições etc."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todos os segmentos textuais abaixo são exemplos de textos narrativos, que podem mostrar, entre outras, uma focalização onisciente dos fatos, ou seja, em que o narrador mostra um conhecimento completo de todos os elementos romanescos:\ntempo, espaço e personagens.\nEsse tipo de focalização está apresentado em:",
+   "alternativas": {
+    "A": "Meus pensamentos vagaram toda a noite por projetos a serem realizados e, quando despertei, procurei anotar alguns detalhes importantes;",
+    "B": "A raposa olhou as uvas lá no alto e, sabendo que não iria alcançá-las, desistiu do seu projeto, alegando que estavam verdes, mantendo, assim, o orgulho;",
+    "C": "O homem aproximou-se do portão da casa e talvez, desejoso de ver a sua amada, apertou o botão da campainha...;",
+    "D": "Estacionei o carro na esquina, deixei rapidamente o local e meia hora depois a explosão acordou todo o quarteirão;",
+    "E": "Ele não sabia por que estava ali, parado, nem mesmo eu, o narrador desta história, tenho esse conhecimento."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todas as frases abaixo expressam uma opinião; aquela que expressa uma opinião alheia de forma neutra, é:",
+   "alternativas": {
+    "A": "Como dizem os agricultores, nem todo dia de sol é bom de plantar ou de colher;",
+    "B": "Considero execrável o pensamento egoísta de pagarmos o mínimo possível a quem trabalha;",
+    "C": "Considero que esse novo programa agrícola vai atingir um sucesso imenso, principalmente por sua criatividade;",
+    "D": "Dizem que a distância traz o esquecimento, mas eu não apoio esse raciocínio;",
+    "E": "Alguém imaginaria que o atual progresso científico iria trazer essa tragédia para a vida na Terra?"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todos conhecem a Torre Eiffel, localizada no coração de Paris. O texto a seguir foi publicado em 1887 e aborda a construção desse monumento:\n“Nós, escritores, pintores, escultores, arquitetos amantes da beleza, até agora, intacta, de Paris, vimos protestar com todas as nossas forças, com toda a nossa indignação, em nome do bom gosto francês, em nome da arte e da história francesa ameaçados, contra a construção, em pleno centro de nossa capital, da inútil e monstruosa Torre Eiffel, que a maldade pública, às vezes tomada de bom senso e de espírito de justiça, já batizou de ‘Torre de Babel’!”.\nSobre a estruturação e os componentes desse fragmento textual, é correto afirmar que:",
+   "alternativas": {
+    "A": "o argumento central dos autores do texto é a localização privilegiada da Torre, que prejudicará a estética da cidade;",
+    "B": "os argumentos de autoridade dos emissores do documento são falhos, já que os construtores da Torre também são artistas;",
+    "C": "a progressão textual do texto opõe a monstruosidade da Torre à tradição histórica da França;",
+    "D": "a designação popular de “Torre de Babel” encerra na verdade um elogio à Torre Eiffel por sua grandiosidade;",
+    "E": "o tema do texto é a construção da Torre Eiffel contra a qual se estrutura a tese do texto."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte parágrafo, que traz uma ideia central:\n“Todo escritor, para escrever claramente, deve colocar-se no lugar do leitor, examinar sua própria obra como algo que lhe fosse novo, que ele lê pela primeira vez; e persuadir-se de que não se é compreendido porque se entende o que está escrito, mas porque se é de fato inteligível”.\nEssa ideia central, nesse caso, é a de que todo escritor deve:",
+   "alternativas": {
+    "A": "trocar de lugar com o leitor;",
+    "B": "procurar ser inteligível;",
+    "C": "examinar sua obra com olhar isento;",
+    "D": "antes procurar entender-se para depois ser entendido;",
+    "E": "escrever sobre temas inéditos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os escritores estabelecem relações lógicas entre as ideias apresentadas por meio de palavras de ligação, claras, ou por meio de conexões implícitas.\nA frase abaixo que mostra uma relação de concessão implícita, é:",
+   "alternativas": {
+    "A": "A ciência procura encontrar lógica e simplicidade na natureza.\nA matemática procura estabelecer ordem e simplicidade no pensamento humano;",
+    "B": "É com esse intuito que os filósofos dizem que a natureza nada faz em vão, pois a natureza se apraz com a simplicidade e não afeta a pompa de causas supérfluas;",
+    "C": "Não existe nada tão sutil e abstruso que, tendo sido alguma vez tornado mais simples, inteligível e comum, não possa ser assimilado pela mais vagarosa inteligência;",
+    "D": "Quem quer que tenha algo verdadeiro a dizer se expressa de modo simples. A simplicidade é o selo da verdade;",
+    "E": "A consciência, tendo algum controle sobre as ações humanas, não consegue evitar todos os crimes."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um candidato a um concurso público escreveu em sua redação:\n“O homem tinha visitado o museu há poucos dias”, mas decidiu mudá-la para a voz passiva pronominal: “Tinha-se visitado o museu há poucos dias”. Com isso:",
+   "alternativas": {
+    "A": "fez uma mudança no tempo verbal;",
+    "B": "passou a frase para um passado mais distante;",
+    "C": "deixou de indicar o agente da ação verbal;",
+    "D": "eliminou-se um sujeito na oração;",
+    "E": "causou um erro gramatical na estrutura da frase."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Verbos: tempos, modos e vozes",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o texto descritivo a seguir.\n“Ali estava. Na rumorosa escuridão que me envolvia, eu o vi: a pele entre verde e marrom, com inúmeras rugas; as bochechas, o nariz, a testa com linhas; baixinho, de pernas curtas e musculosas, uma pequena faixa na cintura e, sem dúvida, um arco e flechas na mão.\nAli estava. Andando por entre matos e troncos, semi-invisível na confusão da mata...”\nEntre as características linguísticas desse trecho, a única correta é:",
+   "alternativas": {
+    "A": "texto dividido em dois parágrafos, explorando ambos os traços físicos do personagem;",
+    "B": "falta de identificação formal do observador;",
+    "C": "pouco uso de adjetivos;",
+    "D": "paralelismo presente no início dos parágrafos;",
+    "E": "enumeração pouco detalhada do personagem."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o par de palavras a seguir.\nVELOCIDADE / VELOCÍMETRO\nA opção em que ocorre relação semântica idêntica, é:",
+   "alternativas": {
+    "A": "vento / odômetro;",
+    "B": "chuva / hidrômetro;",
+    "C": "diversão / parquímetro;",
+    "D": "luz / termômetro;",
+    "E": "pressão / barômetro."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Eis abaixo o início do romance Esaú e Jacó, de Machado de Assis: “Era a primeira vez que as duas iam ao Morro do Castelo. Começaram de subir pelo lado da Rua do Carmo. Muita gente há no Rio de Janeiro que nunca lá foi, muita haverá morrido, muita mais nascerá e morrerá sem lá pôr os pés. Nem todos podem dizer que conhecem uma cidade inteira. Um velho inglês, que aliás andara terras e terras, confiava-me há muitos anos em Londres que de Londres só conhecia bem o seu clube, e era o que lhe bastava da metrópole e do mundo”.\nConsiderando-se esse segmento inicial da obra, depreende-se que:",
+   "alternativas": {
+    "A": "a narrativa é direta, sem digressões;",
+    "B": "o texto é de caráter autobiográfico;",
+    "C": "a narração é feita em linguagem popular;",
+    "D": "o texto mostra inserções descritivas;",
+    "E": "o narrador do texto é onisciente."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "XX, vereador da Câmara Municipal de Niterói, em um debate realizado em determinada comissão legislativa permanente, teria afirmado que as espécies legislativas resolução e decreto legislativo apresentam entre si uma relação de fungibilidade no processo legislativo municipal.\nZZ, também vereador, após realizar alentada análise na Lei Orgânica do Município de Niterói (LOMN), concluiu, corretamente, que a conclusão de XX está:",
+   "alternativas": {
+    "A": "certa, desde que o regimento interno da Câmara Municipal de Niterói tenha reconhecido a fungibilidade, considerando a omissão da LOMN;",
+    "B": "certa, considerando que a LOMN dispõe expressamente que as referidas espécies legislativas podem ser utilizadas indistintamente nas situações indicadas;",
+    "C": "errada, pois as resoluções devem dispor sobre matérias de competência da Câmara Municipal, enquanto órgão colegiado, e os decretos legislativos, sobre matérias de competência privativa do presidente da Casa Legislativa;",
+    "D": "errada, pois os decretos legislativos devem dispor sobre matérias de interesse interno ou de competência legal exclusiva da Câmara, enquanto as resoluções, sobre atos e procedimentos do Poder Executivo sujeitos à autorização ou passíveis de posicionamento do Legislativo;",
+    "E": "errada, pois as resoluções devem dispor sobre matérias de interesse interno ou de competência legal exclusiva da Câmara, enquanto os decretos legislativos, sobre atos e procedimentos do Poder Executivo sujeitos à autorização ou passíveis de posicionamento do Legislativo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro, servidor público ocupante de cargo de provimento efetivo no âmbito da Administração Pública direta do Município de Niterói, em razão de negligência na sua atuação funcional, causou prejuízos à Fazenda Municipal, o que foi devidamente apurado em processo administrativo, com observância de todas as garantias processuais.\nÀ luz da Lei nº 531/1985, do Município de Niterói, é correto afirmar, em relação à indenização dos prejuízos causados por Pedro, que:",
+   "alternativas": {
+    "A": "pode ser paga, na falta de outros bens que respondam pela indenização, mediante desconto no vencimento ou remuneração, vedado o parcelamento, em razão das circunstâncias afetas à conduta de Pedro;",
+    "B": "pode ser paga, na falta de outros bens que respondam pela indenização, mediante descontos em prestações mensais não excedentes à décima parte do vencimento ou remuneração;",
+    "C": "deve ser proposta ação judicial, para que seja reconhecido o dever de indenizar, com ulterior liquidação e execução do valor devido, vedada a inscrição em dívida ativa;",
+    "D": "deve ser paga, mediante descontos em prestações mensais não excedentes à vigésima parte do vencimento ou da remuneração;",
+    "E": "a quantia devida deve ser inscrita em dívida ativa e cobrada judicialmente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, Maria e Joana, estudiosos dos instrumentos de política urbana utilizados no âmbito do Município de Niterói, travaram intenso debate a respeito da natureza e da funcionalidade da denominada “concessão urbanística”. João defendia tratar-se de um instrumento indutor da função social da propriedade urbana. Maria defendia que se tratava de ajuste administrativo, cuja celebração deve ser antecedida de autorização específica do prefeito municipal. Joana, por sua vez, sustentava que o seu objetivo é o de implantar projeto de intervenção urbana elaborado pelo poder público, consideradas as diretrizes do Plano Diretor.\nConsiderando a sistemática estabelecida pela Lei nº 3.385/2019, do Município de Niterói, é correto afirmar, em relação às afirmações de João, Maria e Joana, que:",
+   "alternativas": {
+    "A": "apenas as afirmações de João e Maria estão certas;",
+    "B": "apenas as afirmações de João e Joana estão certas;",
+    "C": "apenas a afirmação de Joana está certa;",
+    "D": "apenas a afirmação de Maria está certa;",
+    "E": "todas as afirmações estão certas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A sociedade empresária Alfa, sujeito passivo do imposto sobre serviços (ISS), formulou consulta, ao órgão competente do Poder Executivo de Niterói, a respeito de alguns aspectos afetos ao fato gerador do referido imposto.\nÀ luz da sistemática estabelecida na Lei nº 3.368/2018, do Município de Niterói, o ato praticado por Alfa produz, como efeito, a:",
+   "alternativas": {
+    "A": "impossibilidade de se instaurar procedimento fiscal, em desfavor de Alfa, em relação à espécie consultada, a partir da apresentação da consulta até o trigésimo dia subsequente à data da ciência da decisão que lhe der solução definitiva;",
+    "B": "suspensão do prazo para o recolhimento do ISS, em momento posterior à apresentação da consulta, até o trigésimo dia subsequente à data da ciência da decisão que lhe der solução definitiva;",
+    "C": "suspensão da exigibilidade do crédito tributário, relativo ao ISS eventualmente devido por Alfa, e, por imperativo de isonomia, pelas demais sociedades empresárias que estejam na mesma situação;",
+    "D": "desistência automática de qualquer processo judicial eventualmente iniciado por Alfa, que tenha por objeto os mesmos aspectos discutidos na consulta;",
+    "E": "não incidência de encargos moratórios sobre o imposto devido, em razão da consulta formulada em momento anterior ou posterior ao vencimento do débito."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "André, morador de Niterói, almejava atuar em uma feira livre existente no referido Município. Ao questionar um amigo a respeito dos requisitos a serem preenchidos para que isso fosse possível, foi-lhe informado que: (1) somente pessoas jurídicas podem comerciar nas feiras livres; (2) para comerciar nas feiras livres são necessárias a matrícula na Secretaria Municipal de Fazenda e a autorização desse órgão; (3) a matrícula e a autorização são concedidas a título precário; e (4) pode ser cancelada a matrícula do feirante reincidente no descumprimento de suas obrigações fiscais.\nÀ luz da sistemática estabelecida na Lei nº 2.624/2008, do Município de Niterói, é correto afirmar, em relação às informações do amigo de André, que:",
+   "alternativas": {
+    "A": "apenas as informações 1 e 4 estão certas;",
+    "B": "apenas as informações 2 e 3 estão certas;",
+    "C": "apenas as informações 1, 2 e 4 estão certas;",
+    "D": "apenas as informações 2, 3 e 4 estão certas;",
+    "E": "todas as informações estão certas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A indústria química Alfa pretendia realizar, dentro do Município de Niterói, o transporte de uma carga constituída por substância potencialmente nociva ao meio ambiente. Por tal razão, a diretoria de Alfa solicitou que sua assessoria jurídica se manifestasse a respeito da necessidade, ou não, à luz do Código Ambiental do Município de Niterói, de alguma autorização específica, para que esse transporte seja realizado.\nO advogado respondeu, corretamente, que:",
+   "alternativas": {
+    "A": "por se tratar de exercício de atividade econômica, não é exigida qualquer autorização;",
+    "B": "somente é exigido que os veículos e os procedimentos de transporte sigam as normas pertinentes da ABNT, não se exigindo qualquer autorização específica;",
+    "C": "é exigido que os veículos e os procedimentos de transporte sigam as normas pertinentes da ABNT, e que haja autorização, prévia e expressa, do Corpo de Bombeiros e da Secretaria Municipal de Urbanismo e Controle;",
+    "D": "é exigido, em se tratando de substância classificada nos níveis 2 e 3 de potencial lesividade, que haja autorização do prefeito municipal, e, caso seja classificada no nível 1, a autorização deve ser concedida pelo secretário municipal de Meio Ambiente e Recursos Hídricos;",
+    "E": "somente é exigido que os veículos e os procedimentos de transporte sigam as normas pertinentes da ABNT, bem como que as medidas de segurança que se fizerem necessárias sejam previamente registradas na Secretaria Municipal de Meio Ambiente e Recursos Hídricos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, morador de Niterói, com 61 anos de idade, em conversa informal com um vizinho, foi informado de que teria direito à isenção do imposto sobre a propriedade predial e territorial urbana, caso preenchesse os seguintes requisitos: (1) ter renda mensal total de até cinco salários mínimos; (2) ser titular de um único imóvel utilizado para sua residência; (3) que esse imóvel tenha o valor venal equivalente a, no máximo, o valor da referência IS constante em anexo ao Código Tributário do Município de Niterói; e (4) não ter realizado operação de compra e venda de imóvel nos últimos cinco anos.\nEm relação às informações fornecidas pelo vizinho de João, considerando os balizamentos oferecidos pelo Código Tributário do Município de Niterói, é correto afirmar que:",
+   "alternativas": {
+    "A": "apenas as informações 1 e 2 estão certas;",
+    "B": "apenas as informações 1 e 4 estão certas;",
+    "C": "apenas as informações 2 e 3 estão certas;",
+    "D": "apenas as informações 2, 3 e 4 estão certas;",
+    "E": "todas as informações estão certas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O órgão responsável pela cobrança de crédito não tributário do Município de Niterói apresentou proposta de transação individual ao respectivo devedor, proposta esta que, caso aceita e cumprida, acarretaria a extinção do referido crédito. Considerando a sistemática estabelecida na Lei nº 3.605/2021, do Município de Niterói, é correto afirmar que a apresentação da referida proposta de transação:",
+   "alternativas": {
+    "A": "suspende a tramitação da execução fiscal, mas não a exigibilidade do crédito a que se refere;",
+    "B": "suspende a exigibilidade do crédito a que se refere, mas não a tramitação da execução fiscal;",
+    "C": "não suspende a exigibilidade do crédito a que se refere nem a tramitação da execução fiscal;",
+    "D": "suspende a exigibilidade do crédito a que se refere e a tramitação da execução fiscal;",
+    "E": "acarreta a imediata suspensão do processo judicial no qual o crédito seja discutido."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana, servidora ocupante de cargo de provimento efetivo do Município de Niterói, que contava com 30 anos de idade e com cinco anos de tempo de serviço computável para fins de aposentadoria, foi aposentada por incapacidade permanente para o trabalho. Poucos anos depois, em uma das avaliações periódicas a que foi submetida, foi constatado que não mais estavam presentes as condições que ensejaram a concessão da aposentadoria, concluindo-se que ela estava apta ao exercício das funções inerentes ao seu cargo de origem, o que foi confirmado em inspeção médica.\nNesse caso, à luz da Lei nº 531/1985, do Município de Niterói, é correto afirmar que:",
+   "alternativas": {
+    "A": "Joana deve ter cassada a sua aposentadoria, permanecendo afastada do serviço público, já que o vínculo cessara em momento anterior;",
+    "B": "deve ocorrer a readaptação de Joana, de modo que possa voltar a atuar no âmbito do serviço público municipal;",
+    "C": "deve ocorrer o aproveitamento de Joana no serviço público municipal;",
+    "D": "deve ocorrer a reversão de Joana ao serviço público municipal;",
+    "E": "deve ocorrer a reintegração de Joana no serviço público municipal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Secretaria Municipal de Meio Ambiente e Recursos Hídricos de Niterói recebeu reclamação de João, informando que um estabelecimento comercial situado na região, diariamente, entre 15h e 17h, produzia intensa poluição sonora, superando os limites estabelecidos no Código Ambiental do Município de Niterói. Com isso, vinha sendo comprometido o sossego no interior da residência de João, situada em prédio diverso.\nConsiderando os termos dessa narrativa, a autoridade competente deve determinar:",
+   "alternativas": {
+    "A": "o arquivamento da reclamação, considerando o horário em que a alegada poluição sonora é praticada;",
+    "B": "a medição sonora, que deve ser efetuada nas condições e nos locais indicados por João, observadas as exigências técnicas da legislação vigente;",
+    "C": "a medição sonora, a ser efetuada de modo a identificar se há efetiva afronta a interesses difusos e coletivos, não havendo vinculação às indicações do reclamante;",
+    "D": "a ponderação dos interesses econômicos e culturais envolvidos com o interesse ao sossego de João, identificando os bens prevalecentes no caso concreto;",
+    "E": "a medição sonora, considerando o maior valor medido, pois a fonte produtora da poluição sonora e a propriedade onde se dá o suposto incômodo estão localizadas em diferentes áreas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de PGM-RJ",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João está trabalhando com uma base de dados que contém centenas de milhares de registros de pessoas, na qual a chave de busca é o CPF.\nNesse contexto, o algoritmo/método de busca que, corretamente empregado, oferece a melhor complexidade é:",
+   "alternativas": {
+    "A": "Árvore B;",
+    "B": "Bitmap;",
+    "C": "Busca binária;",
+    "D": "Lista encadeada;",
+    "E": "Tabela Hash."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto das estruturas de índices do tipo árvores balanceadas (B-Trees), analise as afirmativas a seguir.\nI. Qualquer operação de inserção de uma nova chave implica uma divisão (split) de algum nó.\nII. Qualquer operação de remoção de uma chave implica uma divisão (split) de algum nó.\nIII. Qualquer operação de remoção de uma chave implica uma concatenação de dois ou mais nós em um.\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "nenhuma;",
+    "B": "somente I;",
+    "C": "somente II;",
+    "D": "somente III;",
+    "E": "somente I e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma característica positiva da codificação de caracteres conhecida como UTF-8 é a compatibilidade exata com a codificação ASCII.\nEssa compatibilidade ocorre nos primeiros:",
+   "alternativas": {
+    "A": "63 caracteres;",
+    "B": "127 caracteres;",
+    "C": "255 caracteres;",
+    "D": "256 caracteres;",
+    "E": "512 caracteres."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere uma página Web que exibe somente um botão.\nQuando essa página é carregada, ou o botão é clicado, a data corrente é exibida.\nO trecho de um script que implementa corretamente essa lógica é:",
+   "alternativas": {
+    "A": "<html>\n   <body>\n   <button onclick, onload=\"XPTO()\">Clique\n   aqui...</button>\n   <script>\n   function XPTO() {alert();}\n   </script>\n   </body>\n   </html>",
+    "B": "<html>\n   <body>\n   <button onclick=\"XPTO()\">Clique\n   aqui...</button>\n   <script>\n   function XPTO() {alert(Date());}\n   </script>\n   </body>\n   </html>",
+    "C": "<html>\n   <body>\n   <button onload, onclick=\"XPTO()\">Clique\n   aqui...</button>\n   <script>\n   function onload XPTO() {alert();}\n   </script>\n   </body>\n   </html>",
+    "D": "<html>\n   <body onload=\"XPTO()\">\n   <button onclick=\"XPTO()\">Clique\n   aqui...</button>\n   <script>\n   function XPTO() {alert(Date());}\n   </script>\n   </body>\n   </html>",
+    "E": "<html>\n   <body onload=\"XPTO()\"\n   <button onclick=\"XPTO()\">Clique\n   aqui...</button>\n   >\n   <script>\n   function onload XPTO(Date()) {}\n   </script>\n   </body>\n   </html>"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com referência aos comandos include e require num script PHP, é correto afirmar que os dois comandos:",
+   "alternativas": {
+    "A": "diferem na utilização, pois somente o comando include permite trechos em JavaScript;",
+    "B": "diferem na utilização, pois somente o comando require permite trechos em JavaScript;",
+    "C": "diferem no comportamento apenas quando referenciam arquivos erroneamente;",
+    "D": "são idênticos em todos os aspectos;",
+    "E": "têm funções completamente distintas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de templates no Django, a sintaxe correta para a renderização do valor de nome é:",
+   "alternativas": {
+    "A": "<h1>Boa tarde [[ nome ]]. Tudo bem?</h1>",
+    "B": "<h1>Boa tarde {% nome %}. Tudo bem?</h1>",
+    "C": "<h1>Boa tarde {{ nome }}. Tudo bem?</h1>",
+    "D": "<h1>Boa tarde “nome”. Tudo bem?</h1>",
+    "E": "<h1>Boa tarde <django> nome </django>. Tudo\n   bem?</h1>"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Num ambiente Flyway, a linha de comando (command line)\npermite, dentre outros, o uso dos comandos:",
+   "alternativas": {
+    "A": "Apply, Check, Include;",
+    "B": "Baseline, Clean, Migrate;",
+    "C": "Clear, Define, Exec;",
+    "D": "Info, Quit, Start;",
+    "E": "Load, Schema, View."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), a convicção religiosa e a opinião política vinculadas a uma pessoa natural são consideradas dados pessoais sensíveis.\nO tratamento realizado nesse tipo de dado que perde a possibilidade de associação, direta ou indireta, a um indivíduo é:",
+   "alternativas": {
+    "A": "Difusão;",
+    "B": "Bloqueio;",
+    "C": "Eliminação;",
+    "D": "Anonimização;",
+    "E": "Compartilhamento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a Resolução CNJ nº 182/2013 (Diretrizes para as Contratações de Solução de Tecnologia da Informação e Comunicação), o funcionário representante da empresa contratada, responsável por acompanhar a execução do contrato e atuar como interlocutor principal junto ao órgão contratante, incumbido de receber, diligenciar, encaminhar e responder as questões técnicas, legais e administrativas referentes ao andamento contratual, é o:",
+   "alternativas": {
+    "A": "Preposto;",
+    "B": "Gestor do Contrato;",
+    "C": "Integrante Técnico;",
+    "D": "Integrante Administrativo;",
+    "E": "Fiscal Administrativo do Contrato."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na metodologia ágil Scrum, os sprints são eventos de duração fixa de um mês ou menos que podem ser cancelados se a Meta do sprint se tornar obsoleta.\nO único integrante do Scrum Team que tem autoridade para cancelar o sprint é o:",
+   "alternativas": {
+    "A": "Stakeholder;",
+    "B": "Desenvolvedor;",
+    "C": "Scrum Master;",
+    "D": "Product Owner;",
+    "E": "Analista de Teste."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Lúcia é a gerente designada para um novo projeto que produzirá um software de apoio ao controle interno de uma Procuradoria Geral. Como estratégia de resposta a ameaças, Lúcia decidiu desenvolver um protótipo com uma equipe interna antes de licitar os serviços de desenvolvimento de uma fábrica de software.\nA estratégia de resposta a ameaças utilizada por Lúcia foi:",
+   "alternativas": {
+    "A": "escalar;",
+    "B": "mitigar;",
+    "C": "aceitar;",
+    "D": "prevenir;",
+    "E": "transferir."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um Time de Desenvolvimento de Software (TDS) segue um protocolo automatizado para gerar, testar e combinar pacotes de software gerados separadamente. Todo software combinado precisa passar por um processo que inclui uma requisição formal ao Time de Operações (TO) de um Centro de Dados para executar um conjunto de testes, com o intuito de verificar vulnerabilidades no software antes de entrar em produção.\nConsiderando os conceitos de DevOps e DevSecOps, o TDS e o TO\nestão falhando no princípio:",
+   "alternativas": {
+    "A": "automação;",
+    "B": "colaboração ágil;",
+    "C": "produção contínua;",
+    "D": "integração contínua;",
+    "E": "ação centrada no cliente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Júlia é a gerente do projeto JUSTO e identificou riscos de gerenciamento ligados à organização, aos recursos humanos e às comunicações de uma Procuradoria Geral. Júlia também observou riscos técnicos referentes às premissas estabelecidas, bem como riscos externos atinentes às mudanças em legislações de âmbito municipal.\nConsiderando a relação completa de riscos identificados, a técnica que Júlia deve empregar para examinar os riscos do projeto atentando para as ameaças decorrentes das fraquezas é:",
+   "alternativas": {
+    "A": "Matriz RACI;",
+    "B": "Análise SWOT;",
+    "C": "Lista de Verificação;",
+    "D": "Análise de Três Pontos;",
+    "E": "Matriz de Responsabilidades."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Ana configurou o pipeline MainPipe no GitLab CI/CD da PGM de Niterói. O MainPipe possui um único job, o BuildJob, que automatiza o processo de build da aplicação PGMApp. O build de PGMApp é realizado em um container Docker e demanda a execução de um banco de dados em outro container Docker. A\nfim de aproveitar os recursos de integração do GitLab CI/CD com o Docker, Ana especificou as imagens Docker necessárias ao build diretamente no arquivo .gitlab-ci.yml do MainPipe, no trecho associado ao BuildJob.\nLogo, Ana especificou a imagem Docker para o build e a imagem Docker para o banco de dados, respectivamente, nas subseções do .gitlab-ci.yml:",
+   "alternativas": {
+    "A": "image e services;",
+    "B": "image e artifacts;",
+    "C": "workflow e services;",
+    "D": "workflow e artifacts;",
+    "E": "artifacts e workflow."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os analistas de TI da PGM de Niterói foram incumbidos de revisar a segurança dos servidores de aplicação com base nas recomendações do ranking de vulnerabilidades OWASP Top Ten 2021. O analista José focou sua revisão nos sistemas recém-atualizados, verificando se os recursos de segurança que ficaram disponíveis após atualizações de software estavam habilitados e corretamente configurados.\nAgindo assim, José mitigou uma vulnerabilidade apresentada pelo OWASP Top Ten 2021 especificamente na categoria de:",
+   "alternativas": {
+    "A": "design inseguro;",
+    "B": "quebra de controle de acesso;",
+    "C": "configuração incorreta de segurança;",
+    "D": "componentes desatualizados e vulneráveis;",
+    "E": "falhas de integridade de dados e de software."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Carla implementou uma solução algorítmica que classifica os novos processos submetidos à PGM de Niterói em níveis de indício de fraude. Para atingir este objetivo, Carla se baseou no algoritmo de machine learning para classificação que atribui, necessariamente, um valor no intervalo numérico de 0 a 1 para cada entrada.\nCarla utilizou como base o algoritmo de machine learning:",
+   "alternativas": {
+    "A": "Regressão Linear;",
+    "B": "Árvore de Decisão;",
+    "C": "Regressão Logística;",
+    "D": "Floresta Randômica;",
+    "E": "Máquina de Vetores de Suporte."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista João implementou o PStream, um fluxo de tratamento de dados em tempo real, através do Apache Kafka. O PStream é alimentado pela captura em tempo real das alterações feitas em uma base de dados relacional. Para configurar esta captura de dados relacionais para o PStream, João recorreu aos mecanismos do Apache Kafka para integração com outros sistemas. Esses mecanismos de integração utilizados por João para integrar o Apache Kafka com outros sistemas são baseados na Application Programming Interface (API) do Apache Kafka:",
+   "alternativas": {
+    "A": "Admin;",
+    "B": "Connect;",
+    "C": "Streams;",
+    "D": "Producer;",
+    "E": "Consumer."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Ana desenvolveu a aplicação PGMWebPage. A PGMWebPage é uma Progressive Web Application (PWA) que funciona plenamente em browsers modernos sem deixar de suportar as funcionalidades básicas em browsers mais antigos. Sendo assim, a PGMWebPage aplica diretamente o princípio da PWA de:",
+   "alternativas": {
+    "A": "instalabilidade;",
+    "B": "responsividade;",
+    "C": "reengajamento;",
+    "D": "melhoria progressiva;",
+    "E": "independência de rede."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ABNT ISSO/IEC 27001 define controles para implementação do tratamento de riscos da Segurança da Informação em um sistema de gestão de segurança da informação (SGSI). Uma determinada organização estabeleceu que a equipe de TI responsável pela execução das rotinas de backup deve usar criptografia para proteger os dados/informações sensíveis nas mídias de armazenamento removíveis.\nO controle de segurança da informação implementado pela organização é o controle:",
+   "alternativas": {
+    "A": "físico;",
+    "B": "de pessoas;",
+    "C": "organizacional;",
+    "D": "tecnológico;",
+    "E": "de processos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na empresa XX, os funcionários do departamento de engenharia têm acesso de leitura e execução para cada objeto armazenado no diretório “orçamentos” e direito de escrita apenas no diretório “projetos”.\nA política de segurança da informação adotada pela empresa XX\nestá relacionada ao princípio da:",
+   "alternativas": {
+    "A": "auditabilidade;",
+    "B": "disponibilidade;",
+    "C": "autenticidade;",
+    "D": "confidencialidade;",
+    "E": "privacidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na estrutura hierárquica de confiança da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), a entidade que tem a competência de encaminhar solicitações de emissão ou revogação de certificados digitais e identificação de seus solicitantes, de forma presencial é o(a):",
+   "alternativas": {
+    "A": "Autoridade Certificadora de 1º nível;",
+    "B": "Autoridade Certificadora de 2º nível;",
+    "C": "Comitê Gestor da ICP-Brasil;",
+    "D": "Prestador de Serviço de Suporte;",
+    "E": "Autoridade de Registro."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Diante do cenário de insegurança digital, a PGM de Niterói contratou a empresa Tec_segura para melhorar a confidencialidade das informações trafegadas na sua rede interna. Logo, foi decidido pela utilização da técnica cerca de trilho com um nível maior de complexidade. Dessa forma, as mensagens são escritas em um retângulo, linha por linha, e a leitura é em coluna por coluna, mas a ordem da leitura é permutada. A ordem das colunas, então, torna-se a chave para o algoritmo. Considerando a chave como: 4 3 1 2 5, caso a mensagem trafegada na rede seja:\nNITEROISEMPREAFRENTE\nA cifra na qual a técnica foi aplicada corretamente é:",
+   "alternativas": {
+    "A": "NOPRIIRETSENEEATRMFE;",
+    "B": "TSENEEATIIRENOPRRMFE;",
+    "C": "RENTEPREAFOISEMNITER;",
+    "D": "MESIOETNERPREAFRETIN;",
+    "E": "EFMRTAEENESTERIIRPON."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, funcionário da PGM de Niterói, instalou intencionalmente um bot na rede interna da Procuradoria. A partir do controle obtido, instalou um malware que capturava as mensagens trafegadas na rede interna para decifrá-las. Após uma semana, o setor de segurança da informação identificou os códigos maliciosos e concluiu que estes faziam uma criptoanálise baseada em análise estatística.\nDe forma a dificultar a criptoanálise executada por João, a Procuradoria deve:",
+   "alternativas": {
+    "A": "investigar a rede, de forma a diminuir a disponibilidade da informação trafegada, dificultando seu acesso pelo malware inserido na rede interna da Procuradoria;",
+    "B": "atribuir uma maior atenção à irretratabilidade, contribuindo para um melhor nível de auditoria sofrido pelos funcionários da Procuradoria, causando maior temor quanto à instalação de qualquer malware na rede interna;",
+    "C": "efetuar a instalação de antivírus baseados em assinatura e modificar o modo de operação do algoritmo para ECB (Eletronic codebook), de forma a evitar que novos ataques venham a ocorrer na rede interna da Procuradoria;",
+    "D": "revisar o \"Termo de Uso\" ou \"Termo de Serviço\", o qual define as regras de uso dos recursos computacionais, os direitos e as responsabilidades de quem os utiliza e as situações que são consideradas abusivas;",
+    "E": "buscar algoritmos que elevem o nível de confusão, aumentando a complexidade do relacionamento estatístico do texto cifrado com a chave, e de difusão, de forma que cada dígito do texto claro afete o valor de muitos do texto cifrado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A PGM de Niterói está buscando a excelência na geração de valor para todas as partes interessadas da organização. Portanto, quer implementar o SVS (Service Value System), de forma a garantir que a organização cocrie continuamente valor com todas as partes interessadas através do uso e gestão de produtos e serviços. Seu foco é permitir à Procuradoria alinhar continuamente suas operações com a direção estratégica definida.\nPara isso, a implementação deve ser feita pelo componente:",
+   "alternativas": {
+    "A": "Governance;",
+    "B": "Continual improvement;",
+    "C": "Service Value Chain;",
+    "D": "Practices;",
+    "E": "Guiding principles."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

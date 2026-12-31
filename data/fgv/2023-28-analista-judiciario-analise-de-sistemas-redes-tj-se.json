@@ -1,0 +1,467 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-SE 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Sergipe",
+   "sigla": "TJ-SE",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "SE",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-SE 2023 – Analista Judiciário - Especialidade - Análise de Sistemas - Redes",
+  "cargo": "Analista Judiciário - Especialidade - Análise de Sistemas - Redes",
+  "ano": 2023,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os cabos de par trançado são um dos principais meios de transmissão de dados em uma rede de computadores.\n\nNesse tipo de cabo, os fios são trançados aos pares para:",
+   "alternativas": {
+    "A": "aumentar a largura da banda;",
+    "B": "aumentar a velocidade de transmissão;",
+    "C": "aumentar o alcance da rede;",
+    "D": "reduzir as interferências eletromagnéticas;",
+    "E": "reduzir a atenuação do sinal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O setor de protocolo do TJSE passará por uma reforma e os funcionários precisarão ser colocados em uma sala alugada em um prédio ao lado do Tribunal. O setor de TI do TJSE providenciou um Access Point (AP) sem fio para interligar os computadores dessa sala à rede do Tribunal.\n\nOs computadores desses funcionários estão em uma:",
+   "alternativas": {
+    "A": "VLAN;",
+    "B": "WLAN;",
+    "C": "WAN;",
+    "D": "MAN;",
+    "E": "PAN."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Paulo, analista de sistemas da empresa X, fez a especificação para interligar as LANs dos setores financeiro e jurídico da empresa. Ele definiu que a interligação deve utilizar um equipamento que atue na camada de rede do modelo OSI.\n\nAssim, a empresa deve adquirir um:",
+   "alternativas": {
+    "A": "gateway;",
+    "B": "hub;",
+    "C": "repetidor;",
+    "D": "switch;",
+    "E": "roteador."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TJSE vai implementar uma rede local no seu setor de atendimento ao público, que deve funcionar sem interrupção mesmo quando novos computadores forem adicionados a ela. Além disso, eles desejam que a rede possua um gerenciamento centralizado do tráfego de dados.\n\nO setor de TI, responsável pela especificação de rede, definiu que a rede terá uma topologia do tipo:",
+   "alternativas": {
+    "A": "anel;",
+    "B": "barramento;",
+    "C": "estrela;",
+    "D": "malha;",
+    "E": "ponto a ponto."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No modelo de referência OSI, a camada responsável por dividir os dados a serem transmitidos em pedaços menores, denominados “quadros”, é a camada:",
+   "alternativas": {
+    "A": "física;",
+    "B": "de rede;",
+    "C": "de sessão;",
+    "D": "de transporte;",
+    "E": "de enlace de dados."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O protocolo IPv6 vem substituindo gradualmente o protocolo IPv4. Uma vantagem do IPv6 em relação ao IPv4 é que ele:",
+   "alternativas": {
+    "A": "permite 256² vezes mais endereços IP;",
+    "B": "possui suporte nativo ao IPSec;",
+    "C": "permite a fragmentação nos roteadores;",
+    "D": "possibilita inserir mais informações no cabeçalho do datagrama;",
+    "E": "permite incluir o endereço do servidor DHCP no cabeçalho do datagrama."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Elaine tenta acessar no browser do seu computador o sítio www.google.com. Seu computador envia uma requisição ao servidor-resolvedor de DNS do seu provedor, que não tem o endereço do sítio em cache e, portanto, envia uma requisição a outro servidor.\n\nEsse outro servidor e a resposta que ele fornece são, respectivamente, um:",
+   "alternativas": {
+    "A": "nameserver raiz e o endereço IP do sítio desejado;",
+    "B": "nameserver raiz e o endereço de um servidor DNS TLD;",
+    "C": "servidor DNS TLD e o endereço IP do sítio desejado;",
+    "D": "servidor DNS TLD e o endereço de um servidor-raiz;",
+    "E": "servidor DNS TLD e o endereço de um servidor de subdomínio."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O protocolo IPSec pode ser usado em dois modos distintos: de transporte e túnel. Uma característica desse protocolo é que no modo:",
+   "alternativas": {
+    "A": "transporte, o cabeçalho IPSec é inserido antes do cabeçalho IP;",
+    "B": "transporte, o cabeçalho IP é mantido inalterado;",
+    "C": "transporte, o cabeçalho IPSec substitui o cabeçalho IP;",
+    "D": "túnel, o cabeçalho IPSec substitui o cabeçalho IP;",
+    "E": "túnel, o cabeçalho IP é completamente novo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Antônio, professor de computação da empresa X, recebe documentos cifrados de seus alunos com as pesquisas que eles estão realizando. Para a criptografia adotada por Antônio ser segura, ele teve que escolher uma chave de pelo menos 1.024 bits que é disponibilizada em seu sítio. Para a descriptografia, ele utiliza uma chave conhecida apenas por ele.\n\nOs documentos são criptografados usando o algoritmo:",
+   "alternativas": {
+    "A": "AES;",
+    "B": "DES;",
+    "C": "ECC;",
+    "D": "IDEA;",
+    "E": "RSA."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Rafaela é a responsável pela configuração dos serviços de e-mail da Ouvidoria do TJSE e adotou a estratégia de ocupar o menor espaço possível no servidor de e-mails. Os e-mails enviados para a caixa da Ouvidoria podem ser manipulados por todos os funcionários da Ouvidoria, mas os e-mails enviados ao ouvidor-geral são acessados apenas por ele.\n\nPara o recebimento de e-mails, os clientes de e-mail dos computadores dos funcionários da Ouvidoria e do ouvidor-geral usam, respectivamente, os protocolos:",
+   "alternativas": {
+    "A": "SMTP e POP3;",
+    "B": "POP3 e IMAP;",
+    "C": "IMAP e POP3;",
+    "D": "IMAP e IMAP;",
+    "E": "POP3 e POP3."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para incluir uma barreira de proteção na rede de computadores da empresa X, Leandro implementou no servidor da empresa uma ferramenta capaz de monitorar todo o tráfego da rede em busca de ameaças, enviar um alerta ao plantonista de segurança da empresa e tomar as medidas iniciais contra a ameaça encontrada.\n\nA ferramenta implementada é um:",
+   "alternativas": {
+    "A": "HIPS;",
+    "B": "HIDS;",
+    "C": "NIDS;",
+    "D": "NIPS;",
+    "E": "WIPS."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Cláudia, responsável pela TI da empresa ConecTI-SE, produziu um relatório para que seja decidido o tipo de VPN que a empresa adotará.\n\nEla relatou que a VPN-SSL:",
+   "alternativas": {
+    "A": "criptografa diretamente os pacotes IP;",
+    "B": "utiliza chaves configuradas no cliente e no servidor;",
+    "C": "precisa ser configurada no lado do cliente;",
+    "D": "pode ser usada em modo túnel;",
+    "E": "utiliza por padrão o protocolo SSL."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Eduardo recebeu um documento assinado digitalmente por seu chefe, Fábio, e, ao abri-lo, notou que Fábio havia assinado uma versão anterior do documento. Ao devolver o documento a Fábio, este alegou não ter enviado a versão errada do documento.\n\nContudo, o fato de haver nele a assinatura digital de Fábio permite que Eduardo tenha certeza de que foi o chefe que o enviou, assegurando o princípio da:",
+   "alternativas": {
+    "A": "confidencialidade;",
+    "B": "disponibilidade;",
+    "C": "integridade;",
+    "D": "irretratabilidade;",
+    "E": "responsabilidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa X adotou o EAPS como protocolo de controle de looping Ethernet em seu campus de Aracaju. Uma característica desse protocolo é o(a):",
+   "alternativas": {
+    "A": "existência de uma VLAN de controle;",
+    "B": "existência de um nó mestre e um nó auxiliar;",
+    "C": "envio pelo nó mestre da mensagem de link-down;",
+    "D": "proteção a falhas na camada 3 do modelo OSI;",
+    "E": "envio pelo nó de trânsito da mensagem de flush-FDB."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O computador de Elias foi infectado por um rootkit que não foi mais detectado no computador assim que ele foi reiniciado.\n\nÉ correto afirmar que o computador havia sido infectado por um rootkit de:",
+   "alternativas": {
+    "A": "memória;",
+    "B": "kernel;",
+    "C": "aplicativos;",
+    "D": "carregador de boot;",
+    "E": "firmware."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Cláudio, analista de infraestrutura do Tribunal de Justiça de Sergipe, foi questionado por seu encarregado sobre o motivo de ser utilizado o protocolo SIP e não o protocolo H.323 na rede do Tribunal.\n\nCláudio respondeu, corretamente, que:",
+   "alternativas": {
+    "A": "H.323 não possui criptografia;",
+    "B": "SIP possui o formato de mensagens binário;",
+    "C": "H.323 não suporta negociação de parâmetros;",
+    "D": "SIP faz a sinalização de chamadas sobre TCP ou UDP;",
+    "E": "H.323 não suporta chamadas de vários participantes."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maiara, analista judiciária, ao analisar o funcionamento da rede do TJSE, informou ao seu encarregado que uma característica do OSPF é que:",
+   "alternativas": {
+    "A": "fora de uma área, seus destinos são visíveis, mas não sua topologia;",
+    "B": "para uma origem e um destino na mesma área, a melhor rota interárea é escolhida;",
+    "C": "roteadores que se encontram totalmente dentro de uma área são chamados roteadores de backbone;",
+    "D": "cada AS tem uma área de backbone, chamada área 1; os roteadores nessa área são chamados roteadores de backbone;",
+    "E": "quando um roteador é iniciado, ele envia mensagens ACK em todas as conexões ponto a ponto e as transmite por multicast nas LANs para o grupo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de TI está desenvolvendo um projeto de QoS onde as garantias de QoS para novos fluxos podem ser ajustadas escolhendo-se uma rota diferente para o fluxo que tenha capacidade em excesso.\n\nA equipe de TI utilizou a técnica:",
+   "alternativas": {
+    "A": "flutuação;",
+    "B": "roteamento por QoS;",
+    "C": "roteamento hierárquico;",
+    "D": "detecção aleatória prematura;",
+    "E": "enfileiramento ordenado com rodízio de filas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um sistema postal, o gerenciamento de nomes é feito por meio do uso de letras que especificam (implícita ou explicitamente) o país, o estado ou a província, a cidade e a rua do destinatário. Graças ao uso desse tipo de endereçamento hierárquico, não há confusão entre o João da Silva que mora na rua Barata Ribeiro, em São Paulo, e o João da Silva que mora na rua Barata Ribeiro, no Rio de Janeiro.\n\nSobre os tipos de registros de DNS (Domain Name System), é correto afirmar que:",
+   "alternativas": {
+    "A": "TXT significa texto e o valor é o nome de domínio;",
+    "B": "SRV significa serviço e o valor é o texto ASCII descritivo;",
+    "C": "SOA significa o início de autoridade e o valor é o texto ASCII descritivo;",
+    "D": "AAAA significa o endereço IPv4 de um host e o valor é um inteiro de 32 bits;",
+    "E": "MX significa troca de mensagens de correio e o valor é o domínio disposto a aceitar correio."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao conectar uma máquina na rede local, o servidor DHCP recebeu uma mensagem de descoberta DHCP.\n\nO servidor DHCP, logo em sequência, respondeu com uma mensagem:",
+   "alternativas": {
+    "A": "DHCPREQUEST;",
+    "B": "DHCPOFFER;",
+    "C": "DHCPCLIENT;",
+    "D": "DHCPACK;",
+    "E": "DHCPREPORT."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Débora administra um servidor de autenticação Keycloak. Foi solicitado a Débora configurar o Keycloak de forma que a autenticação seja delegada a um provedor de OpenID Connect externo.\n\nDébora sabe que a solicitação é exequível, pois é suportada nativamente pelo Keycloak através do recurso:",
+   "alternativas": {
+    "A": "script mapper;",
+    "B": "token mapper;",
+    "C": "user federation;",
+    "D": "identity brokering;",
+    "E": "service provider interface."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "JSON é um formato de texto autodescritivo utilizado para armazenar e transportar dados escritos em pares chave-valor. Para escrever um par chave-valor JSON, deve-se usar o formato:",
+   "alternativas": {
+    "A": "nome;Maria",
+    "B": "(nome:\"Maria\")",
+    "C": "{nome:Maria}",
+    "D": "[nome:'Maria']",
+    "E": "\"nome\":\"Maria\""
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No PostgreSQL, para fazer o backup de um banco de dados, deve-se utilizar a ferramenta:",
+   "alternativas": {
+    "A": "psql;",
+    "B": "pg_dump;",
+    "C": "pg_restore;",
+    "D": "pgAdmin;",
+    "E": "Createdb."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  }
+ ]
+}

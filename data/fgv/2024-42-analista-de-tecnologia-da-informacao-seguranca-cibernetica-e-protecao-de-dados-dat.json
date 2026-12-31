@@ -1,0 +1,543 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "Dataprev 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Empresa de Tecnologia e Informações da Previdência",
+   "sigla": "Dataprev",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "Dataprev 2024 – Analista de Tecnologia da Informação - Segurança Cibernética e Proteção de Dados",
+  "cargo": "Analista de Tecnologia da Informação - Segurança Cibernética e Proteção de Dados",
+  "ano": 2024,
+  "dataAplicacao": "2024-11-17",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O protocolo HTTP (HyperText Transfer Protocol) é utilizado para a comunicação na World Wide Web, permitindo a troca de informações entre clientes (navegadores) e servidores.\n\nEm uma correspondência do protocolo HTTP e o modelo OSI (Open Systems Interconnection), o HTTP poderá ser associado à camada",
+   "alternativas": {
+    "A": "aplicação.",
+    "B": "enlace.",
+    "C": "eede.",
+    "D": "sessão.",
+    "E": "transporte."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura IEEE 802.11 é utilizada em ambientes que necessitam de redes sem fio versáteis e eficientes, como residências, empresas e espaços públicos. Ela oferece uma solução robusta para conectar dispositivos de forma estável.\n\nEm redes locais sem fio que utilizam a arquitetura IEEE 802.11, identificamos as seguintes características, exceto uma. Assinale-a.",
+   "alternativas": {
+    "A": "A conexão de uma estação ao ponto de acesso de uma rede infraestruturada demanda identificadores iguais.",
+    "B": "A organização das estações na forma ad hoc permite que as estações de um conjunto se comuniquem diretamente.",
+    "C": "As estações estão agrupadas em conjuntos chamados Basic Service Set (BSS).",
+    "D": "O padrão IEEE 802.11 permite a mobilidade das estações durante sua operação.",
+    "E": "O ponto de acesso (Access Point) conecta um sistema de distribuição a um Service Set Identifier (SSID)."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O modelo OSI (Open Systems Interconnection) foi criado com o propósito de servir como referência para a comunicação entre diferentes tecnologias, promovendo a compatibilidade e a eficiência no tráfego de informações entre dispositivos em uma rede.\n\nNesse modelo, a camada de sessão é responsável por",
+   "alternativas": {
+    "A": "determinar as rotas de pacotes entre origem e destino.",
+    "B": "estabelecer controle de fluxo entre emissor e receptor.",
+    "C": "executar protocolos necessários para os usuários.",
+    "D": "gerenciar serviços como controle de diálogo e sincronização.",
+    "E": "transformar um canal em uma linha sem erros de transmissão."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O gerenciamento de redes envolve o conjunto de práticas, ferramentas e processos utilizados para monitorar, controlar e otimizar o desempenho de uma rede de computadores. Ele abrange diversas áreas, como a detecção e solução de falhas, controle de tráfego, segurança e a configuração de dispositivos de rede. O objetivo é garantir que a rede opere de forma eficiente, segura e com alta disponibilidade, minimizando interrupções e otimizando a comunicação entre dispositivos e usuários.\n\nSobre o gerenciamento de redes de computadores, é correto afirmar que",
+   "alternativas": {
+    "A": "a comunicação entre o sistema de gerenciamento de rede (NMS) e os agentes usa a porta reservada TCP 121.",
+    "B": "o padrão SMNP define qual o problema em um ponto da rede.",
+    "C": "o protocolo RMON permite o gerenciamento proativo da rede.",
+    "D": "RMON deve ser utilizada em redes baseadas no protocolo UDP.",
+    "E": "Traps são notificações de eventos solicitados pelo sistema de gerenciamento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os endereços IPv6 representam a evolução do sistema de endereçamento IP, projetado para substituir o IPv4 devido à crescente demanda por mais endereços na internet. O IPv6 introduz melhorias em termos de segurança, eficiência no roteamento e suporte a novos dispositivos conectados.\n\nAssinale a opção que indica uma das características do endereçamento IPv6.",
+   "alternativas": {
+    "A": "Utiliza endereços de 64 bits, possibilitando 2⁶⁴ endereços.",
+    "B": "Demanda a configuração inicial dos endereços do roteador manualmente.",
+    "C": "Destina um mesmo pacote por anycast para servidores com endereços IP diferentes.",
+    "D": "Oferece a possibilidade de endereçamento broadcast.",
+    "E": "Transmite um pacote por um número máximo de roteadores."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os protocolos TCP e UDP são importantes para a comunicação na camada de transporte, oferecendo suporte a diversos protocolos da camada de aplicação.\n\nDos protocolos da camada de aplicação do modelo OSI a seguir apresentados, o que não utiliza o protocolo TCP como transporte é o",
+   "alternativas": {
+    "A": "DHCP.",
+    "B": "IMAP.",
+    "C": "POP3.",
+    "D": "SMTP.",
+    "E": "SSH."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma rede de computadores de uma empresa estatal, um hacker conseguiu acesso ao servidor de dados da empresa, fazendo com que todos os arquivos do sistema operacional e outros arquivos individuais fossem criptografados. O hacker exigiu um pagamento monetário para liberar esses arquivos.\n\nUma proteção preventiva contra esse tipo de ataque seria",
+   "alternativas": {
+    "A": "evitar uso de armazenamento em nuvem.",
+    "B": "evitar segmentar a rede.",
+    "C": "tratar dados internos como inseguros.",
+    "D": "usar diversas fontes para baixar arquivos.",
+    "E": "utilizar VPNs através de redes WiFi públicas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um administrador de rede está configurando um dos protocolos de segurança da família IPSec, sendo que este é o que realiza a troca e gerenciamento de chaves entre remetente e destinatário, auxiliando também na troca de mensagens dos outros algoritmos e protocolos.\n\nEsse protocolo do IPSec é o",
+   "alternativas": {
+    "A": "ESP.",
+    "B": "IKE.",
+    "C": "NAT.",
+    "D": "SPD.",
+    "E": "SPI."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um ambiente de rede de computadores, utilizado para transmissão e recepção de mensagens, implementou-se um sistema para envio e admissão segura das mesmas, utilizando algoritmos com funções criptográficas, que são aplicados para prover a integridade das mensagens, permitindo-se verificar se a mensagem enviada foi ou não alterada.\n\nUm exemplo de algoritmo que utiliza esse modelo de função é o",
+   "alternativas": {
+    "A": "CRC3.",
+    "B": "DSA.",
+    "C": "L2TP.",
+    "D": "PPTP.",
+    "E": "SHA-1."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa de dados computacionais precisa instalar um sistema de detecção de intrusos (IDS) que funciona verificando trechos de código, guardados em um banco de dados, que são usados para comparar com trechos de pacotes recebidos e possibilitam detectar e impedir variantes de malwares ou vírus de infectar todo a rede da empresa.\n\nEsse tipo de IDS é o de detecção baseado em",
+   "alternativas": {
+    "A": "anomalias.",
+    "B": "assinaturas.",
+    "C": "protocolos.",
+    "D": "reputação.",
+    "E": "comportamento."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um administrador de uma rede cabeada providenciou uma instalação de um sistema de prevenção de intrusos (IPS), no qual ele é instalado apenas em pontos estratégicos da rede para monitorar todo o tráfego dessa rede e verificar de forma proativa se há ameaças ou ataques.\n\nEsse tipo de IPS é identificado como",
+   "alternativas": {
+    "A": "NBA.",
+    "B": "AIPS.",
+    "C": "HIPS.",
+    "D": "NIPS.",
+    "E": "WIPS."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma empresa, foi resolvido, para aumentar o grau de segurança da rede, instalar uma solução de segurança baseada no método Breach and Attack Simulation (BAS). Para que essa solução seja bem-sucedida, é necessário que seja conduzido o ciclo de vida dessa solução na ordem correta e de forma plena.\n\nSendo assim, esse ciclo de vida de testes BAS precisa ser constituído das seguintes etapas:",
+   "alternativas": {
+    "A": "configurar defesas contra ameaças e ataques; simular e comparar resultados desses ataques; identificar ataques e informar relatórios diários de ataques.",
+    "B": "configurar defesas contra ameaças e ataques; visualizar relatório com os resultados; realizar simulações de ataques e corrigir e mitigar as vulnerabilidades encontradas.",
+    "C": "inserir dados novos de segurança; testar ameaças e ataques comuns; alterar os relatórios de resultados e simular outras vulnerabilidades sobre demanda.",
+    "D": "simular as ameaças possíveis; alterar dados de segurança conforme as vulnerabilidades; classificar e priorizar as vulnerabilidades e informar relatórios diários de ataques.",
+    "E": "simular ameaças e ataques; visualizar relatórios com os resultados; classificar e priorizar as vulnerabilidades e corrigir e mitigar as vulnerabilidades encontradas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa, ao aplicar o modelo STRIDE para identificar os pontos cegos de ameaça e segurança da sua rede, verificou que precisava tratar de arquivos de log para auxiliar no reconhecimento de alterações não autorizadas em dados importantes.\n\nNesse caso, essa aplicação do modelo STRIDE auxiliou na área do modelo identificada como",
+   "alternativas": {
+    "A": "adulteração.",
+    "B": "repudio.",
+    "C": "divulgação de informação.",
+    "D": "elevação de privilégio.",
+    "E": "negação de serviço."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de gerência de dados de uma rede de computadores de um órgão público, buscando utilizar técnicas de anonimização, pretende aplicar a técnica de supressão de atributos.\n\nEssa técnica é utilizada quando",
+   "alternativas": {
+    "A": "for o caso do atributo ser data ou numérico, mesmo que não seja identificador único, de modo a facilitar a anonimização dos dados associados.",
+    "B": "for o caso do atributo ser muito genérico gerando informações muito comuns, dificultando a intenção de manter dados de forma anônima.",
+    "C": "o valor de um atributo é composto por uma cadeia de caracteres cuja supressão seja necessária para fornecer o grau de anonimidade a informação completa.",
+    "D": "um atributo não é necessário no conjunto de dados anonimizado, ou quando o atributo não pode, de outra forma, ser anonimizado adequadamente com outra técnica.",
+    "E": "um atributo precisa ser distinguido de outros, de modo que nenhum valor desse ou nenhuma referência implícita dele deve ser mantida."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Caso uma empresa, aplicando a NBR ISO 31000:2018, que trata de gestão de riscos, esteja trabalhando no processo de compreensão da natureza de riscos físicos e tecnológicos da empresa, procurando considerar de forma detalhada, incertezas, fontes de risco, consequências, cenários, controles e eficácia dos controles, significa que está se trabalhando com o processo de",
+   "alternativas": {
+    "A": "Avaliação de riscos.",
+    "B": "Definição de escopo.",
+    "C": "Monitoramento dos riscos.",
+    "D": "Seleção das soluções contra riscos.",
+    "E": "Tratamento das situações de riscos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa aplicando a norma NIST SP 800-61 para tratamento e gerência de respostas a incidentes, precisa definir as regras para priorizar o tratamento do incidente. De acordo com essa norma, um dos fatores de relevância para determinar essa prioridade diz respeito ao tamanho do incidente e o tipo de recursos que ele afeta, influenciando na quantidade de tempo e recursos que deverão ser gastos no restabelecimento ao normal, por conta desse incidente.\n\nEsse fator é",
+   "alternativas": {
+    "A": "a sinalização de incidentes.",
+    "B": "a recuperabilidade do incidente.",
+    "C": "a preparação contra os incidentes.",
+    "D": "o impacto da informação envolvida.",
+    "E": "a funcionalidade envolvida no incidente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Não faz parte das responsabilidades do Product Owner",
+   "alternativas": {
+    "A": "definir e priorizar os itens do Product Backlog de acordo com o que os clientes e stakeholders precisam.",
+    "B": "garantir que todos os itens do Product Backlog estejam detalhados ao máximo antes do início de cada Sprint.",
+    "C": "tornar o Product Backlog acessível e claro para todos os envolvidos no projeto.",
+    "D": "participar das reuniões de planejamento do Sprint, explicando o que precisa ser feito e os objetivos do backlog para o time.",
+    "E": "colaborar com o Scrum Team para maximizar o valor que será entregue ao cliente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No ITIL v4, várias práticas estão relacionadas à avaliação e mitigação de riscos. No entanto, uma delas está diretamente focada em garantir que as mudanças nos serviços de TI sejam avaliadas e implementadas de maneira controlada, com um foco claro na mitigação de riscos associados a modificações. A prática que tem como um de seus objetivos principais a mitigação de riscos ao realizar mudanças nos serviços é",
+   "alternativas": {
+    "A": "a Gestão de Incidentes, focada em restaurar o serviço o mais rápido possível sem considerar diretamente os riscos de mudanças.",
+    "B": "a Gestão de Mudanças, que avalia os riscos associados a modificações nos serviços e busca minimizar impactos negativos.",
+    "C": "a Gestão de Nível de Serviço, que monitora o desempenho do serviço sem focar na mitigação de riscos.",
+    "D": "a Central de Serviços, que trata das solicitações dos usuários sem impacto direto no gerenciamento de riscos.",
+    "E": "o Monitoramento e Gerenciamento de Eventos, que registra eventos, mas não avalia diretamente os riscos associados às mudanças."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de Gerenciamento de Projetos aplicados à Segurança Cibernética e Proteção de Dados, os grupos de processos e áreas de conhecimento desempenham um papel essencial para garantir a implementação de políticas de segurança eficazes e a mitigação de riscos cibernéticos.\n\nAssinale a opção que representa uma prática que pertence ao grupo de Planejamento e à área de conhecimento de Gestão de Riscos.",
+   "alternativas": {
+    "A": "Monitorar incidentes de segurança cibernética e atualizar o plano de resposta a incidentes.",
+    "B": "Identificar as partes interessadas e documentar suas expectativas no projeto.",
+    "C": "Desenvolver o plano de gerenciamento de riscos, identificando as ameaças e vulnerabilidades no ambiente de TI.",
+    "D": "Realizar a auditoria de conformidade com as normas de proteção de dados após a implementação.",
+    "E": "Executar o plano de resposta a incidentes para mitigar ameaças cibernéticas em tempo real."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa está montando uma arquitetura de nuvem, de modo que possa disponibilizar serviços para terceiros. No caso, a empresa está trabalhando com a configuração do back-end, cuidando dos seus componentes, cujas principais partes são",
+   "alternativas": {
+    "A": "camada de virtualização, infraestrutura híbrida e sistema operacional.",
+    "B": "infraestrutura híbrida, interface com o usuário e tecnologia de acesso.",
+    "C": "hardware do data center, camada de virtualização e camada de aplicativos e serviços.",
+    "D": "hardware do data center, interface com o usuário e sistema operacional.",
+    "E": "hardware do data center, camada de aplicativos e serviços e tecnologia de acesso."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de desenvolvimento de sistemas está trabalhando na estrutura de segurança de um ambiente de nuvem. No momento, está sendo desenvolvido todo ferramental da parte de controle de acesso.\n\nNesse caso, uma ferramenta útil para esse controle de acesso na nuvem é o",
+   "alternativas": {
+    "A": "Aplicador de Acesso.",
+    "B": "Aplicador de Cybersegurança.",
+    "C": "Gerenciador de Riscos.",
+    "D": "Múltiplo Fator de Autenticação.",
+    "E": "Protetor Abrangente de Acesso."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de infraestrutura de nuvem está trabalhando em uma concepção de serviço em nuvem, na qual as informações de configuração da infraestrutura são armazenadas em arquivos padronizados, que podem ser lidos por softwares que mantêm o estado da infraestrutura.\n\nEsse mecanismo é o de",
+   "alternativas": {
+    "A": "distribuição de carga.",
+    "B": "escalonamento de serviço.",
+    "C": "infraestrutura como código.",
+    "D": "software como serviço.",
+    "E": "virtualização de software básico."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma agência de MarketPlace está utilizando os serviços disponíveis do Google Cloud. No caso, os administradores do ambiente de nuvem inserido no Google Cloud apagaram um projeto que foi criado e se encontrava ativo.\n\nO método da API usado para essa ação foi o",
+   "alternativas": {
+    "A": "projects.clean",
+    "B": "projects.delete",
+    "C": "projects.erase",
+    "D": "projects.fade",
+    "E": "projects.kill"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa de sistemas de informação deseja montar uma estrutura de nuvem privada no local.\n\nNesse caso, significa que",
+   "alternativas": {
+    "A": "a infraestrutura da nuvem será hospedada internamente no data center da empresa e gerenciada por sua equipe de TI.",
+    "B": "os recursos de nuvem pública serão de terceiros, inclusive com mando externo na operação de provedor de nuvem.",
+    "C": "os serviços de nuvem serão executados fora da empresa, em servidores de nuvem de um fornecedor terceirizado.",
+    "D": "todos os recursos e serviços da nuvem serão compartilhados entre vários clientes, de forma multilocatária.",
+    "E": "vai-se oferecer computadores da empresa, em um ambiente isolado, mas serão usados recursos compartilhados de infraestrutura de nuvem pública."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um administrador de ambiente de nuvem baseado no Microsoft Azure vai instalar uma ferramenta que é um terminal interativo, autenticado e acessível por navegadores, usado para o gerenciamento de recursos do Azure, permitindo maior flexibilidade de controle.\n\nEssa ferramenta do Azure é o",
+   "alternativas": {
+    "A": "Cloud Explorer.",
+    "B": "Cloud Shell.",
+    "C": "Portal Azure.",
+    "D": "PowerShell Unix.",
+    "E": "Resource Manager CLI."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um grupo de desenvolvedores de sistemas de nuvem deseja utilizar um framework de desenvolvimento de software do AWS (Amazon Web Services) para definir a infraestrutura na nuvem em código e provisioná-la por meio do AWS CloudFormation.\n\nEsse framework AWS possui a sigla",
+   "alternativas": {
+    "A": "APINF",
+    "B": "APPR",
+    "C": "CDK",
+    "D": "SCS",
+    "E": "WARC"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa de TI está instalando um sistema de segurança para um ambiente em nuvem de Plataforma como Serviço (PaaS). Nesse caso, precisa-se dividir as responsabilidades relativas à segurança de todo ambiente de nuvem (infraestrutura, acesso, banco de dados etc).\n\nNesse tipo de aplicação (a PaaS), cabe ao provedor de serviços de nuvem ser responsável por proteger",
+   "alternativas": {
+    "A": "os dados, aplicativos, controles de rede virtual, sistema operacional e acessos de usuários.",
+    "B": "o controle de rede virtual, dados internos, middleware, rede física e aplicativos.",
+    "C": "a computação, acesso de usuários, acesso de administradores, middleware e configurações específicas.",
+    "D": "o middleware, controle de rede virtual, dados internos, configurações específicas e aplicativos.",
+    "E": "a rede física, computação, armazenamento, os controles de rede virtual e o sistema operacional."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  }
+ ]
+}

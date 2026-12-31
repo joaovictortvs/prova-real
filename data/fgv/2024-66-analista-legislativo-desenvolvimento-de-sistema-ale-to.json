@@ -1,0 +1,391 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "ALETO 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Assembleia Legislativa do Estado do Tocantins",
+   "sigla": "ALETO",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "TO",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "ALETO 2024 – Analista Legislativo Desenvolvimento de Sistema",
+  "cargo": "Analista Legislativo Desenvolvimento de Sistema",
+  "ano": 2024,
+  "dataAplicacao": "2024-04-14",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere que você esteja trabalhando com bancos de dados que contêm informações sobre livros e autores utilizando o SGBD\nSQLServer.\n\nAnalise o script a seguir.\n            CREATE TABLE #Livros (\n               LivroID INT,\n               Titulo VARCHAR(100)\n            );\n            CREATE TABLE #Autores (\n               Nome VARCHAR(100),\n               LivroID INT\n            );\nAvalie se os itens a seguir apresentam a escrita correta em uma consulta SQL nesse banco, que faça um JOIN entre as tabelas de livros e autores, em que cada livro é listado junto com uma lista de todos os seus autores (nomes de autores agregados em uma única String).\nI. SELECT L.Titulo, STRING_AGG(A.Nome, ', ') AS\n   Autores FROM #Livros L\n   INNER JOIN #Autores A ON L.LivroID = A.LivroID\n   GROUP BY L.Titulo;\nII. SELECT L.Titulo, GROUP_CONTACT(A.Nome, ', ') AS\n   Autores FROM Livros L\n   JOIN Autores A ON L.LivroID = A.LivroID\n   GROUP BY L.AutorID;\nIII. SELECT L.Titulo, STRING_AGG(A.Nome) AS Autores FROM\n   Livros L\n   JOIN Autores A ON L.LivroID = A.LivroID\n   GROUP BY L.Titulo\nIV. SELECT L.Titulo, STRING_AGG(A.Nome) AS Autores FROM\n   #Livros L\n   LEFT JOIN #Autores A ON L.LivroID = A.LivroID\n   GROUP BY L.Titulo, A.Nome;\nA escrita dessa consulta SQL está correta em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "IV, apenas.",
+    "C": "I e III, apenas.",
+    "D": "I e IV, apenas.",
+    "E": "I, III e IV."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para analisar as vendas dos vários livros correspondentes a vários autores em uma rede de livrarias, construiu-se um DataMart com uma nova tabela \"FATO\" que armazenará os preços dos livros, chamada #VendaLivro (LivroID, AutorID, PrecoVenda).\n\nAssinale a opção que descreve a ação correta para incluir esta nova tabela no banco de dados, considerando que já há dados nas tabelas #Livro e #Autor.",
+   "alternativas": {
+    "A": "CREATE TABLE #VendaLivro (\n   LivroID INT,\n   AutorID INT,\n   PrecoVenda DECIMAL(10, 2),\n   FOREIGN KEY (AutorID) REFERENCES #Autor(AutorID) );",
+    "B": "CREATE TABLE #VendaLivro (\n   LivroID INT,\n   PrecoVenda DECIMAL(10, 2),\n   QuantidadeVendida INT,\n   FOREIGN KEY (LivroID) REFERENCES #Autor(LivroID) );",
+    "C": "CREATE TABLE #VendaLivro (\n   LivroID INT,\n   AutorID INT,\n   PrecoVenda DECIMAL(10, 2),\n   FOREIGN KEY (LivroID) REFERENCES #Livro(LivroID) ),\n   FOREIGN KEY (AutorID) REFERENCES #Autor(AutorID) );",
+    "D": "CREATE TABLE #VendaLivro (\n   AutorID INT,\n   PrecoVenda DECIMAL(10, 2),\n   FOREIGN KEY (AutorID) REFERENCES #Autor(LivroID) );",
+    "E": "CREATE TABLE #VendaLivro (\n   PrecoVenda DECIMAL(10, 2),\n   FOREIGN KEY (LivroID) REFERENCES #Livro(LivroID) ),\n   FOREIGN KEY (AutorID) REFERENCES #Autor(AutorID) );"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A prefeitura de uma cidade deseja criar um portal de serviços públicos online para integrar diversos sistemas (como IPTU, iluminação pública etc.) e ser acessível.\n\nA esse respeito, analise as afirmativas a seguir e assinale (F) para os requisitos funcionais e (N) para os não-funcionais.\n\n( ) Deve permitir o cadastro de usuários, utilizando documentos pessoais e um método de verificação, além de suportar a autenticação segura para acesso aos serviços personalizados.\n( ) O portal deve apresentar tempos de carregamento rápidos e ser capaz de lidar com um grande número de usuários simultâneos sem degradação\n( ) O sistema deve permitir o uso por pessoas com diferentes tipos de deficiência, incluindo leitores de tela e navegação por teclado.\n\nAs afirmativas são, segundo a ordem apresentada, corretamente classificadas como",
+   "alternativas": {
+    "A": "F – N – N.",
+    "B": "F – F – N.",
+    "C": "F – N – F.",
+    "D": "N – F – N.",
+    "E": "N – N – N."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Relacione os conceitos envolvidos na construção de um software, listados a seguir às respectivas características.\n\n1. Análise de Pontos de Função (APF).\n2. Medição não Funcional de Software (Software non-Functional Assessment Process – SNAP).\n3. Ciclo de vida do software.\n4. Modelos de processos de software.\n( ) Importante para se estimar custos e tamanho da equipe de desenvolvimento.\n( ) Diz como as funções do software devem se comportar num ponto de vista mais geral do sistema como um todo.\n( ) Em algum momento deve levantar os requisitos do sistema que será construído.\n( ) Adaptação e melhoria contínua de processos.\n\nAssinale a opção que indica a relação correta, segundo a ordem apresentada.",
+   "alternativas": {
+    "A": "3 – 2 – 1 – 4.",
+    "B": "3 – 1 – 4 – 2.",
+    "C": "4 – 1 – 2 – 3.",
+    "D": "3 – 1 – 2 – 4.",
+    "E": "1 – 3 – 2 – 4."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que indica o procedimento que garante tanto a qualidade quanto a segurança do código em aplicações web.",
+   "alternativas": {
+    "A": "Implementação de Captchas em todas as páginas do aplicativo ignorando a necessidade de revisões de código e testes de penetração.",
+    "B": "Uso exclusivo de HTTPS para encriptação de dados sem revisões adicionais de código ou práticas de programação segura.",
+    "C": "Adoção de práticas de programação segura e revisão de código por pares, incluindo testes de segurança específicos como SQL Injection e Cross-Site Scripting (XSS)",
+    "D": "Realização de testes de estresse em servidores de aplicação regularmente, sem realizar testes de segurança específicos ou revisões de código.",
+    "E": "Confiança na obfuscação de código como método principal de segurança, evitando testes de penetração sob a premissa de que código difícil de ler é seguro."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os portais corporativos são pontos centrais de acesso a informações e aplicações em uma organização e os portlets e o uso de RSS (Really Simple Syndication) são um grande apoio para integração de diferentes fontes de informação, personalização e atualização de conteúdo e distribuição eficiente de atualizações.\n\nNesse cenário, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os portlets são componentes de software desatualizados e não são mais utilizados em portais corporativos modernos devido à evolução das tecnologias web.",
+    "B": "O RSS é uma tecnologia que permite apenas a visualização de notícias, sendo incompatível com a integração em portais corporativos para distribuição de conteúdo personalizado.",
+    "C": "Frameworks como o Spring Portlet MVC e plataformas como o Liferay são exemplos de tecnologias que suportam a implementação de arquiteturas de portais corporativos, permitindo a criação de portlets e a integração de feeds RSS.",
+    "D": "A arquitetura da informação é irrelevante para a implementação de portais corporativos, uma vez que o foco deve estar exclusivamente no desenvolvimento técnico dos portlets.",
+    "E": "Portlets são elementos que só podem ser implementados utilizando linguagens de programação orientadas a objeto, como Java, impossibilitando seu uso em plataformas baseadas em outras linguagens."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do Modelo de Acessibilidade do Governo Eletrônico (eMAG), assinale a afirmativa que melhor descreve sua principal finalidade.",
+   "alternativas": {
+    "A": "Estabelecer padrões internacionais de segurança cibernética para websites governamentais, garantindo a proteção de dados sensíveis.",
+    "B": "Fornecer diretrizes para o desenvolvimento de jogos educativos digitais que serão utilizados em escolas públicas.",
+    "C": "Assegurar que as informações e serviços digitais do governo sejam acessíveis a todos os cidadãos, incluindo pessoas com deficiência.",
+    "D": "Promover o uso de software livre na Administração Pública, reduzindo custos com licenças de softwares proprietários.",
+    "E": "Criar um sistema unificado de e-mails para todos os servidores públicos, melhorando a comunicação interna do governo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No desenvolvimento web, é comum a utilização de frameworks e bibliotecas JavaScript para facilitar a criação de aplicações ricas e interativas.\n\nConsiderando vários frameworks e bibliotecas, tais como Vue, jQuery, React, Webpack, Bootstrap, NPM, entre outros, assinale a opção que indica os comandos ou trechos de código utilizados em todos esses frameworks para iniciar um novo projeto ou adicionar dependências.",
+   "alternativas": {
+    "A": "document.getElementById('app')",
+    "B": "<script src=\"framework.js\"></script>",
+    "C": "@Component",
+    "D": "npm install nome-do-pacote",
+    "E": "import { componente } from 'biblioteca'"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um sistema do Departamento de Trânsito tem um serviço implementado por meio de uma Servlet, com o trecho de código a seguir, que retorna o dono de um carro de uma placa específica.\nprotected void doGet (HttpServletRequest request,\n               HttpServletResponse response) ...\nString placa = request.getParameter(“placa”); ...\nResponse.getWriter().write(“O dono é: “ + dono); ...\nAssinale o código que mostra a função javascript que utiliza a biblioteca AJAX para fazer esta consulta a Servlet.",
+   "alternativas": {
+    "A": "function consultarDono (placa) {\n      fetch(`/buscarDono?placa=${placa}`)\n         .then(response => response.text() )\n         .then(dados => consolo.log(dados) );\n   }",
+    "B": "function consultarDono (placa) {\n      $.ajax({\n         url: '/buscarDono', type: 'POST',\n         DATA: { placa: placa },\n         success: function(response) {\n            console.log(response);\n         } });\n   }",
+    "C": "function consultarDono (placa) {\n      const xhr = new XMLHttpRequest();\n      xhr.open('POST' /buscarDono, true);\n      xhr.setRequestHeader('Content-Type');\n      xhr.send(placa=${placa});\n   }",
+    "D": "function consultarDono (placa) {\n      fetch(/buscarDono, {\n         method: 'GET',\n         headers: { 'application/json'},\n         body: JSON.stringgify({ placa: placa })\n      })\n      .then(response => response.json() )\n      .then(dados => console.log(dados) );\n   }",
+    "E": "function consultarDono (placa) {\n      axios.get(/buscarDono, {\n         params: { id: placa } })\n      .then(function(response) {\n         console.log(response.data) }));\n   }"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas relativas ao desenvolvimento de serviços web, considerando aspectos de segurança.\n\nI. Para implementar um EndPoint SOAP, é necessário utilizar um arquivo WSDL para definir os serviços e suas operações.\nII. Em REST, a segurança contra injeção de SQL pode ser reforçada pelo uso da JPA, que permite consultas parametrizadas, reduzindo os riscos.\nIII. Na segurança de serviços SOAP, os mecanismos como WS-\nSecurity para autenticação e criptografia já são automaticamente pré-configurados pelo protocolo https.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Temos uma aplicação Spring Boot, utilizando Gradle e o H2. Assinale a opção que descreve, corretamente, os passos para migrar esta aplicação para usar o Maven com MySQL.",
+   "alternativas": {
+    "A": "1 - Remover todas as configurações do Gradle 2 - Adicionar dependência do MySQL no build.gradle 3 - Alterar as configurações do MySQL",
+    "B": "1 - Manter o arquivo build.gradle e renomeá-lo para pom.xml 2 - Atualizar as configurações do MySQL\n3 - Criar o esquema do banco de dados manualmente",
+    "C": "1 - Converter o build.gradle para pom.xml 2 - Adicionar a dependência do MySQL no pom.xml 3 - Atualizar o application.properties para o MySQL",
+    "D": "1 - Criar um novo projeto usando o npm (Node Package Manager) com configurações para Maven e MySQL. 2 - Copiar o código fonte do projeto antigo para o novo 3 - Reconfigurar o application.properties para o MySQL.",
+    "E": "1 - Adicionar a dependência do MySQL no pom.xml 2 - Remover a dependência do H2 do pom.xml 3 - Adicionar as configurações do MySQL no pom.xml"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere inicialmente o seguinte código, escrito utilizando a linguagem de programação R:\n                      v <- 1:10\n                      i <- 3\n                      f <- 6\nTomando por base esse contexto, assinale a opção que apresenta um código que produz resultado equivalente a:\n            p <- i\n            for (q in (f+1):length(v)) {\n            v[p] <- v[q]\n            p <- p+1 }\n            for (q in p:length(v))\n            v[q] <- NA\n            length(v) <- p-1",
+   "alternativas": {
+    "A": "v <- v[c(f)]-v[c(i)]",
+    "B": "v <- v[-c(i:f)]",
+    "C": "v <- v[f:i]",
+    "D": "v <- v[f]-v[i]",
+    "E": "v<-v[c(i:f)]"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Seja o seguinte código, escrito em linguagem Python:\n      def func(n):\n      if n == 0:\n      return []\n      return [n] + func(n-1) + [n]\n      n = int(input(\"Valor de n positivo: \"))\n      seq = func(n)\n      print(' '.join(map(str,seq)))\nSobre esse código, é correto afirmar que",
+   "alternativas": {
+    "A": "define uma chamada de função que utiliza a estrutura de dicionários.",
+    "B": "imprime como resultado a saída 4 3 2 1 1 2 3 4, se digitado o valor 4 na console de entrada.",
+    "C": "retorna o resultado [3, 2, 1, 1, 2, 3] se digitado o valor 3 na console de entrada.",
+    "D": "sincroniza a execução de threads na chamada do método print(' '.join(map(str,seq))).",
+    "E": "utiliza uma estrutura de chamada concorrente da função func() como um fork."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Linguagem de Modelagem Unificada (de UML – Unified Modeling Language) é uma linguagem padrão e visual utilizada para modelar sistemas de software. Ela busca facilitar a comunicação entre equipes, documenta sistemas, apoia o teste de software, e é útil em prototipagem e design iterativo.\n\nNo que concerne aos artefatos da UML, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A herança múltipla descreve uma condição de modelagem na qual uma classe possui mais de uma subclasse.",
+    "B": "A temporalidade dos processos é explicitamente capturada na sequência de interações do diagrama de comunicação.",
+    "C": "Estereótipos são mecanismos de uso geral que estendem o significado de um elemento de um diagrama.",
+    "D": "O diagrama de pacotes representa a interação entre objetos na ordem temporal em que acontecem.",
+    "E": "O empacotamento do diagrama de sequência é possível pela composição do diagrama de transição estado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os catálogos do sistema (system catalogs) do servidor PostgreSQL, versão 16.2, servem para gerenciar e acessar informações sobre o banco de dados e seus objetos. Eles desempenham um papel fundamental nas operações internas do PostgreSQL, contribuindo para tarefas como otimização de consultas, controle de acesso e gerenciamento de transações.\n\nConsiderando os system catalogs do PostgreSQL, versão 16.2, o catálogo",
+   "alternativas": {
+    "A": "pg_attrdef, que armazena valores padrão da coluna, com as principais informações sobre colunas armazenadas em pg_attribute.",
+    "B": "pg_database, que armazena informações sobre os bancos de dados disponíveis, uma cópia por banco de dados.",
+    "C": "pg_sequence, que armazena informações sobre transformações, mecanismo de adaptação de tipos de dados a linguagens procedurais.",
+    "D": "pg_shseclabel, que armazena informações sobre funções de suporte associadas a famílias de operadores de métodos de acesso.",
+    "E": "pg_statistic_ext, que armazena definições de wrapper de dados externos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Visões em SQL possuem um papel relevante em bancos de dados relacionais. Ela oferece mecanismos importantes, tais como abstração de dados, segurança e simplificação das consultas.\n\nNesse contexto, é correto afirmar que",
+   "alternativas": {
+    "A": "a cláusula WITH CHECK OPTION da SQL é demandada no final da especificação da visão, a fim de que a tornar uma asserção.",
+    "B": "a estratégia de modificação de consultas para a implementação de visões é eficaz para consultas complexas.",
+    "C": "a responsabilidade pela atualização do estado de uma visão é do usuário, que necessita enviar um comando refresh a cada execução.",
+    "D": "uma visão em linha (view em linha) consiste na definição de uma visão na cláusula HAVING de uma consulta SQL.",
+    "E": "visões materializadas criam uma tabela temporária, utilizando técnicas como a atualização incremental."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte script SQL de um banco de dados relacional:\ncreate table fornecedor\n( id integer primary key,\n        nome varchar(30) not null );\ncreate table produto\n( id integer primary key,\n        descricao varchar(40) not null );\ncreate table fornecimento\n( id_fornecedor integer references fornecedor,\n        id_produto integer references produto,\n        primary key(id_fornecedor,id_produto) );\nAssinale a consulta que imprime a descrição dos produtos que não são fornecidos por nenhum fornecedor",
+   "alternativas": {
+    "A": "select produto.descricao from produto join\n   fornecimento on produto.id !=\n   fornecimento.id_produto",
+    "B": "select produto.descricao from produto join\n   fornecimento on produto.id =\n   fornecimento.id_produto where id_fornecedor > all\n   (select id from fornecedor)",
+    "C": "select produto.descricao from produto join\n   fornecimento on produto.id =\n   fornecimento.id_produto",
+    "D": "select produto.descricao from produto left join\n   fornecimento on produto.id =\n   fornecimento.id_produto where\n   fornecimento.id_fornecedor is null",
+    "E": "select produto.descricao from produto right join\n   fornecimento on produto.id =\n   fornecimento.id_produto join fornecedor on\n   fornecedor.id = fornecimento.id_fornecedor"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Armazéns de dados (ou data warehouses) são bases de dados que se mostram como uma interessante opção em processos de tomada de decisão. Elas armazenam grandes volumes de dados históricos e agregados para apoiar a tomada de decisões estratégicas e operacionais da organização.\n\nAssinale a opção que apresenta uma característica correta de um data warehouse.",
+   "alternativas": {
+    "A": "Adequam-se a sistemas OLTP (On Line Transaction Processing).",
+    "B": "Apresentam como característica a dimensão temporal.",
+    "C": "Armazenam especificamente dados de natureza transacional.",
+    "D": "Orientam seu conteúdo à aplicação.",
+    "E": "Possuem dados de natureza volátil."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A implementação de sistemas OLAP (On Line Analytical Processing) pode utilizar alguma opção tecnológica tal como ROLAP, MOLAP, entre outras.\n\nAssinale a opção que descreve corretamente uma característica do ROLAP (Relational OLAP).",
+   "alternativas": {
+    "A": "armazena os dados em arquivos de texto simples, com manipulação ágil e eficiente dos dados.",
+    "B": "armazena os dados em cubos multidimensionais pré-calculados para consultas rápidas.",
+    "C": "armazena os dados em um banco de dados relacional, aproveitando o poder das consultas SQL para análises.",
+    "D": "otimiza consultas em tempo real, armazenando os dados em cubos multidimensionais pré-calculados.",
+    "E": "requer a criação de uma estrutura de dados hierárquica multinível para armazenar os dados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

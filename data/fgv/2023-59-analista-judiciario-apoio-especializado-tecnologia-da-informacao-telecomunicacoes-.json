@@ -1,0 +1,638 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-AP 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça do Amapá",
+   "sigla": "TJ-AP",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "AP",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-AP 2023 – Analista Judiciário - Área Apoio Especializado - Especialidade Tecnologia da Informação - Telecomunicações",
+  "cargo": "Analista Judiciário - Área Apoio Especializado - Especialidade Tecnologia da Informação - Telecomunicações",
+  "ano": 2024,
+  "dataAplicacao": "2024-03-24",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Redes de computadores podem ser classificadas de acordo com a distância máxima entre dois dispositivos da rede. Essa distância determina a sua abrangência geográfica, que pode ser definida como LAN (Local Area Network), MAN (Metropolitan Area Network), PAN (Personal Area Network) e WAN (Wide Area Network).\n\nOs tipos de redes, em ordem crescente de abrangência geográfica, são:",
+   "alternativas": {
+    "A": "WAN, MAN, LAN e PAN;",
+    "B": "LAN, PAN, MAN e WAN;",
+    "C": "LAN, MAN, PAN e WAN;",
+    "D": "PAN, LAN, WAN e MAN;",
+    "E": "PAN, LAN, MAN e WAN."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Relacione os tipos de topologias de redes de computadores às suas definições:\n\n1. Anel\n\n2. Estrela\n\n3. Malha\n\n4. Barramento\n\n( ) Todos os computadores estão conectados e compartilham o mesmo meio de transmissão.\n\n( ) Todos os computadores se comunicam somente com o nó central da rede, que distribui o tráfego de dados entre os demais integrantes da rede.\n\n( ) Os computadores estão conectados em série, em um circuito fechado. Cada computador recebe a informação e passa adiante o tráfego endereçado aos demais integrantes da rede.\n\n( ) Os dispositivos de rede estão conectados entre si.\n\nA relação correta entre a topologia de rede e sua definição, na ordem apresentada, é:",
+   "alternativas": {
+    "A": "3-2-4-1;",
+    "B": "3-2-1-4;",
+    "C": "1-3-4-2;",
+    "D": "4-2-1-3;",
+    "E": "4-3-1-2."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O multiplexador é um dispositivo utilizado para compartilhar um único canal físico de transmissão de dados com vários usuários conectados a ele.\n\nEsse tipo de equipamento é essencial em redes de comunicações baseadas na comutação de:",
+   "alternativas": {
+    "A": "entradas;",
+    "B": "células;",
+    "C": "circuitos;",
+    "D": "pacotes;",
+    "E": "rotas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O modelo OSI (Open Systems Interconnection) estabelece 7 camadas de funções que servem como referência para o desenvolvimento de protocolos para redes de computadores.\n\nA camada de enlace, localizada entre a camada física e a camada de rede, tem como atribuição:",
+   "alternativas": {
+    "A": "conhecer a topologia da rede de dados;",
+    "B": "garantir a entrega de pacotes entre a origem e o destino;",
+    "C": "controlar o fluxo de dados e corrigir erros de transmissão;",
+    "D": "realizar a segmentação dos dados a serem transmitidos em pacotes;",
+    "E": "estabelecer e encerrar conexões físicas entre dois pontos da rede de dados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação ao dispositivo de rede do tipo switch, analise as afirmativas a seguir.\n\nI. O switch é um dispositivo que trabalha na camada 2 do modelo OSI.\n\nII. O switch mantém uma tabela dinâmica com os endereços físicos (MAC) das máquinas conectadas a cada porta.\n\nIII. O switch multicamada agrega funcionalidades típicas de dispositivos da camada 3, como, por exemplo, NAT (Network Address Translation).\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "somente I;",
+    "B": "somente II;",
+    "C": "somente I e II;",
+    "D": "somente I e III;",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação às características das fibras ópticas e dos sinais transportados por elas, é correto afirmar que:",
+   "alternativas": {
+    "A": "as fibras ópticas são fabricadas com materiais com alta condutividade e permeabilidade elétrica;",
+    "B": "as fibras são adequadas para transmissão de longa distância, pois podem apresentar atenuações abaixo de 1 dB/km;",
+    "C": "a frequência da portadora do sinal luminoso para comunicações é da ordem de gigahertz (GHz);",
+    "D": "as fibras devem ser manuseadas com cuidado, pois conduzem corrente em seus núcleos, podendo dar choques elétricos;",
+    "E": "os cabos do tipo OPGW (Optical Ground Wire) possuem uma melhoria no aterramento do sinal pelo núcleo da fibra."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As redes sem fio em ambiente corporativo possuem diversas vantagens quando comparadas com a rede cabeada. Por outro lado, o uso de access point torna a rede mais vulnerável a ataques cibernéticos, como, por exemplo, a negação de serviço (DoS).\n\nO ataque do tipo DoS consiste em:",
+   "alternativas": {
+    "A": "andar pela cidade procurando redes sem fio vulneráveis;",
+    "B": "escutar o tráfego de dados que está passando por um ponto de acesso;",
+    "C": "descobrir as credenciais de acesso à rede sem fio a partir da força bruta;",
+    "D": "instalar um ponto de acesso falso na rede, de tal forma que o usuário se conecte indevidamente a ele;",
+    "E": "emitir um sinal interferente na frequência de operação e próximo ao access point com o objetivo de deixar o dispositivo inoperante."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As ferramentas de colaboração online revolucionaram a maneira com que equipes e empresas interagem e trabalham, permitindo uma comunicação mais eficiente, coordenação de tarefas e compartilhamento de informações em tempo real.\n\nEm relação ao assunto, são exemplos de ferramentas de colaboração:",
+   "alternativas": {
+    "A": "Jira, WhatsApp e YouTube;",
+    "B": "Dropbox, LinkedIn e Twitter;",
+    "C": "Basecamp, Discord e Pinterest;",
+    "D": "Slack, Trello e Microsoft Teams;",
+    "E": "Google Docs, Facebook e Instagram."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No cabeçalho do protocolo IP, versão 4, existem dois campos chamados IHL (Internet Header Length) e TTL (Time To Live). O comprimento desses campos é de 4 e 8 bits, respectivamente. Um pacote IP transmitiu um valor hexadecimal de 5 para o IHL e um valor hexadecimal de FF para o TTL.\n\nSabendo-se que esse pacote também transmitiu uma informação útil de 8 bytes, é correto afirmar que o pacote IP transmitido:",
+   "alternativas": {
+    "A": "possui um comprimento total de 5 bytes;",
+    "B": "possui um comprimento total de 13 bytes;",
+    "C": "possui um comprimento total de 20 bytes;",
+    "D": "consegue passar por 200 roteadores sem ser descartado;",
+    "E": "consegue passar por 300 roteadores sem ser descartado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em contraste com as redes conectadas fisicamente, as redes sem fio são ruidosas e pouco confiáveis. Um dos padrões mais famosos para redes sem fio é o IEEE 802.11.\n\nDentre as características das redes que usam o protocolo IEEE 802.11, é correto afirmar que:",
+   "alternativas": {
+    "A": "o protocolo IEEE 802.11 tenta resolver os problemas das estações expostas, ocultas ou transparentes;",
+    "B": "em ambientes abertos e sem obstáculos, quanto maior a frequência do sinal, menor a atenuação do sinal;",
+    "C": "o IEEE 802.11, para o acesso ao meio, procura detectar as colisões, escutando o canal durante as transmissões;",
+    "D": "a probabilidade de um quadro trafegar por essas redes com sucesso aumenta com o aumento do tamanho do quadro;",
+    "E": "o IEEE 802.11, para o acesso ao meio, procura evitar as colisões, enviando quadros de aviso antes das transmissões."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Qualidade de serviço (QoS – Quality of Service) é fundamental para garantir o trânsito de dados de alta prioridade de tráfego numa rede de capacidade limitada.\n\nCom relação ao assunto, analise os itens a seguir.\n\nI. O cabeçalho IEEE 802.1q possui 03 (três) bits relacionados à prioridade de pacotes (PCP – Priority Code Point).\n\nII. O campo Priority Code Point (PCP) do protocolo IEEE 802.1q pode assumir valores de 0 até 7, sendo os pacotes classificados com 0 os de maior prioridade e os classificados com 7 os de menor prioridade.\n\nIII. Em conexões de rede do tipo Tronco de VLAN (Virtual Local Area Network) é possível realizar a prioridade de tráfego entre as VLAN existentes por meio do campo Priority Code Point (PCP) do protocolo IEEE 802.1q.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "somente I;",
+    "B": "somente I e II;",
+    "C": "somente I e III;",
+    "D": "somente II e III;",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador de rede de uma empresa deseja realizar a autenticação de dispositivos conectados em um comutador de rede (Switch), elemento da camada enlace de dados do modelo OSI, com auxílio de um servidor de autenticação.\n\nO protocolo adequado a esse tipo de operação é:",
+   "alternativas": {
+    "A": "IEEE 802.1q;",
+    "B": "IEEE 802.1p;",
+    "C": "IEEE 802.1x;",
+    "D": "IEEE 802.11b;",
+    "E": "IEEE 802.15."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O gerenciamento e a configuração de equipamentos de rede dependem de uma série de protocolos e aplicações. Dentre eles, podem-se destacar aqueles associados ao acesso remoto e ao monitoramento de equipamentos, e aqueles destinados à transferência de arquivos.\n\nNesse sentido, analise os itens a seguir.\n\nI. O protocolo SSH (Secure Shell) permite a realização de autenticação em dispositivos de rede por meio do uso de criptografia. Por padrão, seus servidores utilizam a porta TCP 23 para conexão.\n\nII. O protocolo FTP (File Transfer Protocol) realiza a transferência de arquivos de forma segura por meio do uso de criptografia. Por padrão, seus servidores utilizam a porta 21 para controle da conexão e a porta 20 é usada na transferência de dados.\n\nIII. O protocolo SNMP (Simple Network Management Protocol) permite o monitoramento de uma série de informações de dispositivos de rede. Por padrão, dentre as portas utilizadas por seus servidores estão as portas UDP 161 e UDP 162.\n\nEstá correto somente o que se afirma em:",
+   "alternativas": {
+    "A": "I;",
+    "B": "II;",
+    "C": "III;",
+    "D": "I e II;",
+    "E": "II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um usuário recebeu um cabo UTP defeituoso para usar na sua área de trabalho. Nesse cabo, um dos conectores RJ-45 ficou com os pinos 3 e 6 (par amarelo) desconectados.\n\nConsiderando o padrão EIA/TIA 568-B.2, nessa situação, o usuário tem a possibilidade de:",
+   "alternativas": {
+    "A": "somente solicitar a troca do cabo, pois o par defeituoso impede o acesso a qualquer rede;",
+    "B": "usar o cabo para conectar o seu telefone analógico, pois o par defeituoso não impede o acesso à rede telefônica desse tipo;",
+    "C": "usar o cabo para conectar o seu computador, pois o par defeituoso não impede o acesso à rede de computadores;",
+    "D": "usar o cabo para conectar a sua TV digital, pois o par defeituoso não impede o acesso à rede de TV dessa natureza;",
+    "E": "usar o cabo para conectar todos os seus equipamentos, pois o par defeituoso não impede o acesso a qualquer rede."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um sistema de cabeamento estruturado, a conexão entre os equipamentos ativos de rede e o cabeamento horizontal pode ser realizada utilizando-se duas técnicas distintas.\n\nA técnica em que as portas dos ativos de rede são conectadas diretamente às portas do patch panel do cabeamento horizontal, utilizando patch cords, é conhecida como:",
+   "alternativas": {
+    "A": "interconexão;",
+    "B": "conexão direta;",
+    "C": "conexão cruzada;",
+    "D": "conexão crossover;",
+    "E": "conexão back-to-back."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A transmissão em tempo real de áudio e vídeo utilizada na Internet está condicionada à variação do tempo de chegada dos pacotes. O protocolo RTP, muito utilizado em aplicações dessa natureza, implementa a funcionalidade de registrar o tempo de reprodução de um pacote, com relação ao pacote anterior.\n\nEssa funcionalidade é conhecida como:",
+   "alternativas": {
+    "A": "jitter;",
+    "B": "tradução;",
+    "C": "timestamp;",
+    "D": "multicasting;",
+    "E": "buffer de reprodução."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma rede de dados é composta por 1 servidor e 10 máquinas clientes conectadas por meio de um comutador (switch) de rede. Todas as interfaces do comutador e dos dispositivos de rede possuem capacidade de transmissão e recepção de até 1 Gbps.\n\nEsse servidor pode transmitir arquivos, por meio de uma aplicação, para as máquinas clientes por protocolos do tipo Unicast ou Multicast, bastando, para isso, ajustar a configuração entre o servidor e as máquinas clientes que irão receber os arquivos.\n\nPara o envio de um arquivo específico por essa aplicação é necessária a transmissão de 10 GB de dados pelo servidor.\n\nOs tempos mínimos necessários para a completa transmissão deste arquivo para as 10 máquinas clientes, quando utilizados os protocolos Unicast e Multicast, são, respectivamente:",
+   "alternativas": {
+    "A": "10 segundos e 100 segundos;",
+    "B": "80 segundos e 800 segundos;",
+    "C": "100 segundos e 10 segundos;",
+    "D": "100 segundos e 100 segundos;",
+    "E": "800 segundos e 80 segundos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os serviços de transmissão de áudio e vídeo sobre IP possibilitam a interação entre dois ou mais usuários simultaneamente. O padrão H.323 e o protocolo SIP são amplamente utilizados nesses tipos de transmissão.\n\nEm relação aos serviços de streaming de áudio e vídeo, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s).\n\n( ) Os quatro tipos de elementos básicos para uma comunicação no padrão H.323 são: Terminais, Gateway, Gatekeeper e MCU.\n\n( ) Um servidor SIP possui 3 modos de operação, sendo eles: Proxy, Registrador e Redirecionamento.\n\n( ) O SIP é um protocolo completo, abrangendo sinalização, registro, controle de admissão, transporte e codecs.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "F, V e V;",
+    "B": "V, V e F;",
+    "C": "V, F e V;",
+    "D": "F, F e V;",
+    "E": "F, V e F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um diretório ativo hipotético, baseado no LDAP, foi criado para registrar os funcionários dos Tribunais de Justiça dos Estados do Amapá e Amazonas. A lista a seguir apresenta todas as entradas do diretório, em ordem alfabética:\n\ncn=Andressa, ou=Departamento de Processo Judicial, o=TJ do Amazonas, c=Brasil\n\ncn=Bruno, ou=Departamento de Gestão de TIC, o=TJ do Amapá, c=Brasil\n\ncn=Claudio, ou=Departamento de Processo Judicial, o=TJ do Amapá, c=Brasil\n\ncn=Debora, ou=Departamento de Processo Judicial, o=TJ do Amapá, c=Brasil\n\ncn=Elaine, ou=Departamento de Gestão de TIC, o=TJ do Amapá, c=Brasil\n\ncn=Flavio, ou=Departamento de Processo Judicial, o=TJ do Amapá, c=Brasil\n\ncn=Gabriel, ou=Departamento de Gestão de TIC, o=TJ do Amazonas, c=Brasil\n\ncn=Heitor, ou=Departamento de Processo Judicial, o=TJ do Amapá, c=Brasil\n\nCom relação aos dados apresentados, é correto afirmar que:",
+   "alternativas": {
+    "A": "Andressa e Flavio trabalham na mesma organização.",
+    "B": "o TJ do Amazonas possui 3 funcionários;",
+    "C": "Bruno e Elaine trabalham no mesmo Departamento;",
+    "D": "o Departamento de Gestão de TIC do TJ do Amazonas possui 2 funcionários;",
+    "E": "o Departamento de Processo Judicial do TJ do Amapá possui 3 funcionários."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TCP (Transmission Control Protocol) e o UDP (User Datagram Protocol) são os protocolos da camada de transporte do modelo OSI mais utilizados. Eles possuem cabeçalhos diferentes, tornando-os apropriados a aplicações bem características.\n\nCom relação aos protocolos TCP e UDP, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s).\n\n( ) Os campos número de sequência e número de confirmação, ambos do cabeçalho TCP, com 32 bits cada, são fundamentais à transferência confiável de dados ofertada por esse protocolo.\n\n( ) Os campos porta de origem e porta de destino, comuns aos dois protocolos, possuem 16 bits cada, permitindo a numeração de portas de 0 até 65.535.\n\n( ) As Flags (Bits de Código) SYN e ACK permitem que o protocolo UDP realize o sincronismo entre a máquina de origem e a máquina de destino das transmissões.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "V, V e V;",
+    "B": "V, V e F;",
+    "C": "V, F e F;",
+    "D": "F, V e V;",
+    "E": "F, F e F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação ao sistema de nomes de domínio (Domain Name System ̶ DNS), analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s).\n\n( ) DNS é um protocolo localizado na camada 6 do modelo OSI (Open Systems Interconnection), pois resolve endereços de aplicações do tipo http.\n\n( ) O domínio .com.br é um domínio de primeiro nível.\n\n( ) A capacidade de um determinado domínio em aceitar correio eletrônico deve estar indicado nos registros de recursos do domínio.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "F, F e F;",
+    "B": "F, F e V;",
+    "C": "V, F e F;",
+    "D": "V, F e V;",
+    "E": "V, V e F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um servidor de endereços IP (Dynamic Host Configuration Protocol – DHCP) foi configurado para fornecer endereços IPv4 para máquinas da rede 10.1.2.160/27. Em sua configuração, os quatro últimos IP úteis foram excluídos da oferta DHCP para hospedar o gateway da rede e três máquinas com IP fixo.\n\nCom relação à configuração realizada nesse servidor, analise os itens a seguir.\n\nI. Os IPv4 reservados para os dispositivos com necessidade de IP fixo são os IP 10.1.2.187, 10.1.2.188, 10.1.2.189 e 10.1.2.190.\n\nII. A faixa de IPv4 a ser distribuída pelo servidor DHCP, vai do IPv4 10.1.2.160 até o IPv4 10.1.2.191.\n\nIII. O servidor DHCP poderá configurar endereço de rede em até 26 máquinas.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "somente II;",
+    "B": "somente I e II;",
+    "C": "somente I e III;",
+    "D": "somente II e III;",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma solicitação de conexão HTTP (Hypertext Transfer Protocol) foi enviada para um servidor de páginas desse tipo na internet. A resposta a essa solicitação possui código de estado (status) 403.\n\nO provável motivo do recebimento do código de estado (status) 403 nessa tentativa de conexão é:",
+   "alternativas": {
+    "A": "a solicitação foi recebida, compreendida e será processada com sucesso pelo servidor;",
+    "B": "houve um redirecionamento de página;",
+    "C": "a página não pode ser encontrada ou não existe;",
+    "D": "a solicitação não foi autorizada pelo servidor;",
+    "E": "o servidor web não conseguiu processar a solicitação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O serviço de e-mail (correspondência eletrônica) é um dos serviços mais conhecidos em redes de computadores. Por ele, é possível realizar o envio e recebimento de mensagens com anexos, hiperlinks, fotos etc.\n\nRelacione os protocolos ligados ao serviço de e-mail com suas respectivas funcionalidades:\n\n1. Simple Mail Transfer Protocol (SMTP)\n2. Post Office Protocol versão 3 (POP3)\n3. Internet Message Access Protocol (IMAP)\n( ) Utilizado pelo cliente de e-mail para obter as mensagens eletrônicas do servidor de e-mail. Após isso, as mensagens são excluídas do servidor de e-mail.\n\n( ) Realiza a transferência eletrônica de mensagens entre o servidor de e-mail remetente e o servidor de e-mail destinatário.\n\n( ) Utilizado pelo cliente de e-mail para obter uma cópia das mensagens eletrônicas em um servidor de e-mail. Após isso, as mensagens não são excluídas do servidor de e-mail.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "1, 2, 3;",
+    "B": "1, 3, 2;",
+    "C": "2, 1, 3;",
+    "D": "2, 3, 1;",
+    "E": "3, 1, 2."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação ao sistema de telefonia fixa comutada (STFC) no Brasil, analise as afirmativas a seguir, considerando V para a(s) verdadeira(s) e F para a(s) falsa(s).\n\n( ) O Brasil possui nove regiões numéricas que são identificadas pelo primeiro algarismo do código de área ou DDD.\n\n( ) O numeral associado a cada assinante do STFC possui 8 algarismos que podem assumir algarismos de 0 a 9.\n\n( ) A sinalização Dual-Tone Multi-Frequency (DTMF) pode ser utilizada pelo assinante do STFC para o estabelecimento de uma chamada.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "F, F e F;",
+    "B": "F, V e V;",
+    "C": "V, V e F;",
+    "D": "V, F e V;",
+    "E": "V, V e V."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma central telefônica registrou, em um período de 1 hora, 36 ligações com duração média igual a 4 minutos e 30 segundos.\n\nA intensidade de tráfego, em Erlang, no intervalo de tempo considerado, é igual a:",
+   "alternativas": {
+    "A": "0,125;",
+    "B": "2,7;",
+    "C": "8;",
+    "D": "162;",
+    "E": "480."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa de pequeno porte deseja realizar a troca da central telefônica atual por uma central telefônica IP. A central telefônica atual atende a 6 ramais analógicos e possui 2 troncos analógicos com a operadora local. A central telefônica IP deverá ter conectividade com todos os ramais e troncos analógicos existentes, bem como deverá se conectar a um roteador da rede local.\n\nOs números mínimos de interfaces FXO (Foreign Exchange Office), FXS (Foreign Exchange Subscriber) e portas Ethernet da central telefônica IP são, respectivamente:",
+   "alternativas": {
+    "A": "1, 2 e 6;",
+    "B": "2, 1 e 6;",
+    "C": "2, 6 e 1;",
+    "D": "6, 1 e 2;",
+    "E": "6, 2 e 1."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os protocolos de roteamento, de acordo com sua área de aplicação, são divididos em Protocolos de Caminho Interno (Interior Gateway Protocols – IGP) e Protocolos de Caminho Externo (Exterior Gateway Protocols – EGP). Os tipos mais comuns de protocolos IGP são os baseados em Vetor de Distância (Distance Vector) e em Estado de Enlace (Link–State). Por outro lado, os protocolos EGP mais comuns são aqueles baseados em Vetor de Caminho (Path Vector).\n\nCorrelacione os tipos de protocolos IGP e EGP com os protocolos de roteamento dinâmico apresentados.\n\n1. IGP – Distance Vector\n2. IGP – Link-State\n3. EGP – Path Vector\n( ) RIP versão 2 (Routing Information Protocol)\n\n( ) OSPF (Open Shortest Path First)\n\n( ) BGP (Border Gateway Protocol)\n\n( ) IS-IS (Intermediate System – Intermediate System)\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "1, 2, 3, 3;",
+    "B": "2, 1, 2, 3;",
+    "C": "3, 1, 2, 1;",
+    "D": "1, 2, 3, 2;",
+    "E": "2, 2, 1, 3."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Correlacione os protocolos e tecnologias de switching com suas respectivas definições ou aplicações.\n\n1. Spanning Tree Protocol (STP)\n2. Virtual LAN (VLAN)\n3. Domain Name System (DNS)\n4. Port Address Translation (PAT)\n( ) Permite a proteção contra loops de rede em camada 2 do modelo OSI.\n\n( ) Permite a navegação de máquinas com IPv4 sob a RFC 1918 em redes públicas, como a internet.\n\n( ) Realiza a tradução de nomes em endereços IP.\n\n( ) Permite o compartilhamento de meios físicos entre máquinas pertencentes a redes lógicas diferentes.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "1, 2, 3, 4;",
+    "B": "1, 4, 3, 2;",
+    "C": "2, 3, 1, 4;",
+    "D": "4, 2, 3, 1;",
+    "E": "4, 3, 2, 1."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os processos de governança de serviços de TI são divididos em 4 domínios, de acordo com o guia COBIT.\n\nOs processos do domínio de planejar e organizar têm como objetivos gerais:",
+   "alternativas": {
+    "A": "apresentar como a infraestrutura de TI contribui para o atendimento dos objetivos institucionais da organização;",
+    "B": "identificar, desenvolver ou adquirir soluções de TI que acompanham as mudanças da organização;",
+    "C": "realizar a implantação de novos serviços de TI, levando em conta também aspectos de treinamento e segurança;",
+    "D": "monitorar o funcionamento dos serviços de TI, analisando a aderência aos requisitos definidos para a área;",
+    "E": "realizar a contratação de serviços de TI com base nas expectativas de uma determinada organização."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O COBIT 4.1 é um framework de Governança de TI que oferece padrões de boas práticas através de um modelo de Domínios, Processos e Atividades.\n\nCom relação ao Modelo de Maturidade do COBIT 4.1, analise os itens a seguir:\n\nI. No nível 1, Inicial/Ad hoc, os processos seguem um caminho padrão.\n\nII. No nível 3, Processo Definido, os processos são documentados e comunicados.\n\nIII. No nível 4, Gerenciado e Mensurável, os processos são monitorados e medidos.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "somente I;",
+    "B": "somente II;",
+    "C": "somente I e III;",
+    "D": "somente II e III;",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com base na Instrução Normativa nº 4, de 11 de setembro de 2014 (MPOG/SLTI), que dispõe sobre o processo de contratação de Soluções de Tecnologia da Informação pelos órgãos integrantes do Sistema de Administração dos Recursos de Tecnologia da Informação (SISP) do Poder Executivo Federal.\n\nA primeira fase da contratação de Soluções de Tecnologia da Informação se inicia com a elaboração do Documento de Oficialização de Demanda (DOD).\n\nEsse documento:",
+   "alternativas": {
+    "A": "apresenta os riscos e ameaças à contratação;",
+    "B": "demonstra a viabilidade técnica e econômica da contratação;",
+    "C": "detalha a necessidade que deverá ser atendida pela contratação;",
+    "D": "descreve as atividades de alocação de recursos necessários para a contratação;",
+    "E": "reúne as especificações necessárias para definir a Solução de Tecnologia da Informação a ser contratada."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

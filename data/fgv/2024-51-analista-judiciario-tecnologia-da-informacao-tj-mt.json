@@ -1,0 +1,1151 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-MT 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Mato Grosso",
+   "sigla": "TJ-MT",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "MT",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-MT 2024 – Analista Judiciário - Tecnologia da Informação",
+  "cargo": "Analista Judiciário - Tecnologia da Informação",
+  "ano": 2024,
+  "dataAplicacao": "2024-12-15",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o narrador do seguinte texto narrativo:\n\nEu saí bruscamente, sem avisar a ninguém. Eu não levava nada. Estava vestido com um terno escuro e um sobretudo azul. Eu andava pela rua: as árvores, a calçada, alguns transeuntes. Ao desembocar na praça, percebi o ônibus. Acelerei o passo, atravessei correndo a rua e subi após alguns outros passageiros. O ônibus partiu. Eu me sentei ao fundo. Os vidros estavam cobertos de chuva. Duas pessoas estavam diante de mim, uma senhora, um homem que lia o jornal.\n\nSobre o narrador desse segmento, é correto afirmar que",
+   "alternativas": {
+    "A": "o texto mostra claramente a diferença entre o autor e o narrador do texto.",
+    "B": "o narrador é de ponto de vista interno, ou seja, os fatos e os personagens são vistos pelo olhar de um personagem.",
+    "C": "o ponto de vista interno está ligado ao fato de o narrador ser identificado como o autor do texto.",
+    "D": "o texto mostra um ponto de vista externo, ou seja, os fatos são narrados por um personagem que não participa da história.",
+    "E": "o texto exemplifica um narrador onisciente, ou seja, o narrador tem todas as informações sobre os fatos e os personagens."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Entre as frases abaixo, assinale aquela que pertence ao modo descritivo de organização discursiva.",
+   "alternativas": {
+    "A": "As maritacas do ninho do telhado despertaram cedo e começaram a fazer barulho de imediato.",
+    "B": "Seus cantos incomodam por sua estridência e altura, mas fazem parte do cenário da casa.",
+    "C": "Após partirem, deixam um pouco de saudade, mas voltam religiosamente ao final do dia e voltam a repousar no ninho.",
+    "D": "Há anos que essas maritacas fazem seu ninho no meu telhado e, depois de algum tempo, abandonam tudo, mas deixam a certeza de que voltam.",
+    "E": "Daqui a algum tempo voltarei a ouvir os seus cantos, o bater de suas asas e os guinchos dos filhotes até que tudo recomece."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Tipos e gêneros textuais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte texto:\n\nOs tornados são de longe as tempestades mais violentas. São turbilhões de ar de uma tal força, que, em sua passagem, casas podem desmoronar como palitos de fósforo, e trens podem sair dos trilhos. Felizmente, os tornados (denominados ciclones por muitos) possuem um pequeno diâmetro.\n\nAssinale a afirmação errada sobre esse fragmento textual.",
+   "alternativas": {
+    "A": "Trata-se de um texto formulado por alguém que é possuidor de uma informação.",
+    "B": "A explicação entre parênteses mostra a preocupação com a clareza da instrução.",
+    "C": "Os exemplos citados sobre a violência dos tornados demonstram preocupação explicativa.",
+    "D": "A estrutura narrativa é mostrada pela sucessão cronológica das ações citadas como exemplos.",
+    "E": "Após o primeiro período, há justificativas para a afirmação inicial contida nesse período."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que a modificação sugerida provoca mudança de sentido na frase original.",
+   "alternativas": {
+    "A": "Houve uma tremenda festa na chegada dos jogadores /\nNa chegada dos jogadores houve uma tremenda festa.",
+    "B": "Eles esperam chegar na hora certa / Eles esperam que cheguem a uma certa hora.",
+    "C": "Eles pensam que têm razão / Eles pensam ter razão.",
+    "D": "O diretor tomou a decisão de uma hora para outra /\nRepentinamente, o diretor tomou a decisão.",
+    "E": "Delicadamente, o veterinário deslocou o filhote para a gaiola /\nO veterinário deslocou o filhote para a gaiola, com delicadeza."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em cada opção a seguir há um conjunto de quatro palavras.\n\nAssinale a opção em que há uma palavra que não pertence à mesma família das demais.",
+   "alternativas": {
+    "A": "pão / padaria / panificador / padeiro.",
+    "B": "manual / manipulação / manter / mão.",
+    "C": "barbeiro / barba / barbicha / barbado.",
+    "D": "narigudo / nasal / narina / nariz.",
+    "E": "linha / linear / desalinhado / linho."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Leia a frase abaixo:\n\nO pior que uma pessoa pode fazer em relação à verdade é conhecê-\nla e virar-lhe as costas.\n\nAssinale a afirmativa adequada em relação à sua estruturação ou significado.",
+   "alternativas": {
+    "A": "Os pronomes “la” e “lhe” se referem ao mesmo antecedente.",
+    "B": "O termo “uma pessoa” tem significado específico.",
+    "C": "Há um erro no emprego da crase em “à verdade”.",
+    "D": "Na frase deveria estar escrito “conhecer-lhe” e não “conhecê-\nla”.",
+    "E": "Em lugar de “virar-lhe” deveria estar escrito “virá-la”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um recurso de apelação julgado por Câmara de Direito Privado do Tribunal de Justiça do Estado de Mato Grosso foram prolatados dois votos favoráveis ao apelante e um voto favorável ao apelado. À luz desse quadro, o Presidente da Câmara informou que procederia em harmonia com o disposto no Regimento Interno do Tribunal de Justiça.\n\nNesse caso, é correto afirmar que",
+   "alternativas": {
+    "A": "o processo deve ser redistribuído à Seção de Direito Privado para a continuidade do julgamento.",
+    "B": "os julgadores que já votaram não poderão rever seus votos no momento da complementação do julgamento.",
+    "C": "deve ser solicitado ao Presidente do Tribunal de Justiça que designe outros dois Desembargadores para a continuidade do julgamento.",
+    "D": "o próprio Presidente da Câmara deve realizar a convocação de outros julgadores junto à Câmara de Direito Privado previamente indicada.",
+    "E": "o julgamento deve ser suspenso, para que os julgadores que já proferiram seus votos possam avaliar a possibilidade de alterá-los, e, em caso negativo, convocar outros julgadores."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, servidor estável, ocupante de cargo de provimento efetivo no Poder Judiciário do Estado de Mato Grosso, foi aprovado em concurso público de provas e títulos e tomou posse em outro cargo público, com remuneração mais elevada, no âmbito da mesma estrutura estatal de poder, o que o levou a deixar o cargo anterior, que permanece vago. Ao fim do estágio probatório do novo cargo, foi considerado inabilitado.\n\nApós analisar o regime jurídico a que está sujeito, João concluiu corretamente que ele será",
+   "alternativas": {
+    "A": "exonerado.",
+    "B": "reintegrado ao cargo de origem.",
+    "C": "reconduzido ao cargo de origem.",
+    "D": "transferido para o cargo de origem.",
+    "E": "aproveitado em outro cargo, com atribuições e remuneração semelhantes às do cargo de origem."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após muita dedicação ao serviço público, Maria, ocupante de cargo de provimento efetivo no âmbito do Estado de Mato Grosso, foi informada de que teria um aumento remuneratório em razão de sua passagem para uma referência imediatamente superior, dentro da mesma classe e categoria funcional a que pertence.\n\nNa situação de Maria, em consonância com o regime jurídico dos servidores públicos estaduais, estamos perante",
+   "alternativas": {
+    "A": "o acesso.",
+    "B": "a ascensão.",
+    "C": "a promoção.",
+    "D": "a progressão.",
+    "E": "a transposição."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No curso do estágio probatório, João, servidor público ocupante de cargo de provimento efetivo no âmbito do Poder Judiciário do Estado de Mato Grosso, foi acusado de prática de infração disciplinar de singular gravidade, o que levou à instauração de processo disciplinar. Ao fim do período de estágio probatório, constatou-se que João não satisfez as condições exigidas, sendo exonerado. Paralelamente, o processo disciplinar ainda não tinha sido concluído.\n\nEm situações dessa natureza, é correto afirmar que",
+   "alternativas": {
+    "A": "como no regime disciplinar aplicável a João a exoneração é sinônimo de demissão, o processo disciplinar deve ser arquivado.",
+    "B": "a exoneração de João fez cessar o vínculo funcional, daí decorrendo a exigência de arquivamento do processo disciplinar.",
+    "C": "João foi corretamente exonerado, sendo que, ao fim do processo disciplinar, a exoneração será convertida em demissão, se for o caso.",
+    "D": "como João foi exonerado, caso seja condenado no processo disciplinar, com a aplicação da sanção de demissão, isto não produzirá nenhum efeito.",
+    "E": "João não poderia ter sido exonerado, pois isto somente poderia ocorrer após a conclusão do processo disciplinar e cumprimento da penalidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em determinada relação processual em tramitação no âmbito do Tribunal de Justiça do Estado de Mato Grosso, o Desembargador revisor alvitrou a necessidade de serem adotadas três medidas:\n\nI. medidas ordinatórias do feito que foram omitidas;\nII. complementação do relatório; e\nIII. pedido de dia para julgamento.\n\nNo que diz respeito às medidas passíveis de serem adotadas diretamente pelo revisor, é correto afirmar, à luz do Regimento Interno, que isto pode ocorrer em relação àquela(s)",
+   "alternativas": {
+    "A": "referidas em I, II e III.",
+    "B": "referida apenas em I.",
+    "C": "referida apenas em II.",
+    "D": "referidas apenas em I e III.",
+    "E": "referidas apenas em II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após regular tramitação de processo disciplinar, foi aplicada a Ana, servidora ocupante de cargo de provimento efetivo no âmbito do Poder Judiciário, a sanção de suspensão. Em momento posterior, Ana tomou conhecimento de fatos novos que seriam, ao seu ver, suscetíveis de justificar a sua inocência.\n\nApós analisar o regime jurídico a que estava sujeita, Ana concluiu corretamente que pode requerer a revisão do processo disciplinar",
+   "alternativas": {
+    "A": "a qualquer tempo.",
+    "B": "no prazo de três anos, a contar do exaurimento do prazo recursal.",
+    "C": "antes do decurso de um ano, a contar do exaurimento do prazo recursal.",
+    "D": "no mesmo prazo de prescrição da respectiva infração, sendo a prolação da decisão condenatória o termo a quo.",
+    "E": "no mesmo prazo para o ajuizamento da ação rescisória, nos termos da legislação processual civil, sendo o trânsito em julgado administrativo o termo a quo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao fim do ano X, foi constatado que em determinada Comarca do Estado de Mato Grosso foram distribuídos mais de mil processos, não computadas nesse número execuções fiscais e cartas precatórias. Ao constatar o ocorrido, o secretário do Juiz da Comarca informou os fatos a esse agente para a adoção das providências necessárias.\n\nÀ luz do Código de Organização e Divisão Judiciárias do Estado de Mato Grosso, a providência a ser adotada consiste em",
+   "alternativas": {
+    "A": "solicitar designação de juiz substituto para o fim de auxiliar o juiz titular em razão do aumento do volume de trabalho.",
+    "B": "comunicar o ocorrido à Corregedoria-Geral da Justiça para a adoção das providências necessárias à criação de nova unidade judicial.",
+    "C": "instaurar correição ordinária de ofício, comunicando-se à Corregedoria-Geral da Justiça para a designação de servidor para acompanhar os trabalhos.",
+    "D": "instaurar processo de gestão administrativa com o objetivo de aferir a produtividade dos servidores existentes na unidade judicial, para fins de solicitação de reforço.",
+    "E": "oficiar ao Presidente do Tribunal de Justiça para que seja dimensionado o volume de serviço, em comparação com outros órgãos de competência similar, visando à criação de nova vara."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Por razões variadas, como a aposentadoria e a morte, houve drástica redução do número de servidores da Vara X da Comarca Alfa. Por tal razão, o respectivo Juiz de Direito decidiu solicitar o remanejamento de servidores da Vara Y da mesma Comarca, que sabidamente contava com um elevado número de servidores.\n\nNesse caso, à luz do Código de Divisão e Organização Judiciárias do Estado de Mato Grosso, a solicitação deve ser encaminhada ao",
+   "alternativas": {
+    "A": "Juiz Diretor do Fórum.",
+    "B": "Conselho da Magistratura.",
+    "C": "Corregedor-Geral da Justiça.",
+    "D": "Juiz de Direito titular da Vara Y.",
+    "E": "Presidente do Tribunal de Justiça."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Determinado Juiz de Direito do Estado de Mato Grosso constatou que o Código de Normas da Corregedoria-Geral da Justiça não disciplinava uma situação que vinha se apresentando de modo recorrente na unidade judicial da qual era titular.\n\nÀ luz do Código de Normas da Corregedoria-Geral da Justiça do Estado de Mato Grosso, é correto afirmar que o referido magistrado pode",
+   "alternativas": {
+    "A": "apresentar proposta de alteração do código de normas por meio da comissão de participação legislativa.",
+    "B": "editar portarias ou ordens de serviço, cuja eficácia pode vir a ser suspensa pelo Corregedor-Geral da Justiça.",
+    "C": "editar portarias ou ordens de serviço, que somente terão eficácia após aprovação do Corregedor-Geral da Justiça.",
+    "D": "propor ao Corregedor-Geral da Justiça a edição de portaria ou ordem de serviço complementar, fornecendo minuta da proposição.",
+    "E": "despachar com o Corregedor-Geral da Justiça, que aprovará ou rejeitará, em decisão fundamentada, a proposta de regulamentação editada pelo magistrado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Chefe do Poder Judiciário do Estado de Mato Grosso recebeu solicitação, do Chefe do Poder Executivo do Município Alfa, situado no território do referido Estado, almejando a cessão de João, servidor daquela estrutura de poder.\n\nConsiderando a sistemática estabelecida pelo regime jurídico a que João está sujeito, é correto afirmar que",
+   "alternativas": {
+    "A": "a cessão é vedada, pois somente pode ocorrer entre órgãos do Poder Executivo.",
+    "B": "a cessão deve ser limitada a cinco anos, prorrogáveis por interesse da Administração Pública.",
+    "C": "realizada a cessão, o ônus da remuneração de João deve ficar a cargo do Poder Judiciário de Mato Grosso.",
+    "D": "realizada a cessão, é vedado que João ocupe cargo em comissão no Poder Executivo do Município Alfa.",
+    "E": "somente é permitida a cessão caso o Poder Executivo do Município Alfa não tenha quadro de pessoal próprio."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-MT",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Mauro possui dois mapas do estado de Mato Grosso. No mapa M₁, o estado está representado na escala 1 : 1.250.000. No mapa M₂, a representação é feita na escala 1 : 500.000.\n\nCom relação às áreas cobertas pelas representações do estado nos mapas, é correto concluir que a área em M₁ é",
+   "alternativas": {
+    "A": "6,25 vezes menor que a área em M₂.",
+    "B": "2,50 vezes menor que a área em M₂.",
+    "C": "1,25 vezes menor que a área em M₂.",
+    "D": "2,50 vezes maior que a área em M₂.",
+    "E": "6,25 vezes maior que a área em M₂."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Geometria e medidas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As idades de Aluísio, Benício, Cláudio, Danilo e Evaldo somadas dão 216 anos. Sabe-se que:\n• Danilo tem 2 anos a mais que Evaldo;\n• Evaldo tem 3 anos a menos que Benício;\n• Cláudio tem 5 anos a mais que Danilo;\n• a média aritmética das idades de Aluísio e Danilo é a idade de Benício.\n\nEntre os 5 indivíduos citados, aquele que tem 43 anos é",
+   "alternativas": {
+    "A": "Aluísio.",
+    "B": "Benício.",
+    "C": "Cláudio.",
+    "D": "Danilo.",
+    "E": "Evaldo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma caixa, há 1 bola branca, 2 bolas azuis e 3 bolas vermelhas. As bolas serão retiradas ao acaso, uma a uma, sem serem repostas, até que, pela primeira vez, entre as bolas retiradas, haja duas de uma mesma cor.\n\nA probabilidade de que isso ocorra na 3ª retirada é",
+   "alternativas": {
+    "A": "9/60.",
+    "B": "10/60.",
+    "C": "11/60.",
+    "D": "12/60.",
+    "E": "13/60."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Probabilidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Num certo domingo, Mariana separou R$ 60,00 em uma caixinha com a intenção de, a cada dia da semana, dar exatos R$ 7,00 para que Bernardo, seu filho, gaste com o lanche na cantina da escola.\n\nNo dia seguinte, ela entregou os R$ 7,00 a seu filho, mas ele gastou apenas R$ 2,00 e guardou o restante. Essa sequência de eventos se repetiu, diariamente, até sábado, quando Bernardo acumulou",
+   "alternativas": {
+    "A": "um valor R$ 10,00 menor do que ainda restava à Mariana.",
+    "B": "um valor R$ 5,00 menor do que ainda restava à Mariana.",
+    "C": "um valor igual ao que ainda restava à Mariana.",
+    "D": "um valor R$ 12,00 maior do que ainda restava à Mariana.",
+    "E": "um valor R$ 24,00 maior do que ainda restava à Mariana."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça do Estado Alfa pretende adquirir, mediante licitação, milhares de rolos de papel higiênico, com o objetivo de os distribuir para todos os cartórios e gabinetes dos juízos em âmbito estadual. Em síntese, busca-se a aquisição de bens comuns, sendo certo que será adotado, na licitação, o critério de julgamento do menor preço.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que o Tribunal de Justiça do Estado Alfa adotará a seguinte modalidade de licitação:",
+   "alternativas": {
+    "A": "diálogo competitivo.",
+    "B": "credenciamento.",
+    "C": "pré-qualificação.",
+    "D": "pregão.",
+    "E": "leilão."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Acerca dos direitos e deveres individuais e coletivos, analise as afirmativas a seguir:\n\nI. É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal.\nII. Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente.\nIII. É assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional.\n\nNesse cenário, considerando as disposições da Constituição Federal de 1988, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Caio, após tomar posse no cargo de analista no Tribunal de Justiça do Estado Alfa, constatou a importância prática da Lei de Introdução às Normas do Direito Brasileiro, em razão de uma atuação legislativa pujante, dando azo à criação de um número elevado de novas leis todos os anos.\n\nNesse cenário, considerando as disposições da Lei de Introdução às Normas do Direito Brasileiro, as seguintes afirmativas estão corretas, à exceção de uma. Assinale-a.",
+   "alternativas": {
+    "A": "Lei nova que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior.",
+    "B": "Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada.",
+    "C": "A lei revogada se restaura quando a lei revogadora perder a vigência, salvo disposição em sentido contrário.",
+    "D": "Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.",
+    "E": "As correções a texto de lei já em vigor consideram-se lei nova."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em dezembro de 2024, João, estagiário voluntário da 1ª Vara da Comarca Alfa, revelou, a terceira pessoa, circunstância de que tinha ciência em razão das atribuições da função exercida junto ao Poder Judiciário e que deveria permanecer em segredo, propiciando beneficiamento por informação privilegiada. Após um breve período de investigação, apurou-se que João não agiu com dolo. Na verdade, o estagiário, atuando de maneira imprudente, acabou por revelar os fatos sigilosos.\n\nNesse cenário, considerando as disposições da Lei nº 8.429/1992, é correto afirmar que João",
+   "alternativas": {
+    "A": "não praticou ato de improbidade administrativa, já que exerce a função pública na qualidade de estagiário voluntário.",
+    "B": "praticou ato de improbidade administrativa que atenta contra os princípios da Administração Pública.",
+    "C": "praticou ato de improbidade administrativa que importa enriquecimento ilícito.",
+    "D": "praticou ato de improbidade administrativa que causa prejuízo ao erário.",
+    "E": "não praticou ato de improbidade administrativa, por não ter agido com dolo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Lucas, Juiz de Direito, ministrou palestra aos novos servidores do Tribunal de Justiça do Estado Alfa, abordando a temática da absolvição sumária no contexto do procedimento comum ordinário.\n\nDe acordo com a narrativa e considerando as disposições do Código de Processo Penal, avalie se as hipóteses de absolvição sumária no procedimento comum ordinário incluem:\n\nI. Existência manifesta de causa excludente da culpabilidade do agente, inclusive a inimputabilidade.\nII. Existência manifesta de causa excludente da ilicitude do fato.\nIII. Falta de justa causa para o exercício da ação penal.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Processual Penal",
+   "assunto": "Procedimentos e atos processuais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Determinado órgão, em âmbito nacional, tem a competência de controlar a atuação administrativa e financeira do Poder Judiciário e o cumprimento dos deveres funcionais dos juízes, além de outras atribuições que lhe forem conferidas pelo Estatuto da Magistratura.\n\nNesse cenário, considerando as disposições da Constituição Federal de 1988, se está diante de uma competência do",
+   "alternativas": {
+    "A": "Tribunal Superior do Trabalho.",
+    "B": "Conselho Nacional de Justiça.",
+    "C": "Superior Tribunal de Justiça.",
+    "D": "Tribunal Superior Eleitoral.",
+    "E": "Supremo Tribunal Federal."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Vanessa pretende ingressar na esfera cível com uma ação fundada em direito pessoal em detrimento de Petrônio. Com esse intuito, Vanessa procurou o auxílio de um advogado, o qual lhe orientou sobre diversas temáticas jurídicas, inclusive no que se refere à competência para o processo e julgamento da ação que será proposta.\n\nDe acordo com a narrativa e considerando as disposições do Código de Processo Civil, analise as afirmativas a seguir:\n\nI. A ação fundada em direito pessoal será proposta, em regra, no foro de domicílio do réu.\nII. Sendo incerto ou desconhecido o domicílio do réu, ele poderá ser demandado onde for encontrado ou no foro de domicílio do autor.\nIII. Quando o réu não tiver domicílio ou residência no Brasil, a ação será proposta no foro de domicílio do autor, e, se este também residir fora do Brasil, a ação deverá ser proposta no Distrito Federal.\n\nNesse cenário, considerando as disposições do Código de Processo Civil, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em outubro de 2024, Caio, portando uma faca de forma ostensiva, abordou João, que estava na condução do seu automóvel, determinando a entrega do bem. Após se evadir, Caio levou o veículo automotor subtraído para outro Estado da federação, mas acabou por ser descoberto e preso.\n\nNesse cenário, considerando as disposições do Código Penal, Caio responderá pelo crime de",
+   "alternativas": {
+    "A": "roubo qualificado, em razão do emprego da faca, com a incidência de uma causa de aumento de pena, já que o veículo automotor subtraído foi transportado para outro Estado.",
+    "B": "extorsão simples, com a incidência de duas causas de aumento de pena, em razão do emprego da faca e do transporte do veículo automotor subtraído para outro Estado.",
+    "C": "roubo simples, com a incidência de duas causas de aumento de pena, em razão do emprego da faca e do transporte do veículo automotor subtraído para outro Estado.",
+    "D": "extorsão indireta qualificada, em razão do emprego da faca, sem causas de aumento de pena.",
+    "E": "roubo simples, sem causas de aumento de pena."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Crimes contra o patrimônio",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Matheus, servidor público no âmbito do Município Alfa, agindo com dolo, patrocinou, indiretamente, interesse privado, de natureza ilegítima, perante a Administração Pública, valendo-se da qualidade de agente público. Registre-se que a conduta de Matheus não teve qualquer relação com matéria tributária.\n\nNesse cenário, considerando as disposições do Código Penal, é correto afirmar que Matheus responderá pelo crime de",
+   "alternativas": {
+    "A": "advocacia administrativa, na modalidade qualificada.",
+    "B": "corrupção ativa, na modalidade qualificada.",
+    "C": "peculato, na modalidade qualificada.",
+    "D": "advocacia administrativa simples.",
+    "E": "corrupção ativa simples."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Guilherme, juiz presidente do Tribunal do Júri da Comarca Alfa, pediu o desaforamento do julgamento de determinado processo para outra comarca, por existirem dúvidas sobre a imparcialidade do júri.\n\nDe acordo com a narrativa e considerando as disposições do Código de Processo Penal, analise as afirmativas a seguir:\n\nI. O pedido de desaforamento será rejeitado liminarmente pelo relator, porquanto o juiz de primeira instância não tem legitimidade para requerer, de ofício, a adoção desta medida, dependendo de provocação por parte do Ministério Público ou da defesa técnica.\nII. O pedido de desaforamento será distribuído imediatamente e terá preferência de julgamento na Câmara ou Turma competente.\nIII. Sendo relevantes os motivos alegados, o relator poderá determinar, fundamentadamente, a suspensão do julgamento pelo júri.\n\nNesse cenário, considerando as disposições do Código de Processo Penal, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Processual Penal",
+   "assunto": "Tribunal do júri",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A divisão dos dados por ocasião das tarefas de aprendizado de máquina deve ser feita com todo critério técnico para evitar problemas nos modelos gerados.\n\nNo contexto dessa divisão dos dados, assinale a afirmativa correta acerca do processo de overfitting em aprendizado de máquina.",
+   "alternativas": {
+    "A": "O modelo generaliza bem para dados novos, apresentando baixa taxa de erro tanto em dados de treino quanto em dados de teste.",
+    "B": "O modelo se ajusta excessivamente aos dados de treino, mas apresenta baixo desempenho em dados de teste.",
+    "C": "O modelo apresenta alto desempenho em dados de teste, mas baixo desempenho em dados de treino.",
+    "D": "O modelo é incapaz de aprender padrões dos dados de treino, resultando em alto erro de treino e de teste.",
+    "E": "O modelo é robusto e apresenta desempenho constante independentemente do conjunto de dados analisado."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Inteligência Artificial (IA) tem sido um campo de pesquisa e inovação que evoluiu bastante ao longo das décadas, e geralmente é dividida em IA fraca e IA forte, conceitos que se referem ao nível de “inteligência” que a IA consegue simular ou alcançar.\n\nEm relação ao conceito de Inteligência Artificial (IA), assinale a afirmativa que descreve corretamente a diferença entre IA forte e IA fraca.",
+   "alternativas": {
+    "A": "IA forte é um sistema que simula a inteligência humana em tarefas específicas, enquanto IA fraca consegue aprender e entender contextos complexos, como um ser humano.",
+    "B": "IA fraca se refere a sistemas que replicam com exatidão a consciência humana, enquanto IA forte realiza tarefas automatizadas sem a necessidade de consciência.",
+    "C": "IA forte é caracterizada pela capacidade de adquirir consciência e compreensão geral, enquanto IA fraca é projetada para executar tarefas específicas sem consciência.",
+    "D": "IA fraca é um sistema totalmente autônomo, que toma decisões complexas de forma independente, enquanto IA forte precisa da intervenção humana para operar.",
+    "E": "IA forte e IA fraca não têm diferença quanto à forma de processamento de informações; a distinção está apenas na potência do hardware que utilizam."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A norma ISO/IEC 38500 fornece diretrizes para a governança corporativa de TI, ajudando as organizações a usarem a tecnologia de forma responsável e alinhada aos seus objetivos estratégicos.\n\nO princípio que faz parte da norma ISO/IEC 38500 e visa assegurar que a TI atenda às necessidades dos stakeholders, considerando o equilíbrio entre riscos e benefícios é o",
+   "alternativas": {
+    "A": "da responsabilidade.",
+    "B": "da transparência.",
+    "C": "do gerenciamento de mudanças.",
+    "D": "da sustentabilidade.",
+    "E": "da inovação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Processamento de Linguagem Natural (PLN) é uma subárea da inteligência artificial focada em permitir que máquinas compreendam, interpretem, gerem e respondam à linguagem humana de maneira natural e significativa. O objetivo do PLN é fazer com que sistemas computacionais realizem tarefas que envolvem a linguagem humana, como leitura, escrita e interpretação de forma semelhante à forma como os humanos processam o idioma.\n\nEm Processamento de Linguagem Natural (PLN), a tokenização",
+   "alternativas": {
+    "A": "é a técnica que remove todas as palavras de um texto que não são substantivos, para focar apenas em entidades.",
+    "B": "consiste em dividir o texto em unidades menores, como palavras ou subpalavras, para facilitar o processamento do texto por modelos de PLN.",
+    "C": "é o processo de sintetizar novas palavras com base em um modelo probabilístico, permitindo a expansão do vocabulário.",
+    "D": "é a técnica que converte palavras em números aleatórios para evitar vieses durante a análise textual.",
+    "E": "é o processo de combinar palavras em frases inteiras para entender o contexto completo de um texto."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A governança de dados é um conjunto de práticas, processos e políticas que garantem a disponibilidade, integridade, segurança e usabilidade dos dados dentro de uma organização. Ela envolve a criação de regras e a definição de responsabilidades para a gestão dos dados ao longo de seu ciclo de vida. Diferentes tipos de governança de dados podem ser implementados, dependendo dos objetivos da organização e dos requisitos regulatórios.\n\nNo contexto de Governança de Dados, no modelo de governança de dados colegiado",
+   "alternativas": {
+    "A": "a governança de dados é centralizada em uma única equipe responsável por todas as decisões, garantindo padronização e controle rígido.",
+    "B": "múltiplas áreas da organização compartilham a responsabilidade pelas decisões de dados, com a liderança de um comitê ou grupo interdepartamental.",
+    "C": "todas as decisões são tomadas de forma independente por cada equipe de dados, sem coordenação centralizada.",
+    "D": "a governança de dados é mantida por um único setor que gerencia a coleta, o armazenamento e a análise dos dados de toda a organização.",
+    "E": "a responsabilidade de governança é atribuída exclusivamente aos usuários finais dos dados, garantindo maior autonomia para o uso."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A governança de TI é fundamental para alinhar a referida tecnologia com os objetivos estratégicos das organizações.\n\nUm princípio fundamental da governança de TI é que ela",
+   "alternativas": {
+    "A": "se concentra exclusivamente na definição de políticas e normas para o uso da tecnologia, garantindo conformidade regulatória.",
+    "B": "é responsável por monitorar e avaliar o desempenho dos recursos tecnológicos em relação à eficiência operacional.",
+    "C": "é um processo técnico, direcionado aos profissionais de TI, que busca garantir a qualidade da infraestrutura tecnológica da organização.",
+    "D": "é um conjunto de práticas voltado unicamente para a segurança da informação e a proteção de dados corporativos.",
+    "E": "visa assegurar que as atividades de TI gerem valor para o negócio, além de mitigar riscos e alinhar TI aos objetivos estratégicos da organização."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O ciclo de vida de um processo de ciência de dados envolve uma série de etapas estruturadas que guiam o desenvolvimento de projetos de ciência de dados desde a definição do problema até a implementação e o monitoramento das soluções.\n\nNo ciclo de vida de um processo de ciência de dados, na fase de preparação de dados",
+   "alternativas": {
+    "A": "são definidos os objetivos do projeto e formuladas as perguntas que o modelo deve responder.",
+    "B": "o modelo é treinado e avaliado usando algoritmos de aprendizado de máquina.",
+    "C": "são realizadas atividades como limpeza, transformação e formatação dos dados para garantir qualidade e adequação ao modelo.",
+    "D": "os resultados são comunicados aos stakeholders por meio de visualizações e relatórios.",
+    "E": "os dados são coletados diretamente dos usuários para garantir que o modelo esteja alinhado com as necessidades do público."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A computação em nuvem é uma tecnologia que permite o acesso remoto a recursos de computação, como armazenamento, processamento e software, por meio da internet. Existem diversos modelos de serviço em computação em nuvem. A ideia por trás dos Modelos de Serviço em Computação em Nuvem é fornecer diferentes níveis de abstração e gerenciamento de recursos de TI para atender às diversas necessidades das organizações e desenvolvedores.\n\nNos modelos de serviço em computação em nuvem, a Plataforma como Serviço (PaaS)",
+   "alternativas": {
+    "A": "oferece ao usuário controle total sobre a infraestrutura física e virtual, permitindo que configure e gerencie servidores e armazenamento conforme necessário.",
+    "B": "disponibiliza um ambiente para desenvolvimento, teste e implementação de aplicações, sem a necessidade de gerenciar a infraestrutura subjacente.",
+    "C": "oferece um software completo via internet, pronto para uso, como e-mails e ferramentas de produtividade, sem a necessidade de instalação local.",
+    "D": "fornece recursos básicos de armazenamento e rede para que os usuários possam instalar e executar seus próprios sistemas operacionais e aplicações.",
+    "E": "permite ao usuário gerenciar somente a camada de segurança e backup, delegando o controle da infraestrutura para o provedor de nuvem."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma arquitetura de Big Data refere-se ao design e à estrutura dos sistemas e tecnologias usadas para coletar, armazenar, processar, analisar e visualizar grandes volumes de dados, frequentemente com grande velocidade e variedade. As arquiteturas de Big Data podem ser projetadas de maneiras diferentes, dependendo das necessidades específicas de processamento e análise.\n\nEm uma arquitetura de Big Data, a camada de processamento",
+   "alternativas": {
+    "A": "armazena grandes volumes de dados brutos de diversas fontes, aguardando análise futura.",
+    "B": "é responsável pela captura e ingestão dos dados em tempo real ou em lotes, organizando-os antes do armazenamento.",
+    "C": "transforma e analisa dados, aplicando algoritmos para extrair insights e gerar resultados para outras camadas.",
+    "D": "gerencia a segurança e o acesso aos dados, garantindo que apenas usuários autorizados possam manipulá-los.",
+    "E": "fornece a interface de visualização de dados, permitindo que os usuários finais interpretem os resultados das análises."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ITIL (Information Technology Infrastructure Library) define um conjunto de práticas para o gerenciamento de serviços de TI, orientando organizações na entrega de valor aos clientes.\n\nO propósito da prática de “Gerenciamento de Incidentes” na versão mais recente do ITIL é",
+   "alternativas": {
+    "A": "proteger a organização contra ameaças de segurança, garantindo a integridade e confidencialidade dos dados.",
+    "B": "identificar e corrigir falhas na infraestrutura de TI antes que afetem os usuários finais.",
+    "C": "analisar causas de problemas recorrentes para reduzir a frequência de incidentes e melhorar a experiência do usuário.",
+    "D": "minimizar o impacto negativo de interrupções, restaurando a operação normal de serviço o mais rápido possível.",
+    "E": "planejar e implementar mudanças nos serviços de TI de forma estruturada e com o mínimo de interrupções."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A linguagem de programação Python é uma linguagem de alto nível, de tipagem dinâmica e interpretada, conhecida pela sua simplicidade, legibilidade e versatilidade. Criada por Guido van Rossum e lançada pela primeira vez em 1991, Python tem se tornado uma das linguagens mais populares do mundo, devido à sua capacidade de ser usada em diversos tipos de projetos, como desenvolvimento web, automação, análise de dados, inteligência artificial, aprendizado de máquina, automação de tarefas, entre outros.\n\nEm Python, o operador //",
+   "alternativas": {
+    "A": "realiza a divisão entre dois números e retorna o resultado com a maior precisão possível.",
+    "B": "realiza a divisão entre dois números e sempre retorna um número com ponto decimal, mesmo que o resultado seja inteiro.",
+    "C": "eleva o primeiro número ao segundo número, funcionando como um operador de potência.",
+    "D": "realiza a divisão inteira entre dois números, retornando apenas a parte inteira do resultado e descartando o resto.",
+    "E": "realiza a divisão entre dois números e retorna o resto da divisão, semelhante ao operador %."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A linguagem de programação R é uma linguagem especializada em análise estatística e manipulação de dados, muito popular em áreas como ciência de dados, estatísticas, biotecnologia, econometria e inteligência artificial. Desenvolvida por Ross Ihaka e Robert Gentleman na década de 1990, R foi projetada para fornecer um ambiente de desenvolvimento para análise de dados, com um foco particular em estatísticas e gráficos.\n\nEm R, o operador %in%",
+   "alternativas": {
+    "A": "compara dois vetores e retorna TRUE se todos os elementos do primeiro vetor estiverem contidos no segundo.",
+    "B": "realiza a união de dois vetores, retornando um vetor com todos os elementos exclusivos dos dois vetores.",
+    "C": "verifica se dois vetores têm exatamente os mesmos elementos e na mesma ordem, retornando TRUE ou FALSE.",
+    "D": "calcula a interseção entre dois vetores, retornando apenas os elementos que são comuns entre eles.",
+    "E": "verifica se um elemento ou conjunto de elementos do primeiro vetor está presente no segundo vetor, retornando um vetor lógico."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ISO/IEC 27001 é uma norma internacional que estabelece diretrizes para um Sistema de Gestão da Segurança da Informação (SGSI).\n\nO principal objetivo da implementação de um SGSI, segundo a ISO/IEC 27001, é",
+   "alternativas": {
+    "A": "gerenciar exclusivamente os riscos financeiros da empresa.",
+    "B": "garantir que os dados estejam sempre disponíveis para todos os colaboradores.",
+    "C": "certificar que todos os processos da empresa sejam automatizados.",
+    "D": "proteger a confidencialidade, integridade e disponibilidade das informações.",
+    "E": "assegurar que apenas softwares certificados sejam utilizados na empresa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os bancos de dados NoSQL são uma categoria de sistemas de gerenciamento de banco de dados (SGBD) projetados para lidar com dados não estruturados ou semiestruturados, ou seja, dados que não seguem um modelo de esquema rígido como o relacional (SQL). O termo NoSQL (que originalmente significava “sem SQL”) evoluiu para se referir a “Not Only SQL”, destacando a flexibilidade dessas bases de dados em relação aos modelos tradicionais.\n\nNo contexto dos bancos de dados NoSQL, bancos de dados do tipo documento",
+   "alternativas": {
+    "A": "armazenam dados em tabelas estruturadas, com linhas e colunas, semelhantes aos bancos de dados relacionais.",
+    "B": "utilizam um modelo de grafos para representar e armazenar dados complexos, como relações entre entidades.",
+    "C": "são projetados para garantir transações ACID em todos os casos, oferecendo suporte a operações complexas de leitura e escrita.",
+    "D": "armazenam dados em um modelo de chave-valor, onde cada chave corresponde a um valor específico.",
+    "E": "armazenam dados em formato JSON, BSON ou XML, permitindo flexibilidade para armazenar diferentes tipos de informações em um único documento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura de sistemas é o design estruturado de um sistema de software que descreve como seus componentes principais se relacionam e interagem para formar um sistema coeso e eficiente. Ela orienta a construção, manutenção e evolução do software, sendo essencial para garantir que o sistema atenda aos requisitos de desempenho, escalabilidade, segurança e usabilidade.\n\nNa arquitetura de sistemas cliente-servidor, o cliente",
+   "alternativas": {
+    "A": "é responsável por fornecer serviços de autenticação e controle de acesso, garantindo a segurança do sistema.",
+    "B": "processa as requisições e responde diretamente às solicitações do usuário, sem necessidade de comunicação com o servidor.",
+    "C": "armazena e gerencia centralmente os dados do sistema, facilitando o acesso pelos dispositivos conectados.",
+    "D": "realiza requisições ao servidor, enviando dados e solicitando informações ou serviços específicos, e exibe os resultados ao usuário final.",
+    "E": "é responsável por hospedar os serviços principais do sistema, como banco de dados e processos de negócios complexos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um dos estilos de arquitetura de software mais usados nos últimos anos, dadas as suas vantagens em relação aos demais existentes, é a arquitetura orientada a serviços (Service-Oriented Architecture\n- SOA).\n\nA arquitetura orientada a serviços (SOA)",
+   "alternativas": {
+    "A": "organiza a estrutura de um sistema como um conjunto de serviços independentes que se comunicam por meio de protocolos padrão, como HTTP e SOAP.",
+    "B": "utiliza uma abordagem na qual os serviços são acoplados de forma estreita para garantir maior controle e interdependência entre as partes do sistema.",
+    "C": "é uma arquitetura em que todos os serviços são integrados em um sistema monolítico, garantindo alta coesão entre os módulos.",
+    "D": "exige que todos os serviços sejam implementados na mesma linguagem de programação para garantir consistência no sistema.",
+    "E": "utiliza a comunicação síncrona entre serviços para manter a consistência e a segurança dos dados transmitidos no sistema."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na versão mais recente do COBIT, os processos são organizados em domínios que ajudam a estruturar as atividades de governança e gestão de TI.\n\nO seguinte processo pertence ao domínio “Alinhar, Planejar e Organizar” e é essencial para assegurar que os projetos e investimentos em TI estejam alinhados aos objetivos estratégicos da organização ao",
+   "alternativas": {
+    "A": "gerenciar o portfólio de TI, assegurando que os investimentos e projetos estejam alinhados com as metas estratégicas e que contribuam para a geração de valor.",
+    "B": "avaliar o desempenho dos fornecedores de TI para garantir que os serviços prestados estejam de acordo com as expectativas organizacionais.",
+    "C": "desenvolver e implementar novas soluções tecnológicas que suportem os processos de negócio da organização.",
+    "D": "fornecer suporte e resolver incidentes técnicos de forma a minimizar o impacto nas operações diárias.",
+    "E": "avaliar continuamente o desempenho das soluções de TI e garantir a conformidade com padrões de qualidade internos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O alinhamento estratégico entre TI e negócios é fundamental para que a TI agregue valor aos objetivos organizacionais e contribua para o sucesso da empresa.\n\nUma prática recomendada para alcançar um alinhamento estratégico eficaz entre TI e os objetivos de negócio é",
+   "alternativas": {
+    "A": "definir indicadores de desempenho que conectem os resultados de TI diretamente aos objetivos estratégicos da organização, revisando-os periodicamente com a alta administração.",
+    "B": "focar o orçamento de TI em inovações tecnológicas de ponta para garantir que a organização seja líder em seu setor.",
+    "C": "ter uma equipe de TI dedicada exclusivamente ao desenvolvimento de novas tecnologias e à automação dos processos internos.",
+    "D": "elaborar um plano de recuperação de desastres para reduzir o tempo de inatividade em caso de incidentes, garantindo continuidade operacional.",
+    "E": "delegar toda a responsabilidade das decisões de TI para a área técnica, permitindo que o setor de TI opere com independência da administração executiva."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do PMBOK, um guia de práticas para o gerenciamento de projetos, um dos cinco grupos de processos se destaca por incluir atividades destinadas a acompanhar e medir o progresso do projeto, garantindo que as metas sejam cumpridas de acordo com o planejado. O texto se refere ao grupo de processos de",
+   "alternativas": {
+    "A": "iniciação.",
+    "B": "planejamento.",
+    "C": "execução.",
+    "D": "monitoramento e controle.",
+    "E": "encerramento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No Scrum, um papel é responsável por maximizar o valor do produto e do trabalho da equipe, além de definir e ordenar o Product Backlog, papel esse exercido pelo",
+   "alternativas": {
+    "A": "Product Owner.",
+    "B": "Scrum Master.",
+    "C": "Desenvolvedor.",
+    "D": "Stakeholder.",
+    "E": "Gerente de Projetos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O planejamento estratégico de TI é uma prática essencial para assegurar que as atividades e investimentos em tecnologia estejam alinhados com os objetivos organizacionais e que a TI contribua diretamente para o sucesso do negócio.\n\nUma prática recomendada no processo de planejamento estratégico de TI é",
+   "alternativas": {
+    "A": "priorizar exclusivamente a implementação de tecnologias emergentes para manter a TI atualizada com as últimas tendências do mercado.",
+    "B": "definir um orçamento fixo anual para TI, independentemente das mudanças nos objetivos e prioridades estratégicas da organização.",
+    "C": "estabelecer metas de TI focadas principalmente na redução de custos, com o objetivo de minimizar o impacto financeiro da tecnologia na organização.",
+    "D": "centralizar todas as decisões de TI no setor técnico, sem envolver outras áreas da empresa, para aumentar a eficiência operacional.",
+    "E": "realizar análises periódicas de cenário e reavaliar o plano estratégico de TI para garantir que ele continue alinhado com os objetivos organizacionais e com o ambiente de negócios."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um projeto, o gerente está focado em garantir que o trabalho realizado atenda aos requisitos estabelecidos e que o produto final esteja em conformidade com os padrões definidos.\n\nNo contexto apresentado, o gerente de projetos está atuando na área de Gerenciamento",
+   "alternativas": {
+    "A": "da Qualidade.",
+    "B": "de Escopo.",
+    "C": "de Riscos.",
+    "D": "de Aquisições.",
+    "E": "de Comunicações."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma cidade inteligente, diversos dispositivos conectados, como sensores de trânsito, câmeras de segurança e medidores de energia, trocam informações entre si para otimizar o uso de recursos e melhorar a qualidade de vida dos cidadãos.\n\nEsse conceito é conhecido como",
+   "alternativas": {
+    "A": "Computação em Nuvem.",
+    "B": "Big Data.",
+    "C": "Inteligência Artificial.",
+    "D": "Internet das Coisas (IoT).",
+    "E": "Realidade Aumentada."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Blockchain é uma tecnologia conhecida por sua segurança e transparência. Uma de suas principais características é a descentralização, que elimina a necessidade de uma autoridade central para validar as transações.\n\nUm conceito diretamente relacionado a essa característica da Blockchain é o de",
+   "alternativas": {
+    "A": "Contratos Inteligentes.",
+    "B": "Mineração de Dados.",
+    "C": "Machine Learning.",
+    "D": "Tokens de Utilidade.",
+    "E": "Livro-razão distribuído."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ISO/IEC 27002 é uma norma que complementa a ISO/IEC 27001\ne descreve as melhores práticas para implementar controles de segurança da informação. Ela oferece orientações sobre como aplicar esses controles, mas de forma não prescritiva.\n\nEm relação à abordagem da ISO/IEC 27002, é correto afirmar que",
+   "alternativas": {
+    "A": "fornece uma lista rígida e obrigatória de controles a serem seguidos pelas empresas para obter a certificação ISO/IEC\n27001.",
+    "B": "apresenta diretrizes para a implementação de controles, permitindo flexibilidade de acordo com as necessidades específicas da organização.",
+    "C": "define um conjunto de requisitos legais que as empresas devem cumprir para proteger dados pessoais.",
+    "D": "especifica processos detalhados de auditoria interna para verificar a conformidade com a segurança da informação.",
+    "E": "foca exclusivamente na criação de políticas de segurança para prevenir ataques cibernéticos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma empresa, uma equipe de segurança da informação está implementando medidas para garantir que os dados armazenados não sejam alterados de maneira não autorizada ou acidental, mantendo a precisão e consistência das informações ao longo do tempo.\n\nEsse princípio de segurança da informação é conhecido como",
+   "alternativas": {
+    "A": "integridade.",
+    "B": "confidencialidade.",
+    "C": "disponibilidade.",
+    "D": "autenticidade.",
+    "E": "não repúdio."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Lei Geral de Proteção de Dados Pessoais (LGPD) estabelece uma série de regras para o tratamento de dados pessoais no Brasil.\n\nAssinale a afirmativa correta acerca das bases legais para o tratamento de dados pessoais previstas pela LGPD.",
+   "alternativas": {
+    "A": "A empresa pode tratar os dados pessoais de um cliente sem a necessidade de qualquer justificativa legal, desde que o cliente tenha fornecido o consentimento.",
+    "B": "O tratamento de dados pessoais pode ser realizado exclusivamente quando houver um contrato de trabalho formal entre o controlador e o titular dos dados.",
+    "C": "O tratamento de dados pessoais pode ser realizado com base em legítimo interesse do controlador, desde que não sobreponha os direitos e liberdades fundamentais do titular.",
+    "D": "O tratamento de dados pessoais é proibido, exceto quando a autoridade nacional autorizar explicitamente sua coleta e uso.",
+    "E": "Dados sensíveis podem ser coletados e utilizados sem a necessidade de qualquer base legal, desde que o titular forneça o consentimento explícito."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A criptografia é uma técnica fundamental para garantir a segurança da informação, especialmente na proteção de dados transmitidos pela internet.\n\nEm relação ao objetivo principal da criptografia assimétrica, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Utiliza uma única chave para criptografar e descriptografar os dados, garantindo que apenas o remetente tenha acesso à informação.",
+    "B": "Utiliza duas chaves diferentes: uma pública para criptografar e uma privada para descriptografar, garantindo a confidencialidade da comunicação.",
+    "C": "Utiliza uma chave única que é compartilhada entre as partes, permitindo a troca segura de dados, mas sem garantir a confidencialidade.",
+    "D": "Garante que os dados sejam criptografados apenas em repouso, não afetando a transmissão de dados.",
+    "E": "Utiliza uma chave única para criptografar e descriptografar os dados, mas não oferece proteção contra acessos não autorizados."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um firewall é uma ferramenta essencial para proteger uma rede de computadores contra acessos não autorizados e ameaças externas.\n\nO papel de um firewall em uma rede de computadores é",
+   "alternativas": {
+    "A": "permitir o tráfego de dados sem qualquer restrição, garantindo que a rede esteja sempre disponível para comunicação.",
+    "B": "bloquear todo o tráfego de dados proveniente de redes externas, sem qualquer exceção, para proteger os dados da rede interna.",
+    "C": "monitorar e controlar o tráfego de rede com base em um conjunto de regras de segurança definidas, permitindo ou bloqueando o tráfego conforme a política configurada.",
+    "D": "substituir a necessidade de criptografia em redes, garantindo que todos os dados sejam transmitidos de forma segura.",
+    "E": "impedir que dispositivos internos da rede se comuniquem entre si, restringindo a troca de dados entre os usuários."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  }
+ ]
+}

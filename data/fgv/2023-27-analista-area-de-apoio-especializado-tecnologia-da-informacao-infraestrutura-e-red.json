@@ -1,0 +1,467 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "DPE-RS 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "sigla": "DPE-RS",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "RS",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "DPE-RS 2023 – Analista - Área de Apoio Especializado - Tecnologia da Informação - Infraestrutura e Redes",
+  "cargo": "Analista - Área de Apoio Especializado - Tecnologia da Informação - Infraestrutura e Redes",
+  "ano": 2023,
+  "dataAplicacao": "2023-07-09",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em termos de segurança da informação, ao assinar um pacote de dados com a chave privada do certificado digital e permitir que o conteúdo seja verificado no receptor através da chave pública, de acordo com o algoritmo RSA, é possível garantir a:",
+   "alternativas": {
+    "A": "confidencialidade;",
+    "B": "integridade;",
+    "C": "disponibilidade;",
+    "D": "durabilidade;",
+    "E": "acessibilidade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Paula está desenvolvendo um sistema de chat que garante a veracidade do conteúdo enviado com a utilização de um hash criptográfico para cada mensagem. A certificação digital não será utilizada, sendo adotada uma chave estática para gerar os blocos de hash.\nPara implementar a funcionalidade, ela deverá usar o algoritmo:",
+   "alternativas": {
+    "A": "DES;",
+    "B": "3DES;",
+    "C": "SHA-256;",
+    "D": "AES;",
+    "E": "Base64."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Alexandre chegou ao trabalho e foi impedido de acessar sua estação de trabalho pela equipe de crise. Conversando com os membros da equipe, foi informado de que os arquivos foram criptografados, e que o sequestrador exigiu um pagamento em bitcoins para que ocorresse a decriptografia.\nNesse contexto, Alexandre logo percebeu que foi um ataque por meio de:",
+   "alternativas": {
+    "A": "Backdoor;",
+    "B": "Negação de serviço;",
+    "C": "Keylogger;",
+    "D": "Ransomware;",
+    "E": "Injeção de código."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Kléber está instalando um novo servidor de Network File System (NFS). O novo servidor de NFS se localiza em uma rede com enlaces altamente confiáveis, que não apresentam perdas de pacote, mesmo em condições de sobrecarga. Devido à alta confiabilidade da rede, Kléber optou por desativar o controle de congestionamento no servidor, a fim de aliviar a carga de processamento. Dessa forma, Kléber instalou a versão mais recente possível do NFS compatível com transporte por User Datagram Protocol (UDP).\nLogo, Kléber procedeu com a instalação do NFS:",
+   "alternativas": {
+    "A": "v1;",
+    "B": "v2;",
+    "C": "v3;",
+    "D": "v4;",
+    "E": "v4.1."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante um período de queda da conectividade à Internet, a analista Ana precisou transferir um arquivo de texto do seu smartphone para todos os membros da equipe de TI. A fim de acelerar a difusão do arquivo na ausência da Internet, Ana criou uma rede Bluetooth, designando o seu smartphone como dispositivo mestre e conectando outros 7 smartphones, dispostos sobre uma mesma mesa, ao seu.\nEm relação à área de alcance, a rede criada por Ana é classificada como:",
+   "alternativas": {
+    "A": "wide;",
+    "B": "local;",
+    "C": "body;",
+    "D": "campus;",
+    "E": "personal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Daniel administra o serviço de Domain Name System (DNS) da DPE/RS. Foi solicitado que Daniel atualize a configuração de DNS reverso, de forma que o endereço IP 200.198.128.255, da Defensoria, seja resolvido para o nome de domínio www23.defensoria.rs.def.br.\nPara atender à solicitação, Daniel deve proceder com a inserção de um novo registro de recurso DNS do tipo:",
+   "alternativas": {
+    "A": "A;",
+    "B": "PTR;",
+    "C": "CAA;",
+    "D": "AAAA;",
+    "E": "NAPTR."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista João trabalha conectado remotamente ao servidor SERV10, através de um cliente Secure Shell (SSH), em sua estação de trabalho ET10. João constatou que, ao deixar de usar o cliente SSH por alguns minutos, ocorre a queda da conexão remota sem, no entanto, ocorrer a queda do link de rede. Ao investigar o motivo da queda, João descobriu que as sessões SSH são encerradas por SERV10 após 5 minutos de ociosidade de tráfego. Para mitigar a queda de conexão por ociosidade, João configurou no cliente SSH o parâmetro que estabelece o envio automático de um pacote criptografado com o objetivo de evitar o encerramento da sessão.\nPortanto, João configurou no cliente SSH da ET10 o parâmetro:",
+   "alternativas": {
+    "A": "TCPKeepAlive;",
+    "B": "ChannelTimeout;",
+    "C": "ClientAliveInterval;",
+    "D": "ServerAliveInterval;",
+    "E": "UnusedConnectionTimeout."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Carlos instalou na DPE/RS o roteador IntraRouter. O\nIntraRouter efetua o roteamento de pacotes entre as redes internas da Defensoria, através do protocolo Open Shortest Path First (OSPF). A fim de orientar o IntraRouter a priorizar o tráfego pelos enlaces com maior largura de banda, Carlos reconfigurou o roteador, atribuindo, para cada enlace, um peso numérico positivo e inversamente proporcional à largura de banda do enlace.\nA reconfiguração de pesos no IntraRouter, feita por Carlos, deve-\nse ao fato de o OSPF ser baseado no algoritmo de:",
+   "alternativas": {
+    "A": "Dijkstra;",
+    "B": "Bellman-Ford;",
+    "C": "Busca em largura;",
+    "D": "Busca bidirecional;",
+    "E": "Busca em profundidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A DPE/RS, adotante da norma ABNT NBR 14565:2013, expandiu sua infraestrutura de TI e instalou novos cabeamentos em seu prédio. Durante a expansão, o analista Marcus supervisionou a instalação de um novo backbone de edifício no prédio da Defensoria.\nDe acordo com a ABNT NBR 14565:2013, a instalação supervisionada por Marcus conectou o distribuidor de edifício da Defensoria a um:",
+   "alternativas": {
+    "A": "distribuidor de piso;",
+    "B": "backbone de campus;",
+    "C": "distribuidor de edifício;",
+    "D": "ponto de consolidação;",
+    "E": "distribuidor de campus."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Aurélio está implementando o controle de acesso à rede wi-fi da Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS). Ele se baseou no modelo de referência do RBAC (Role Based Access Control) para a definição dos perfis. O perfil mais restrito possui as permissões básicas para cada servidor e, a partir dele, o acesso vai se incrementando. Os servidores do Departamento de Segurança devem ter as permissões mais básicas, além de acrescentar restrições, que restringem os modos de configuração possíveis.\nCom base nesse modelo de referência, Aurélio deverá atribuir para o Departamento de Segurança o modelo RBAC:",
+   "alternativas": {
+    "A": "0;",
+    "B": "1;",
+    "C": "2;",
+    "D": "3;",
+    "E": "4."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS) está criando dois novos departamentos (Ciência de Dados e Governança de Dados) em sua unidade. Com isso, antes havia quatorze departamentos e agora são dezesseis departamentos. Os endereços IPs são divididos por departamentos de forma que cada um possua uma subnet individualizada, mas que se comunicam com a rede interna.\nPartindo da premissa de que o endereço inicial da primeira rede configurada é 194.24.16.0/20 e que o endereço de broadcast da última VLAN configurada será 194.24.31.255, a DPE/RS deve implementar a máscara:",
+   "alternativas": {
+    "A": "255.255.240.0/20",
+    "B": "255.255.248.0/21",
+    "C": "255.255.252.0/22",
+    "D": "255.255.254.0/23",
+    "E": "255.255.255.0/24"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "André foi contratado pela Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS) para implementar um modelo RAID (Redundant Array of Inexpensive Disks) em seu storage. O objetivo do RAID é proporcionar mais desempenho nas operações de transferência de dados e também mais confiabilidade no armazenamento. A DPE/RS definiu os seguintes critérios de implementação:\nI. Tolerância a falhas baseada em paridade distribuída entre os discos;\nII. Bom desempenho e redundância de dados; e\nIII. Desperdiçar menos espaço que o espelhamento. Com base nos critérios definidos pela DPE/RS, André deverá escolher o RAID:",
+   "alternativas": {
+    "A": "1;",
+    "B": "2;",
+    "C": "3;",
+    "D": "4;",
+    "E": "5."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Tânia trabalha em uma prestadora de serviços de Internet. Equivocadamente, ela enviou ao servidor um comando UPDATE, o qual alterou indevidamente a base de dados, não permitindo mais seu acesso. De forma a ocultar seu erro, Tânia descobriu um post-it sob o teclado com a senha de um dos técnicos que trabalhava com ela. Então, utilizando a senha, entrou no sistema e efetuou novas modificações, de forma que a culpa recaísse sobre o técnico.\nNo incidente relatado, houve a quebra do(a):",
+   "alternativas": {
+    "A": "confidencialidade e autenticidade;",
+    "B": "integridade e autenticidade;",
+    "C": "irretratabilidade e disponibilidade;",
+    "D": "não repúdio e confidencialidade;",
+    "E": "confidencialidade e integridade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS)\nestá trocando os cabos Ethernet categoria 5 da rede interna por fibra óptica, de forma a melhorar o throughput. Durante a definição do modelo de fibra usado, levaram-se em conta os tipos de fontes de luz possíveis. Uma delas é o LED (diodo emissor de luz) e a outra, o laser semicondutor. Ele tem propriedades que definem sua utilização. A DPE/RS definiu fazer uso de fibra com laser semicondutor como fonte de luz.\nComparando as duas fontes de luz, as características que definiram a escolha da DPE/RS foram:",
+   "alternativas": {
+    "A": "possuir uma taxa de dados mais baixa e um custo baixo;",
+    "B": "trabalhar com fibra multimodo ou monomodo e possuir vida útil menor;",
+    "C": "ser mais sensíveis à temperatura e trabalhar em uma distância mais curta;",
+    "D": "trabalhar apenas com fibra multimodo e possuir uma vida útil longa;",
+    "E": "trabalhar com alta taxa de dados e possuir uma vida útil longa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Walace está analisando um novo protocolo para uso na rede de sua empresa para o tráfego da Internet. Esse protocolo deixou o roteamento mais flexível. Além de bem rápido, também acrescenta rótulos na frente de cada pacote e efetua seu encaminhamento pelo protocolo. Outra característica importante evidenciada por Walace foi que o protocolo trabalha entre a camada de rede IP e o protocolo da camada de enlace.\nO protocolo identificado por Walace é o(a):",
+   "alternativas": {
+    "A": "MPLS;",
+    "B": "TCP;",
+    "C": "HTTPS;",
+    "D": "Ethernet;",
+    "E": "PPP."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Mauro Jorge é um servidor público e está efetuando um processo licitatório para a compra de itens de Tecnologia da Informação e Comunicação (TIC). Ele deverá seguir a Instrução Normativa (IN)\nSGD/ME nº 1, de 4 de abril de 2019. Após a fase inicial, Mauro Jorge ficou com dúvidas quanto a como efetuar a seleção dos fornecedores.\nUm dos tópicos que devem ser observados por Mauro Jorge na condução do processo de seleção de fornecedores é que:",
+   "alternativas": {
+    "A": "caberá à Área de Tecnologia da Informação e Comunicação (TIC) conduzir as etapas da fase de Seleção do Fornecedor;",
+    "B": "a fase de Seleção do Fornecedor inicia-se com o encaminhamento do Documento Oficial de Demanda (DOD) à Área de Licitações;",
+    "C": "caberá à equipe de planejamento da contratação, na fase de seleção, apoiar tecnicamente o pregoeiro nas respostas aos questionamentos;",
+    "D": "caberá à equipe de planejamento da contratação, durante a fase de Seleção do Fornecedor, analisar as sugestões feitas pelas Áreas de TIC;",
+    "E": "é obrigatório o uso da modalidade tomada de preço para as contratações de que trata esta IN sempre que a solução de TIC for enquadrada como bem ou serviço comum."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em virtude de uma nova demanda solicitada pela Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS), o Departamento de Infraestrutura deverá configurar uma rede sem fio para uso pelos servidores de acordo com a política de segurança implementada. A rede poderá ser utilizada com dispositivos fornecidos pela DPE/RS ou dispositivos próprios. O Departamento de Infraestrutura implementará as diretrizes de configuração para sistemas operacionais e aplicações criadas pelo Departamento de Segurança.\nUm dos controles de segurança aplicados pelo Departamento de Infraestrutura para a rede sem fio da DPE/RS é:",
+   "alternativas": {
+    "A": "evitar o bloqueio automático em caso de não utilização do dispositivo;",
+    "B": "utilizar o recurso do autocompletar para lembrar de usuários e senhas;",
+    "C": "desabilitar a proteção SSL, pois a conexão não possui um nível de segurança que atende à política da DPE/RS;",
+    "D": "a não alteração da configuração de dispositivos como bluetooth e câmera nos dispositivos móveis corporativos;",
+    "E": "implementar e impor restrições sobre quais dispositivos poderão se sincronizar e sobre o uso do armazenamento baseado na nuvem."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Lara trabalha no setor de backup e restauração de uma grande empresa. Após participar de alguns workshops, ela identificou um tipo de backup que poderá contribuir para melhor agilidade e segurança dos dados de sua organização. Notou que é bem semelhante ao incremental, porém, seu diferencial está na disponibilidade dos dados. Outras características são: permite a automatização do processo de recuperação de dados, de forma que não é necessário verificar quais bancos de dados necessitam ser recuperados, reduz a quantidade de dados que passa pela rede e apenas as versões mais recentes de blocos que pertencem a um backup restaurado são restauradas. Necessita apenas de um backup completo, logo tem uma menor necessidade de espaço.\nO tipo de backup implementado por Lara é o backup:",
+   "alternativas": {
+    "A": "completo;",
+    "B": "diferencial;",
+    "C": "incremental;",
+    "D": "diferencial contínuo;",
+    "E": "incremental contínuo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Davi está implementando um software que monitora os serviços prestados nas camadas do modelo OSI. Uma camada desse monitoramento garante que a mensagem enviada chegue ao seu destino sem que haja qualquer alteração. Também garante sequência correta de pacotes, controle de erros e de fluxo de origem ao destino.\nA camada do modelo OSI monitorada por Davi é:",
+   "alternativas": {
+    "A": "aplicação;",
+    "B": "sessão;",
+    "C": "transporte;",
+    "D": "apresentação;",
+    "E": "física."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Karen foi contratada pela Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS) para a melhoria da qualidade do tráfego de operações dos roteadores. Ela fez um monitoramento da rede por um tempo e identificou que uma mudança no algoritmo de escalonamento agregaria melhor Qualidade de Serviço (QoS). A\nessência do algoritmo buscado parte do princípio de que os roteadores têm filas separadas, uma para cada fluxo para determinada interface de saída. Quando a interface fica ociosa, o roteador varre as filas em círculo. Depois, o algoritmo pega o primeiro pacote na próxima fila. Outra característica é que o algoritmo dá a todos os hosts a mesma prioridade.\nO algoritmo corretamente selecionado por Karen foi:",
+   "alternativas": {
+    "A": "enfileiramento ordenado com rodízio de filas;",
+    "B": "FIFO (First-In, First-Out);",
+    "C": "descarte de cauda;",
+    "D": "enfileiramento ordenado com rodízio de filas ponderado;",
+    "E": "roteamento por QoS."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante uma inspeção de segurança, verificou-se que os cabos da rede local da Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS) necessitavam de troca. Um estudo foi realizado de forma a identificar as características necessárias aos cabos que deveriam substituir os existentes. Algumas dessas características são: podem trafegar com velocidade de 10 Gbps e à frequência de 500 MHZ. Também são conhecidos como par trançado não blindado (UTP).\nO cabo utilizado na substituição será o par trançado categoria:",
+   "alternativas": {
+    "A": "3;",
+    "B": "5;",
+    "C": "6;",
+    "D": "7;",
+    "E": "8."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa X está aumentando sua rede de clientes e pretende aumentar a capacidade de sua infraestrutura. Ela busca implementar uma rede privativa de armazenamento voltada para conectar e manter disponíveis servidores e storages via LAN ou WAN dentro de um ambiente seguro, preferencialmente redundante e de alta performance. Essa rede privativa deve fazer uso do protocolo Fibre channel ou iSCSI apenas, e armazenar dados em nível de bloco, mesmo que haja um nível maior de complexidade.\nA rede implementada pela Cloud_tec é uma:",
+   "alternativas": {
+    "A": "SDS;",
+    "B": "NAS;",
+    "C": "SAN;",
+    "D": "DAS;",
+    "E": "LAN."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um hacker invadiu a rede interna da Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS) e executou um mapeamento na rede com o objetivo de buscar serviços acessíveis. O Departamento de Segurança verificou que, caso a DPE/RS tivesse um dispositivo que identificasse o padrão de comportamento do intruso, tal fato não teria ocorrido e uma ação de prevenção teria sido tomada rapidamente. A partir desse momento, foi implementado um Sistema de Detecção de Intruso (IDS) / Sistema de Prevenção de Intruso (IPS) na rede local.\nPara que a instalação seja concluída, um dos requisitos que devem ser atendidos pelo Departamento de Segurança é:",
+   "alternativas": {
+    "A": "executar rotineiramente o IPS com supervisão humana;",
+    "B": "ser tolerante a falhas no sentido de ser capaz de se recuperar de quedas e reinicializações de sistema;",
+    "C": "impor um sobrecusto computacional ao sistema no qual está executando;",
+    "D": "não permitir reconfiguração dinâmica, de forma que, caso seja invadido, seja necessário reiniciá-lo;",
+    "E": "após configurado, manter uma rotina de atualizações, de forma a se adaptar a mudanças no comportamento."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  }
+ ]
+}

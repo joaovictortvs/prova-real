@@ -16,18 +16,18 @@ Corpus [legal-nlp/oab-exams](https://github.com/legal-nlp/oab-exams), licença M
 
 Corrija qualquer campo em Administração, Editar questões. O que você reclassificar não é sobrescrito por novas importações automáticas.
 
-## Acervo adicional: cadernos da FGV
+## Cadernos da FGV
 
-3.530 questões de 80 provas de cargos de TI, de 40 concursos de 2021 a 2026. Além de Tecnologia da Informação (2.362), trazem Português (415), legislação, Raciocínio Lógico (125), Administração Pública e vários ramos do Direito.
+Foram extraídas 3.530 questões de 80 provas de cargos de TI, de 40 concursos de 2021 a 2026. Além de Tecnologia da Informação (2.362), trazem Português (415), legislação, Raciocínio Lógico (125), Administração Pública e vários ramos do Direito.
 
-Os cadernos e gabaritos oficiais em PDF estão reunidos no repositório público [barbaradasilvadapper/T1-PLN](https://github.com/barbaradasilvadapper/T1-PLN), que os baixou do PCI Concursos. Nem a FGV nem aquele repositório declaram licença aberta. Por isso o resultado **não é publicado aqui** (`data/extras/` está no `.gitignore`), só o processo que o gera:
+Os cadernos e gabaritos oficiais em PDF estão reunidos no repositório público [barbaradasilvadapper/T1-PLN](https://github.com/barbaradasilvadapper/T1-PLN), que os baixou do PCI Concursos. Nem a FGV nem aquele repositório declaram licença aberta. Em `data/fgv` estão 3.442 delas: 88 ficaram de fora por reproduzirem textos de outros autores. Para gerar de novo:
 
 ```bash
 pip install pymupdf                      # e o pacote poppler-utils
 git clone --depth 1 https://github.com/barbaradasilvadapper/T1-PLN.git
 python3 scripts/fgv/extrair.py "T1-PLN/parte 1/dados/pdfs" extraidas.json
 python3 scripts/fgv/conferir.py extraidas.json "T1-PLN/parte 1/corpus"
-mkdir -p data/extras && npx tsx scripts/fgv/montar.ts extraidas.json data/extras/fgv.json
+npx tsx scripts/fgv/montar.ts extraidas.json data/fgv --sem-textos-de-terceiros
 npm run db:semear
 ```
 
@@ -50,7 +50,7 @@ npm run db:semear
 
 Isto não é orientação jurídica. Há decisões que não reconhecem proteção autoral a questões de prova (TJSP, Apelação 1112376-68.2021.8.26.0100, por maioria), mas elas não obrigam outros juízes, e não encontramos autorização da FGV. O risco maior está em **notícias, poemas e trechos de livros** reproduzidos nas questões, cujos direitos são de outros autores.
 
-Para um site público e gratuito, gere o acervo com `montar.ts … --sem-textos-de-terceiros` ou, com as questões já importadas, use `npm run retirar -- --textos-de-terceiros "Cadernos oficiais da FGV"`. A seleção é automática (`src/lib/terceiros.ts`) e pode deixar passar casos, como citações curtas. Para um site pago ou com anúncios, consulte um advogado e peça autorização à banca.
+O acervo de `data/fgv` já vem sem esses textos. Se você importou a versão completa, use `npm run retirar -- --textos-de-terceiros "Cadernos oficiais da FGV"`. A seleção é automática (`src/lib/terceiros.ts`) e pode deixar passar casos, como citações curtas. Para um site pago ou com anúncios, consulte um advogado e peça autorização à banca.
 
 ## Como ampliar
 

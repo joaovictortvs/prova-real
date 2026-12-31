@@ -1,0 +1,923 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "ALEP 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Assembleia Legislativa do Estado do Paraná",
+   "sigla": "ALEP",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "PR",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "ALEP 2024 – Analista Legislativo - Desenvolvedor de Sistemas",
+  "cargo": "Analista Legislativo - Desenvolvedor de Sistemas",
+  "ano": 2024,
+  "dataAplicacao": "2024-04-07",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A citação da fala de uma atriz de teatro dizia o seguinte:\n\n“Não, sou projetada. A coxa é minha, o abdome também.\nInclusive o peito é meu, eu comprei ele (sic)”.\n\nSobre essa fala, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O emprego de “Não” ao início do texto mostra que a fala responde a uma pergunta que afirmava ser a atriz uma construção da cirurgia plástica.",
+    "B": "Ao dizer “A coxa é minha”, a atriz está querendo dizer que não houve modificações plásticas em sua coxa.",
+    "C": "Ao dizer que “o peito é meu”, a atriz mostra que tem preocupações estéticas em sua atividade.",
+    "D": "A fala da atriz mostra um erro na construção da frase “Eu comprei ele”, sendo a forma correta “eu lhe comprei”.",
+    "E": "O emprego do latinismo “sic” mostra que a frase foi modificada pelo jornalista para publicação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte texto do escritor Mário da Silva Brito:\n\n“Os judeus esperam, até hoje, pelo seu Messias, mas, no fundo, torcem para que ele não venha: temem que também ele os persiga”.\n\nAssinale a afirmativa inadequada em função da frase acima.",
+   "alternativas": {
+    "A": "A frase faz uma referência implícita a um fato religioso, o da espera de um Messias pelos judeus.",
+    "B": "O escritor indica a presença do antissemitismo em nossa sociedade moderna.",
+    "C": "O expressão “até hoje” mostra que o autor da frase considera o tempo de espera como demasiadamente longo.",
+    "D": "O segmento colocado após os dois pontos (:) traz a explicação de algo dito anteriormente.",
+    "E": "O emprego do possessivo “seu” na expressão “seu Messias”\nmostra as ligações afetivas em relação a esse Messias."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma escritora americana declarou o seguinte:\n\n“Durante toda a minha vida quis ser alguém. Descubro agora que deveria ter sido mais específica”.\n\nSobre essa frase, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Entre os dois períodos do texto há uma relação respectivamente de causa / consequência.",
+    "B": "A expressão “ser alguém” está empregada em lugar de, por exemplo, “casar e ter filhos”.",
+    "C": "A mais especificidade referida no texto se prende à expressão “ser alguém”.",
+    "D": "O advérbio “agora” marca uma mudança de tempo e não de opinião.",
+    "E": "A frase mostra que a enunciadora da frase obteve sucesso, mas que preferia uma vida mais simples."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que a modificação de uma oração reduzida para uma forma nominal tenha sido feita de forma inadequada.",
+   "alternativas": {
+    "A": "Ir para a cama cedo e levantar-se cedo torna um homem são, rico e sábio. / a ida para a cama cedo e o levantamento cedo.",
+    "B": "A função de todos os diretores executivos é destruir boas ideias. /a destruição de boas ideias.",
+    "C": "Mais vale agir sem arrependimento do que se arrepender de não ter feito nada. / a ação sem arrependimento.",
+    "D": "Economizei o dinheiro para pagar meu imposto de renda. / para pagamento de.",
+    "E": "Ninguém consegue promover uma pessoa feia, chata e pobre. / a promoção de uma pessoa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um pensador indiano declarou: “A vida é como um jogo de cartas. A mão que as distribuem representa determinismo. A forma como você as joga é o livre arbítrio”.\n\nSobre esse pensamento, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "A comparação inicial do texto é explicada de forma objetiva a seguir.",
+    "B": "Os termos “determinismo” e “livre arbítrio” aparecem como sinônimos no texto.",
+    "C": "As duas ocorrências do vocábulo “as” se referem a antecedentes diferentes.",
+    "D": "As ações dos dois últimos períodos se referem a diferentes agentes.",
+    "E": "O pensamento representa uma visão otimista da vida humana, já que dirigida pelo próprio homem."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O líder de um antigo partido político brasileiro declarou certa vez: “O meu partido não agirá como macaco em cristaleira, mas também não vai se acocorar”.\n\nSobre essa declaração, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A frase-resposta define claramente a posição de um partido político diante de um problema.",
+    "B": "“agir como macaco em cristaleira” e “acocorar-se” mostram duas posições opostas a serem tomadas pelo partido político em questão.",
+    "C": "O segmento “mas também” tem valor semântico de adição.",
+    "D": "As duas atitudes citadas são, respectivamente a de agitação e a de acomodação.",
+    "E": "Os dois segmentos oracionais se opõem com valor alternativo, como se fossem ligados por “ou”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que mostra uma estruturação diferente das demais, por não ser uma definição.",
+   "alternativas": {
+    "A": "Negócios são a minha forma de arte.",
+    "B": "A genialidade não é outra coisa senão uma grande aptidão para a paciência.",
+    "C": "A inteligência é feita por um terço de instinto, um terço de memória e o último terço de vontade.",
+    "D": "A genialidade é uma variedade da loucura.",
+    "E": "A liberdade é um conceito vago."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que não se apoia em um outro texto amplamente conhecido (intertextualidade).",
+   "alternativas": {
+    "A": "Não faça de seu cargo uma arma; a vítima pode ser você.",
+    "B": "Quem não deve não tem.",
+    "C": "Às vezes, a alegria do dono do circo é ver o palhaço pegar fogo.",
+    "D": "No Brasil, sucesso é ofensa pessoal.",
+    "E": "Quem espera, nunca alcança."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma escola de ensino médio oferece a seus estudantes cursos extras de francês, italiano e alemão. Os estudantes podem frequentar um ou mais desses cursos. Uma turma dessa escola tem 50 alunos no total. Todos os estudantes dessa turma frequentam pelo menos um dos três cursos extras de idiomas oferecidos pela escola, sendo que 30 frequentam o curso de francês, 20 frequentam italiano e 10 frequentam alemão. Sabe-se ainda que 10 frequentam simultaneamente francês e italiano, 8\nfrequentam simultaneamente francês e alemão e 6 frequentam simultaneamente italiano e alemão.\n\nAssinale a opção que indica o número de alunos da turma frequentam simultaneamente os três cursos de idiomas oferecidos pela escola.",
+   "alternativas": {
+    "A": "6",
+    "B": "10",
+    "C": "14",
+    "D": "34",
+    "E": "86"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Associação e verdades e mentiras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As grandes distancias entre objetos astronômicos (estrelas, planetas, etc.) são, em geral, expressas por meio da distância que a luz percorre em determinada unidade de tempo no vácuo. Por exemplo, um ano-luz é a distância que a luz percorre em um ano, um minuto-luz é a distância que a luz percorre em um minuto no vácuo.\n\nAssim expressamos a distância média entre a Terra e Sol, que é de, aproximadamente, 8,3 minutos-luz. Já a distância média entre a Terra e Lua é de, aproximadamente, 1,3 segundos-luz.\n\nConsiderando esses valores, assinale a o número que melhor aproxima a razão entre as distâncias entre a Terra e o Sol e entre a Terra e a Lua.",
+   "alternativas": {
+    "A": "6,38",
+    "B": "70,00",
+    "C": "100,79",
+    "D": "283,70",
+    "E": "383,07"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Associação e verdades e mentiras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Diego comprou uma televisão que estava anunciada por um valor de venda de R$2000,00. Negociando na loja, ele conseguiu um generoso desconto de 20% em relação ao valor anunciado de venda.\n\nAssinale a opção que indica a que porcentagem do valor pago por Diego corresponde o acréscimo que ele teria caso tivesse pagado o valor anunciado de venda.",
+   "alternativas": {
+    "A": "10%.",
+    "B": "16%.",
+    "C": "20%.",
+    "D": "25%.",
+    "E": "40%."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Razão, proporção e porcentagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma visita a um museu, o guia levou o grupo até uma sala com 6 portas. Na sala, todas as portas ficaram fechadas. Para a saída do grupo, o guia pretende abrir algumas das portas.\n\nSabendo que uma das portas não pode ser aberta, assinale a opção que indica o número de maneiras que se pode abrir esta sala.",
+   "alternativas": {
+    "A": "4.",
+    "B": "6.",
+    "C": "24.",
+    "D": "31.",
+    "E": "32."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Diagramas e quantificadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Marcela e Caio estão treinando para participar de uma meia maratona. Marcela consegue fazer um percurso próximo à sua casa em 45 minutos, a uma velocidade média de 20km/h.\n\nCaio faz o mesmo percurso em 1 hora e 15 minutos.\n\nAssinale a opção que indica a velocidade média de Caio nesse percurso.",
+   "alternativas": {
+    "A": "10km/h",
+    "B": "12km/h",
+    "C": "15km/h",
+    "D": "16km/h",
+    "E": "25km/h"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Mauro tem 23 balas. Ele come n balas e divide o restante igualmente entre seus três filhos, de modo que cada filho recebe um número inteiro de balas.\n\nAssinale o valor que n não pode assumir.",
+   "alternativas": {
+    "A": "2.",
+    "B": "5.",
+    "C": "9.",
+    "D": "11.",
+    "E": "14."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Associação e verdades e mentiras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um triângulo isósceles tem os vértices da base nos pontos de coordenadas (3,0) e (7,0) no plano cartesiano.\n\nSabendo-se que a medida da área do triângulo é de 20, determine as coordenadas de seu terceiro vértice.",
+   "alternativas": {
+    "A": "(5,10)",
+    "B": "(5,5)",
+    "C": "(7,3)",
+    "D": "(3,7)",
+    "E": "(10,5)"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Geometria e medidas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Regimento Interno da Assembleia Legislativa disciplina a forma como será apresentada e votada a emenda à Constituição Estadual.\n\nSobre o tema e de acordo com o referido regimento interno, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "A proposta será submetida a dois turnos de discussão e votação, com interstício de duas sessões e será aprovada a proposta, pelo processo nominal, que obtiver, em ambos os turnos, o voto favorável de 2/3 (dois terços) dos membros da Assembleia Legislativa.",
+    "B": "As propostas de emenda à Constituição do Estado poderão ser apresentadas por iniciativa parlamentar, desde que com o apoio de, no mínimo, 2/3 (dois terços) dos Parlamentares.",
+    "C": "As propostas de emenda à Constituição do Estado poderão ser apresentadas por iniciativa subscrita por, pelo menos, 1/3 (um terço) dos Presidentes das Câmaras Municipais do Estado, manifestando-se cada uma delas por 1/3 (um terço) de seus membros.",
+    "D": "Caso o parecer da Comissão de Constituição e Justiça seja pela inadmissibilidade da proposta, o autor da proposição poderá, no prazo de dez dias, contado da data da publicação da ata da sessão na qual o parecer foi aprovado, requerer a apreciação do parecer da Comissão de Constituição e Justiça em Plenário.",
+    "E": "A Comissão Especial, composta por três membros a serem indicados pelos líderes conforme quociente de representação, terá o prazo de 5 (cinco) dias da publicação da proposição para compor Comissão Especial e poderão ser apresentadas emendas à proposição no prazo de duas sessões ordinárias contado da instauração da Comissão Especial."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de ALEP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Comissão de Constituição e Justiça e de Cidadania é uma comissão permanente da atividade legislativa da Assembleia Legislativa do Estado do Paraná.\n\nSobre a referida Comissão e de acordo com o Regimento Interno da Assembleia Legislativa, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "À referida comissão cabe emitir parecer quanto à constitucionalidade, legalidade, juridicidade, adequação regimental e caráter estrutural das proposições; emitir parecer quanto à admissibilidade de propostas de emendas à Constituição; propor, mediante projeto de resolução, a suspensão, no todo ou em parte, de lei ou decreto municipal declarado inconstitucional pelo Tribunal de Justiça; julgar todos os tipos de licitações; autorizar despesas, bem como a assinatura de convênios e de contratos de prestação de serviços, podendo delegar tais atribuições e elaborar a proposta orçamentária da Assembleia e encaminhá-la ao Poder Executivo.",
+    "B": "À referida comissão cabe manifestar-se sobre a denúncia por crime de responsabilidade oferecida contra o Governador do Estado; o Vice-Governador do Estado; os Secretários de Estado; o Procurador-Geral de Justiça; o Procurador-Geral do Estado; e o Defensor-Geral da Defensoria Pública; decidir os pedidos de reconsideração apresentados contra suas decisões e dispor sobre criação, transformação ou extinção de serviços do Poder Legislativo, da sua administração indireta e fixação da respectiva remuneração, observados os parâmetros estabelecidos na Lei de Diretrizes Orçamentárias.",
+    "C": "À referida comissão cabe manifestar-se sobre a perda de mandato de Deputado nos termos deste Regimento;\nmanifestar-se sobre a autorização para instauração de processo de apuração de infração penal comum contra o Governador do Estado; manifestar-se quanto ao mérito de proposições que disponham sobre criação, incorporação, fusão e desmembramento de municípios; transferência temporária da sede do Governo; organização dos poderes do Estado, do Ministério Público e do Tribunal de Contas;\nintervenção nos municípios; organização e divisão judiciária;\nalterações de códigos; declaração de utilidade pública de entidades civis; concessão de títulos de cidadania e decidir os pedidos de reconsideração apresentados contra suas decisões.",
+    "D": "À referida comissão cabe manifestar-se sobre representações e recursos dos atos do Tribunal de Contas; opinar no julgamento das contas do Governador; auxiliar na tomada das contas do Governador quando não apresentadas dentro de sessenta dias após a abertura da sessão legislativa; fiscalizar as entidades da administração indireta; e apreciar, anualmente, as contas do Tribunal de Contas.",
+    "E": "À referida comissão cabe manifestar-se sobre proposição que tenha como objeto a criação, modificação, extinção ou regulamentação de direitos individuais e coletivos relativos à pessoa humana e à cidadania, especialmente os instituídos pelo art. 5º da Constituição Federal e referentes a quilombolas, indígenas, migrantes, refugiados, apátridas, ciganos, cidadãos em situação de risco, excluídos ou discriminados e proposições relativas ao resguardo, criação ou extinção de órgãos do Estado que atendam ou defendam os direitos humanos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de ALEP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As audiências públicas são reuniões realizadas pelas comissões com a participação de cidadãos, órgãos e entidades públicas ou civis para instruir a análise de alguma proposição em tramitação na Câmara ou para tratar de questão de interesse público relevante que esteja dentro dos temas reservados para a comissão.\n\nDiante do exposto e de acordo com o Regimento Interno da Assembleia Legislativa, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "Será permitida a inscrição de integrante de entidade civil interessada durante a audiência para usar a palavra, no número máximo de dez inscrições, tendo como prazo para formular seus questionamentos e ponderações vinte minutos e a população também poderá enviar questionamentos e posicionamentos por meio do site oficial da Assembleia Legislativa do Estado do Paraná, em local específico criado para cada audiência pública.",
+    "B": "Caso o expositor se desvie do assunto ou perturbe a ordem dos trabalhos, o Presidente da Comissão poderá adverti-lo, cassar-lhe a palavra ou determinar a sua retirada do recinto, e a parte convidada não poderá valer-se de assessores credenciados e os Deputados inscritos para interpelar o expositor poderão fazê-lo, pelo prazo de trinta minutos, tendo o interpelado igual dez minutos para responder, vedadas a réplica e a tréplica, não sendo permitido ao orador interpelar qualquer dos presentes.",
+    "C": "Caberá às Comissões Temporárias e Permanentes, observadas suas competências específicas, convocar audiências públicas com entidades da sociedade civil, sempre abertas à participação popular, para debater e instruir matéria legislativa em trâmite, bem como para tratar de assuntos de interesse público relevante, atinentes à sua área de atuação, mediante deliberação e autorização da maioria absoluta da mesa, proposta de qualquer membro ou a pedido de entidade interessada.",
+    "D": "Aprovada a realização de audiência pública, a Comissão selecionará para serem ouvidas as autoridades, as pessoas interessadas e os especialistas ligados às entidades participantes, cabendo ao Presidente da Assembleia Legislativa expedir os convites. Lavrar-se-á ata da audiência pública, arquivando-se, no âmbito da Comissão e da Assembleia, os pronunciamentos escritos e documentos que os acompanharem. Os documentos referidos serão disponibilizados mediante requerimento e autorização do Presidente da Assembleia Legislativa.",
+    "E": "Na hipótese de haver defensores e opositores relativamente à matéria objeto de exame, a Comissão procederá de forma que possibilite a apresentação das diversas correntes de opinião e o convidado deverá limitar-se ao tema ou questão em debate e disporá, para tanto, de vinte minutos, prorrogáveis a juízo da Comissão, não podendo ser aparteado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de ALEP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito por, no mínimo, 1% (um por cento) do eleitorado estadual, distribuído em pelo menos cinquenta municípios, com 1% (um por cento) de eleitores inscritos em cada um deles, obedecidas certas condições, com a exceção de",
+   "alternativas": {
+    "A": "a assinatura de cada eleitor deverá ser acompanhada de seu nome completo e legível, endereço e dados identificadores de seu título eleitoral e as listas de assinaturas serão organizadas por municípios e distritos administrativos ou judiciários, em formulários padronizados pela Mesa da Assembleia.",
+    "B": "o projeto será instruído com documento hábil do Tribunal Regional Eleitoral quanto ao contingente de eleitores alistados em cada território municipal, aceitando-se, para esse fim, os dados referentes ao ano anterior, se não disponíveis outros mais recentes e será lícito à entidade da sociedade civil patrocinar a apresentação de projetos de iniciativa popular, responsabilizando-se inclusive pela coleta de assinaturas.",
+    "C": "o projeto será protocolado e encaminhado ao Presidente da Assembleia, que verificará se foram cumpridas as exigências constitucionais para sua apresentação e o projeto de lei de iniciativa popular terá a mesma tramitação dos demais, integrando sua numeração geral.",
+    "D": "nas Comissões ou em Plenário, poderá usar da palavra para discutir o projeto de lei, pelo prazo de vinte minutos, o primeiro signatário, ou quem este tiver indicado quando da apresentação e cada projeto de lei deverá circunscrever-se a um mesmo assunto, podendo, caso contrário, ser desdobrado pela Comissão de Constituição e Justiça em proposições autônomas, para tramitação em separado.",
+    "E": "será rejeitado, liminarmente, projeto de lei de iniciativa popular por vícios de linguagem, lapsos ou imperfeições de técnica legislativa, não incumbindo à Comissão de Constituição e Justiça sanar os referidos vícios para sua tramitação e nos projetos de lei de iniciativa popular a Mesa designará Deputado, previamente indicado pelo Presidente da Assembleia Legislativa, para exercer os poderes e atribuições conferidos pelo Regimento ao autor da proposição."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de ALEP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Contas, integrado por sete conselheiros, tem sede na Capital do Estado, quadro próprio de pessoal e jurisdição em todo o território estadual, exercendo, no que couber, as atribuições previstas na Constituição do Estado do Paraná.\n\nDiante do exposto, de acordo com a Constituição do Estado do Paraná e da República e a jurisprudência do Supremo Tribunal Federal, é correto afirmar que",
+   "alternativas": {
+    "A": "qualquer cidadão, partido político, associação ou entidade sindical é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas do Estado e as decisões fazendárias de última instância, contrárias ao erário, serão apreciadas pelo Tribunal de Contas em grau de recurso.",
+    "B": "os conselheiros do Tribunal de Contas do Estado serão nomeados dentre brasileiros que tenham mais de vinte e cinco e menos de cinquenta e cinco anos de idade, idoneidade moral e reputação ilibada, notórios conhecimentos jurídicos, econômicos, financeiros, contábeis ou de administração pública e mais de cinco anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados.",
+    "C": "os conselheiros do Tribunal de Contas do Estado serão escolhidos dois pelo Governador do Estado, com a aprovação da Assembleia Legislativa, alternadamente, entre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo mesmo Tribunal, segundo os critérios de antiguidade e merecimento.",
+    "D": "os conselheiros do Tribunal de Contas do Estado serão escolhidos dois pelo Governador do Estado, alternadamente, entre auditores, membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo mesmo Tribunal, segundo os critérios de antiguidade e merecimento e livre escolha e cinco pela Assembleia Legislativa.",
+    "E": "os conselheiros do Tribunal de Contas do Estado serão escolhidos quatro pela Assembleia Legislativa e três pelo chefe do Poder Executivo estadual, com a aprovação da Assembleia Legislativa, cabendo ao Governador indicar um dentre auditores e outro dentre membros do Ministério Público, e um terceiro a sua livre escolha."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de ALEP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O exercício das atribuições da Procuradoria-Geral do Estado é privativo dos procuradores integrantes da carreira, que será organizada e regida por estatuto próprio, definido em lei, com observância dos artigos 39 e 132 da Constituição Federal de 1988.\n\nDiante do exposto, de acordo com a Constituição do Estado do Paraná e da República e a jurisprudência do Supremo Tribunal Federal, é correto afirmar que",
+   "alternativas": {
+    "A": "ofende a Constituição da República a previsão da Constituição do Estado do Paraná que não obriga que o Procurador-Geral do Estado, chefe da instituição, seja escolhido dentre os integrantes da carreira.",
+    "B": "ofende a Constituição da República a previsão da Constituição do Estado do Paraná que garante aos Procuradores do Estado a prerrogativa da inamovibilidade, na forma da lei.",
+    "C": "o ingresso na carreira de procurador far-se-á na classe inicial, mediante concurso público específico de provas e títulos, organizado e realizado pela Procuradoria-Geral do Estado e a estabilidade ocorrerá após dois anos de efetivo exercício, mediante avaliação de desempenho.",
+    "D": "ofende a Constituição a previsão da Constituição do estado que veda aos procuradores do Estado a percepção de honorários decorrentes da sucumbência.",
+    "E": "ofende a Constituição da República o dispositivo que veda aos procuradores do Estado o exercício da advocacia fora das funções institucionais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de ALEP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a Constituição do Estado do Paraná, quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo estadual, citará previamente o Procurador-Geral do Estado e o Procurador-Geral da Assembleia Legislativa, que defenderão o ato ou texto impugnado, ou, no caso de norma legal ou ato normativo municipal, o Prefeito e o Presidente da Câmara, para a mesma finalidade.\n\nSobre a ação direta de inconstitucionalidade em face da Constituição do Estado do Paraná, é correto afirmar que",
+   "alternativas": {
+    "A": "é parte legítima para propor a ação direta de inconstitucionalidade de lei ou ato normativo estadual ou municipal, em face da Constituição do Estado do Paraná, o Defensor Público Geral do Estado do Paraná.",
+    "B": "somente pelo voto da maioria absoluta dos seus membros ou dos membros do órgão especial, poderá o Tribunal de Justiça declarar a inconstitucionalidade de lei ou ato normativo do Poder Público e o Procurador-Geral de Justiça será sempre ouvido nas ações de inconstitucionalidade, mesmo quando não for o autor da ação.",
+    "C": "poderá ser reconhecida a inconstitucionalidade por omissão de medida para tornar efetiva norma desta Constituição, a decisão será comunicada ao poder competente para adoção das providências necessárias à prática do ato ou início do processo legislativo, e, em se tratando de órgão administrativo, para emiti-lo em 90 (noventa) dias, sob pena de responsabilidade.",
+    "D": "é parte legítima para propor a ação direta de inconstitucionalidade de lei ou ato normativo estadual ou municipal, em face da Constituição do Estado do Paraná, o Prefeito de município localizado no Estado do Paraná.",
+    "E": "foi declarado inconstitucional pelo Supremo Tribunal Federal o dispositivo previsto na Constituição do Estado do Paraná que exclui o Governador e o Presidente da Assembleia Legislativa da citação prévia para defender o ato normativo quando este for estadual."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de ALEP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Art. 165 da Constituição do Estado do Paraná prevê que o Estado, em ação conjunta e integrada com a União, Municípios e a sociedade, tem o dever de assegurar os direitos relativos à saúde, à alimentação, à educação, ao lazer, à profissionalização, à capacitação para o trabalho, à cultura e de cuidar da proteção especial da família, da mulher, da criança, do adolescente, do idoso e do índio.\n\nDiante do exposto e de acordo com a Constituição do Estado do Paraná é correto afirmar que",
+   "alternativas": {
+    "A": "o Estado aplicará, anualmente, 10% (dez por cento), no mínimo, e os Municípios aplicarão, anualmente, 15% (quinze por cento), no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino público.",
+    "B": "o ensino da língua alemã constituirá disciplina de oferta obrigatória na matriz curricular do Ensino Fundamental II e do Ensino Médio, em horários e locais definidos pelos sistemas de ensino, com implementação gradativa até o ano de 2026 e carga horária mínima de duas horas/aula semanais, constituindo-se em disciplina de caráter optativo aos estudantes.",
+    "C": "o Estado e os Municípios dotarão os serviços de saúde de meios adequados ao atendimento à saúde, garantindo, na forma regulamentada por Lei Complementar, exames periódicos gratuitos para os domiciliados no Estado, objetivando prevenção do câncer e do diabetes, garantindo aos portadores o fornecimento de medicamentos e insumos destinados ao tratamento e controle destas doenças e exames semestrais aos alunos da rede pública de ensino objetivando prevenção do câncer e do diabetes, além de campanhas educativa.",
+    "D": "o Estado destinará, deduzidos os prêmios e as despesas operacionais, setenta por cento do produto da arrecadação de concursos de prognósticos de números aos Municípios, para programas de assistência social e de apoio ao esporte amador.",
+    "E": "o Estado manterá o Fundo Estadual de Saúde, a ser criado na forma da lei, financiado com recursos dos orçamentos da seguridade social, da União, do Estado e dos Municípios, além de outras fontes, e é autorizada a destinação de recursos públicos para auxílio ou subvenções a instituições privadas com fins lucrativos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de ALEP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A hidrovia Paraná-Tietê consiste em uma das principais vias hidroviárias em funcionamento no país, pois é uma importante via para o escoamento da produção agrícola do país.\n\nSobre o modal de transporte apresentado no texto, analise as afirmativas a seguir.\n\nI Situada entre as Regiões Sul, Sudeste e Centro-Oeste, permite a navegação e, consequentemente, o transporte de cargas e passageiros ao longo das HN-900 Rio Paraná e HN-913 Rio Tietê, tendo um sistema de eclusas viabilizando a passagem pelos desníveis das muitas represas existentes nas duas hidrovias.\nII É denominada de hidrovia ao Mercosul, um dos mais modernos e bem estruturados sistemas hidroviários do país, constituindo uma via de mão dupla entre Brasil e Uruguai, interligando o lago de Itaipu, as lagoas Mirim e a Lagoa dos Patos, sendo um eixo de fundamental importância para o intercâmbio comercial entre os países. Possibilita oportunidades turísticas, facilitando o acesso de turistas do Uruguai e Argentina à Foz do Iguaçu.\nIII Integra sistema de transporte multimodal do Corredor Sudeste de Logística, com 12 terminais portuários, distribuídos em uma área de 76 milhões de hectares, e sua entrada em operação impulsionou a implantação de polos industriais, polos turísticos e polos de distribuição, onde é gerada quase a metade do PIB brasileiro, conectando também os principais centros do Mercosul.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Historicamente, o Paraná foi constituído por três formações regionais: o “Paraná Tradicional”, que surgiu ainda no século XVII\ncom a extração do ouro de aluvião e seguiu pelo século XVIII com a organização da sociedade dos Campos Gerais, calcada na grande propriedade rural de criação e comercialização de gado muar e vacum, destaque para as cidades de Curitiba e Paranaguá; o “Paraná Paulista”, estruturado no norte do Estado como uma frente de expansão da lavoura cafeeira de São Paulo, destaque para as cidades de Londrina e Maringá; e, por fim, o “Paraná Gaúcho”, organizado no sudoeste e oeste do Estado, impulsionado pela criação de suínos e pela lavoura cerealífera, com fortes vínculos culturais com o Rio Grande do Sul, destaque para as cidades de Cascavel e Pato Branco; as duas últimas formações regionais foram devidas às políticas de colonização encetadas a partir da primeira metade do século XX.\n\nSêga, R.A. Tempos Belicosos: a Revolução Federalista no Paraná. Curitiba: Instituto Memória, 2008.\n\nSobre a formação econômica do território apresentado no texto, julgue os itens a seguir.\n\nI A formação histórica da sociedade camponesa dos Campos Gerais, ou do “Paraná Tradicional”, foi baseada na ocupação das terras feita “pelos ricos e poderosos de São Paulo, Santos e Paranaguá, não como um meio para transladar-se uma sociedade inteira, mas como um negócio a ser explorado comercialmente, tendo em vista o abastecimento de São Paulo e, principalmente, das regiões mineradoras no século XVIII.\nII No decurso da primeira metade do século XIX, a rede de convivência criada no Paraná Tradicional tinha se estabelecido nos moldes de uma “sociedade camponesa”, cujas características mais marcantes são: a família como unidade social essencialmente importante; status social baixo; interdependência econômica em grau variável, com centros urbanos; cultura simples; apego à terra, à comunidade local e à tradição.\nIII A atividade de compra e venda de muares e bovinos alavancou a economia da sociedade camponesa dos Campos Gerais, possibilitando as fazendas das famílias-troncos tradicionais garantirem o sustento e o enriquecimento, evitando o êxodo rural até meados do século XX, e resistindo aos efeitos das Estadas de Ferro, mantendo as atividades tropeiristas.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "II, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "História, Geografia e Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa deseja construir uma aplicação para usuários de impressão 3D, como venda de impressoras e filamentos. A interface com o usuário precisa permitir que ele navegue entre diferentes produtos.\n\nAssinale a opção que descreve corretamente a aplicação de metodologias de engenharia de software no desenvolvimento deste projeto.",
+   "alternativas": {
+    "A": "A aplicação de metodologias ágeis por meio de pontos de função por meio de FDD (Feature Driven Development). A codificação deve utilizar TDD (Test Driven Development).",
+    "B": "O modelo FDD, proporcionará estimativas precisas, enquanto a aplicação de TDD reduzirá custos significativamente.",
+    "C": "Utilizando Scrum e Pontos de Função o desenvolvimento ágil será eficiente e o uso de TDD, junto com a implementação de SOA, simplificará a integração com serviços externos, otimizando o projeto.",
+    "D": "A integração de Kanbam e Pontos de Função é um ponto chave para aplicação da metodologia ágil.",
+    "E": "Implementar Scrum e TDD resultará em uma metodologia ágil robusta, permitindo estimativas precisas e desenvolvimento eficiente, enquanto a integração de SOA otimizará o acesso a serviços externos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa deseja lançar uma primeira versão de um aplicativo de vendas de produtos não muito comuns e, portanto, precisa saber qual será a melhor forma de aceitação dos usuários.\n\nNeste cenário, assinale a opção que indica o padrão arquitetural e metodologias corretas a serem aplicadas no desenvolvimento deste sistema.",
+   "alternativas": {
+    "A": "A arquitetura baseada em Peer-to-Peer, pois facilita o gerenciamento de mudanças e torna o controle de versão mais intuitivo, reduzindo a necessidade de ferramentas especializadas.",
+    "B": "Uma arquitetura de 3 camadas com padrão arquitetural Modelo-Visão-Controlador (MVC), facilitando o gerenciamento de mudanças e dependências. Contudo, não impactando diretamente o controle de versão, nem a integração contínua.",
+    "C": "O padrão MVC não pode ser aplicado nesse caso, ao invés disso, usar a arquitetura de camadas irá facilitar o controle de versão.",
+    "D": "Optar pela arquitetura baseada em componentes com padrão MVC, já que simplifica o gerenciamento de mudanças e torna o controle de versão desnecessário, devido à independência dos componentes.",
+    "E": "A adoção do padrão de arquitetura Monolítica utilizando padrões Factory, já que concentra todos os componentes em um único módulo, simplificando o gerenciamento de mudanças."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Queremos construir uma aplicação WEB em JAVA em três camadas.\n\nSobre a utilização do padrão de projeto MVC nesta aplicação, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A primeira camada, ou camada de apresentação, e a segunda camada, ou camada de negócios, ambas implementam uma versão do MVC.",
+    "B": "A camada de apresentação corresponde a View do MVC além de implementar as classes do Model.",
+    "C": "A camada de apresentação corresponde a View do padrão MVC, o Controler é implementado na segunda camada utilizando o Model que é implementado na terceira camada.",
+    "D": "A primeira camada corresponde a View do padrão MVC e a terceira camada implementa o Controler e o Model do padrão MVC.",
+    "E": "A camada de apresentação corresponde ao frontend e o backend coresponde unicamente a View e o Controler do padrão MVC."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Javascript a seguir.\n   <!DOCTYPE html>\n   <html>\n   <body>\n   <p id=\"demo\"></p>\n   <script>\n   let text = '{\"Funcionarios\":[' +\n   '{\"Nome\":\"J.\",\"Sobrenome\":\"Junior\" },' +\n   '{\"Nome\":\"A.\",\"Sobrenome\":\"Filho\" },' +\n   '{\"Nome\":\"P.\",\"Sobrenome\":\"Neto\" },'+\n   '{\"Nome\":\"L.\",\"Sobrenome\":\"Bisneto\" },'+\n   '{\"Nome\":\"P.\",\"Sobrenome\":\"Filha\" }]}';\n   const obj = JSON.parse(text);\n   document.getElementById(\"demo\").innerHTML =\n   obj.Funcionarios[2].Nome+\"\n   \"+obj.Funcionarios[2].Sobrenome;\n   </script>\n   </body>\n   </html>\nO resultado exibido ao rodar esse código será",
+   "alternativas": {
+    "A": "A. Filho",
+    "B": "P. Filha",
+    "C": "L. Bisneto",
+    "D": "P. Neto",
+    "E": "J. Junior"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre a biblioteca de Javascript React, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "React permite que a interface do usuário seja construída por meio de componentes reutilizáveis",
+    "B": "React manipula os objetos DOM reais do navegador diretamente, melhorando o desempenho das atualizações na interface do usuário.",
+    "C": "React Props são como argumentos de função em JavaScript e atributos em HTML",
+    "D": "JSX facilita a escrita e a adição de HTML no React",
+    "E": "o React renderiza HTML para a página da web usando uma função chamada createRoot() e seu método render()"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pensando em uma implementação comum da API REST, assinale a opção que indica o principal princípio associado ao seu estilo arquitetural.",
+   "alternativas": {
+    "A": "Comunicação bidirecional entre clientes e servidores.",
+    "B": "Transferência de representações de recursos por meio de operações padrão (como GET, POST, PUT e DELETE).",
+    "C": "Transferência direta somente de objetos Javascript entre clientes e servidores.",
+    "D": "Utilização de mensagens SOAP para comunicação entre sistemas.",
+    "E": "Utilização de um modelo de solicitação com estado."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Box Model CSS é essencialmente uma caixa que envolve cada elemento HTML.\n\nEle é formado por",
+   "alternativas": {
+    "A": "height, width, border e padding.",
+    "B": "width, border, padding e margin.",
+    "C": "content, padding, borders e margins.",
+    "D": "height, border, content e margin.",
+    "E": "height, width, border e content."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do framework Bootstrap, assinale a opção que indica a principal finalidade da classe d-none.",
+   "alternativas": {
+    "A": "A classe d-none é usada para criar um contêiner responsivo que oculta seu conteúdo em dispositivos móveis, garantindo uma experiência otimizada para telas menores.",
+    "B": "A classe d-none é usada para ocultar elementos em todas as resoluções de tela, independentemente do tamanho.",
+    "C": "A classe d-none é utilizada para tornar um elemento visível somente em dispositivos de resolução média, excluindo telas pequenas e grandes.",
+    "D": "A classe d-none é utilizada para tornar um elemento visível somente em dispositivos de resolução grande.",
+    "E": "A classe d-none é projetada para criar um contêiner responsivo que exibe seu conteúdo somente em dispositivos móveis, tornando-o invisível em telas maiores."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto da Engenharia de Software, os testes de software desempenham um papel consideravelmente importante no âmbito do processo de desenvolvimento.\n\nNesse contexto, os testes de unidade caracterizam-se por",
+   "alternativas": {
+    "A": "dependerem do sucesso do teste de integração descendente (top-down).",
+    "B": "representarem validações em componentes que representam programas independentes.",
+    "C": "serem responsáveis pela verificação na menor unidade do componente ou módulo de software.",
+    "D": "substituírem paulatinamente a abordagem de teste por fumaça na verificação do software.",
+    "E": "utilizarem como metodologia de base a abordagem de testes de regressão."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma das ferramentas mais importantes no processo de desenvolvimento de software é o repositório de gestão de configuração de software utilizado. Ele oferece um conjunto de estruturas e mecanismos que auxiliam a equipe de desenvolvimento a gerenciar as modificações experimentadas por um software.\n\nEm termos de características, em um repositório de gestão de configuração é fundamental",
+   "alternativas": {
+    "A": "acompanhar e manter as dependências entre os elementos de dados sob sua guarda.",
+    "B": "compatibilizar as estruturas de padrões de projetos GoF e GRASP ao longo do desenvolvimento do software.",
+    "C": "demandar um sistema de banco de dados externo para salvar documentos relacionados ao software.",
+    "D": "implantar métodos ágeis de levantamento de requisitos, como o QFD (Quality Function Deployement).",
+    "E": "reprogramar o software baseado no histórico de mudanças a partir da última versão salva."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A existência de diferentes modelos de processos de software busca organizar e dar método à atividade de construção de um software. A complexidade de um software é dependente de diversos fatores. Entretanto, requisitos de software são dinâmicos – demandando, por conseguinte, que suas mudanças se reflitam de alguma forma ao longo do processo de desenvolvimento. Diferentes abordagens propostas na literatura procuram combinar a necessidade de organização do processo em si e a absorção dessas adaptações referentes aos requisitos.\n\nAssinale a que indica um modelo de processo de desenvolvimento classificado como especializado.",
+   "alternativas": {
+    "A": "Concorrente.",
+    "B": "Espiral.",
+    "C": "Métodos formais.",
+    "D": "Modelo V.",
+    "E": "Prototipação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código, escrito na linguagem R, a seguir.\n         a.x <- c(1,2,5:8)\n         b.x <- as.matrix(a.x)\n         (dim(b.x))\n         is.matrix(b.x)\nA saída por ele produzida será",
+   "alternativas": {
+    "A": "[1] 3 1\n   [1] TRUE",
+    "B": "[1] 3 1\n   [1] FALSE",
+    "C": "[1] 4 1\n   [1] FALSE",
+    "D": "[1] 6 1\n   [1] TRUE",
+    "E": "[1] 6 1\n   [1] FALSE"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com a utilização de uma abordagem de desenvolvimento que utilize Sistemas Gerenciadores de Bancos de Dados (SGBDs), é possível alterar as estruturas de arquivos sem que haja necessariamente a modificação dos programas de aplicação que as utilizam.\n\nAssinale a opção que indica a propriedade que implementa, no âmbito de Sistemas de Bancos de Dados, tal possibilidade.",
+   "alternativas": {
+    "A": "Controle de concorrência.",
+    "B": "Controle de redundância.",
+    "C": "Independência de dados.",
+    "D": "Oferta de múltiplas interfaces.",
+    "E": "Recuperação de falhas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de processamento de transações em sistemas de bancos de dados relacionais, definimos uma escala (ou schedule) concorrente a uma execução intercalada das operações (ou instruções) das transações envolvidas na escala.\n\nDa mesma maneira, uma execução serial é aquela na qual todas as operações de uma transação são realizadas, sem alternância com operações de outras transações. O processo se repete até que todas as transações da escala tenham sido completadas.\n\nAinda, uma escala é dita serializável se o resultado de sua execução produz o mesmo resultado de alguma execução serial (execução na qual todas as operações de uma transação são realizadas) das transações envolvidas.\n\nDados os conceitos anteriormente apresentados, e considerando-se as propriedades ACID de transações, assinale a opção indica a propriedade ACID que guarda relação direta com o conceito de escalas concorrentes serializáveis.",
+   "alternativas": {
+    "A": "Atomicidade.",
+    "B": "Consistência.",
+    "C": "Corretude.",
+    "D": "Durabilidade.",
+    "E": "Isolamento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Aplicações possuem diferentes demandas por armazenamento de dados. Dependendo do tipo de necessidade, há a disponibilidade de classes distintas de sistemas gerenciadores de bancos de dados, cada qual oferecendo características que se adequem melhor às diversas demandas.\n\nAssinale a opção que indica a classe de sistema gerenciador de banco de dados que oferece a possibilidade de processamento HTAP (Hybrid Transaction and Analytics Processing) sobre um mesmo conjunto de dados.",
+   "alternativas": {
+    "A": "Hierárquico.",
+    "B": "NewSQL.",
+    "C": "NoSQL.",
+    "D": "Polystores.",
+    "E": "Rede."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O processo de integração de dados demanda um conjunto de ações envolvendo tarefas no contexto do que usualmente se chama “limpeza de dados” (ou data cleansing). E um dos desafios enfrentados nesse processo é a forma pela qual serão tratados os dados ausentes.\n\nA ausência de um dado atende a um mecanismo específico. O mecanismo conhecido como MAR (Missing at Random) é aquele no qual a ausência",
+   "alternativas": {
+    "A": "causa a remoção de linhas completas de dados que apresentam qualquer coluna com dado ausente.",
+    "B": "elimina os registros de dados segundo algum critério, como sua matriz de correlação.",
+    "C": "está relacionada aos dados observados na coluna do conjunto de dados na qual a ausência ocorre.",
+    "D": "está relacionada aos demais dados das demais colunas do conjunto de dados, que não a coluna sendo observada.",
+    "E": "não tem relação alguma com os dados do conjunto de dados, acontecendo de forma aleatória."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O processo de tomada de decisão conta com ferramentas computacionais que otimizam e auxiliam gestores em diferentes níveis de atuação organizacional. No que se refere ao suporte de dados, os armazéns de dados (ou alternativa para o armazenamento de dados por conta de suas características estruturais.\n\nAssinale a opção apresenta uma característica que diferencia um data warehouse OLTP.",
+   "alternativas": {
+    "A": "Dimensões e níveis de agregação ilimitados.",
+    "B": "Operações restritas em dimensões.",
+    "C": "Tratamento estático da matriz esparsa.",
+    "D": "Visão conceitual unidimensional.",
+    "E": "Volatilidade dos dados armazenados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os sistemas OLAP, com vistas a auxiliar o processo de tomada de decisão, geralmente oferecem um conjunto de operações pré-programadas.\n\nA operação que consiste em níveis cada vez maiores de detalhamento na análise de uma determinada dimensão é conhecida como",
+   "alternativas": {
+    "A": "drill-down.",
+    "B": "pivoting.",
+    "C": "rolap.",
+    "D": "slice e dice.",
+    "E": "SMP."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte trecho de código, desenvolvido utilizando-se a linguagem de programação Python:\n            l = [1,'oi',2.5]\n            l *= 4\n            print(l, 4 in l, 'oi' in l)\nAssinale a opção que indica a saída impressa pela função print().",
+   "alternativas": {
+    "A": "[1, 'oi', 2.5, 1, 'oi', 2.5, 1, 'oi', 2.5, 1, 'oi', 2.5] False True",
+    "B": "[4, 'oioioioi', 10.0] True False",
+    "C": "[1, 'oi', 2.5] False True",
+    "D": "[4, ' oioioioi', 10.0, 4, 'oioioioi', 10.0, 4, ' oioioioi', 10.0, 4, ' oioioioi', 10.0] True False",
+    "E": "[4, ' oi', 10.0, 4, 'oioi', 10.0, 4, 'oioioi', 10.0, 4, 'oioioioi', 10.0] True True"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Seja o seguinte código escrito em linguagem C:\n   #include <stdio.h>\n   int main()\n   {\n   int i;\n   for (i=0; i<5; i++) printf(\"%u\\n\",++i<<2);\n   return 0;\n   }\nAssinale a opção que indica o que será impresso no console padrão de saída pelo programa.",
+   "alternativas": {
+    "A": "0 0 1",
+    "B": "0 1 2 3 4",
+    "C": "0 4 8 12 16",
+    "D": "0 8 16",
+    "E": "4 12 20"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": "Considere o esquema relacional a seguir, implementado em SQL.\n      create table recurso\n      (\n      id integer primary key,\n      nome varchar(20) not null,\n      valor real\n      );\n      create table projeto\n      (\n      id integer primary key,\n      nome varchar(20) not null,\n      verba real\n      );\n      create table alocacao\n      (\n      id_recurso integer,\n      id_projeto integer,\n      primary key(id_recurso,id_projeto),\n      foreign key(id_recurso) references recurso,\n      foreign key(id_projeto) references projeto\n      );",
+   "enunciado": "A saída gerada pela consulta:\nselect r.nome from recurso r left join alocacao a on a.id_recurso=r.id where a.id_projeto is null\napresenta o nome dos recursos",
+   "alternativas": {
+    "A": "alocados a nenhum projeto.",
+    "B": "designados a projetos com verba alocada.",
+    "C": "distribuídos à esquerda de projetos.",
+    "D": "reservados a projetos com identificação nula.",
+    "E": "vinculados a projetos sem nomes cadastrados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": "Considere o esquema relacional a seguir, implementado em SQL.\n      create table recurso\n      (\n      id integer primary key,\n      nome varchar(20) not null,\n      valor real\n      );\n      create table projeto\n      (\n      id integer primary key,\n      nome varchar(20) not null,\n      verba real\n      );\n      create table alocacao\n      (\n      id_recurso integer,\n      id_projeto integer,\n      primary key(id_recurso,id_projeto),\n      foreign key(id_recurso) references recurso,\n      foreign key(id_projeto) references projeto\n      );",
+   "enunciado": "Considere o esquema de banco de dados relacional a seguir:\nLOCALIDADE ( id_loc <PK>, nome_localidade, cidade, estado )\nCOORDENADOR ( id_coord <PK>, nome_coord, id_loc <FK> )\nRestrições de integridade:\nTabela LOCALIDADE: id_loc é chave primária; nome_localidade\n‘SC’ ou ‘RS’}.\nTabela COORDENADOR: id_coord é chave primária; nome_coord\nreferencia LOCALIDADE(id_loc).\nA equipe que administra o banco de dados em tela decidiu convertê-lo de uma versão centralizada para uma distribuída. Para isso, decidiu que a divisão dos dados será guiada pelo critério do estado ao qual a localidade pertence. Ou seja, após distribuir os registros de localidade por fragmentos, os dados da tabela COORDENADOR serão distribuídos em função do critério de localidade apresentado.\n\nNo que concerne à divisão a ser realizada na tabela COORDENADOR, a fragmentação de suas tuplas (linhas) dever ser classificada como",
+   "alternativas": {
+    "A": "híbrida.",
+    "B": "horizontal derivada.",
+    "C": "horizontal primária.",
+    "D": "vertical.",
+    "E": "replicação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Modelagem e normalização",
+   "classificacao": "automatica"
+  }
+ ]
+}

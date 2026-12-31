@@ -1,0 +1,1455 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TCE-PE 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Contas do Estado de Pernambuco",
+   "sigla": "TCE-PE",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "PE",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TCE-PE 2025 – Analista de Controle Externo – Tecnologia da Informação",
+  "cargo": "Analista de Controle Externo – Tecnologia da Informação",
+  "ano": 2025,
+  "dataAplicacao": "2025-09-07",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em todas as frases a seguir, há o uso de pronomes pessoais oblíquos.\n\nAssinale a opção em que a inclusão de uma nova palavra alterou incorretamente a posição desse pronome.",
+   "alternativas": {
+    "A": "Falou-se em muitas demissões na indústria. / Sempre se falou em muitas demissões na indústria.",
+    "B": "Trabalha-se muito por lá. / Dizem que se trabalha muito por lá.",
+    "C": "Deram-me a notícia. / Assim que cheguei me deram a notícia.",
+    "D": "Respeitá-los é o nosso dever. / Os respeitar, acima de tudo, é o nosso dever.",
+    "E": "Chamaram-nos às pressas. / Nunca os chamaram às pressas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Pronomes e coesão",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que houve troca indevida entre os pronomes O/LHE.",
+   "alternativas": {
+    "A": "Um aluno passou mal na escola e ninguém foi buscá-lo.",
+    "B": "O trabalho do empregado era intenso, deixando-o cansado.",
+    "C": "A mãe reclamou que dois dos filhos não lhe obedeceram.",
+    "D": "O presidente do clube reclamou, pois o resultado do time na competição não o agradou.",
+    "E": "O professor mudou de escola e muitos dos estudantes o seguiram."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Pronomes e coesão",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em todas as opções a seguir há duas orações separadas por pontuação.\n\nSubordinando a segunda à primeira, a única forma adequada é:",
+   "alternativas": {
+    "A": "O ministro é grande amigo do presidente. O presidente simpatiza com seu trabalho. / O ministro, com cujo trabalho o presidente simpatiza, é grande amigo dele.",
+    "B": "Visitou-me ontem o pintor. O jornal fez alusão a seus quadros.\n/ Visitou-me ontem o pintor a que o jornal fez alusão a seus quadros.",
+    "C": "Esta é uma ideia. Tenho muita fé em sua força. / Este é uma ideia em cuja fé tenho muita força.",
+    "D": "A academia foi fechada. Descobriram-se muitos problemas com os aparelhos. / A academia foi fechada porque descobriram-se muitos problemas com os aparelhos.",
+    "E": "Esse sujeito é muito inteligente. Vamos necessitar de seu auxílio. / Esse sujeito, com cujo auxílio vamos necessitar, é muito inteligente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Sintaxe da oração e do período",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Por vezes, o deslocamento de palavras ou expressões pode resultar em alteração de sentido. Entretanto, em outras, a variação sintática não carrega mudança semântica.\n\nA opção em que as duas frases mostram o mesmo significado é:",
+   "alternativas": {
+    "A": "Ela não prometeu vir à festa / Ela prometeu não vir à festa.",
+    "B": "Até o técnico admitiu que o jogo não seria fácil / O técnico até admitiu que o jogo não seria fácil.",
+    "C": "O presidente falou finalmente que a lei vai ser alterada / O presidente falou que a lei finalmente vai ser alterada.",
+    "D": "Apenas o chefe deixou de vir à reunião / O chefe deixou apenas de vir à reunião.",
+    "E": "Um dia devemos começar a trabalhar / Devemos começar a trabalhar um dia."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma amostra atual de 40 idades resulta numa média de 32 anos, numa mediana de 39 anos e num desvio padrão de 4 anos.\n\nDaqui a 8 anos, os novos valores da média, da mediana e do desvio padrão das idades desse mesmo grupo de pessoas serão, respectivamente, iguais a:",
+   "alternativas": {
+    "A": "48, 47 e 16.",
+    "B": "46, 48 e 16.",
+    "C": "48, 47 e 4.",
+    "D": "48, 47 e 12.",
+    "E": "46, 46 e 20."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Estatística",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De um grupo de 8 investidores, 5 investem em criptomoedas e 3\nnão investem nessa modalidade.\n\nSe quatro pessoas desse grupo forem selecionadas ao acaso, sem reposição, a probabilidade de que, das quatro, três invistam em criptomoedas é aproximadamente igual a:",
+   "alternativas": {
+    "A": "13%.",
+    "B": "17%.",
+    "C": "23%.",
+    "D": "29%.",
+    "E": "35%."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Estatística",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Nova Gestão Pública (New Public Management – NPM) foi implementada no Brasil a partir da década de 1990, com forte inspiração em modelos do setor privado e em valores gerencialistas. No entanto, sua aplicação no contexto brasileiro enfrentou limitações importantes.\n\nUm dos principais fatores que dificultaram a adoção plena da NPM\nno Brasil foi:",
+   "alternativas": {
+    "A": "a inexistência de pressões externas por reformas gerenciais.",
+    "B": "a acentuada autonomia dos servidores públicos na definição de estratégias gerenciais.",
+    "C": "o fato de o setor público brasileiro já ser difusamente orientado por metas e resultados.",
+    "D": "a compatibilidade entre os valores da NPM e os princípios da administração pública tradicional brasileira.",
+    "E": "a resistência cultural e organizacional associada ao personalismo, ao clientelismo e à centralização burocrática."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Modelos de administração pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No âmbito da administração pública federal, o planejamento governamental é disciplinado por três instrumentos principais: o Plano Plurianual (PPA), a Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA). Esses instrumentos integram o ciclo orçamentário e apresentam diferentes funções no processo de formulação, execução e avaliação das políticas públicas.\n\nCom base nas orientações do Ministério do Planejamento e Orçamento, assinale a afirmativa que apresenta uma definição correta de um elemento da dimensão estratégica do PPA.",
+   "alternativas": {
+    "A": "Diretrizes Estratégicas indicam os programas prioritários a serem financiados anualmente pela LOA.",
+    "B": "Objetivos Estratégicos são definidos como os indicadores de impacto das políticas públicas adotadas no quadriênio.",
+    "C": "Visão de Futuro corresponde a um conjunto de metas quantitativas e mensuráveis para os próximos quatro anos.",
+    "D": "Indicadores-Chave Nacionais permitem acompanhar o desempenho das estratégias adotadas no Plano Plurianual.",
+    "E": "Eixos Estratégicos representam o conjunto de políticas públicas setoriais a serem executadas diretamente pelas unidades orçamentárias."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Orçamento público",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O cubo da democracia propõe uma análise tridimensional dos processos participativos, considerando variáveis que afetam o grau de democratização de uma prática participativa.\n\nCom base nesse modelo, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A acessibilidade está relacionada a quem pode participar dos processos participativos.",
+    "B": "A acessibilidade se refere ao nível de transparência das decisões tomadas por autoridades públicas.",
+    "C": "O tipo de interação refere-se à força do vínculo entre o processo deliberativo e as decisões finais adotadas.",
+    "D": "O grau de influência mede o número de participantes que conseguem votar diretamente em processos participativos.",
+    "E": "O tipo de interação avalia o tempo de duração dos fóruns deliberativos, sendo determinante para o grau de inclusão social."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Pública",
+   "assunto": "Planejamento, gestão e qualidade",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando as disposições do Regimento Interno do TCE-PE acerca de sua estrutura organizacional, relacione os órgãos desse Tribunal à respectiva classificação regimental:\n\n1. Órgão de Competência Originária\n2. Órgãos Especiais\n3. Órgão de Gestão\n( ) Gabinete da Presidência\n( ) Auditoria Geral\n( ) Ministério Público de Contas\n\nAssinale a opção que indica a relação correta na ordem apresentada:",
+   "alternativas": {
+    "A": "1 – 2 – 2.",
+    "B": "1 – 2 – 1.",
+    "C": "2 – 2 – 2.",
+    "D": "3 – 2 – 2.",
+    "E": "3 – 1 – 1."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Controle Externo e Auditoria",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando a normativa referente à organização, às prerrogativas e à autonomia institucional do Ministério Público junto aos Tribunais de Contas, avalie as afirmativas a seguir, assinalando (V) para verdadeira e (F) para falsa.\n\n( ) O governador do Estado pode ter prazo fixado em dispositivo de Lei Orgânica do Tribunal de Contas Estadual para nomear, em até 30 (trinta) dias, membro do Ministério Público de Contas indicado em lista tríplice para o cargo de Conselheiro do Tribunal de Contas.\n( ) A Carta Magna assegura ao Ministério Público de Contas autonomia funcional e administrativa, inclusive para propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares.\n( ) Os membros do Ministério Público de Contas têm asseguradas as mesmas garantias e prerrogativas dos membros do Ministério Público do Estado, tais como requisição de documentos, informações e diligências, sem qualquer submissão à Corte de Contas.\n\nA relação correta, na ordem apresentada, é:",
+   "alternativas": {
+    "A": "F – V – V.",
+    "B": "F – F – V.",
+    "C": "V – F – V.",
+    "D": "V – F – F.",
+    "E": "F – F – F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Controle Externo e Auditoria",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a NBC TS Estrutura Conceitual - Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público, a informação contábil impõe custos para as entidades, e seus benefícios devem justificá-los, de modo a incluí-la nos relatórios contábeis.\n\nAlém disso, mesmo quando não há omissão da informação útil, os usuários que recebem a informação também incorrem nos custos de:",
+   "alternativas": {
+    "A": "coleta e verificação.",
+    "B": "disseminação e análise.",
+    "C": "análise e interpretação.",
+    "D": "coleta e processamento.",
+    "E": "verificação e disseminação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Contabilidade Pública",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em janeiro de 2025, uma entidade do setor público, que realiza pesquisas na área médica, recebeu uma patente por meio de transação sem contraprestração.\n\nNa data, a patente foi reconhecida no Balanço Patrimonial da entidade como ativo:",
+   "alternativas": {
+    "A": "intangível, pelo valor justo.",
+    "B": "imobilizado, pelo valor justo.",
+    "C": "intangível, pelo custo corrente de reposição.",
+    "D": "intangível, pelo valor presente da expectativa de recebimentos pelo uso da patente.",
+    "E": "imobilizado, pelo valor presente da expectativa de recebimentos pelo uso da patente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Contabilidade Pública",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um estudo técnico baseado em um grande conjunto de dados, foram empregadas técnicas de aprendizado de máquina e análise estatística para identificar padrões e outras informações. Entretanto, os resultados foram questionados, pois, embora tenha sido demonstrada existência de correlação, não foi estabelecida relação de causalidade.\n\nConsiderando as melhores práticas e os desafios da mineração de dados, analise as afirmativas a seguir.\n\nI. Foram gerados insights a partir de dados válidos e confiáveis.\nII. A equipe executora contava com especialistas com experiência em programação Python, R e SQL.\nIII. A metodologia empregada atendeu a literatura e outros estudos técnicos semelhantes, descrevendo que foi selecionada apenas uma base de informações de dados não estruturados atualizada para realizar o processamento, em virtude de limitações de capacidade computacional, dos custos envolvidos e dos testes que demonstraram a introdução de incerteza ao se realizar uma coleta ampla e profunda de conjuntos de dados.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os grandes modelos de linguagem, também conhecidos como LLMs (Large Language Model),",
+   "alternativas": {
+    "A": "empregam uma tabela numérica para representar cada palavra, o que possibilita reconhecer relações entre palavras, como vocábulos com significados semelhantes.",
+    "B": "correspondem a um conjunto de redes neurais em que cada uma consiste em um codificador e um decodificador com recursos de recorrência e convoluções.",
+    "C": "processam entradas sequencialmente, o que potencializa a realização dos cálculos mais complexos.",
+    "D": "utilizam vetores multidimensionais, conhecidos como incorporações de palavras, para representá-las de modo que aquelas com significados contextuais semelhantes ou com outras relações fiquem próximas entre si no espaço vetorial.",
+    "E": "processam sequências inteiras em paralelo, empregando recursos de recorrência e convoluções, o que possibilita o uso extensivo de GPUs (Graphics Processing Units) para treinar LLMs."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Dados abertos são um tema de crescente importância no serviço público. Um analista do TCE-PE estava apresentando para seus colegas de repartição as três normas fundamentais dos dados abertos preconizados pela Open Knowledge Foundation.\n\nNesse contexto, avalie se as seguintes ações devem ser realizadas e assinale (V) para verdadeira ou (F) para falsa.\n\n( ) Disponibilidade e acesso: os dados devem estar disponíveis como um todo e sob custo não maior que um custo razoável de reprodução e, preferencialmente, devem ser possíveis de serem baixados pela Internet. Os dados devem também estar disponíveis de uma forma conveniente e modificável.\n( ) Reuso e redistribuição: os dados devem ser disponibilizados com termos que autorizem sua reutilização e redistribuição, inclusive permitindo sua integração com outros conjuntos de dados.\n( ) Uso ético e seguro: todos os usuários de dados devem ser devidamente identificados e ter condições de utilizar, reutilizar e armazenar os dados com segurança. É fundamental garantir a não discriminação por gênero, área de atuação, identidade pessoal, pertencimento a grupos sociais ou vínculo com órgãos governamentais.\n\nAs ações são, na ordem apresentada,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "F – V – V.",
+    "C": "V – F – F.",
+    "D": "F – F – V.",
+    "E": "V – V – F."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "NoSQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Mineração de Dados é a etapa do processo de KDD (Knowledge Discovery in Databases) responsável por extrair modelos de conhecimento a partir dos dados disponíveis. Após a construção desses modelos, é fundamental avaliar sua qualidade, o que exige compará-los com dados específicos para mensurar métricas que reflitam seu desempenho. Para garantir uma avaliação imparcial, os dados utilizados na criação do modelo não devem ser os mesmos empregados em sua validação. Assim, o processo de KDD\ndeve utilizar, no mínimo, dois conjuntos distintos de dados: um conjunto de treinamento, para gerar o modelo, e um conjunto de testes, para avaliá-lo.\n\nSelecione a opção que identifica o método de particionamento de dados em que o “conjunto de treinamento” é gerado por N\nsorteios aleatórios com reposição a partir do conjunto de dados original (que contém N registros). Já o “conjunto de testes” é composto pelos registros não selecionados para o “conjunto de treinamento”.",
+   "alternativas": {
+    "A": "Holdout.",
+    "B": "Bootstrap.",
+    "C": "Leave-One-Out.",
+    "D": "K-Fold CrossValidation.",
+    "E": "Stratifield K-Fold CrossValidation."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao analisar um processo de tomada de contas especial, o Tribunal de Contas do Estado Alfa apreciou a linha argumentativa do gestor, que afirmou ter embasado a sua decisão na interpretação correta do Art. X da Constituição da República. De acordo com esse gestor, em regimes democráticos, as decisões políticas fundamentais são tomadas por agentes com representatividade popular, indicativo de que as opções do Poder Constituinte, conforme externado no texto constitucional, devem ser identificadas e prestigiadas pelo intérprete. O exercício de uma atividade essencialmente cognoscitiva evita o arbítrio do caso concreto, que busca transmudar opções pessoais em tecnicismo, não raro com o objetivo de satisfazer interesses menos nobres.\n\nÉ correto afirmar que a linha argumentativa apresentada pelo gestor é compatível com:",
+   "alternativas": {
+    "A": "o realismo jurídico.",
+    "B": "uma teoria semiótica de interpretação.",
+    "C": "as vicissitudes do pensamento problemático.",
+    "D": "a evolutividade informal da ordem constitucional.",
+    "E": "a atividade decisória que promove a resolução de conflitualidades intrínsecas no curso do processo de interpretação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Poder Legislativo",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, de nacionalidade moçambicana, foi acusada de crimes políticos em seu país de origem, com base em fatos que se comprovaram verídicos. Diante disso, decidiu fugir para o território brasileiro, onde se integrou com facilidade ao ambiente social, favorecida pelo idioma comum. Três anos depois, o Estado moçambicano requereu a sua extradição, tendo Maria, dias antes, requerido a sua naturalização como brasileira.\n\nConsiderando a perspectiva constitucional, é correto afirmar que, diante da situação descrita,",
+   "alternativas": {
+    "A": "o Brasil não defere a naturalização de estrangeiros que estejam sendo processados em seu país de origem.",
+    "B": "o Brasil não extradita estrangeiros por crimes políticos, ainda que praticados antes do requerimento de naturalização.",
+    "C": "em razão do estatuto da reciprocidade e da residência há um ano no território brasileiro, Maria deve ter a sua naturalização deferida.",
+    "D": "Maria ainda não preencheu o requisito de quinze anos ininterruptos de residência no território brasileiro para que possa ter deferida a naturalização;",
+    "E": "Maria já preencheu os requisitos para o deferimento do pedido de naturalização, mas o deferimento da extradição, pelo crime anterior, pressupõe o atendimento do requisito da dupla tipificação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Direitos e garantias fundamentais",
+   "subassunto": "Nacionalidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Contas do Estado Sigma, ao apreciar as contas de Antônio, que atuara como ordenador de despesas na administração direta do Poder Executivo do Município Delta, identificou irregularidades nos processos administrativos conducentes à realização de algumas despesas, que apontavam claramente para o desvio de recursos públicos, com a caracterização do ato de improbidade administrativa tipificado como enriquecimento ilícito. Ao fim da análise, asseguradas as garantias do contraditório e da ampla defesa, foi aplicada a Antônio a sanção de multa e realizada a imputação de débito, o que resultou na obrigação de ressarcir os cofres públicos.\n\nÀ luz da sistemática constitucional, é correto afirmar que, na situação descrita,",
+   "alternativas": {
+    "A": "a reparação do dano causado por Antônio é imprescritível.",
+    "B": "somente Delta pode executar o débito imputado a Antônio.",
+    "C": "o Ministério Público de Contas pode promover somente a execução da multa aplicada a Antônio.",
+    "D": "a execução da multa e do débito deve ser promovida pelo Estado Sigma, ao qual está vinculado o Tribunal de Contas.",
+    "E": "como foi formado um título executivo judicial, é desnecessário o ajuizamento de ação de conhecimento em face de Antônio."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Poder Legislativo",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assembleia Legislativa do Estado Alfa (ALEA) aprovou, após ampla mobilização parlamentar, emenda à Constituição Estadual dispondo que a concessão de terras públicas, de qualquer dimensão, dependeria de prévia autorização do Poder Legislativo.\nIrresignado com o teor dessa emenda, que considerava manifestamente inconstitucional, o Governador do Estado Alfa, que tinha formação jurídica, elaborou a petição inicial e ingressou pessoalmente com Ação Direta de Inconstitucionalidade (ADI)\nperante o Supremo Tribunal Federal.\n\nConsiderando os balizamentos estabelecidos pela Constituição da República, é correto afirmar que",
+   "alternativas": {
+    "A": "a emenda afronta a separação dos poderes, sendo, portanto, inconstitucional.",
+    "B": "a ADI não deve ser conhecida, pois, apesar de o Governador ter legitimidade para ajuizá-la, não tem capacidade postulatória.",
+    "C": "por simetria com a Constituição da República, a ALEA somente deve autorizar a alienação de terras públicas com área superior a 2.500 hectares.",
+    "D": "por simetria com a Constituição da República, a ALEA somente deve autorizar a alienação de terras públicas, não sua concessão, em razão da não transferência da propriedade.",
+    "E": "foi promovida a tutela compartilhada do patrimônio público, sendo que, em se tratando de alienação ou concessão de terras públicas de Alfa, com área superior a 2.500 hectares, é necessária autorização do Congresso Nacional."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Controle de constitucionalidade",
+   "subassunto": "Controle concentrado",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com o objetivo de aumentar a arrecadação de receitas ordinárias e contribuir para o equilíbrio das contas públicas, o Estado Alfa editou a Lei nº X, de iniciativa parlamentar e que foi sancionada pelo Governador do Estado, com o seguinte teor:\n\n\"Art. 1º. Fica o Poder Executivo autorizado a parcelar os débitos do imposto sobre a propriedade de veículos automotores.\n\nArt. 2º. Esta lei entra em vigor na data de sua publicação.\"\n\nUm legitimado à deflagração do controle concentrado de constitucionalidade perante o Supremo Tribunal Federal realizou estudos com o objetivo de analisar a conformidade constitucional desse diploma normativo, tendo concluído corretamente que:",
+   "alternativas": {
+    "A": "não há qualquer vício de inconstitucionalidade na Lei nº X.",
+    "B": "o Estado Alfa não tem competência para legislar sobre a matéria.",
+    "C": "em razão da ausência de detalhamento, há afronta ao princípio da legalidade.",
+    "D": "é vedada a concessão de moratória de impostos diretos sobre o patrimônio.",
+    "E": "há vício de iniciativa, por tratar de matéria tributária, o qual não foi afastado pela sanção do Governador."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Poder Executivo",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante atividade fiscalizatória realizada por servidores públicos do Tribunal de Contas do Estado de Pernambuco, descobriu-se que João, agente público no âmbito do Município Alfa, agindo de forma negligente, descumpriu normas relativas à aprovação de contas de parceria firmada pelo poder público com a entidade privada ABC.\n\nNesse cenário, considerando as disposições da Lei nº 8.429/1992, é correto afirmar que João:",
+   "alternativas": {
+    "A": "não responderá por ato de improbidade administrativa, salvo se restar demonstrada a ocorrência de lesividade relevante ao bem jurídico tutelado.",
+    "B": "responderá por ato de improbidade administrativa que atenta contra os princípios da Administração Pública.",
+    "C": "responderá por ato de improbidade administrativa que importa enriquecimento ilícito.",
+    "D": "responderá por ato de improbidade administrativa que causa prejuízo ao erário.",
+    "E": "não responderá por ato de improbidade administrativa."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Improbidade administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em conformidade com a legislação de regência, a empresa pública e a sociedade de economia mista adotarão regras de estruturas e práticas de gestão de riscos e controle interno que abranjam, dentre outras, área responsável pela verificação de cumprimento de obrigações e de gestão de riscos e auditoria interna e Comitê de Auditoria Estatutário.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº\n13.303/2016, analise as afirmativas a seguir.\n\nI. O estatuto social deverá prever a possibilidade de que a área de compliance se reporte diretamente ao Conselho de Administração em situações em que se suspeite do envolvimento do diretor-presidente em irregularidades ou quando este se furtar à obrigação de adotar medidas necessárias em relação à situação a ele relatada.\nII. A auditoria interna deverá ser responsável por aferir a adequação do controle interno, a efetividade do gerenciamento dos riscos e dos processos de governança e a confiabilidade do processo de coleta, mensuração, classificação, acumulação, registro e divulgação de eventos e transações, visando ao preparo de demonstrações financeiras.\nIII. É possível, excepcionalmente, que a auditoria interna seja vinculada ao Conselho de Administração, diretamente ou por meio do Comitê de Auditoria Estatutário, desde que haja justificativa idônea para tanto.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Organização administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Marcos, autoridade máxima de determinado órgão público no Município Alfa, Estado de Pernambuco, pretende designar agente público para o desempenho das funções essenciais à execução da Lei de Licitações e Contratos Administrativos. Para tanto, Marcos consultou a legislação de regência, com o objetivo de conhecer, em tese, os requisitos que devem ser preenchidos pela pessoa a ser escolhida.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº\n14.133/2021, analise os requisitos elencados a seguir.\n\nI. Exercer, preferencialmente, cargo em comissão ou função de confiança na Administração Pública.\nII. Ter atribuições relacionadas a licitações e contratos ou possuir formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público.\nIII. Não ser cônjuge ou companheiro de licitantes ou contratados habituais da Administração, nem ter com eles vínculo de parentesco, colateral ou por afinidade, até o quarto grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.\n\nO agente público designado para o desempenho das funções essenciais à execução da Lei nº 14.133/2021 deve preencher o(s)\nrequisito(s):",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Licitações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Contas do Estado de Pernambuco tomou ciência, por meio de denúncia anônima, de que órgãos públicos e entidades da Administração Indireta do Município Alfa estariam dificultando o acesso a informações de interesse público por parte da sociedade civil. Desta forma, a Corte de Contas adotou as medidas necessárias para sanar a situação posta.\n\nNesse cenário, considerando as disposições da Lei nº 12.527/2011, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) Para o acesso a informações de interesse público, a identificação do requerente não pode conter exigências que inviabilizem a solicitação.\n( ) Os órgãos do poder público devem viabilizar alternativa de encaminhamento de pedidos de acesso por meio de seus sítios oficiais na internet, obrigação não extensível às entidades da Administração Indireta.\n( ) O Poder Público poderá condicionar o acesso às informações de interesse público à demonstração, pelo interessado, dos motivos determinantes da solicitação.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – F – F.",
+    "B": "F – V – F.",
+    "C": "V – F – F.",
+    "D": "F – F – V.",
+    "E": "V – V – V."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Organização administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Lucas, servidor público no Município Alfa, Estado de Pernambuco, respondeu, em juízo, pela prática do crime de abuso de autoridade. Contudo, encerrada a persecução penal processual, concluiu-se que Lucas agiu sob o manto da legítima defesa, em sentença penal transitada em julgado.\n\nNesse cenário, considerando as disposições da Lei nº 13.869/2019, é correto afirmar que Lucas:",
+   "alternativas": {
+    "A": "não poderá ser responsabilizado na seara administrativa, em razão da formação de coisa julgada proveniente da persecução penal processual. Contudo, nada impede a responsabilização civil do agente público, ante o princípio da independência das instâncias.",
+    "B": "não poderá ser responsabilizado na seara civil, em razão da formação de coisa julgada proveniente da persecução penal processual. Contudo, nada impede a responsabilização administrativa do agente público, ante o princípio da independência das instâncias.",
+    "C": "poderá ser responsabilizado nas searas civil e administrativa, desde que se demonstre, concretamente, a gravidade da conduta perpetrada pelo referido agente público.",
+    "D": "não poderá ser responsabilizado nas searas civil e administrativa, em razão da formação de coisa julgada proveniente da persecução penal processual.",
+    "E": "poderá ser responsabilizado nas searas civil e administrativa, ante o princípio da independência das instâncias."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Princípios da Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Município Delta ajuizou ação contra a União, alegando que a concessão de isenções fiscais sobre o Imposto de Renda (IR) e o Imposto sobre Produtos Industrializados (IPI) vem diminuindo os valores a serem repassados ao Fundo de Participação dos Municípios (FPM), do qual faz parte.\n\nCom base na legislação e na jurisprudência do Supremo Tribunal Federal sobre o tema, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A concessão de benefícios fiscais que reduzam o montante do IR e do IPI é inconstitucional, pois isso compromete a arrecadação municipal, repassada por meio do FPM, e viola a autonomia municipal.",
+    "B": "A concessão de incentivos fiscais pelo Poder Executivo depende de autorização dos entes federativos beneficiários do FPM, sob pena de inconstitucionalidade.",
+    "C": "A base de cálculo para o repasse ao FPM deve considerar o potencial de arrecadação do IR e do IPI, mesmo que parte da arrecadação tenha sido desonerada por incentivos fiscais.",
+    "D": "A concessão de incentivos fiscais federais não pode afetar os percentuais mínimos de aplicação obrigatória em educação e saúde pelos entes subnacionais.",
+    "E": "A concessão de isenções e benefícios fiscais pela União é constitucional, mesmo que implique na redução dos valores repassados aos municípios por meio do FPM, desde que sejam observados os limites legais e constitucionais."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante reunião do Conselho Nacional de Política Fazendária (Confaz), alguns secretários de fazenda estaduais manifestaram preocupação com a constante ampliação, por parte da União, de programas de desoneração de contribuições sociais (como a COFINS e a CSLL) com base na Desvinculação das Receitas da União (DRU).\n\nArgumentaram que essa prática retirava receitas dos orçamentos estaduais, violando o princípio federativo e configurando burla à repartição constitucional de receitas.\n\nDiante disso, os governadores de diversos estados ajuizaram ação perante o Supremo Tribunal Federal, sustentando que a DRU\ncompromete a repartição de receitas e, por consequência, a autonomia financeira dos entes subnacionais.\n\nDiante desse contexto e com base na legislação e na jurisprudência do STF sobre o tema, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A DRU é matéria reservada à lei complementar, conforme previsão constitucional expressa.",
+    "B": "A destinação específica das contribuições sociais, por ser prevista na Constituição, impede sua desvinculação pela DRU, sob pena de fraude ao sistema tributário nacional.",
+    "C": "A DRU afasta a incidência de normas constitucionais de partilha sobre os percentuais desvinculados, razão pela qual não se pode exigir que tais valores sejam partilhados com os demais entes da federação.",
+    "D": "As contribuições sociais arrecadadas perdem sua natureza jurídica ao serem submetidas à DRU, transformando-se em receitas orçamentárias ordinárias.",
+    "E": "A utilização da DRU pela União deve respeitar a repartição do produto da arrecadação com os Estados, inclusive sobre os valores desvinculados, para evitar violação à repartição de receitas tributárias."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No julgamento das contas relativas à gestão do ex-prefeito do Município Beta, o Tribunal de Contas do Estado Alfa impôs duas sanções distintas ao agente político:\n\n(i) imputação de débito, no valor de R$ 450 mil, correspondente a despesas realizadas sem comprovação de regularidade; (ii) multa simples, no valor de R$ 25 mil, aplicada em razão da ausência de prestação de informações contábeis obrigatórias ao órgão de controle externo, em violação a normas de Direito Financeiro.\n\nPassados três anos do trânsito em julgado do acórdão do Tribunal de Contas, o Município Beta ajuizou execução fiscal, em face do ex-prefeito, apenas em relação ao débito de R$ 450 mil. Já o Estado Alfa, em que está inserido o Município Beta, por sua Procuradoria-Geral, moveu execução fiscal da multa simples, cobrando-a do ex-prefeito.\n\nDiante dessa situação hipotética, e com base no entendimento do STF, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O Município Beta é o único legitimado para executar tanto a imputação de débito quanto a multa simples, pois ambas as sanções decorrem de atos lesivos ao seu patrimônio.",
+    "B": "O Estado Alfa somente pode executar a multa se a infração envolver dano efetivo ao erário estadual, o que não se verifica no caso concreto.",
+    "C": "A multa simples deve ser executada pelo próprio Tribunal de Contas que a aplicou, sendo vedado seu encaminhamento à Procuradoria do Estado.",
+    "D": "Compete ao Estado Alfa executar a multa simples imposta pelo Tribunal de Contas, quando esta decorre da violação de normas financeiras ou do descumprimento de deveres de colaboração por parte do agente público municipal.",
+    "E": "Tanto a imputação de débito quanto a multa simples podem ser executadas judicialmente apenas se houver autorização legislativa específica do ente federativo interessado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante o segundo semestre do exercício financeiro de 2024, a Assembleia Legislativa do Estado X aprovou um crédito suplementar destinado à Defensoria Pública estadual, após solicitação da instituição e manifestação favorável do Poder Executivo.\n\nContudo, nos meses seguintes, o Governador passou a reter parte dos valores correspondentes aos duodécimos da Defensoria Pública, inclusive os decorrentes do crédito suplementar, sob a justificativa de frustração de receita e necessidade de contingenciamento.\n\nA Defensoria ajuizou ação pleiteando a liberação integral dos valores aprovados na Lei Orçamentária Anual - LOA e nos créditos adicionais.\n\nCom base na jurisprudência consolidada do STF sobre o tema, assinale a opção correta.",
+   "alternativas": {
+    "A": "O Poder Executivo pode reter valores referentes a créditos adicionais aprovados, quando houver frustração de receita, desde que informe previamente ao órgão beneficiário.",
+    "B": "A Defensoria Pública não tem autonomia orçamentária plena, sendo legítima a retenção de duodécimos suplementares pelo Executivo em razão da discricionariedade administrativa.",
+    "C": "O repasse dos créditos adicionais não integra a sistemática dos duodécimos e, por isso, pode ser postergado pelo Governador até o final do exercício financeiro, sem violar a Constituição.",
+    "D": "A retenção injustificada de duodécimos, inclusive os decorrentes de créditos adicionais regularmente aprovados, configura violação à autonomia da Defensoria Pública e afronta a ordem constitucional.",
+    "E": "A execução de crédito suplementar é vinculada à discricionariedade do chefe do Poder Executivo, ainda que haja autorização legislativa específica."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma cidade do interior paulista, a adolescente Karina, de 16 anos, pegou o carro de sua mãe, Sra. Cláudia, sem possuir habilitação e sem autorização expressa para dirigir. Contudo, era prática recorrente e conhecida entre os vizinhos que Karina dirigia o veículo da mãe na ausência desta. Em certa ocasião, ao trafegar em alta velocidade, Karina perdeu o controle do carro e atropelou uma pedestre na faixa, causando-lhe graves lesões. A vítima ajuizou ação de indenização por danos materiais e morais contra a Sra. Cláudia, proprietária do veículo e mãe da adolescente condutora do veículo.\n\nDiante da situação hipotética e com base na legislação aplicável, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A Sra. Cláudia não pode ser responsabilizada civilmente, pois não autorizou diretamente o uso do veículo na data do acidente, rompendo-se o nexo causal.",
+    "B": "A responsabilidade da mãe depende de comprovação de culpa in vigilando, pois se trata de ato ilícito praticado por menor em desacordo com sua orientação.",
+    "C": "A responsabilidade civil da Sra. Cláudia é objetiva, pois decorre do dever legal de vigilância e guarda da menor e do veículo, independentemente de autorização expressa no caso concreto.",
+    "D": "A responsabilidade da proprietária do veículo somente seria possível se Karina estivesse a serviço da mãe, o que não ocorreu no caso, afastando o dever de indenizar.",
+    "E": "A responsabilidade dos pais pelos atos dos filhos menores é subjetiva, pois o exercício da autoridade parental não se enquadra na previsão legal de atividade de risco."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Civil",
+   "assunto": "Responsabilidade civil",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Banco Solidez S.A. ajuizou execução de título extrajudicial contra a empresa Alfa Logística Ltda. Após infrutíferas tentativas de satisfação do crédito, requereu o incidente de desconsideração da personalidade jurídica para incluir no polo passivo a empresa Beta Operações Portuárias Ltda., sob o argumento de que ambas integram o \"Grupo Empresarial Soluções Integradas\", utilizam o mesmo endereço comercial e possuem objeto social semelhante.\n\nNos autos, ficou demonstrado que as duas empresas atuam em setores afins, dividem espaço físico no mesmo prédio comercial e usam logomarca semelhante. Contudo, não foram apresentadas provas de confusão patrimonial, nem de desvio de finalidade entre as empresas.\n\nCom base na legislação aplicável e na jurisprudência consolidada do STJ, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A desconsideração da personalidade jurídica deve ser deferida, pois a utilização de marca comum e a atuação conjunta no mercado indicam o propósito de confundir credores.",
+    "B": "A responsabilidade solidária das empresas integrantes do grupo econômico independe de abuso de personalidade jurídica, bastando a identidade de interesses e endereços.",
+    "C": "O redirecionamento da execução é legítimo, já que a solidariedade entre empresas do mesmo grupo é presumida quando há comunhão de objetivos.",
+    "D": "A simples existência de grupo econômico e de elementos como logomarca semelhante e endereço compartilhado não autoriza, por si só, a desconsideração da personalidade jurídica.",
+    "E": "A solidariedade entre empresas do mesmo grupo é regra no direito civil brasileiro, sendo desnecessária a comprovação de confusão patrimonial ou desvio de finalidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Civil",
+   "assunto": "Pessoas e domicílio",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Município de Riacho Verde propôs ação de reintegração de posse contra os proprietários dos lotes 21 e 22 da zona rural, que, ao cercar suas propriedades com alambrado, obstruíram o acesso de uma estrada municipal desativada há mais de 20 anos, a qual levava a um antigo porto fluvial atualmente abandonado. Os réus alegaram, em contestação, que a estrada não mais possui função pública, não havendo qualquer interesse social ou coletivo em sua manutenção, e que o Município jamais formalizou qualquer registro de domínio da via.\n\nO juízo de primeira instância julgou procedente o pedido do Município, entendimento este confirmado pelo Tribunal estadual.\nInconformados, os réus interpuseram recurso especial ao STJ, sustentando a perda da função pública da via e a possibilidade de sua apropriação privada.\n\nDiante da situação hipotética e com base na legislação aplicável, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A obstrução de estrada pública desativada há décadas é legítima, desde que comprovada a ausência de interesse público e o não uso contínuo da via.",
+    "B": "Bens públicos de uso comum do povo são passíveis de usucapião, desde que deixem de atender à coletividade por período superior a 20 (vinte) anos.",
+    "C": "A posse de bem público não exige demonstração material pelo ente público, pois decorre diretamente do domínio jurídico do bem.",
+    "D": "A inatividade da estrada por período superior a 20 (vinte) anos presume sua desafetação, autorizando a incorporação ao patrimônio privado lindeiro.",
+    "E": "A ausência de registro imobiliário do bem público transfere automaticamente sua titularidade ao particular que comprovar posse prolongada e ininterrupta."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Civil",
+   "assunto": "Direito das coisas",
+   "subassunto": "Posse",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Regina ajuizou ação de cobrança em face de Sebastião, requerendo sua condenação ao pagamento de R$ 30.000,00\n(trinta mil reais), correspondentes a serviços de consultoria contábil prestados e não pagos.\n\nRegularmente citado, Sebastião ofertou contestação, na qual aduziu que houve o pagamento dos serviços, pugnando pela improcedência do pedido.\n\nAto contínuo, sem prévia manifestação das partes a respeito, o Magistrado proferiu sentença na qual reconheceu a ocorrência de prescrição, extinguindo o processo com resolução do mérito.\n\nTomando o caso acima como premissa, é certo dizer que:",
+   "alternativas": {
+    "A": "a sentença é nula, pois o contraditório prévio é princípio que não encontra qualquer exceção no Código de Processo Civil.",
+    "B": "o Magistrado agiu incorretamente, pois é vedado ao juiz proferir decisão fundamentada em elementos sobre os quais não deu às partes oportunidade de se manifestar, ainda que se trate de matéria sobre a qual deva decidir de ofício.",
+    "C": "o Magistrado equivocou-se ao proferir sentença, pois a extinção do processo em tal hipótese deveria ocorrer mediante decisão interlocutória.",
+    "D": "o ato decisório do Magistrado não padece de vícios, pois a exigência de prévio contraditório somente se aplica aos casos taxativamente previstos no Código de Processo Civil.",
+    "E": "o servidor poderia proferir a sentença de ofício na hipótese, cabendo ao juiz rever o ato, quando necessário."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Processual Civil",
+   "assunto": "Sentença, coisa julgada e precedentes",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana, Thiago e Marina debatiam a respeito da teoria geral da prova no processo civil. Joana, inicialmente, afirmou que os fatos notórios dependem de prova. Thiago, por sua vez, aduziu que o ônus da prova incumbe ao réu, quanto à existência de fato impeditivo, modificativo ou extintivo do direito do autor. Marina, por fim, asseverou que caberá ao juiz, de ofício ou a requerimento da parte, determinar as provas necessárias ao julgamento do mérito.\n\nSobre o caso acima, é correto dizer que:",
+   "alternativas": {
+    "A": "Joana, Thiago e Marina estão corretos em suas colocações.",
+    "B": "apenas Joana e Thiago estão corretos em suas colocações.",
+    "C": "apenas Thiago e Marina estão corretos em suas colocações.",
+    "D": "apenas Thiago está correto em sua colocação.",
+    "E": "apenas Marina está correta em sua colocação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Processual Civil",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Código de Processo Civil se ocupa de diversos direitos fundamentais processuais, além de tratar dos métodos adequados de solução de controvérsia.\n\nSobre tais aspectos processuais, analise as afirmativas a seguir.\n\nI. A mediação e a conciliação serão regidas conforme a livre autonomia dos interessados, inclusive no que diz respeito à definição das regras procedimentais.\nII. As partes têm o direito de obter em prazo razoável a solução integral do mérito, excluída a atividade satisfativa.\nIII. A conciliação, a mediação e outros métodos de solução consensual de conflitos deverão ser estimulados por juízes, advogados, defensores públicos e membros do Ministério Público, somente no curso do processo judicial.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Processual Civil",
+   "assunto": "Atos processuais, partes e procuradores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": "Atenção!\n\nO texto a seguir refere-se às duas próximas questões.\n\nUm auditor de controle externo, ao realizar procedimento de análise de riscos para subsidiar o planejamento anual da atividade de auditoria externa governamental, relativa à divisão na qual integra e na qual atua, elencou: uma contratação pública financiada por recursos de emendas parlamentares; uma política pública estadual de habitação; e as contratações de profissionais por uma organização social que realiza gestão em uma Unidade Básica de Saúde municipal.\n\nQuanto ao contrato financiado por recursos de emenda parlamentar, o auditor pretende ver questões relativas ao cumprimento das normas específicas de transparência, à fidedignidade dos registros contábeis e à exatidão do procedimento licitatório realizado.\n\nA política pública de habitação será avaliada em função do atingimento dos objetivos estabelecidos. Também serão ponderados os recursos em análise com enfoque na maximização de sua utilização. Contudo, não se cogita abordar possível exame quanto ao impacto da política na população alvo, haja vista não ter base de dados comparativa disponível.\n\nPor fim, as contratações de pessoal serão analisadas frente à legislação aplicável e aos procedimentos estabelecidos pela organização social e ratificados pela administração pública municipal. Cogita-se cruzar os dados dos profissionais contratados com a relação de servidores públicos de diversos órgãos, de modo a identificar acumulação de cargos.",
+   "enunciado": "Com base na situação apresentada, assinale a opção incorreta.",
+   "alternativas": {
+    "A": "A aferição do atingimento dos objetivos estabelecidos pela política pública de habitação corresponde à avaliação de sua eficácia.",
+    "B": "A contratação pública financiada por recursos de emendas parlamentares é caracterizada como objetivo de auditoria governamental.",
+    "C": "A ponderação sobre a maximização do uso dos recursos em uma política pública de habitação diz respeito à avaliação de sua eficiência.",
+    "D": "A avaliação das contratações de profissionais por organização social nos termos propostos seria melhor abordada em auditoria de conformidade.",
+    "E": "A ponderação da maximização da utilização dos recursos na política pública de habitação não é aferível em auditoria financeira."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Controle Externo e Auditoria",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": "Atenção!\n\nO texto a seguir refere-se às duas próximas questões.\n\nUm auditor de controle externo, ao realizar procedimento de análise de riscos para subsidiar o planejamento anual da atividade de auditoria externa governamental, relativa à divisão na qual integra e na qual atua, elencou: uma contratação pública financiada por recursos de emendas parlamentares; uma política pública estadual de habitação; e as contratações de profissionais por uma organização social que realiza gestão em uma Unidade Básica de Saúde municipal.\n\nQuanto ao contrato financiado por recursos de emenda parlamentar, o auditor pretende ver questões relativas ao cumprimento das normas específicas de transparência, à fidedignidade dos registros contábeis e à exatidão do procedimento licitatório realizado.\n\nA política pública de habitação será avaliada em função do atingimento dos objetivos estabelecidos. Também serão ponderados os recursos em análise com enfoque na maximização de sua utilização. Contudo, não se cogita abordar possível exame quanto ao impacto da política na população alvo, haja vista não ter base de dados comparativa disponível.\n\nPor fim, as contratações de pessoal serão analisadas frente à legislação aplicável e aos procedimentos estabelecidos pela organização social e ratificados pela administração pública municipal. Cogita-se cruzar os dados dos profissionais contratados com a relação de servidores públicos de diversos órgãos, de modo a identificar acumulação de cargos.",
+   "enunciado": "Com base na situação apresentada e considerando as Normas Brasileiras de Auditoria do Setor Público (NBASP), assinale a opção incorreta.",
+   "alternativas": {
+    "A": "O exame do impacto de uma política pública se refere à avaliação de sua efetividade.",
+    "B": "Princípios como economicidade, eficiência e efetividade são aferidos em sede de auditoria operacional.",
+    "C": "A auditoria operacional visa fornecer novas informações, análises ou percepções e, quando for apropriado, recomendações para aperfeiçoamento.",
+    "D": "O principal objetivo da auditoria operacional é promover, construtivamente, uma governança econômica, efetiva e eficaz.",
+    "E": "A avaliação da necessidade pública para a política de habitação e sua necessidade, juntamente dos impactos socioeconômicos gerados por ela, é mais bem realizada mediante uma auditoria operacional."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Controle Externo e Auditoria",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um auditor de controle externo, em sede de auditoria governamental, precisava confirmar se alegados licitantes haviam participado efetivamente de determinadas licitações. Para isso ele solicitou a confirmação, mediante declaração escrita, junto a fontes externas ao órgão auditado.\n\nCom base na situação relatada, assinale a afirmativa que indica corretamente o procedimento de auditoria utilizado.",
+   "alternativas": {
+    "A": "Circularização.",
+    "B": "Indagação.",
+    "C": "Conciliação.",
+    "D": "Reexecução.",
+    "E": "Inspeção documental."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Controle Externo e Auditoria",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um procedimento de análise forense de sistemas, foi solicitada a análise de dados armazenados em notebook apreendido em operação oficial de busca e apreensão.\n\nA respeito do processo, analise as seguintes informações descritivas, documentadas sequencialmente:\n\nI. No momento da operação, o computador estava desligado e foi armazenado de forma adequada após a retirada da bateria, tendo sido, posteriormente, realizada a cópia completa do disco do equipamento, conforme registro cronológico de toda a movimentação;\nII. O processo de análise foi realizado no disco original, uma vez que a cópia obtida por duplicação “mídia para arquivo-\nimagem” havia sido adequadamente armazenada no cofre, para preservação dos dados e da autenticidade;\nIII. A perícia foi realizada a pedido da autoridade competente, por servidora concursada plantonista, que é uma profissional experiente e capacitada, com formação de nível médio e portadora de Certificação em Computação Forense de instituição de elevada credibilidade.\n\nEstá correto o procedimento descrito em:",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando a jurisprudência do Tribunal de Contas da União (TCU) aplicável à avaliação de contratos de Tecnologia da Informação (TI), avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) O processo de capacitação dos servidores designados como fiscais e gestores de contratos de TI tem como objetivo assegurar que possuam a qualificação técnica necessária para o desempenho de suas funções, sendo de responsabilidade do titular da unidade de TI e da autoridade competente da área administrativa o risco decorrente da indicação e designação de servidores não capacitados para a fiscalização técnica e administrativa desses contratos.\n( ) O procedimento de designação de fiscais e gestores de contratos de TI deve, obrigatoriamente, distribuir aleatoriamente o quantitativo de contratos de TI sob responsabilidade de cada fiscal e gestor, mesmo que resulte em atribuição de tarefa de forma desbalanceada, para evitar favoritismos.\n( ) A quantificação ou estimativa prévia do volume de serviços a ser contratado deve ser devidamente justificada no processo de planejamento da contratação, por meio de documento que demonstre a relação entre a demanda prevista e a quantidade a ser contratada, em observância ao princípio da motivação, considerando que o volume de serviços licitado determina a capacidade operacional exigida da empresa contratada e, consequentemente, o porte das empresas aptas a participar da licitação.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "V – V – F.",
+    "C": "F – F – V.",
+    "D": "F – V – F.",
+    "E": "F – F – F."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Maria foi incumbida de implementar no TCE-PE um controle previsto na norma ISO/IEC 27002:2022 (trata-se do controle organizacional de contato com as autoridades). Esse controle visa garantir que haja um fluxo adequado de informações em relação à segurança da informação entre a organização e as autoridades legais, regulatórias e de supervisão relevantes.\n\nConsiderando as diretrizes da ISO/IEC 27002:2022, assinale a opção que apresenta corretamente os atributos dos domínios de segurança associados ao controle que será implementado por Maria.",
+   "alternativas": {
+    "A": "Defesa e resiliência.",
+    "B": "Governança e ecossistema.",
+    "C": "Proteção e cibersegurança.",
+    "D": "Detecção e mitigação de riscos.",
+    "E": "Gestão de riscos e gestão de identidade/acesso."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A norma ISO/IEC 27001 define diversos tipos de controles de segurança da informação, cujas diretrizes são detalhadas na ISO/IEC 27002. No contexto de uma avaliação realizada no TCE-PE, o analista Jorge está avaliando a implementação de controles tecnológicos no TCE-PE.\n\nCom base nesse cenário, assinale a opção que apresenta apenas controles tecnológicos previstos na norma ISO/IEC 27001.",
+   "alternativas": {
+    "A": "Prevenção contra vazamento de dados e manutenção de equipamentos.",
+    "B": "Regulação do trabalho remoto e condições de uso de bancos de dados.",
+    "C": "Proteção de dados e direitos de propriedade intelectual.",
+    "D": "Acesso ao código fonte e proteção contra malwares.",
+    "E": "Trabalho em área segura e mesas limpas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após uma falha crítica no datacenter principal de um tribunal, o Comitê de Governança de TI foi acionado para deliberar sobre medidas estratégicas que mitiguem riscos futuros.\n\nConsiderando as atribuições próprias da governança de TI, uma das ações cabíveis a esse comitê seria:",
+   "alternativas": {
+    "A": "aprovar novo orçamento para hardware de contingência.",
+    "B": "diagnosticar a causa-raiz da falha do datacenter.",
+    "C": "restaurar servidores e reconfigurar balanceadores de carga.",
+    "D": "treinar equipes em monitoramento proativo.",
+    "E": "aplicar patches emergenciais nos sistemas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O COBIT 2019 traz uma série de categoria de indicadores para apoiar o monitoramento e a avaliação da TI, entre eles o chamado KGI.\n\nUm KGI consiste em:",
+   "alternativas": {
+    "A": "tempo médio de resolução de incidentes.",
+    "B": "percentual de projetos entregues no prazo.",
+    "C": "percentual de disponibilidade de sistemas críticos.",
+    "D": "aumento da receita por trimestre.",
+    "E": "número de funcionários treinados em segurança da informação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação ao Planejamento Estratégico de Tecnologia da Informação (PETI) e ao Plano Diretor de Tecnologia da Informação (PDTI), analise as afirmativas a seguir:\n\nI. O PETI tem foco tático-operacional e busca detalhar as ações necessárias para o atendimento das necessidades de tecnologia no curto prazo.\nII. O PDTI é responsável por definir o alinhamento da TI com os objetivos estratégicos da organização no longo prazo.\nIII. A elaboração do PDTI normalmente envolve o diagnóstico da situação atual da TI, levantamento de necessidades e definição de planos de ação.\nIV. O PETI estabelece as diretrizes estratégicas de TI, enquanto o PDTI detalha como essas diretrizes serão implementadas.\n\nÉ correto o que se afirma em:",
+   "alternativas": {
+    "A": "I, II e IV, apenas.",
+    "B": "III e IV, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III, apenas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um Tribunal de Contas adotou a notação BPMN para modelar seus processos e utiliza uma plataforma BPMS para automatizar fluxos críticos.\n\nUm dos processos automatizados refere-se à análise e concessão de prazos para defesa de jurisdicionados, e inclui os seguintes elementos:\n• uma tarefa manual em que o analista jurídico avalia o pedido do jurisdicionado.\n• um gateway exclusivo que decide entre conceder ou negar o prazo solicitado.\n• uma tarefa de serviço que consulta automaticamente o histórico processual do jurisdicionado no sistema de controle de processos.\n• um evento de mensagem intermediário que aguarda o envio de documentação complementar pelo jurisdicionado.\n• indicadores de desempenho mostrando que o tempo médio de resposta dos jurisdicionados compromete o prazo legal para emissão de parecer.\n\nCom base nos conceitos de modelagem BPMN e automação com BPMS, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Apenas tarefas automatizadas, como consultas a sistemas, devem constar no BPMS; tarefas manuais como avaliação jurídica devem ocorrer fora da plataforma.",
+    "B": "O uso de gateway exclusivo no processo é inadequado, pois sempre resulta em atrasos; o correto seria adotar um gateway paralelo para execução simultânea.",
+    "C": "O evento de mensagem intermediário compromete a automação do processo e não deve ser usado em BPMS.",
+    "D": "A modelagem apresentada está alinhada às práticas de BPMN e permite automação parcial e monitoramento eficaz via BPMS.",
+    "E": "Para que o gargalo identificado possa ser tratado, seria necessário modelar o processo como coreografia BPMN, o que não é possível em processos internos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A confidencialidade, a autenticidade e a integridade constituem a base da segurança da informação.\n\nConsiderando esses princípios, estabeleça a correlação entre cada um deles e os protocolos ou algoritmos apresentados.\n\nPrincípios:\n\n1. Confidencialidade\n2. Autenticidade\n3. Integridade\n\nProtocolos/Algoritmos:\n\n( ) Kerberos\n( ) 3DES (Triple Data Encryption Standard)\n( ) SHA-1 (Secure Hash Algorithm 1)\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3.",
+    "B": "1 – 3 – 2.",
+    "C": "2 – 1 – 3.",
+    "D": "2 – 3 – 1.",
+    "E": "3 – 1 – 2."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O certificado digital é um componente fundamental da Infraestrutura de Chave Pública (PKI) e desempenha papel fundamental na segurança digital.\n\nAssinale a afirmativa que descreve corretamente a principal função de um certificado digital.",
+   "alternativas": {
+    "A": "Armazenar senhas de usuários de forma criptografada para acesso a sistemas.",
+    "B": "Gerar chaves de criptografia simétricas e assimétricas para comunicação ponto a ponto em tempo real.",
+    "C": "Associar uma chave pública à identidade de uma pessoa, servidor ou dispositivo, validada por uma Autoridade Certificadora.",
+    "D": "Garantir a integridade de dados transmitidos por meio de assinatura digital com chave privada.",
+    "E": "Criptografar, por meio da função hash, o tráfego de internet de um usuário para garantir seu anonimato."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O gestor de informática de uma empresa precisa armazenar os Logs de acesso à internet dos funcionários de sua empresa pelo período mínimo de 3 (três) anos, considerando 365 dias por ano.\nEle verificou que a taxa de envio de logs ao sistema de armazenamento de dados era de 100 Kbps (cem kilobits por segundo). Além disso, há a possibilidade de os logs serem armazenados por meio de técnicas de compressão de dados que permitem uma redução do tamanho total armazenado de 30%.\n\nConsiderando que 1 KB = 1000 bytes, 1 MB = 1000 KB, 1 GB = 1000\nMB e 1TB = 1000 GB, assinale a opção que apresenta a menor capacidade de armazenamento capaz de comportar esses logs, no período determinado, utilizando a técnica de compressão informada.",
+   "alternativas": {
+    "A": "500 GB.",
+    "B": "1 TB.",
+    "C": "2 TB.",
+    "D": "5 TB.",
+    "E": "10 TB."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para proteger dados sensíveis contra acessos não autorizados utilizam-se mecanismos de autenticação, criptografia e certificação digital, entre outras técnicas.\n\nCom relação à segurança da informação, analise as afirmativas a seguir.\n\nI. A autenticação multifator eleva a segurança de sistemas ao exigir a combinação de dois ou mais fatores de autenticação distintos, como algo que o usuário sabe, algo que possui e algo que é.\nII. Na criptografia simétrica, cada parte da comunicação usa um par de chaves diferentes - uma pública e uma privada - para criptografar e descriptografar mensagens.\nIII. A certificação digital utiliza uma estrutura chamada Infraestrutura de Chaves Públicas (PKI) e serve para associar uma identidade a uma chave pública, por meio de uma Autoridade Certificadora (CA).\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "II e III, apenas.",
+    "D": "II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando as disposições da Lei Geral de Proteção de Dados Pessoais (LGPD), especialmente no que se refere à segurança da informação e às boas práticas adotadas no tratamento de dados pessoais, analise as afirmativas a seguir.\n\nI. Os agentes de tratamento devem assegurar a proteção dos dados pessoais desde a concepção até a execução dos produtos ou serviços, adotando medidas técnicas e administrativas contra acessos não autorizados e incidentes como destruição, perda ou modificação indevida dos dados.\nII. A responsabilidade pela segurança dos dados está vinculada ao período em que o tratamento está em curso, portanto, a fase posterior não exige a manutenção dos padrões de segurança da informação em relação aos dados pessoais utilizados durante a atividade principal, já que serão excluídos e passam a ter menor exposição a riscos operacionais.\nIII. Em caso de incidente de segurança com risco ou dano relevante ao titular, a comunicação à autoridade nacional e ao titular deve conter a descrição da natureza dos dados afetados, os riscos envolvidos e as medidas adotadas para mitigar os efeitos do ocorrido.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "II e III, apenas.",
+    "D": "III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TCE-PE busca soluções que otimizem o desenvolvimento de sistemas próprios voltados ao controle externo da administração pública. Nesse contexto, imagine que a equipe técnica do Tribunal precise criar uma nova aplicação institucional com funcionalidades específicas de auditoria e análise de dados. O desenvolvimento será realizado internamente, com integração via APIs, implantação ágil de novas versões e escalabilidade automatizada conforme o uso.\n\nAlém disso, a equipe deseja focar apenas na lógica da aplicação, sem gerenciar diretamente servidores, sistemas operacionais, redes ou demais aspectos da infraestrutura.\n\nConsiderando essas necessidades, o modelo de serviço em nuvem mais adequado para os objetivos descritos é:",
+   "alternativas": {
+    "A": "Platform as a Service (PaaS), pois disponibiliza um ambiente integrado de desenvolvimento, testes e implantação, abstraindo o gerenciamento da infraestrutura subjacente, enquanto oferece suporte à escalabilidade e à integração com APIs externas.",
+    "B": "Software as a Service (SaaS), pois permite que a organização utilize soluções prontas com alto grau de personalização e flexibilidade de desenvolvimento, adequadas para criar aplicações institucionais sob demanda, com controle sobre funcionalidades, código e integração com APIs.",
+    "C": "Infrastructure as a Service (IaaS), porque fornece recursos computacionais sob demanda, permitindo controle sobre servidores e sistemas operacionais, além de suportar integrações com APIs e escalabilidade configurável.",
+    "D": "Platform as a Service (PaaS), já que oferece total autonomia sobre a infraestrutura virtual, permitindo que o desenvolvedor gerencie redes, sistemas operacionais e servidores conforme as necessidades da aplicação desenvolvida.",
+    "E": "Infrastructure as a Service (IaaS), visto que a flexibilidade total sobre o ambiente virtualizado permite que o tribunal se concentre apenas na lógica de negócio, sem necessidade de se preocupar com aspectos operacionais da infraestrutura."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com o avanço da virtualização e a busca por maior eficiência no uso de recursos computacionais, os containers se tornaram uma alternativa leve e portátil às tradicionais máquinas virtuais. Essa tecnologia permite a criação de ambientes isolados para execução de aplicações, com vantagens significativas em desempenho, escalabilidade e portabilidade.\n\nConsiderando essas características, analise as afirmativas a seguir.\n\nI. Containers compartilham o kernel do sistema operacional do host, isolando aplicações em ambientes independentes, com consumo reduzido de recursos em comparação às máquinas virtuais tradicionais.\nII. Diferentemente dos containers, as máquinas virtuais incluem um sistema operacional completo, exigindo maior capacidade de hardware para iniciar e operar, mesmo que a aplicação executada seja simples.\nIII. O uso de containers é restrito a sistemas operacionais baseados em Linux, não sendo possível sua execução em ambientes Windows, mesmo com o uso de ferramentas como Docker.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TCE-PE pretende implantar uma solução de edge computing com virtualização em dispositivos de borda, como parte de sua estratégia de modernização da infraestrutura e aproximação do processamento aos pontos de coleta de dados. Essa abordagem, embora traga ganhos em desempenho e autonomia operacional, exige cuidados adicionais com a conformidade legal e o controle dos dados sensíveis.\n\nCom base na Lei Geral de Proteção de Dados Pessoais (LGPD) e nas boas práticas de soberania digital, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) O uso de edge computing em ambientes públicos não isenta o controlador da obrigação de manter registros das operações de tratamento realizadas em dispositivos de borda.\n( ) Em ambientes de edge computing, o operador pode assumir a responsabilidade pelas decisões sobre finalidade e forma do tratamento de dados pessoais.\n( ) A adoção de edge computing com processamento local permite ao controlador exercer supervisão direta sobre o tratamento de dados pessoais, ou indireta, por meio do operador, o que contribui para a conformidade com a LGPD.\n( ) A adoção de virtualização local em dispositivos de borda exime o controlador da necessidade de aplicar medidas técnicas e administrativas para garantir a segurança dos dados, conforme o nível de risco.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – F – F.",
+    "B": "F – F – V – V.",
+    "C": "F – V – V – F.",
+    "D": "V – F – V – V.",
+    "E": "V – F – V – F."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em relação aos principais conceitos de metodologias de gerenciamento de projetos, analise as afirmativas a seguir.\n\nI. Scrum é adequado quando se deseja um processo iterativo, com entregas parciais e reuniões frequentes de alinhamento.\nII. O Kanban exige definição prévia do escopo completo antes do início das atividades, e limita-se a tarefas com prazos fixos.\nIII. O modelo cascata é mais indicado para projetos com escopo bem definido, baixa tolerância a mudanças e forte exigência documental.\nIV. Ao adotar Kanban, é possível aplicar limites ao trabalho em andamento (WIP) e focar na otimização do fluxo contínuo.\nV. O Scrum Master, no modelo tradicional, é o responsável por garantir que as fases sejam concluídas sequencialmente e conforme o cronograma.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I e III, apenas.",
+    "B": "II, IV e V, apenas.",
+    "C": "I, III e IV, apenas.",
+    "D": "I e IV, apenas.",
+    "E": "I, II, III, IV e V."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Leia os trechos a seguir.\n\n1. São realizados para assegurar que múltiplos componentes funcionem corretamente quando combinados. Este tipo de teste envolve a combinação de unidades testadas em grupos para verificar se elas funcionam corretamente em interação umas com as outras. Tais testes visam detectar problemas que podem surgir nas interfaces entre os módulos, abordando erros de comunicação e interações indesejadas entre diferentes partes do programa.\n\n2. São vitais para garantir que alterações no software, como a adição de novos módulos, não introduzam erros indesejados em funcionalidades existentes. A execução de um subconjunto de testes já realizados é essencial após quaisquer modificações. Este tipo de teste visa descobrir problemas que possam ter surgido em decorrência de mudanças na configuração do software, garantindo assim que os comportamentos esperados não sejam afetados.\n\nTraduzidos e adaptados de: PRESSMAN, Roger S. Software Engineering: a practitioner’s approach. 5th ed., 2001.\n\nOs trechos 1 e 2, tratam, respectivamente, de:",
+   "alternativas": {
+    "A": "testes de regressão e testes de integração.",
+    "B": "testes de integração e testes de fluxo de dados.",
+    "C": "testes de regressão e testes unitários.",
+    "D": "testes de integração e testes de regressão.",
+    "E": "testes unitários e testes de regressão."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Scrum é um framework leve baseado em empirismo que ajuda pessoas, times e organizações a gerar valor por meio de soluções adaptativas para problemas complexos.\n\nSobre o Scrum, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) No início da Sprint, é realizada uma reunião para planejar o novo ciclo, cabendo à equipe determinar quanto trabalho acredita ser capaz de executar durante a Sprint.\n( ) Criar e comunicar claramente os itens do Product Backlog é uma tarefa do Scrum Master.\n( ) Os membros de um time Scrum são autogerenciáveis, decidindo internamente quem faz o quê, quando e como.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "F – F – V.",
+    "C": "V – F – F.",
+    "D": "V – V – V.",
+    "E": "F – V – F."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre metodologias de desenvolvimento de software ágeis, relacione as listadas a seguir às respectivas caracterizações.\n\n1. Scrum\n2. Kanban\n( ) A sua principal ferramenta é um quadro que é dividido em colunas, cada uma representando um estágio de desenvolvimento dos elementos de funcionalidade do software.\n( ) Os seus principais artefatos incluem o backlog do produto e o backlog do sprint.\n( ) O trabalho é distribuído em ciclos chamados sprints, com duração de 3 a 4 semanas, nos quais a equipe se adapta às necessidades e desafios que surgem, garantindo flexibilidade no processo.\n( ) Promove a reflexão sobre o processo e a realização de ajustes, para aumentar a eficiência e a qualidade do trabalho entregue.\n\nA associação correta, segundo a ordem apresentada, é:",
+   "alternativas": {
+    "A": "2 – 1 – 2 – 1.",
+    "B": "1 – 1 – 2 – 2.",
+    "C": "2 – 2 – 1 – 2.",
+    "D": "1 – 2 – 1 – 2.",
+    "E": "2 – 1 – 1 – 2."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O trecho de código a seguir representa um exemplo de emprego de anotações em Java:\n\n@Author(\n\nname = \"Machado de Assis\",\n\ndate = \"15/03/1882\"\n\n)\n\n@Ebook\n\nclass MyBook { ... }\n\nSobre desenvolvimento de códigos em JavaScript, considere o exemplo dado e analise as afirmativas a seguir.\n\nI. Anotações podem ser usadas pelo compilador para detectar erros ou suprimir avisos.\nII. Ferramentas podem processar informações de anotações para gerar código e arquivos XML.\nIII. Algumas anotações estão disponíveis para serem examinadas em tempo de execução.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Leia a descrição a seguir.\n\n“É uma cópia de um repositório existente para o seu próprio namespace ou conta, permitindo realizar alterações e experimentar o projeto livremente, pois a cópia é totalmente sua e você tem permissão para fazer push para ela”.\n\nO elemento do sistema de controle de versão git correspondente à descrição citada é:",
+   "alternativas": {
+    "A": "Tag.",
+    "B": "Branch.",
+    "C": "Fork.",
+    "D": "Commit.",
+    "E": "GitLab."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "DevOps integra desenvolvimento e operações, promovendo a automação e a colaboração contínua para acelerar a entrega de software e melhorar sua qualidade. Essa cultura visa otimizar todo o ciclo de vida do desenvolvimento, desde o planejamento até a produção e monitoramento, garantindo maior agilidade e confiabilidade.\n\nConsiderando esse cenário, assinale a opção que apresenta ferramentas mais direcionadas para a etapa de build.",
+   "alternativas": {
+    "A": "Gradle, Maven e Make.",
+    "B": "Grafana, Trello e Vagrant.",
+    "C": "Eclipse, NetBeans e git.",
+    "D": "Nagios, kubernetes e Selenium.",
+    "E": "Jira, Puppet e VS Code."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa pretende desenvolver uma aplicação de comércio eletrônico com uma interface web amigável utilizando JavaScript (frontend) e um backend desenvolvido em Java (backend). Na fase de especificação, foram definidos requisitos funcionais e não funcionais para assegurar que o sistema seja confiável e de fácil utilização entre os usuários.\n\nEntre eles:\n\nI. Permitir que o cliente se cadastre e faça o login no sistema por meio do navegador web.\nII. Garantir que a interface web responda a qualquer interação do usuário em, no máximo, 2 segundos.\nIII. Assegurar que a aplicação suporte pelo menos 500 usuários simultâneos sem degradação de desempenho.\n\nÉ (São) requisitos funcionais:",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "SQL é uma linguagem de banco de dados abrangente que inclui comandos para definição de dados (DDL - Data Definition Language), manipulação de dados (DML - Data Manipulation Language), controle (DCL – Data Control Language), dentre outros.\n\nNeste contexto, avalie as afirmativas a seguir e assinale (V) para verdadeira e (F) para falsa.\n\n( ) O comando para apagar registros em uma tabela é o DELETE.\n( ) Os comandos REVOKE, UPDATE e TRUNCATE pertencem, respectivamente, aos subconjuntos DCL, DML e DDL.\n( ) O comando SAVEPOINT é um dos comandos do subconjunto DCL.\n( ) O comando DROP pertence ao subconjunto DDL, sendo usado para limpar completamente uma tabela mantendo sua estrutura original.\n\nAs afirmativas são, respetivamente,",
+   "alternativas": {
+    "A": "V – V – F – F.",
+    "B": "F – V – V – V.",
+    "C": "V – F – F – V.",
+    "D": "F – F – V – F.",
+    "E": "V – V – F – V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O termo NoSQL, abreviação de “Not Only SQL” (não apenas SQL), refere-se a uma classe de bancos de dados que abandonam o paradigma relacional. Embora os bancos relacionais sejam excelentes em muitos casos, eles não atendem todas as necessidades. À medida que os requisitos de dados e consultas mudam, os bancos de dados relacionais podem falhar, levando à necessidade de bancos de dados mais apropriados, como os NoSQL. Entre eles, há um tipo especialmente indicado para situações com numerosas e complexas relações entre os dados, sobretudo nas conexões muitos-para-muitos, em que sua modelagem se torna mais intuitiva.\n\nCom base no relato, é correto afirmar que o tipo em questão é orientado a:",
+   "alternativas": {
+    "A": "chave-valor.",
+    "B": "grafos.",
+    "C": "documentos.",
+    "D": "colunas.",
+    "E": "séries temporais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A mineração de dados é um dos principais componentes do processo de descoberta de conhecimento em bases de dados (KDD\n- Knowledge Discovery in Databases). Seu objetivo é extrair padrões relevantes, previamente desconhecidos, e potencialmente úteis a partir de grandes volumes de dados.\n\nSobre a mineração de dados, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A mineração de dados consiste exclusivamente na coleta e no armazenamento de dados em data warehouses, não envolvendo análises ou descobertas de padrões.",
+    "B": "O principal objetivo da mineração de dados é remover informações redundantes antes que elas sejam carregadas em sistemas transacionais.",
+    "C": "A mineração de dados utiliza técnicas estatísticas, de aprendizado de máquina e inteligência artificial para identificar padrões e relacionamentos em grandes volumes de dados.",
+    "D": "A mineração de dados deve ser aplicada somente em bancos de dados estruturados, sendo incompatível com dados não estruturados como texto ou imagens.",
+    "E": "Diferentemente da análise preditiva, a mineração de dados limita-se a gerar relatórios descritivos previamente definidos por especialistas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma instituição financeira deseja implementar um sistema de detecção automática de fraudes em transações bancárias, com base em registros históricos rotulados como fraude e transação legítima. O objetivo é classificar novas transações em tempo real.\n\nA técnica de aprendizado de máquina supervisionado mais indicada para esse cenário é:",
+   "alternativas": {
+    "A": "Árvore de Decisão.",
+    "B": "Regressão Linear.",
+    "C": "K-means.",
+    "D": "PCA (Principal Component Analysis).",
+    "E": "DBSCAN (Density-Based Spatial Clustering of Applications with Noise)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Redes neurais profundas revolucionaram áreas como reconhecimento de fala, visão computacional e processamento de linguagem natural, ao permitir a modelagem de padrões complexos por meio de múltiplas camadas ocultas.\n\nA respeito das redes neurais profundas, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Redes neurais profundas são compostas por uma única camada oculta entre a entrada e a saída, o que as torna ideais para problemas linearmente separáveis.",
+    "B": "A profundidade das redes refere-se exclusivamente ao número de conexões por neurônio, e não ao número de camadas.",
+    "C": "As redes neurais profundas aprendem representações hierárquicas dos dados por meio de múltiplas camadas, sendo capazes de extrair características de alto nível automaticamente.",
+    "D": "O principal objetivo das redes neurais profundas é substituir completamente algoritmos supervisionados como SVM e árvores de decisão em qualquer contexto.",
+    "E": "Uma característica fundamental das redes neurais profundas é que elas não exigem grande capacidade computacional, podendo ser treinadas eficientemente em qualquer máquina convencional."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No campo da inteligência artificial, os agentes desempenham papel central como entidades capazes de perceber o ambiente, tomar decisões e agir com base em metas definidas. Compreender sua estrutura e tipos é fundamental para o desenvolvimento de sistemas inteligentes.\n\nAssinale a afirmativa que descreve corretamente uma característica de agentes de inteligência artificial.",
+   "alternativas": {
+    "A": "Um agente reativo simples armazena historicamente os estados anteriores do ambiente para prever ações futuras com base em aprendizado profundo.",
+    "B": "Agentes baseados em objetivos não consideram o estado atual do ambiente, mas tomam decisões aleatórias até alcançarem a meta desejada.",
+    "C": "Agentes baseados em utilidade avaliam diferentes cursos de ação e escolhem aquele que maximiza um valor numérico associado à satisfação da meta.",
+    "D": "Um agente só pode ser considerado inteligente se tiver consciência própria e habilidades linguísticas semelhantes às humanas.",
+    "E": "Agentes de IA operam exclusivamente em ambientes totalmente observáveis e determinísticos, pois exigem informações completas para funcionar."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte trecho de código Python utilizado por um analista de dados em um projeto de análise de churn de clientes:\n\n---\n\nimport pandas as pd\n\nimport numpy as np\n\ndf = pd.read_csv(\"clientes.csv\")\n\ndf[\"tempo_contrato\"].fillna(df[\"tempo_contrato\"].median(), inplace=True)\n\ndf[\"idade_faixa\"] = pd.cut(df[\"idade\"], bins=[0, 25, 40, 60, np.inf], labels=[\"Jovem\", \"Adulto\", \"Meia-idade\", \"Idoso\"])\n\ndf[\"score_normalizado\"] = (df[\"score_credito\"] -\ndf[\"score_credito\"].mean()) / df[\"score_credito\"].std()\n\ndf_churn = df[df[\"churn\"] ==\n1].groupby(\"idade_faixa\")[\"tempo_contrato\"].mean()\n\n---\n\nCom base no código acima, e nos conceitos de Pandas e análise de dados, é correto afirmar que:",
+   "alternativas": {
+    "A": "o código utiliza fillna() para substituir valores ausentes por zero, o que pode enviesar a distribuição dos dados.",
+    "B": "a função cut() cria intervalos categóricos baseados na variável score_credito e substitui valores ausentes por “desconhecido”.",
+    "C": "a normalização do score de crédito transforma os dados em uma escala entre 0 e 1, facilitando a aplicação de algoritmos de machine learning.",
+    "D": "o agrupamento final calcula a média do tempo de contrato por faixa etária, considerando apenas os clientes que cancelaram o serviço.",
+    "E": "o método groupby() não pode ser utilizado após filtragem condicional com colchetes, sendo necessário aplicar query() previamente."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante a apuração mensal da folha de pagamento de um órgão público, o sistema de recursos humanos executa diversas transações simultâneas para calcular valores de vencimentos e benefícios com base em registros atualizados de frequência, licenças e adicionais.\n\nO gestor de TI detectou um problema: em determinados momentos, o sistema calcula valores com base em registros de frequência que são modificados por outra transação ainda em andamento, resultando em inconsistência nos valores pagos.\n\nPara evitar esse problema, a equipe propõe ajustar o nível de isolamento da transação utilizada durante o cálculo da folha, de forma que os dados lidos não possam ser modificados ou inseridos por outras transações até que a atual seja concluída.\n\nCom base nesse cenário, o nível de isolamento mais apropriado para evitar leituras inconsistentes causadas por alterações concorrentes é:",
+   "alternativas": {
+    "A": "Read Uncommitted.",
+    "B": "Read Committed.",
+    "C": "Repeatable Read.",
+    "D": "Serializable.",
+    "E": "Snapshot Read."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os principais modelos de bancos de dados NoSQL - chave-valor, documento, colunar e grafo - são indicados para diferentes tipos de dados e necessidades de aplicação. Nesse contexto, a equipe de TI do TCE-PE está avaliando qual desses modelos é mais adequado para dois sistemas distintos que estão em fase de planejamento.\n\nSistema 1: uma base de dados para armazenar perfis de servidores públicos e suas informações funcionais (dados estruturados e semiestruturados, com variações entre os cargos e históricos de alterações).\n\nSistema 2: uma aplicação para análise de relacionamentos entre empresas e servidores, com foco em investigações de conflito de interesse, utilizando conexões como vínculos societários, contratos, nomeações e relações familiares.\n\nNesse contexto, a combinação de modelos NoSQL mais apropriada para atender eficientemente as necessidades dos sistemas 1 e 2 é, respectivamente,",
+   "alternativas": {
+    "A": "Colunar e Documento.",
+    "B": "Grafo e Colunar.",
+    "C": "Chave-valor e Documento.",
+    "D": "Colunar e Chave-valor.",
+    "E": "Documento e Grafo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "NoSQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma forma de garantir que um modelo de linguagem revise cláusulas de confidencialidade em contratos com alta precisão é fornecer exemplos concretos de cláusulas corretas e incorretas, para que o modelo aprenda o padrão desejado antes de analisar novas cláusulas.\n\nA técnica de Engenharia de Prompt que descreve corretamente esse processo é chamada:",
+   "alternativas": {
+    "A": "zero-shot prompt.",
+    "B": "self-consistency prompt.",
+    "C": "chain-of-thought prompt.",
+    "D": "soft prompt.",
+    "E": "few-shot prompt."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No âmbito jurídico, é possível deparar-se com situações em que é necessário identificar decisões judiciais com valores indenizatórios atípicos, sem dispor de um banco de dados pré-classificado como \"normal\" ou \"anômalo\".\n\nPara alertar sobre esses casos, sem empregar dados históricos rotulados, a técnica de machine learning mais adequada é:",
+   "alternativas": {
+    "A": "DBSCAN, para identificar clusters esparsos como potenciais anomalias.",
+    "B": "Isolation Forest, para detecção direta de valores atípicos.",
+    "C": "K-means, para agrupar decisões por faixas de valor indenizatório.",
+    "D": "Autoencoders, para reconstrução de padrões normais e sinalização de desvios.",
+    "E": "PCA (Análise de Componentes Principais), para visualização de outliers."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

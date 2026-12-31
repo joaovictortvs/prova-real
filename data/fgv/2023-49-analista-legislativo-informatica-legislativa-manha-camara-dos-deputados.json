@@ -1,0 +1,752 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "Câmara 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Câmara dos Deputados",
+   "sigla": "Câmara",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "Câmara 2023 – Analista Legislativo (Informática Legislativa) (manhã)",
+  "cargo": "Analista Legislativo (Informática Legislativa)",
+  "ano": 2023,
+  "dataAplicacao": "2023-12-03",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A correção gramatical é indispensável a uma boa escrita.\n\nAssinale a frase que mostra a forma verbal correta.",
+   "alternativas": {
+    "A": "A dona de casa já proviu a despensa de todo o necessário.",
+    "B": "Todos os dias nós vimos aqui.",
+    "C": "Elas se maqueiam antes de sair.",
+    "D": "Eles sempre ópitam pelos produtos mais baratos.",
+    "E": "Ela mobília a casa pouco a pouco."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Verbos: tempos, modos e vozes",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que o sujeito e o agente coincidem.",
+   "alternativas": {
+    "A": "O mendigo foi atropelado por um carro em alta velocidade.",
+    "B": "As ondas viraram o barco dos turistas.",
+    "C": "A covid-19 matou muitas pessoas.",
+    "D": "O trabalho é mantido por doações anônimas.",
+    "E": "Os exercícios, todos os alunos os fizeram."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Sintaxe da oração e do período",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe as duas frases a seguir.\n\n1. Ele quis entrar, mas a porta estava fechada.\n2. A porta estava fechada pelo porteiro.\n\nSobre a estruturação e o significado dessas frases, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "As duas frases mostram ações atribuídas a um agente identificável.",
+    "B": "A primeira frase focaliza o resultado de uma ação e não a ação propriamente dita.",
+    "C": "As duas frases centralizam seus interesses em ações e não em fatos.",
+    "D": "As duas frases mostram construções de voz passiva.",
+    "E": "Os textos explicativos procuram omitir algumas informações, como na primeira frase, a fim de atrair a atenção do leitor."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Houve um requerimento, esta semana, da Associação de Policiais, para que fossem aumentados seus salários, argumentando, entre outros pontos, que isso ajudaria a combater a corrupção entre eles.\n\nNesse requerimento, o argumento apresentado mostra o seguinte problema:",
+   "alternativas": {
+    "A": "A fundamentação da argumentação na autoridade da própria polícia.",
+    "B": "Uma analogia mal estabelecida entre a atividade policial e outras atividades menos honestas.",
+    "C": "A falta de credibilidade da polícia, cujo pensamento se volta unicamente para o benefício próprio.",
+    "D": "A ilogicidade argumentativa, pois isso equivaleria a dizer que só os mais pobres se corrompem.",
+    "E": "Uma generalização excessiva, já que nem todos os policiais são corruptos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que há erro de concordância nominal.",
+   "alternativas": {
+    "A": "Os escoteiros partiram meio desanimados.",
+    "B": "A escola estava toda pintada de verde e amarelo.",
+    "C": "Vai anexo a documentação pedida.",
+    "D": "Os quadros eram o mais belos possível.",
+    "E": "Elas mesmas são as autoras do delito."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ingo, de nacionalidade alemã, era casado com Brigitte, de nacionalidade austríaca. Dessa união, nasceu Júlia, que se naturalizou mexicana. Ingo tinha um apartamento no Brasil, onde a família passava férias regularmente e que passou a ser a residência de Júlia nos três últimos anos, considerando a sua afinidade com a cultura brasileira.\n\nCom o falecimento de Ingo, Júlia consultou um advogado a respeito da aplicação, ou não, da lei brasileira, na disciplina da sucessão do referido apartamento.\n\nÀ luz da Constituição da República de 1988, o advogado respondeu corretamente que a sucessão do referido apartamento",
+   "alternativas": {
+    "A": "a exemplo do que se verifica com qualquer bem situado no Brasil, sempre será regida pela lei brasileira.",
+    "B": "será regida pela lei brasileira caso não seja mais favorável a Brigitte e a Júlia a lei pessoal do de cujus.",
+    "C": "será regida, ou não, pela lei brasileira, conforme a opção de Brigitte e de Júlia;",
+    "D": "em razão das circunstâncias do caso concreto, será regida pela lei brasileira.",
+    "E": "sempre será regida pela lei do país do último domicílio do de cujus."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de Câmara",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro, Deputado Federal, recebeu, na última semana, diversos representantes do funcionalismo público nos segmentos estadual, distrital e municipal, ocasião em que solicitaram a apresentação de projeto de lei ordinária dispondo sobre a disciplina a ser observada pelos entes federativos que desejassem instituir regimes próprios de previdência social.\n\nApós ouvir todos os segmentos interessados, Pedro concluiu corretamente, à luz da sistemática constitucional, que a proposição",
+   "alternativas": {
+    "A": "seria inconstitucional, pois a instituição dos regimes alvitrados é vedada.",
+    "B": "deve ter a forma de lei complementar, por veicular normas nacionais a respeito da referida temática.",
+    "C": "é de iniciativa privativa do Presidente da República, por dizer respeito aos servidores públicos de outras unidades federativas.",
+    "D": "seria inconstitucional, pois a instituição dos regimes próprios deve ser realizada por cada ente federativo, em razão de sua autonomia política.",
+    "E": "pode ser de iniciativa parlamentar, considerando que o regime previdenciário não apresenta correlação necessária com o regime jurídico dos servidores públicos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de Câmara",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, servidora pública federal ocupante de cargo de provimento efetivo, após cumprir os requisitos para a aposentadoria voluntária, teve sua aposentadoria deferida pela autoridade federal competente.\n\nEssa autoridade, seguindo orientação de um assessor, encaminhou ao Tribunal de Contas da União (TCU), dias depois, o processo administrativo que resultou no ato de aposentação.\nO Tribunal, ao apreciar o caso no ano seguinte, identificou o não preenchimento do requisito do tempo de contribuição mínimo e se negou a realizar o registro do ato, sem ter ouvido previamente Maria.\n\nConsiderando os termos dessa narrativa, à luz dos balizamentos estabelecidos pela Constituição da República de 1988, é correto afirmar que",
+   "alternativas": {
+    "A": "a negativa de registro foi irregular, considerando a não observância da garantia do contraditório.",
+    "B": "o ato de aposentação de Maria somente produziria efeitos financeiros após o seu registro no TCU, o que não ocorreu.",
+    "C": "por não ter identificado os requisitos exigidos para o ato de aposentação, o TCU agiu corretamente ao negar o registro.",
+    "D": "o TCU só deveria apreciar a juridicidade do ato de aposentação se tivesse sido impugnado, o que não ocorreu.",
+    "E": "o processo administrativo não deveria ter sido encaminhado ao TCU, considerando que Maria ocupava cargo em comissão."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de Câmara",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria e Helena, estudiosas do direito constitucional, travaram intenso debate a respeito da possibilidade, ou não, de o não pagamento da dívida pública ensejar a decretação de intervenção federal, pelo Presidente da República, em algum Estado da Federação.\n\nMaria defendia que a suspensão do pagamento da dívida pública, desde que flutuante, poderia ensejar essa medida, que se daria na modalidade de intervenção espontânea. Helena, por sua vez, apregoava que a suspensão do pagamento da dívida pública, desde que consolidada, permitiria a adoção dessa medida, que observaria a modalidade de intervenção provocada.\n\nInês, ao analisar o posicionamento de Maria e Helena, concluiu corretamente, à luz da sistemática constitucional, considerando, de um lado, o fato deflagrador da intervenção, e, do outro, de modo autônomo, a respectiva modalidade de intervenção, na perspectiva da suspensão do pagamento da dívida pública, que",
+   "alternativas": {
+    "A": "ambas estavam totalmente certas.",
+    "B": "ambas estavam totalmente erradas.",
+    "C": "Maria e Helena estavam parcialmente certas.",
+    "D": "Helena estava completamente certa e Maria, parcialmente certa.",
+    "E": "Maria estava completamente certa e Helena, parcialmente certa."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de Câmara",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No início de determinada legislatura, houve grande movimentação no âmbito da Câmara dos Deputados para a escolha dos denominados Líderes.\n\nJoão, servidor do Partido Político Alfa, ao se inteirar sobre as regras a serem observadas nesse processo de escolha, concluiu corretamente, à luz do Regimento Interno da Câmara dos Deputados, que a referida escolha",
+   "alternativas": {
+    "A": "somente está ao alcance dos partidos políticos.",
+    "B": "uma vez realizada, os respectivos agentes não poderão integrar a Mesa.",
+    "C": "deve recair sobre Deputados Federais que ocupem o primeiro quinto da lista de mais votados de cada partido político.",
+    "D": "uma vez realizada, os líderes permanecerão no exercício de suas funções até o fim de cada sessão legislativa ordinária.",
+    "E": "pode ser realizada pelos partidos políticos e pelos blocos parlamentares, sendo admitidos dois vice-líderes para cada."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de Câmara",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana, servidora pública do Estado Alfa, foi eleita Deputada Federal, mas iniciara o gozo de licença maternidade dias antes da primeira sessão preparatória para a instalação da primeira sessão legislativa da legislatura.\n\nObservados os termos da narrativa, é correto afirmar que a posse de Joana, nos termos do Regimento Interno da Câmara dos Deputados",
+   "alternativas": {
+    "A": "é necessariamente realizada de modo virtual, a exemplo do que se verifica com a generalidade dos parlamentares que não tomem posse presencial no prazo de 30 (trinta) dias, contado da referida sessão preparatória.",
+    "B": "somente pode ocorrer após o término da licença gestante, salvo requerimento de antecipação subscrito pelo líder do partido político ao qual Joana está filiada.",
+    "C": "só pode ocorrer de modo presencial, iniciando-se o limite temporal para a sua realização após o término da licença gestante.",
+    "D": "deve ser necessariamente realizada no prazo de 30 (trinta)\ndias, prorrogável por igual período, contado da referida sessão preparatória.",
+    "E": "pode ocorrer de modo virtual, a requerimento de Joana, devidamente acompanhado da declaração de parto em período inferior a 120 (cento e vinte) dias."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de Câmara",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As autoridades competentes no âmbito da Câmara dos Deputados almejam realizar um procedimento de manifestação de interesse, com vistas a viabilizar que a iniciativa privada contribua com soluções tecnológicas inovadoras, que possam causar impacto de relevância pública na otimização de suas atividades, sendo certo que pretende restringir a participação em tal procedimento às chamadas startups.\n\nDiante da mencionada situação hipotética, à luz do disposto na Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": {
+    "A": "a realização do procedimento em apreço importará, por si só, direito a ressarcimento de valores envolvidos na elaboração de estudos e projetos que venham a ser apresentados.",
+    "B": "se a solução tecnológica apresentada vier a dar ensejo à contratação, a remuneração será realizada somente pelo licitante vencedor, vedada, em qualquer hipótese, a cobrança de valores do Poder Público.",
+    "C": "a realização de tal procedimento, atribuirá àquele que apresentou a solução tecnológica que venha a ser selecionada o direito de preferência no processo licitatório a ser realizado para a respectiva contratação.",
+    "D": "não há possibilidade de restringir a participação no procedimento em questão às startups, por ausência de autorização legislativa para tanto e sob pena de violar o princípio da isonomia.",
+    "E": "caso venha a ocorrer a aceitação de uma solução apresentada nos parâmetros indicados no mencionado procedimento, nos termos da lei, a Administração será obrigada a realizar procedimento licitatório para promover a sua contratação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Jaqueline e Isabel são amigas muito próximas que tiveram que realizar o tratamento de dados pessoais no exercício de suas atividades profissionais, sendo certo que Jaqueline o fez para fim exclusivamente jornalístico e Isabel, para fim exclusivamente acadêmico.\n\nElas estão debatendo a aplicabilidade da Lei nº 13.709/2018 em cada um dos casos especificados, de modo que concluíram corretamente que tal norma",
+   "alternativas": {
+    "A": "deve ser aplicada em ambas as situações, na medida em que as pessoas naturais em tais circunstâncias são consideradas controladoras dos dados.",
+    "B": "deve ser aplicada no tratamento de dados realizado por Jaqueline, em decorrência da correlação com a atividade jornalística.",
+    "C": "não dever ser aplicada em nenhuma das situações descritas, pelo simples fato de o tratamento ter sido realizado por pessoas naturais, independente da finalidade.",
+    "D": "não deve ser aplicada na situação de Isabel, que deve respeitar as hipóteses em que é possível o tratamento de dados pessoais e dos dados sensíveis previstos na norma.",
+    "E": "deve ser aplicada em ambas as hipóteses, salvo se Isabel e Jaqueline demonstrarem que realizaram o tratamento para fins pessoais e não econômicos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Felício é servidor público federal estável, ocupante do cargo de analista legislativo da Câmara dos Deputados. Ele almeja pleitear a reconsideração de uma decisão administrativa que indeferiu pedido de licença para tratamento de assuntos pessoais por ele formulada, por acreditar que tem direito ao benefício pleiteado em razão de argumentos que não foram considerados pela autoridade que proferiu a primeira decisão.\n\nAcerca dessa situação hipotética, à luz do direito de petição consagrado na Lei nº 8.112/1990, é correto afirmar que",
+   "alternativas": {
+    "A": "em caso de provimento do pedido de reconsideração, os efeitos da decisão retroagirão à data do ato impugnado.",
+    "B": "o pedido de reconsideração deverá ser recebido com efeito suspensivo, independentemente de juízo da autoridade competente.",
+    "C": "o pedido de reconsideração deve ser direcionado para a autoridade que proferiu tal primeira decisão e poderá ser renovado, caso não seja acolhido.",
+    "D": "não é cabível apresentar pedido de reconsideração, pois a mencionada norma prevê apenas o recurso hierárquico para tal finalidade.",
+    "E": "o pedido de reconsideração deve ser apresentado no prazo de dez dias, a contar da publicação ou ciência da decisão recorrida."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao realizar um levantamento acerca das alegações de defesa da União nas ações indenizatórias em decorrência da responsabilidade civil do Estado ajuizadas em face do mencionado ente federativo, Kelvin verificou que: em algumas situações, foi alegada a culpa concorrente da vítima para o evento danoso; em outras, foi sustentada a existência de fato exclusivo de terceiro; além daquelas em que foi argumentado que os danos decorreram de caso fortuito ou força maior.\n\nDiante de tais circunstâncias, Kelvin concluiu que causas excludentes da responsabilidade civil do Estado",
+   "alternativas": {
+    "A": "estão realmente caracterizadas em todas as hipóteses analisadas.",
+    "B": "não estão caracterizadas em nenhuma das hipóteses analisadas.",
+    "C": "estão realmente caracterizadas apenas nas alegações de caso fortuito e força maior.",
+    "D": "estão realmente caracterizadas nas alegações de culpa concorrente da vítima e de fato exclusivo de terceiro.",
+    "E": "estão realmente caracterizadas nas alegações de fato exclusivo de terceiro, além daquelas de caso fortuito e força maior."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Responsabilidade civil do Estado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maristela pleiteou determinado ato vinculado junto à Administração Pública, mediante a apresentação de documentação que comprova o preenchimento de todos os requisitos previstos em lei.\n\nOcorre que o ato em questão foi negado pela autoridade competente, exclusivamente, sob a seguinte fundamentação genérica: “Indeferido, pois não atende ao interesse público”.\n\nDiante dessa situação hipotética, considerando as normas acerca da motivação dos atos administrativos constantes da Lei nº 9.784/1999, é correto afirmar que",
+   "alternativas": {
+    "A": "é adequada a conduta da Administração Pública porque a motivação apresentada se revela suficiente para o indeferimento do ato vinculado em questão, ao invocar o interesse público.",
+    "B": "é inadequada a conduta da Administração Pública porque ainda que o indeferimento seja de ato vinculado, a motivação é necessária e deve ser clara, explícita e congruente.",
+    "C": "é adequada a conduta da Administração Pública em razão de o indeferimento da licença ser ato vinculado, que sequer precisa de motivação.",
+    "D": "é adequada a conduta da Administração Pública pois, apesar de o ato ser vinculado, sempre há margem de escolha para o Poder Público indeferir os pedidos efetuados com fundamento no interesse público.",
+    "E": "é inadequada a conduta da Administração Pública considerando que motivação é sinônimo de motivo que deve ser considerado elemento ou requisito do ato administrativo, a viabilizar a invocação da teoria dos motivos determinantes."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Atos administrativos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Recentemente, Gerusa estava lendo matéria jornalística que mencionava o sucesso de determinado termo de parceria formalizado entre a União e determinada organização da sociedade civil de interesse público – OSCIP, qualificação que teria sido obtida por determinada cooperativa que desenvolve atividade de relevante interesse social.\n\nOcorre que Gerusa vem estudando para concurso público e decidiu aprofundar o seu aprendizado em relação à organização administrativa e ao terceiro setor, vindo a concluir, acerca dos fatos mencionados na referida notícia, que ela",
+   "alternativas": {
+    "A": "está em consonância com o ordenamento jurídico, notadamente porque o termo de parceria deve ser formalizado com órgãos e entidades administrativas, que é o caso da aludida OSCIP.",
+    "B": "está em desconformidade com o ordenamento jurídico, na medida em que os instrumentos a serem formalizados com as OSCIP são o termo de colaboração e o termo de fomento, considerando que tal entidade não integra o conceito de Administração Pública.",
+    "C": "não está de acordo com o ordenamento jurídico, pois a cooperativa não poderia ter obtido a qualificação como OSCIP, apesar de o instrumento formalizado com tais entidades do terceiro setor ser o mencionado termo de parceria.",
+    "D": "não tem qualquer mácula perante o ordenamento jurídico, especialmente porque a OSCIP é uma pessoa jurídica de direito privado, sem fins lucrativos, que integra a Administração Indireta, com a qual o instrumento adequado a ser formalizado é o termo de parceria.",
+    "E": "está em conformidade com a ordenamento jurídico, que admite a formalização de diversos instrumentos com a OSCIP, dentre os quais o aludido termo de parceria, além do contrato de gestão."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Organização administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao ser aprovado em determinado concurso público, Clóvis decidiu rememorar as condutas especificadas na Lei nº 8.429/92, com a redação conferida pela Lei nº 14.230/2021, que estão entre os atos de improbidade que atentam contra os princípios da Administração Pública, concluindo corretamente que entre elas se enquadra a de",
+   "alternativas": {
+    "A": "liberar verba pública sem a estrita observância das normas pertinentes ou influir de qualquer forma para a sua aplicação irregular.",
+    "B": "exercer atividade de consultoria ou assessoramento para pessoa física ou jurídica que tenha interesse suscetível de ser atingido ou amparado por ação ou omissão decorrente de suas atribuições.",
+    "C": "revelar ou permitir que chegue ao conhecimento de terceiro, antes da respectiva divulgação oficial, teor de medida política ou econômica capaz de afetar o preço de mercadoria, bem ou serviço.",
+    "D": "perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza.",
+    "E": "permitir ou facilitar a aquisição, permuta ou locação de bem ou serviço por preço superior ao de mercado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Improbidade administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na hipótese de a União decidir editar uma lei que altere a forma de cálculo da remuneração de certa carreira de servidores públicos federais que exercem atividade tipicamente administrativa, a fim de determinar que ela será realizada por meio de subsídio, à luz dos ditames Constitucionais acerca dos agentes públicos, é correto afirmar que",
+   "alternativas": {
+    "A": "não poderá ser adotado o subsídio para o pagamento dos servidores de carreira administrativa, na medida em que é espécie remuneratória exclusiva dos membros de Poder.",
+    "B": "não poderá ser adotado o subsídio para os servidores que já ocupem os respectivos cargos efetivos, na medida em que há direito adquirido a imutabilidade de regime jurídico quanto à forma de cálculo da remuneração dos servidores.",
+    "C": "poderá ser adotado o subsídio, mediante a manutenção e pagamento simultâneo de outras verbas remuneratórias da respectiva carreira, tais como adicionais, gratificações e abonos que tenham sido estabelecidos por lei.",
+    "D": "deverá ser adotado o subsídio para fins de adequação da remuneração de tais agentes aos ditames constitucionais, na medida em que os servidores de carreira administrativa devem, necessariamente, receber pela mencionada espécie remuneratória.",
+    "E": "poderá ser adotado o subsídio como parcela única, que inclua os valores atinentes aos acréscimos pecuniários de natureza remuneratória pagos a mencionada carreira, desde que preservada a irredutibilidade de vencimentos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No regular exercício do poder de polícia, os agentes competentes da Administração Pública podem escolher o melhor momento para realizar a respectiva fiscalização, bem como devem determinar a sanção mais adequada ao caso concreto, notadamente nas situações em que duas ou mais penalidades sejam previstas para certa infração.\n\nTais situações retratam o atributo da",
+   "alternativas": {
+    "A": "discricionariedade.",
+    "B": "coercibilidade.",
+    "C": "autoexecutoriedade.",
+    "D": "consensualidade.",
+    "E": "exigibilidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Poderes administrativos",
+   "subassunto": "Poder de polícia",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Determinada autoridade competente de um órgão de investigação em âmbito federal fez editar um Ofício determinando que todas as informações e documentos incluídos no sistema eletrônico de informações do respectivo órgão são de acesso restrito ou sigiloso, vedando, por conseguinte, genericamente, o acesso público a qualquer dado daquela repartição.\n\nConsiderando as normas constantes do ordenamento pátrio sobre o acesso à informação e o entendimento do Supremo Tribunal Federal acerca do tema, é correto afirmar que o mencionado Ofício",
+   "alternativas": {
+    "A": "é válido, na medida em que indica as situações em que a imposição de restrição ou sigilo é viável.",
+    "B": "é nulo, porque qualquer ato restritivo da publicidade deve ser motivado de forma concreta, objetiva, específica e formal.",
+    "C": "é válido, diante da viabilidade de restrição genérica ao acesso de informações, para assegurar a intimidade e a vida privada das pessoas a que digam respeito.",
+    "D": "é nulo, pois não é possível a restrição de qualquer informação, ainda que relativa à segurança da sociedade e do Estado.",
+    "E": "é válido, por se tratar de uma mitigação do princípio da publicidade respaldada pela Constituição da República de 1988."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Princípios da Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Suponha que a União pretenda realizar um contrato que preveja a operação continuada de sistemas estruturantes de tecnologia da informação.\n\nNesse caso, de acordo com o disposto na Lei nº 14.133/2021, é correto afirmar que, cumpridas as devidas formalidades legais, a duração máxima de tal contrato terá prazo",
+   "alternativas": {
+    "A": "de até cinco anos.",
+    "B": "de até vinte anos.",
+    "C": "de até quinze anos.",
+    "D": "de até trinta e cinco anos.",
+    "E": "indeterminado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os representantes das sociedades Gama e Beta estão debatendo sobre as impugnações que apresentaram perante a Administração Pública Federal relacionadas a decisões administrativas distintas que surtiram efeitos na esfera jurídica de cada uma delas, diante do receio de terem as respectivas situações agravadas.\n\nNo caso da sociedade Gama, o processo administrativo está em fase de recurso; já no da sociedade Beta, foi apresentado pedido de revisão de determinada sanção, seis anos após a penalidade, em razão do surgimento de fatos novos que comprovam a inadequação da penalidade então aplicada.\n\nDiante dessa situação hipotética, à luz do disposto na Lei nº 9.784/1999, é correto afirmar que",
+   "alternativas": {
+    "A": "não há possibilidade de agravamento da situação jurídica de nenhuma das referidas sociedades, diante da vedação expressa tanto na hipótese de recurso quanto na de revisão.",
+    "B": "operou-se a prescrição do pedido de revisão realizado pela sociedade Beta, considerando que o prazo máximo para tanto é de cinco anos.",
+    "C": "é possível o agravamento da situação jurídica da sociedade Gama, hipótese em ela deverá ser cientificada para que formule suas alegações antes da decisão do recurso.",
+    "D": "é viável o agravamento da situação jurídica de ambas as sociedades, em decorrência do princípio da autotutela da Administração.",
+    "E": "apenas a sociedade Beta deve se preocupar com a possibilidade de agravamento da sanção no âmbito do pedido revisional, pois tal modificação não é possível em sede de recurso."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Controle da Administração e processo administrativo",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As trigêmeas Mariana, Marcela e Miriam foram investidas no serviço público mediante aprovação em concursos públicos distintos na área da tecnologia da informação: Mariana para emprego público em empresa pública federal, Marcela para cargo de analista legislativo da Câmara dos Deputados e Miriam para certa autarquia federal.\n\nConsiderando as disposições constitucionais acerca dos agentes públicos, é correto afirmar que",
+   "alternativas": {
+    "A": "Miriam e Mariana devem ser submetidas ao regime jurídico trabalhista.",
+    "B": "Mariana poderia ter sido investida no emprego público em questão sem a realização de concurso público.",
+    "C": "apenas Marcela terá direito à disponibilidade, caso adquira a estabilidade, na hipótese de o cargo que ocupa ser declarado extinto ou desnecessário.",
+    "D": "o regime jurídico único dos servidores públicos federais deve ser aplicado nas situações de Marcela e Miriam, mas não na de Mariana.",
+    "E": "as três irmãs terão direito à estabilidade no serviço público após três anos de efetivo exercício, mediante aprovação em avaliação especial de desempenho."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Autoridades competentes da União verificaram que determinado ato administrativo discricionário foi regularmente deferido com base na legislação então vigente, de modo que não possuía qualquer vício, mas que a superveniência de lei fez com que ele se tornasse incompatível com o ordenamento jurídico.\n\nNesse caso, é correto afirmar que tal situação deveria ensejar a",
+   "alternativas": {
+    "A": "caducidade do ato administrativo.",
+    "B": "revogação do ato administrativo.",
+    "C": "convalidação do ato administrativo.",
+    "D": "cassação do ato administrativo.",
+    "E": "anulação do ato administrativo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Atos administrativos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao definir o objeto da contratação de um determinado serviço na área de tecnologia da informação a Administração Pública verificou que haverá necessidade promover debates com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades, após o que serão apresentadas as respectivas propostas.\n\nA modalidade de licitação prevista na Lei nº 14.133/2021 pertinente para a situação descrita é",
+   "alternativas": {
+    "A": "o convite.",
+    "B": "o concurso.",
+    "C": "a concorrência.",
+    "D": "o diálogo competitivo.",
+    "E": "o pregão."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Licitações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Janderson e Rosângela são amigos de longa data e estavam estudando juntos para certo concurso público em âmbito federal, quando decidiram se aprofundar na temática atinente ao decreto autônomo, concluindo ambos corretamente que se trata da edição de ato normativo pelo Presidente da República",
+   "alternativas": {
+    "A": "para a fiel execução da lei.",
+    "B": "que não tem qualquer respaldo constitucional.",
+    "C": "que é considerado contrário à lei.",
+    "D": "que não pode impor obrigações nem restringir direitos.",
+    "E": "que inova no ordenamento jurídico e busca o seu fundamento de validade diretamente na Constituição."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um movimento de um pentágono corresponde a um giro em torno de seu centro de 72 graus, no sentido horário ou no sentido anti-horário, de modo que os vértices mudem de posição, mas a região interior do pentágono fique inalterada. Queremos retornar os vértices à posição original após 7 movimentos.\n\nO número de modos distintos com que isso pode ser feito é igual a",
+   "alternativas": {
+    "A": "7.",
+    "B": "10.",
+    "C": "12.",
+    "D": "14.",
+    "E": "18."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João vai comprar uma moto, cujo preço à vista é de 10 mil reais. João dispõe dessa quantia, mas existe a possibilidade de pagamento a prazo, com 4 mil reais de entrada e duas prestações iguais, a primeira a ser paga após um ano, a segunda a ser paga um ano após a primeira. João dispõe de uma aplicação muito boa, que lhe rende 50% ao ano.\n\nPara que a venda à vista ou a prazo sejam equivalentes, o valor de cada prestação deve ser igual a",
+   "alternativas": {
+    "A": "5300 reais.",
+    "B": "5400 reais.",
+    "C": "5500 reais.",
+    "D": "5600 reais.",
+    "E": "5700 reais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Duas moscas partem ao mesmo tempo de um ponto do chão de uma sala e voam em linha vertical reta em direção ao teto.\nA primeira mosca, que tem o dobro da velocidade da segunda, bate no teto e volta pelo mesmo caminho.\n\nQuando elas se encontram, elas estão",
+   "alternativas": {
+    "A": "a igual distância do teto e do chão.",
+    "B": "duas vezes mais perto do teto do que do chão.",
+    "C": "duas vezes mais perto do chão do que do teto.",
+    "D": "três vezes mais perto do teto do que do chão.",
+    "E": "três vezes mais perto do chão do que do teto."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Escritos no sistema binário, a = 11010011 e b = 1010110.\n\nA representação binária do número a – b é igual a",
+   "alternativas": {
+    "A": "1101101.",
+    "B": "1011101.",
+    "C": "1111101.",
+    "D": "1011001.",
+    "E": "1101001."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma fazendo produz queijo prato e queijo minas. A produção de queijo prato é 20% maior do que a produção de queijo minas, e o preço de venda do queijo minas corresponde a 80% do preço de venda do queijo prato.\n\nA contribuição percentual do queijo minas no faturamento de venda da fazenda é de",
+   "alternativas": {
+    "A": "54%.",
+    "B": "56%.",
+    "C": "58%.",
+    "D": "60%.",
+    "E": "62%."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Razão, proporção e porcentagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os Princípios Orçamentários têm como objetivo estabelecer diretrizes fundamentais que buscam conferir racionalidade, eficiência e transparência aos procedimentos relacionados à criação, implementação e fiscalização do orçamento público.\n\nEm relação aos Princípios Orçamentários aplicáveis aos Poderes Executivo, Legislativo e Judiciário em todas as esferas governamentais, assinale a opção correta.",
+   "alternativas": {
+    "A": "Não-Vinculação da Receita de Impostos estabelece que a Lei Orçamentária Anual não deve incluir dispositivos que não estejam relacionados à previsão de receita e à alocação de despesas.",
+    "B": "Exclusividade exige que o Poder Público realize ou se abstenha de fazer apenas o que for expressamente autorizado pela lei.",
+    "C": "Totalidade implica que cada ente federado deve possuir um único orçamento a fim de evitar a criação de múltiplos orçamentos paralelos dentro da mesma pessoa política.",
+    "D": "Publicidade requer que as receitas e despesas sejam registradas na Lei Orçamentária Anual pelo seu valor total e sem nenhum tipo de dedução.",
+    "E": "Universalidade implica a necessidade de que cada ente federado possua um orçamento único, com o objetivo de evitar a existência de múltiplos orçamentos paralelos dentro da mesma pessoa política."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na análise das matérias orçamentárias, os membros das casas Legislativas desempenham uma gama de atividades que incluem estudos, avaliações, debates e consultas, bem como a busca de informações e a participação em audiências públicas com autoridades e especialistas.\n\nA Constituição Federal de 1988 restaurou o poder do legislador de emendar o projeto de Lei Orçamentária Anual (LOA), especialmente no que se refere ao aumento ou à criação de novas despesas.\n\nAs emendas ao projeto de LOA ou aos projetos que o modifiquem podem ser aprovadas caso",
+   "alternativas": {
+    "A": "indiquem um aumento de despesa global ou de cada órgão, fundo, projeto ou programa.",
+    "B": "indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, excluídas as que incidem sobre dotações para pessoal e seus encargos, serviço da dívida e transferências tributárias constitucionais para Estados, Municípios e Distrito Federal.",
+    "C": "anulem dotações que envolvam gastos com pessoal e encargos, serviço da dívida e transferências tributárias intergovernamentais.",
+    "D": "sejam compatíveis com o plano plurianual ou com a lei de diretrizes orçamentárias.",
+    "E": "indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, incluídas as que incidem sobre dotações para pessoal e seus encargos, serviço da dívida e transferências tributárias constitucionais para Estados, Municípios e Distrito Federal."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O ciclo orçamentário abrange as seguintes etapas: elaboração da proposta, apreciação legislativa, execução, controle e avaliação.\nRefere-se ao intervalo de tempo durante o qual ocorrem as atividades características do orçamento público, desde sua concepção até a avaliação final.\n\nAcerca do ciclo orçamentário, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A elaboração da proposta orçamentária envolve a consolidação pelo Poder Legislativo do projeto da lei orçamentária anual, abrangendo as propostas orçamentárias dos demais Poderes, seguida do envio ao Poder Executivo para apreciação.\n( ) A execução orçamentária compreende a utilização dos créditos consignados no Orçamento Geral da União, visando à realização das ações atribuídas às unidades orçamentárias.\nEnvolve os três estágios da receita: empenho, liquidação e pagamento.\n( ) A avaliação orçamentária consiste na avaliação do cumprimento das metas previstas na LOA e da execução dos programas de governo e dos orçamentos da União, abrangendo também a avaliação dos resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração federal, bem como da aplicação de recursos públicos por entidades de direito privado.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – F – F.",
+    "B": "V – V – F.",
+    "C": "V – F – V.",
+    "D": "F – V – V.",
+    "E": "V – V – V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A receita pública denomina os ingressos de recursos financeiros nos cofres do Estado, que se desdobram em receitas orçamentárias e extraorçamentárias. Dois são os critérios classificatórios na natureza da receita pública: as categorias econômicas e as origens da receita.\n\nRelacione cada item a seguir à respectiva definição.\n\n1. Natureza de receita.\n2. Receitas correntes.\n3. Origens da receita.\n4. Receitas de capital.\n( ) receitas arrecadadas no exercício financeiro que aumentam as disponibilidades financeiras do Estado, em geral com efeito positivo sobre o Patrimônio Líquido.\n( ) receitas que aumentam as disponibilidades financeiras do Estado e não provocam efeito sobre o Patrimônio Líquido.\n( ) constitui a classificação básica para as análises econômico-financeiras sobre o financiamento das ações governamentais.\n( ) estrutura-se em cinco níveis de desdobramento, cujo código visa ao conhecimento e à análise da origem dos recursos.\n\nA relação correta, na ordem apresentada, é:",
+   "alternativas": {
+    "A": "1 – 3 – 2 – 4.",
+    "B": "1 – 4 – 2 – 3.",
+    "C": "4 – 2 – 3 – 1.",
+    "D": "2 – 4 – 3 – 1.",
+    "E": "4 – 3 – 2 – 1."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Restos a pagar são despesas empenhadas, mas não pagas até o dia 31 de dezembro, distinguindo-se as processadas (despesas empenhadas e liquidadas) das não processadas (despesas apenas empenhadas e aguardando a liquidação).\n\nAssinale a opção que indica a diretriz a ser adotada nos Restos a pagar.",
+   "alternativas": {
+    "A": "A obrigatoriedade de o gestor público, no último ano do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito.",
+    "B": "A vedação de o gestor público, no último ano do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito.",
+    "C": "A vedação de o gestor público estabelecer limites para inscrição em restos a pagar de despesas não pagas até 31 de dezembro.",
+    "D": "A obrigatoriedade de o gestor público, nos últimos dois quadrimestres do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito.",
+    "E": "A vedação de o gestor público, nos últimos dois quadrimestres do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O regime de adiantamento (suprimento de fundo) envolve a entrega de numerário ao servidor para é um adiantamento concedido ao servidor para pagamento de despesas, com prazo certo para utilização e comprovação de gastos.\n\nEm relação ao regime de adiantamento, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A concessão do benefício ocorre por meio do Cartão de Pagamento do Governo Federal.\n( ) O regime de adiantamento aplica-se a despesas recorrentes.\n( ) O Portal da Transparência do Governo Federal apresenta as transações de “Saque” e de “Compra” presentes nas faturas.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – V – F.",
+    "B": "F – V – V.",
+    "C": "V – F – F.",
+    "D": "V – V – F.",
+    "E": "V – F – V."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Administração Financeira e Orçamentária",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "BANESTES 2021",
+  "ano": 2021,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Banco do Estado do Espírito Santo",
+   "sigla": "BANESTES",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "ES",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "BANESTES 2021 – Analista em Tecnologia da Informação - Suporte e Infraestrutura",
+  "cargo": "Analista em Tecnologia da Informação - Suporte e Infraestrutura",
+  "ano": 2021,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa startup precisa implementar uma conexão segura para apoiar o trabalho remoto (home office) de seus funcionários. Diante das diversas formas de implementação da segurança, o CIO (Chief Information Officer) elencou os seguintes critérios, que devem ser mandatórios:\n\n- implementar a segurança em camadas mais baixas do modelo TCP (Transmission Control Protocol) / IP (Internet Protocol) de forma a não ter perda relevante de performance da rede;\n\n- ser transparente aos usuários finais sem afetar suas aplicações;\n\n- garantir o sigilo, a integridade e a autenticidade; e\n\n- reduzir o overhead de gerenciamento de rede.\n\nBaseado nos critérios definidos pelo CIO, a segurança da rede deve ser implementada por meio do uso do:",
+   "alternativas": {
+    "A": "IPSec (Internet Protocol Security) no formato AH (Authentication Header) no modo transporte instalado em um firewall;",
+    "B": "IPSec (Internet Protocol Security) no formato ESP (Encapsulating Security Payload) completo no modo túnel instalado em um roteador;",
+    "C": "SSL (Secure Socket Layer) rodando sob o HTTP (Hypertext Transfer Protocol) para garantir o tráfego seguro na Web;",
+    "D": "algoritmo de criptografia DES (Data Encryption Standart) antes de enviar pela rede ao destinatário;",
+    "E": "IPSec (Internet Protocol Security) no formato ESP (Encapsulating Security Payload) completo no modo transporte instalado em um switch."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Amanda foi contratada para melhorar a segurança da rede corporativa em que trabalha. A rede vem sofrendo ataques do tipo spam e vírus rotineiramente, pois o antimalware utilizado possui baixa capacidade de diferenciar o que são e-mails e arquivos legítimos do que são ameaças. A baixa acurácia do antimalware causa problemas de lentidão na rede.\n\nPara melhorar a taxa de acerto na identificação das ameaças, Amanda deve:",
+   "alternativas": {
+    "A": "aumentar o falso positivo e aumentar o verdadeiro positivo;",
+    "B": "reduzir o verdadeiro negativo e aumentar o falso negativo;",
+    "C": "reduzir o falso negativo e reduzir o verdadeiro negativo;",
+    "D": "aumentar o verdadeiro positivo e reduzir o falso negativo;",
+    "E": "reduzir o verdadeiro positivo e aumentar o verdadeiro negativo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um consultor de infraestrutura foi contratado para melhorar a transmissão de dados em uma rede local. Por questões de otimização, ele deverá atuar na camada 2 da pilha TCP (Transmission Control Protocol) / IP (Internet Protocol). A rede local está usando um padrão 802.11.\n\nDentre os serviços prestados à camada de rede pela camada de enlace, o que melhor se enquadra para a resolução do problema é o serviço:",
+   "alternativas": {
+    "A": "não orientado à conexão com confirmação;",
+    "B": "não orientado à conexão sem confirmação;",
+    "C": "orientado à conexão com confirmação;",
+    "D": "orientado à conexão sem confirmação;",
+    "E": "sem conexão."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A gerente de redes Renata é responsável pelo planejamento, instalação, operação, monitoramento e controle dos sistemas de hardware e software que constituem a rede corporativa da empresa onde trabalha. Para gerenciar a rede, Renata faz uso do modelo FCAPS (Fault, Configuration, Accounting, Performance, Security), o qual é derivado da recomendação M.3400 do ITU (International Telecommunication Union). As premissas do modelo FCAPS a serem atendidas pela empresa são:\n\n- exigir a necessidade de captura e exibição dos pacotes ou estatísticas sobre os pacotes;\n\n- gerar gráficos de desempenho ao longo do tempo para ajudar a detectar tendências;\n\n- rodar algoritmos de programação linear para ajudar o gerente a aperfeiçoar a arquitetura da rede.\n\nCom o objetivo de aderir às premissas do modelo FCAPS, Renata deve usar, respectivamente, as ferramentas de:",
+   "alternativas": {
+    "A": "engenharia de tráfego, roteamento, configuração;",
+    "B": "analisador de protocolo, monitoramento de desempenho, planejamento;",
+    "C": "analisador de fluxo, descoberta de redes, analisador de pacotes;",
+    "D": "teste da camada física, analisador de pacotes, monitoramento de desempenho;",
+    "E": "planejamento, engenharia de tráfego, analisador de pacotes."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sérgio trabalha como administrador de redes em uma entidade financeira e precisa segmentar os endereços de rede de sua nova filial com o mínimo de desperdício de endereços IP (Internet Protocol). A filial possui 3 departamentos (Recursos Humanos, Integração e Financeiro), que necessitarão, respectivamente, de 1.024, 256 e 8 endereços. Sabe-se que existem 2.048 endereços disponíveis e que o endereçamento IP se inicia em 10.9.0.0.\n\nPara segmentar a rede, Sérgio deve dividir os endereços pelos departamentos em:",
+   "alternativas": {
+    "A": "Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na Integração 10.9.4.0 – 10.9.5.255 com máscara de subnet 255.255.254.0 e no Financeiro 10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;",
+    "B": "Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na Integração 10.9.4.0 – 10.9.4.255 com máscara de subnet 10.9.4.0/24 e no Financeiro 10.9.5.0\n– 10.9.5.255 com máscara de subnet 255.255.255.0;",
+    "C": "Recursos Humanos 10.9.0.0 – 10.9.4.255 com máscara de subnet 255.255.252.0, na Integração 10.9.5.0 – 10.9.5.255 com máscara de subnet 255.255.255.0 e no Financeiro 10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;",
+    "D": "Recursos Humanos 10.9.0.0 – 10.9.4.255 com máscara de subnet 10.9.0.0/24, na Integração 10.9.5.0 – 10.9.5.255 com máscara de subnet 10.9.4.0/24 e no Financeiro 10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;",
+    "E": "Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na Integração 10.9.4.0 – 10.9.4.255 com máscara de subnet 10.9.4.0/24 e no Financeiro 10.9.5.0\n– 10.9.5.7 com máscara de subnet 255.255.255.248."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de segurança da informação definiu que os recursos de banco de dados alocados dentro do ambiente de nuvem pública utilizados pela empresa precisam ser isolados em uma subnet de acesso restrito que não esteja conectada à internet.\n\nPara assegurar esse nível de isolamento, deve ser implementado na nuvem pública o seguinte mecanismo:",
+   "alternativas": {
+    "A": "Content Delivery Network;",
+    "B": "Virtual Private Cloud;",
+    "C": "Cloud Load Balancing;",
+    "D": "Hypervisor;",
+    "E": "Serverless."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um novo sistema de software será desenvolvido na empresa e a especificação desse sistema indica que será utilizada uma arquitetura de microsserviços.\n\nSobre microsserviço, é correto afirmar que:",
+   "alternativas": {
+    "A": "equivale a um sistema monolítico modular com um banco de dados decomposto;",
+    "B": "é um serviço dependente de tecnologia;",
+    "C": "expõe as funcionalidades de negócio que encapsula por meio de um ou mais endpoints de rede;",
+    "D": "a troca de dados entre microsserviços é proibida;",
+    "E": "deve ser implantado conjuntamente com os demais microsserviços que compõem o sistema."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O servidor HTTP Apache versão 2.4 é configurado por meio de diretivas presentes no arquivo de configuração denominado httpd.conf.\n\nA diretiva que define o diretório base onde as páginas web devem ser armazenadas para disponibilização pelo servidor Apache é:",
+   "alternativas": {
+    "A": "DocumentRoot;",
+    "B": "ServerRoot;",
+    "C": "ServerPath;",
+    "D": "ServerName;",
+    "E": "ChRootDir."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Serviços web são comumente utilizados para implementar interoperabilidade entre sistemas de software em arquiteturas de computação distribuída.\n\nSobre as tecnologias que oferecem suporte à Arquitetura Orientada a Serviços (SOA), é correto afirmar que:",
+   "alternativas": {
+    "A": "mensagens SOAP são documentos JSON, um formato compacto, de padrão aberto independente;",
+    "B": "uma definição DTD é uma representação gráfica do fluxo de dados através de um serviço web, modelando seus aspectos de negócio;",
+    "C": "WSDL é uma linguagem declarativa usada para realizar transformações sobre a mensagem SOAP;",
+    "D": "SOAP é um protocolo projetado para possibilitar a comunicação entre aplicações, independentemente de sistema operacional e linguagem de programação;",
+    "E": "UDDI é um protocolo de aplicação aberto que especifica os mecanismos de segurança e comunicação cifrada entre serviços web."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O protocolo HTTP define um conjunto de métodos de requisição responsáveis por indicar a ação a ser executada para um dado recurso.\n\nUm método HTTP é denominado idempotente se:",
+   "alternativas": {
+    "A": "as requisições em algum momento causam danos ou efeitos colaterais irreversíveis no servidor;",
+    "B": "as requisições com cabeçalhos e parâmetros diferentes causam uma mesma mudança no estado do recurso;",
+    "C": "toda requisição estabelecer um túnel para o servidor identificado pelo recurso de destino;",
+    "D": "o código de status for o mesmo entre requisições que aplicam modificações parciais em um recurso;",
+    "E": "uma requisição idêntica puder ser feita uma ou mais vezes em sequência com o mesmo efeito enquanto deixa o servidor no mesmo estado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O sistema de arquivos primário para versões recentes do Windows Server e Windows 10 é conhecido pela sigla:",
+   "alternativas": {
+    "A": "FAT64;",
+    "B": "HPFS;",
+    "C": "NT;",
+    "D": "NTFS;",
+    "E": "POSIX."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No seu notebook rodando Windows 10, João pretende remover alguns arquivos presentes na pasta C:\\xpto e, recursivamente, as respectivas subpastas em todos os níveis. Devem ser removidos somente os arquivos cuja última alteração tenha ocorrido há mais de 14 dias.\n\nPor meio da PowerShell, o script adequado para essa remoção é:",
+   "alternativas": {
+    "A": "Remove-Item | Get-ChildItem –Path \"C:\\xpto\" -Recurse |\nWhere-Object {($_.LastWriteTime -< (Get-Date).AddDays(-14))}",
+    "B": "Remove-Item –Path \"C:\\xpto\" -Recurse | Where-Object {($_.LastWriteTime -lt (Get-Date).AddDays(14))}",
+    "C": "Remove –Path \"C:\\xpto\" -Recurse | Where-Object {($_.LastWriteTime -lt (Get-Date).AddDays(-14))}",
+    "D": "Get-ChildItem From \"C:\\xpto\" -Recurse | Where-Object {($_.LastWriteTime -lt (Get-Date).AddDays(-14))} > Litter",
+    "E": "Get-ChildItem –Path \"C:\\xpto\" -Recurse | Where-Object {($_.LastWriteTime -lt (Get-Date).AddDays(-14))} | Remove-Item"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No Linux, a função fork cria um novo processo, referido como filho, pela duplicação do processo que inicia a operação, referido como pai, de tal forma que:\n\nI. O processo filho herda o PID do processo pai.\n\nII. Pai e filho rodam (run) em espaços de memória diferentes.\n\nIII. O filho herda todos os sinais de tempo do pai, no estado em que se encontram na execução da função fork.\n\nIV. Em caso de sucesso, a função fork retorna zero no processo pai.\n\nO número de afirmativas corretas é:",
+   "alternativas": {
+    "A": "zero;",
+    "B": "uma;",
+    "C": "duas;",
+    "D": "três;",
+    "E": "quatro."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o código Python 2.7 a seguir.\nL=[6,5,4,3,2,1]\nfor k in range(-3,3):\nprint L[k]\nA execução desse código exibe os números:",
+   "alternativas": {
+    "A": "1 1 1 6 5 4;",
+    "B": "1 2 3 4 5 6;",
+    "C": "3 2 1 6 5 4;",
+    "D": "6 5 4 3 2 1;",
+    "E": "6 5 4 6 5 4."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O script JSON corretamente formado é:",
+   "alternativas": {
+    "A": "{loja:\"ImportCar\",ranking:null,carros:[\"Audi\",\"BMW\"]}",
+    "B": "{\"loja\":\"ImportCar\",\"ranking\":null,\"carros\":{\"Audi\",\"BMW\"}}",
+    "C": "{loja:ImportCar,ranking:null,carros:[\"Audi\",\"BMW\"]}",
+    "D": "{loja:ImportCar,ranking:null,carros:[Audi;BMW]}",
+    "E": "{\"loja\":\"ImportCar\",\"ranking\":null,\"carros\":[\"Audi\",\"BMW\"]}"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o código JavaScript a seguir.\nlet txt = \"\";\nfunction funcao(value, index, array) {\nif (index % 2 == 0) {txt += value};\n}\nfunction xpto (x) {\n        x.forEach(funcao);\n        return txt;\n}\nalert (xpto([0, 1, 1, 2, 3, 5]));\nA execução desse código provoca a exibição de:",
+   "alternativas": {
+    "A": "011235",
+    "B": "013",
+    "C": "125",
+    "D": "532110",
+    "E": "null"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  }
+ ]
+}

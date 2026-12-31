@@ -1,0 +1,562 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-MS 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Mato Grosso do Sul",
+   "sigla": "TJ-MS",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "MS",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-MS 2024 – Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Suporte de TI",
+  "cargo": "Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Suporte de TI",
+  "ano": 2024,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sistemas de apoio à decisão coletam dados de diversas fontes e precisam realizar diversas operações de limpeza, transformação e integração para carregá-los em um banco de dados analítico pronto para consultas.\n\nPara realizar as transformações necessárias nos dados oriundos de diversas fontes, os dados devem ser armazenados temporariamente em um(a):",
+   "alternativas": {
+    "A": "dashboard;",
+    "B": "cubo de dados;",
+    "C": "staging area;",
+    "D": "barramento;",
+    "E": "repositório de metadados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os bancos de dados massivos (Big Data) se caracterizam por armazenar grande volume de dados heterogêneos que crescem rapidamente ao longo do tempo.\n\nPara implementar esse tipo de banco de dados, é necessário:",
+   "alternativas": {
+    "A": "esquema pré-definido;",
+    "B": "armazenamento de dados estruturados;",
+    "C": "processamento orientado a transações atômicas e isoladas;",
+    "D": "infraestrutura computacional escalável;",
+    "E": "linguagem de consulta estruturada."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão adquiriu novos servidores para os ambientes de produção e desenvolvimento. Os servidores de produção acessarão o storage P, enquanto os servidores de desenvolvimento acessarão o storage D. Existe um equipamento para backup em fita (Tape Library) disponível para realizar as cópias de segurança dos servidores. Todos os dispositivos estão conectados entre si por meio de uma rede de armazenamento (SAN), composta por 2 fabric switches. Para permitir a transmissão de dados na SAN, foram criados zoneamentos (fabric zoning) envolvendo os dispositivos de armazenamento e backup, conforme descrito abaixo:\n\nZona A com Storage P\n\nZona B com Storage D\n\nZona C com Tape Library\n\nPara fazer backup dos dados dos servidores de produção armazenados no storage P, é necessário incluir os servidores de produção apenas na(s) zona(s):",
+   "alternativas": {
+    "A": "A;",
+    "B": "B;",
+    "C": "C;",
+    "D": "A e B;",
+    "E": "A e C."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de infraestrutura de um órgão adquiriu novos servidores para a instalação de um novo sistema de gestão utilizado por todos os seus setores. Para aumentar a disponibilidade e segurança dos dados, os discos internos dos servidores foram configurados com RAID 1+0.\n\nSobre essa configuração de RAID, é correto afirmar que:",
+   "alternativas": {
+    "A": "armazena os dados duas vezes, gravando-os no disco principal e no disco espelhado e requerendo pelo menos 2 unidades de disco;",
+    "B": "utiliza paridade de dados distribuída em todas as unidades de disco, requerendo pelo menos 3 unidades de disco;",
+    "C": "grava os dados de paridade em duas unidades, requerendo pelo menos 4 unidades de disco;",
+    "D": "espelha todos os dados em unidades secundárias e usa striping em cada conjunto de unidades, requerendo pelo menos 4 unidades de disco;",
+    "E": "combina a paridade distribuída com striping, requerendo no mínimo 6 unidades de disco."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um sistema possui uma política de backup que estabelece cópias incrementais executadas diariamente às 6 horas e às 18 horas, de segunda-feira a sábado. Aos domingos é realizada uma cópia completa semanal às 5 horas e uma cópia incremental às 18\nhoras. O tempo disponível para a equipe de Tecnologia da Informação (TI) recuperar o backup é de 4 horas.\n\nSupondo que o sistema tenha sofrido uma avaria às 3 horas de uma quarta-feira e considerando o backup disponível para recuperação de acordo com a política de backup estabelecida, é correto afirmar que:",
+   "alternativas": {
+    "A": "o RTO (Recovery Time Objective) do sistema é de 3 horas;",
+    "B": "o RPO (Recovery Point Object) do sistema é de 6 horas;",
+    "C": "o backup disponível para recuperação atenderá ao RPO do sistema;",
+    "D": "haverá perda de dados além do RPO do sistema;",
+    "E": "o MTBF (Mean Time Between Failures) é de 7 dias."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão contratou um serviço de nuvem pública para divulgar videoaulas para seus colaboradores. As aulas podem ser assistidas em horários diversos, de acordo com a necessidade do colaborador. A nuvem será usada também para realização de cursos para turmas fechadas do órgão, momento em que serão contratados mais recursos temporariamente.\n\nDe acordo com o NIST SP 800-145, o modelo de serviço de nuvem contratado pelo órgão é:",
+   "alternativas": {
+    "A": "on-demand self-service;",
+    "B": "software as a service;",
+    "C": "rapid elasticity;",
+    "D": "platform as a service;",
+    "E": "resource pooling."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um novo datacenter está sendo construído para hospedar os sistemas de um órgão, cujos requisitos de operação se baseiam na classificação Tier do Uptime Institute. O novo datacenter contará com redundâncias de refrigeração, UPS, gerador, tanque de reabastecimento dos geradores, equipamentos de conectividade, entrada de energia elétrica e servidores com fontes redundantes, para assegurar uma manutenção simultânea e sem risco de parada. As redundâncias não serão suficientes para tornar o datacenter tolerante a falhas.\n\nA classificação Tier estabelecida para o novo datacenter é:",
+   "alternativas": {
+    "A": "I;",
+    "B": "II;",
+    "C": "III;",
+    "D": "IV;",
+    "E": "V."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador de redes de um determinado órgão implementou o serviço de DHCP (Dynamic Host Configuration Protocol) para alocar os endereços IP para as estações de trabalho gerenciadas. A opção pelo uso do DHCP foi motivada pela facilidade na gerência e na mobilidade de dispositivos entre as diversas redes existentes.\n\nSobre os mecanismos de alocação de endereços IP suportados pelo DHCP, é correto afirmar que:",
+   "alternativas": {
+    "A": "na alocação automática, é associado um endereço IP ao cliente por um período limitado de tempo;",
+    "B": "na alocação dinâmica, é associado um endereço IP permanente ao cliente;",
+    "C": "na alocação manual, o endereço IP é atribuído pelo administrador da rede e o DHCP é usado simplesmente para transmiti-lo ao cliente;",
+    "D": "a alocação automática, permite a reutilização de um endereço IP que não é mais necessário pelo cliente ao qual foi atribuído;",
+    "E": "o DHCP não suporta alocação manual de endereços IP."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um período de 24 horas, um servidor de um sistema com Acordo de Nível de Serviço (Service Level Agreement – SLA) diário de 96% sofreu 3 paradas, sinalizando necessidade de manutenção preventiva. As paradas tiveram as seguintes durações:\n\n1ª parada: 45min;\n\n2ª parada: 1 hora e 15 minutos; e\n\n3ª parada: 15 minutos.\n\nO MTBF (Tempo Médio entre Falhas) desse servidor é de:",
+   "alternativas": {
+    "A": "6,45 horas;",
+    "B": "7,25 horas;",
+    "C": "5,75 horas;",
+    "D": "8,15 horas;",
+    "E": "9 horas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão adotou o uso de assinaturas digitais para seus documentos natos digitais. Para evitar a contestação da assinatura digital, estão sendo utilizados certificados digitais padrão ICP-Brasil.\n\nO pilar da segurança da informação assegurado pelo uso de assinaturas digitais é:",
+   "alternativas": {
+    "A": "autorização;",
+    "B": "integridade;",
+    "C": "confidencialidade;",
+    "D": "não repúdio;",
+    "E": "disponibilidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um servidor público necessita enviar informações sigilosas sobre um projeto de pesquisa para os membros de sua equipe. Para evitar a interceptação e a leitura não autorizada dessas informações, o servidor protegeu os arquivos com criptografia assimétrica.\n\nUm dos métodos criptográficos que pode ser utilizado na técnica de criptografia adotada é:",
+   "alternativas": {
+    "A": "IDEA;",
+    "B": "AES;",
+    "C": "MD5;",
+    "D": "Blowfish;",
+    "E": "RSA."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, analista de suporte de TI, está trabalhando em um ambiente Linux (Ubuntu) e precisa instalar, configurar e manipular recursos de um novo software. Ele decide usar o terminal para executar a instalação.\n\nO comando que João deve usar para instalar o software com sucesso, utilizando o gerenciador de pacotes padrão, é o:",
+   "alternativas": {
+    "A": "chmod +x software_installer.sh e depois\n   ./software_installer.sh",
+    "B": "sudo apt-get install software_name",
+    "C": "mkfs -t ext4 /dev/sdb1",
+    "D": "sudo rm -rf /",
+    "E": "cp/source/software_installer.sh\n   /destination"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Apolo, analista de suporte de TI, está diante do desafio de implementar um sistema de compartilhamento de arquivos entre servidores que operam sob os sistemas Linux e Windows no TJMS. Sua principal meta é assegurar uma integração eficiente e compatível entre esses sistemas operacionais distintos. Para alcançar esse objetivo, ele precisa selecionar um protocolo de compartilhamento de arquivos adequado.\n\nPara tal finalidade, Apolo deve escolher o protocolo:",
+   "alternativas": {
+    "A": "SSH;",
+    "B": "SNMP;",
+    "C": "FTP;",
+    "D": "RDP;",
+    "E": "CIFS."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Pedrão está conduzindo uma revisão meticulosa das configurações de replicação do Active Directory (AD) no TJMS, com o objetivo primordial de assegurar a máxima eficiência da rede. Em seu foco, está a seleção de uma estratégia que refine a replicação entre diferentes locais, dando especial atenção àqueles com limitações significativas de largura de banda.\n\nA abordagem recomendada para Pedrão implementar, visando à otimização da replicação entre sites no Active Directory, é:",
+   "alternativas": {
+    "A": "impor a replicação de dados em tempo real em todos os controladores de domínio, desconsiderando as restrições de largura de banda existentes;",
+    "B": "recorrer ao serviço de topologia de replicação de diretório (KCC), que é capaz de criar, de maneira autônoma, uma topologia de replicação eficiente e bem ajustada;",
+    "C": "suspender completamente a replicação entre diferentes sites, limitando toda a replicação de dados ao âmbito de um único site;",
+    "D": "estabelecer manualmente uma rota exclusiva de replicação, conectando diretamente os controladores de domínio mais próximos uns dos outros, sem levar em consideração a estrutura dos sites;",
+    "E": "elevar a prioridade de replicação para todos os objetos, com o intuito de promover uma replicação imediata e assim maximizar o uso da largura de banda disponível."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Amanda trabalha em uma prestadora de serviços de Tecnologia da Informação (TI). Com o objetivo de avaliar se o serviço prestado facilitará a criação de valor para os clientes, ela deverá verificar se o serviço deve apoiar o desempenho do consumidor ou remover restrições do consumidor. Outro fator a ser avaliado é se o serviço é adequado ao uso, cumprindo todas as condições definidas e acordadas.\n\nSegundo o ITIL V4 utilizado pela empresa de Amanda, os conceitos a serem avaliados por ela deverão ser:",
+   "alternativas": {
+    "A": "resultados e garantias;",
+    "B": "custo e risco;",
+    "C": "resultados e custo;",
+    "D": "risco e utilidade;",
+    "E": "utilidade e garantia."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Gilberto está trocando os cabos de rede da empresa em que trabalha. Seu objetivo é substituir os cabos coaxiais por cabos com melhores taxas de transmissão. Inicialmente, Gilberto ficou na dúvida entre cabos ethernet e fibra óptica.\n\nComo a empresa relatou que não teria problemas quanto a custos, Gilberto optou pela fibra óptica, em virtude de ela:",
+   "alternativas": {
+    "A": "requerer repetidores à distância de 5 km para que consiga propagar o sinal;",
+    "B": "possuir um excelente valor de revenda nas refinarias especializadas;",
+    "C": "ter um peso maior, apesar de ser mais fina, sendo necessários sistemas mecânicos para transporte;",
+    "D": "possuir comunicação unidirecional, caso seja utilizada a mesma banda de frequência;",
+    "E": "ter uma capacidade maior de resistir a quebras em curvaturas com ângulos menores."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Edgar, DBA de uma multinacional, recebeu um e-mail do usuário A. Nele, o usuário informava que, ao executar uma transação em um registro na tabela de pessoal, obtinha valores incorretos.\nPouco tempo depois, recebeu um e-mail do usuário B, no qual este relatava acessar o mesmo registro do usuário A e informava que, às vezes, os dados ficavam incorretos. Edgar identificou que as duas transações acessavam os mesmos itens do banco de dados e tinham problemas em suas serializações, o que tornava o valor do item incorreto.\n\nEdgar identificou um problema chamado:",
+   "alternativas": {
+    "A": "atualização perdida;",
+    "B": "atualização temporária;",
+    "C": "resumo incorreto;",
+    "D": "leitura não repetitiva;",
+    "E": "leitura suja."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça do Mato Grosso do Sul (TJMS) decidiu por adquirir servidores com maior capacidade, de forma que pudessem ser virtualizados para um melhor gerenciamento. A\nimplementação de máquinas virtuais envolve vários componentes. Um desses componentes, o gerenciador de máquinas virtuais (VMM), conhecido também como hipervisor, cria e executa máquinas virtuais fornecendo uma interface que é idêntica ao hospedeiro.\n\nA gerência optou por usar o hipervisor tipo 2, pois trata-se de:",
+   "alternativas": {
+    "A": "soluções baseadas em hardware que fornecem suporte à criação e ao gerenciamento de máquinas virtuais via firmware;",
+    "B": "softwares semelhantes a sistemas operacionais construídos para fornecer virtualização, incluindo o VMware ESX;",
+    "C": "aplicações que são executadas sobre sistemas operacionais padrão, mas fornecem recursos de VMM a sistemas operacionais convidados;",
+    "D": "sistemas operacionais de uso geral que fornecem funções padrão, assim como funções de VMM;",
+    "E": "um hipervisor que permite que aplicações escritas para um ambiente de hardware sejam executadas em um ambiente de hardware diferente."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa multinacional J está mudando sua sede nacional do campus X para o campus Y na mesma cidade. Para isso, será necessário reconfigurar todas as redes existentes e novas no novo local. Inicialmente serão configuradas as seguintes redes: PAN, LAN, VLAN e MAN.\n\nA empresa J precisará configurar cada uma dessas redes, respectivamente, para:",
+   "alternativas": {
+    "A": "a impressora reservada para o chefe de departamento; as máquinas locais de um departamento; a subdivisão da rede física em redes lógicas por departamento; e a conexão da nova sede com a matriz em outro país;",
+    "B": "mouse e teclado sem fio dos colaboradores; uma impressora disponível a todos de um departamento; a segmentação da rede física em redes lógicas para departamentos diferentes; e a conexão da sede nova com a sede antiga;",
+    "C": "as máquinas locais de um departamento; a conexão da sede nova com a antiga; uma impressora sem fio de uso exclusivo; e uma impressora disponível a todos de um departamento;",
+    "D": "uma impressora disponível a todos de um departamento; as máquinas locais de um departamento; a conexão da sede nova com a antiga; e a conexão da nova sede com a matriz em outro país;",
+    "E": "uma impressora sem fio de uso exclusivo; a subdivisão da rede física em redes lógicas por departamento; as máquinas locais de um departamento; a impressora reservada para o chefe de departamento."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, administrador do banco de dados (DBA) do Tribunal de Justiça de Mato Grosso do Sul (TJMS), é responsável pela implementação da política de segurança do Tribunal. A ele cabem as tarefas de efetuar o controle de acesso às informações e atribuir permissões a quem for necessário. Tiago é técnico do TJMS. Embora insista em ter acesso à tabela pagamento, ele só precisa dos dados de parte dessa tabela, incluindo: nome, matrícula e função.\n\nComo forma de implementar a política de segurança e manter o acesso de Tiago, João poderá:",
+   "alternativas": {
+    "A": "criar uma conta para o técnico, atribuir uma role pra ele e adicionar a permissão de select a role para a tabela pagamento;",
+    "B": "criar uma visão por meio de uma consulta que seleciona apenas as tuplas necessárias para o técnico executar seu trabalho;",
+    "C": "atribuir para Tiago as mesmas permissões existentes do usuário João, de modo que Tiago tenha acesso aos dados necessários;",
+    "D": "atribuir a permissão de selecionar qualquer tabela dentro da base de dados, liberando o acesso à tabela pagamento para Tiago efetuar seu trabalho;",
+    "E": "usar uma visão que será criada a partir de uma consulta à tabela pagamento que seleciona as colunas necessárias ao trabalho do técnico."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Lara está migrando os servidores físicos do centro de dados onde trabalha para um projeto de hiperconvergência onde vários servidores são instalados em cluster e são fornecidas máquinas virtuais aos clientes. A solução vem com o software de virtualização VMware. Lara precisa se conectar a um componente do vSphere que possa executar as máquinas virtuais, instalar sistemas operacionais, executar aplicativos e configurar as máquinas virtuais.\n\nConclui-se assim que Lara deverá se conectar ao:",
+   "alternativas": {
+    "A": "vCenter Server;",
+    "B": "serviço de diretório;",
+    "C": "vCenter Lookup Service;",
+    "D": "ESXi;",
+    "E": "servidor de administração."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Caio César, que trabalha no Departamento de Virtualização do Tribunal de Justiça do Mato Grosso do Sul (TJMS), recebeu uma demanda de migração de algumas máquinas virtuais para uma instância de vCenter diferente. Ele entrou em contato com a VMware, que orientou a migração com Storage vMotion.\n\nPara executar esse processo, Caio César poderá migrar:",
+   "alternativas": {
+    "A": "as máquinas virtuais se colocar os hosts offline para manutenção, pois, a partir desse processo, poderá movê-las para outro host;",
+    "B": "as máquinas virtuais e seus arquivos de disco de um repositório de dados para outro enquanto elas estão em execução;",
+    "C": "as máquinas virtuais desligadas ou suspensas entre hosts em clusters, centros de dados e instâncias do vCenter Server;",
+    "D": "de um switch padrão para um padrão ou distribuído com as máquinas virtuais desligadas;",
+    "E": "as máquinas virtuais para outro recurso de processamento, como um host, cluster etc. usando a migração a frio ou a quente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Davi está trabalhando na indexação do novo banco de dados do Tribunal de Justiça de Mato Grosso do Sul (TJMS). O desempenho de seleções e junções depende em grande parte dos índices ou esquemas de hashing existentes. Contudo, os índices causam overhead nas operações de inclusão, exclusão e atualização, devendo eles ser bem justificados. Davi identificou que existem muitas consultas de intervalo e que a recuperação de intervalo por uma chave composta auxilia na geração de relatórios.\n\nCom base nas características do banco de dados, Davi pôde decidir:",
+   "alternativas": {
+    "A": "se um atributo deve ser indexado;",
+    "B": "que atributo ou atributos indexar;",
+    "C": "se um índice agrupado deve ser montado;",
+    "D": "se um índice de hash deve ser usado em um índice de árvore;",
+    "E": "se o hashing dinâmico deve ser usado para o arquivo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Marisa, chefe do centro de dados (CD) da empresa X, recebeu uma ligação na madrugada informando que tinha havido queda de luz e que nenhum dos geradores disponíveis assumira a geração de energia. Ela então foi ao CD e, após o restabelecimento da luz, solicitou aos presentes que verificassem seus sistemas. Contudo, foram identificadas falhas de discos e, com isso, não haveria acessos aos arquivos de log.\n\nMarisa chamou seus funcionários e orientou, corretamente, que eles recuperassem os bancos de dados a partir do(a):",
+   "alternativas": {
+    "A": "backup do banco de dados em fita;",
+    "B": "algoritmo de recuperação de áries;",
+    "C": "sistema de paginação sombra;",
+    "D": "técnica de atualização imediata;",
+    "E": "técnica de atualização adiada."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça do Mato Grosso do Sul (TJMS) recebeu novos integrantes da área de infraestrutura de TI via concurso público. Esses novos servidores terão a responsabilidade de conectar um novo prédio cedido ao TJMS ao prédio principal. A nova instalação deve possuir um nó central que conecte nós secundários. Esses nós têm uma relação pai-filho com os dispositivos. A topologia é extremamente flexível e escalável, oferecendo facilidade na identificação de erros. Porém, a estrutura pode ser difícil de gerenciar e possuir ponto único de falha.\n\nEssa nova equipe implementará a topologia em:",
+   "alternativas": {
+    "A": "anel;",
+    "B": "barramento;",
+    "C": "árvore;",
+    "D": "híbrida;",
+    "E": "malha."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O framework COBIT 2019 define os componentes para construir e manter um sistema de governança e gerenciamento de informações e tecnologias relacionadas.\n\nNesse sentido, com base no COBIT 2019 Core Model, os objetivos de:",
+   "alternativas": {
+    "A": "governança MEA (Monitor, Evaluate e Assess) estão relacionados aos processos de otimização da entrega de benefícios, auditorias interna e externa da organização;",
+    "B": "gerenciamento APO (Align, Plan and Organize) estão relacionados à gestão de inovação, orçamento, custos, qualidade e dados;",
+    "C": "governança BAI (Build, Acquire and Implement) estão relacionados aos requisitos, dados, programas, projetos e mudanças em TI;",
+    "D": "governança DSS (Deliver, Service and Support) estão relacionados ao custo dos controles de incidentes e manutenção dos sistemas de segurança;",
+    "E": "gerenciamento de TI corporativa estão relacionados ao mapeamento de todo ambiente computacional (hardware e software) da organização."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O conselho de governança de tecnologia da Informação (TI) de um determinado tribunal de justiça está reunido para efetuar uma série de definições.\n\nO conselho de governança de TI deve definir:",
+   "alternativas": {
+    "A": "as políticas e os tipos de backup a serem seguidos pelo tribunal;",
+    "B": "os termos de referência para contratação de serviços de computação em nuvem;",
+    "C": "um padrão de tecnologias que serão utilizadas nos softwares desenvolvidos ou licitados pela organização;",
+    "D": "a maneira como a recuperação de desastres do plano de continuidade de negócios será implementada;",
+    "E": "a maneira como os bancos de dados do tribunal interoperarão com bancos de dados de outros órgãos governamentais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Artigo 46 da Lei Nº 13.709 (Lei Geral de Proteção de Dados Pessoais), de 14 de agosto de 2018, explicita que os agentes de tratamento devem adotar medidas de segurança aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas que gerem destruição, perda, alteração ou comunicação desses dados.\n\nA aplicação do disposto no Artigo requer que:",
+   "alternativas": {
+    "A": "as medidas de segurança sejam observadas a partir da fase de concepção do produto ou serviço;",
+    "B": "a proteção de dados pessoais seja considerada a partir da fase de execução do produto ou serviço;",
+    "C": "os agentes de tratamento sejam notificados pela autoridade nacional dos riscos e sanções relacionados ao incidente;",
+    "D": "o titular seja notificado por e-mail ou telegrama quando os riscos relacionados a incidentes de acessos não autorizados puderem afetar a salvaguarda de dados bancários, de saúde ou de seus dependentes menores de idade;",
+    "E": "o controlador notifique os administradores dos sistemas de software envolvidos em um incidente para que providenciem, preventivamente, que os usuários alterem suas credenciais de acesso."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

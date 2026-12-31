@@ -1,0 +1,410 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-SE 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Sergipe",
+   "sigla": "TJ-SE",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "SE",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-SE 2023 – Analista Judiciário - Especialidade - Análise de Sistemas - Banco de Dados",
+  "cargo": "Analista Judiciário - Especialidade - Análise de Sistemas - Banco de Dados",
+  "ano": 2023,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com referência à estrutura básica de diretórios do Linux, a lista que contém somente diretórios imediatamente subordinados ao root (\\) é:",
+   "alternativas": {
+    "A": "active, home, lib;",
+    "B": "bin, bootstrap;",
+    "C": "dev, etc, source;",
+    "D": "proc, services;",
+    "E": "tmp, usr, var."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João notou que seu notebook, que utiliza o Windows 10, ficou lento, e está tentando descobrir os processos correntemente ativos e o uso de recursos como disco e rede.\n\nUm aplicativo padrão do Windows que seria útil e adequado nessa situação seria o:",
+   "alternativas": {
+    "A": "Diagnóstico de Memória;",
+    "B": "Editor do Registro;",
+    "C": "Explorador de Arquivos;",
+    "D": "Gerenciador de Tarefas;",
+    "E": "Visualizador XPS."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o comando SQL a seguir.\nselect sum(A) from T1\nwhere not exists\n(select * from T2 where T1.A = 2 * T2.A)\nDadas as tabelas T1 e T2, descritas anteriormente, o resultado da execução desse comando exibe o valor:",
+   "alternativas": {
+    "A": "1;",
+    "B": "2;",
+    "C": "3;",
+    "D": "5;",
+    "E": "7."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a tabela T1, descrita anteriormente, analise o comando SQL a seguir.\nselect * from T1\nUNION ALL\nselect * from T1\nUNION\nselect * from T1\nAfora os títulos, o número de linhas produzidas pela execução do comando acima é:",
+   "alternativas": {
+    "A": "1;",
+    "B": "2;",
+    "C": "3;",
+    "D": "6;",
+    "E": "9."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o comando a seguir quando aplicado à tabela T1, anteriormente descrita.\ndelete from T1\nwhere A >= (select min(A) from T1)\nand A <= (select max(A) from T1)\nO efeito desse comando sobre a tabela T1 é:",
+   "alternativas": {
+    "A": "nulo, pois nenhuma linha é removida;",
+    "B": "a remoção da primeira e da segunda linhas, somente;",
+    "C": "a remoção da primeira e da terceira linhas, somente;",
+    "D": "a remoção da segunda e da terceira linhas, somente;",
+    "E": "a remoção de todas as linhas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João está enfrentando problemas com os resultados que envolvem comparações e/ou ordenação de dados quando há acentos, letras maiúsculas e minúsculas nos dados.\n\nComo o banco de dados contém termos no idioma português, João deveria adotar em seus bancos de dados SQL Server o default de collation (agrupamento, na interface em português):",
+   "alternativas": {
+    "A": "Latin1_General_CA_AI;",
+    "B": "Latin1_General_CA_AN;",
+    "C": "Latin1_General_CI_AI;",
+    "D": "Latin1_General_CI_AS;",
+    "E": "Latin1_General_CN_AN."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o script de uma stored procedure no âmbito do SQL Server.\nCREATE PROCEDURE TESTE\n@CPF varchar(11),\n@Produdo varchar(12)\nAS\nSELECT count(*) Contagem\nFROM VENDA\nWHERE CPF = @CPF\nAND CodProdudo = @Produdo;\nNesse contexto, considere as três hipóteses de comandos que invocam o procedimento armazenado TESTE.\n\nI.\nEXECUTE TESTE '99999999900', '1000999';\nII.\nEXEC TESTE @CPF = '99999999900',\n@Produdo = '1000999';\nIII.\nEXECUTE TESTE @CPF = '99999999900' and\n@Produdo = '1000999';\nEstá correto o que se apresenta em:",
+   "alternativas": {
+    "A": "somente I;",
+    "B": "somente I e II;",
+    "C": "somente I e III;",
+    "D": "somente II e III;",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de administração de banco de dados MySQL, ao planejar o armazenamento de tabelas e índices, considerando otimizar a alocação de espaço e melhorar o desempenho do sistema, é recomendado:",
+   "alternativas": {
+    "A": "definir tamanhos de página menores para todas as tabelas e índices para reduzir a fragmentação;",
+    "B": "utilizar a compactação de tabelas para economizar espaço em disco, independentemente do tipo de dado;",
+    "C": "utilizar partições para separar dados históricos de dados recentes em tabelas com alta taxa de inserção;",
+    "D": "armazenar todos os índices em um disco (SSD) e as tabelas de dados em um disco rígido tradicional (HDD) para equilibrar o desempenho e o custo;",
+    "E": "utilizar o mecanismo de armazenamento MyISAM para todas as tabelas, pois ele oferece melhor desempenho em leitura e é compatível com a propriedade ACID."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador de banco de dados do TJSE deverá projetar um banco de dados relacional para armazenar dados, oriundos do novo sistema de gestão de processos. O banco de dados armazenará dados sobre processos, autor, advogado, ocorrência, tipo da ação, município, situação, dentre outros.\n\nPara atender esses requisitos, o administrador deverá criar um banco de dados:",
+   "alternativas": {
+    "A": "com uma única tabela para armazenar todos os dados;",
+    "B": "separado para cada tabela, distribuindo os dados entre os bancos de dados;",
+    "C": "com um esquema lógico das tabelas relacionadas, sem definir as chaves estrangeiras;",
+    "D": "com todas as tabelas desnormalizadas para reduzir a redundância de dados;",
+    "E": "com um esquema lógico das tabelas relacionadas, mantendo a integridade referencial."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João é um administrador de banco de dados MySQL e precisa realizar o restore do banco de dados \"tjse_db\", a partir de um arquivo de backup previamente criado com o nome backuptjse.sql.\n\nPara isso, João deverá utilizar o comando:",
+   "alternativas": {
+    "A": "insert into tjse_db from backuptjse.sql",
+    "B": "mysql -u root -p tjse_db < backuptjse.sql",
+    "C": "import database tjse_db from backuptjse.sql",
+    "D": "recover database tjse_db from backuptjse.sql",
+    "E": "restore database tjse_db from backuptjse.sql"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "Observe o profile das seguintes fontes de dados do Data Warehouse JusDW.\n\nFONTE DE DADOS 1: Tabela TB_PROC\n\nAtributo: ID_P\n\nDescrição: Identificador único da tabela TB_PROC\n\nQuantidade de Registros: 3.250\n\nValor Inicial: 1\n\nValor Final: 3.250\n\nValores Nulos: 0\n\nFONTE DE DADOS 2: Tabela TAB_P\n\nAtributo: ID_PROC\n\nDescrição: Identificador único da tabela TAB_P\n\nQuantidade de Registros: 250\n\nValor Inicial: 1\n\nValor Final: 250\n\nValores Nulos: 0\n\nPara integrar e armazenar os 3.500 registros das Fontes de Dados 1 e 2 na Dimensão DIM_PROC do JusDW, identificando unicamente cada novo registro criado da DIM_PROC, é necessário criar uma:",
+   "alternativas": {
+    "A": "Foreign key;",
+    "B": "Natural key;",
+    "C": "Alternate key;",
+    "D": "Surrogate key;",
+    "E": "Candidate key."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "O Data Warehouse do TJSE armazena um grande cubo de dados contendo diversas métricas e dimensões, como: DIM_TEMPO, DIM_LOCAL e DIM_PROCESSO. A analista Julia precisa extrair um subconjunto deste cubo de dados contendo apenas os fatos do primeiro trimestre de 2023 e processos com a situação “arquivado”.\n\nPara obter esse subconjunto de dados, Julia utilizou uma ferramenta OLAP e executou a seguinte operação:",
+   "alternativas": {
+    "A": "Dice;",
+    "B": "Slice;",
+    "C": "Rotate;",
+    "D": "Roll up;",
+    "E": "Drill down."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "Uma das etapas mais importantes do processo de Mineração de Dados é o pré-processamento dos dados das fontes que, normalmente, apresentam diversos tipos de heterogeneidade. A operação de pré-processamento que transforma dados quantitativos (contínuos) em dados qualitativos, ou seja, atributos numéricos em atributos discretos ou nominais com um número finito de intervalos, obtendo uma partição não sobreposta de um domínio contínuo, é a:",
+   "alternativas": {
+    "A": "Redução;",
+    "B": "Imputação;",
+    "C": "Overfitting;",
+    "D": "Discretização;",
+    "E": "Undersampling."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "A geração e o acúmulo contínuo de dados dos últimos anos impulsionaram o desenvolvimento de diversas tecnologias Big Data.\n\nUma das principais características de um banco de dados Big Data é:",
+   "alternativas": {
+    "A": "garantir as propriedades ACID;",
+    "B": "usar linguagem de consulta estruturada;",
+    "C": "estruturar os dados em tabelas relacionais;",
+    "D": "indexar os dados usando chaves naturais;",
+    "E": "permitir esquema de dados dinâmicos ou schemaless."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "No ITIL v.4 as práticas são definidas como um conjunto de recursos organizacionais projetados para realizar um trabalho ou atingir um objetivo.\n\nO propósito da prática de Gerenciamento de Capacidade e Desempenho, segundo o modelo, é:",
+   "alternativas": {
+    "A": "apoiar as estratégias e planos da organização para a gestão de serviços, garantindo que os recursos financeiros e investimentos estão sendo utilizados de forma eficaz;",
+    "B": "garantir que a organização tenha a combinação certa de programas, projetos, produtos e serviços para executar a estratégia dentro do orçamento financeiro;",
+    "C": "garantir êxito no planejamento, delegação, monitoramento e manutenção do controle de todos os aspectos de um projeto, de forma a garantir sucesso na entrega dos projetos;",
+    "D": "analisar um negócio ou algum elemento dele, definir suas necessidades associadas e recomendar soluções com o objetivo da criação de valor para as partes interessadas;",
+    "E": "assegurar que os serviços alcancem o rendimento acordado e esperado, satisfazendo a demanda atual e futura de forma eficiente em termos de custos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "Dentre os cinco elementos que apoiam a transformação da demanda em valor no Sistema de Valor de Serviço (SVS) do ITIL v.4, o componente Governança tem como propriedade que:",
+   "alternativas": {
+    "A": "deve ser o único componente a ser excluído da aplicação dos princípios orientadores e da melhoria contínua do SVS devido às suas particularidades orientadoras;",
+    "B": "a alta administração deve adotar os princípios orientadores da ITIL ou definir seu próprio conjunto genérico de princípios e comunicá-los em toda a organização;",
+    "C": "a alta administração deve ter visibilidade dos resultados das atividades de melhoria contínua e da medição do valor para a organização e as suas partes interessadas;",
+    "D": "a governança e a gestão em níveis específicos são continuamente melhoradas para atender às expectativas das partes interessadas e ao mesmo tempo criar valor;",
+    "E": "é crucial assegurar que a alta administração da organização, indiretamente ou através de delegação de responsabilidade, mantenha a supervisão do SVS."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "No modelo ITIL v.4, a cadeia de valor de serviço tem como característica:",
+   "alternativas": {
+    "A": "possuir atividades que representam os passos que uma organização toma na criação de valor, que, por sua vez, transformam as entradas em saídas;",
+    "B": "possuir cinco atividades que levam à criação de produtos e serviços e, por sua vez, cria-se valor;",
+    "C": "ser classificada como o elemento secundário do Sistema de Valor de Serviço (SVS);",
+    "D": "possuir como regra que algumas das interações de entrada e saída com partes externas à cadeia de valor sejam realizadas através da atividade de obtenção/construção;",
+    "E": "possuir como regra que todos os novos recursos sejam obtidos através da atividade de desenho e transição."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "As propriedades de cada sistema operacional determinam quais são os principais aspectos para a implementação de uma política de escalonamento adequada.\n\nA política de escalonamento classificada como preemptiva tem a seguinte característica:",
+   "alternativas": {
+    "A": "sistemas operacionais que implementam escalonamento com preempção são mais simples, contudo, possibilitam políticas de escalonamento menos flexíveis;",
+    "B": "foi a primeira política de escalonamento implementada nos sistemas monoprogramáveis, onde predominava tipicamente o processamento batch;",
+    "C": "quando um processo está em execução, nenhum evento externo pode ocasionar a perda do uso do processador;",
+    "D": "o processo sai do estado de execução caso termine seu processamento ou execute instruções do próprio código que ocasionem uma mudança para o estado de espera;",
+    "E": "o sistema operacional pode interromper um processo em execução e passá-lo para o estado de pronto, com o objetivo de alocar outro processo na UCP."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "Em virtude de muitas interrupções de acesso ao seu banco de dados, o Tribunal de Justiça de Sergipe (TJSE) contratou a empresa X para instalar e configurar um ambiente de alta disponibilidade para substituir o atual, para que não haja mais nenhum problema de acesso ao banco de dados 24 x 7. O novo ambiente será um cluster computacional e usará as máquinas sobressalentes no Tribunal para essa tarefa.\n\nPara essa implementação, a empresa X deverá garantir que:",
+   "alternativas": {
+    "A": "os usuários possam escolher qual dos nós do cluster computacional eles irão acessar;",
+    "B": "as conexões entre os nós do cluster sejam em fibra em virtude da impossibilidade de conectar via ethernet;",
+    "C": "suas funcionalidades e alta tolerância a falhas de hardware, software e energia sejam redundantes no sistema;",
+    "D": "sejam utilizadas peças de hardware que iniciam seu funcionamento automaticamente ao detectar uma falha. Essa operação é chamada switchover;",
+    "E": "após uma manutenção ou outra providência executada no sistema, seja efetuada a operação de failover, que retorna o serviço à máquina de origem."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": "WHEN 1 THEN 'A'\nWHEN 2 THEN 'B'\nWHEN 3 THEN 'C'\n   END AS tipo\n      FROM a;\n      COMMIT;",
+   "enunciado": "Luana trabalha em um Datacenter que presta serviço de nuvem pública. Ela identificou que existe uma máquina de banco de dados mysql que não possui replicação de dados e fechou um contrato com a empresa responsável pela máquina para a execução da tarefa de implementação da replicação de dados. Esta permite redundância, tolerância a falhas e balanceamento de carga.\n\nPara uma correta implementação, Luana deverá observar como característica do ambiente a:",
+   "alternativas": {
+    "A": "replicação, conhecida como Master-Slave, de forma que as gravações sejam efetuadas diretamente em um log binário de ambos;",
+    "B": "largura de banda muito intensiva entre o master e o slave, logo a distância entre eles ser fator primordial para o desempenho;",
+    "C": "máquina slave ser considerada como um backup, ou até mesmo um substituto para seus backups;",
+    "D": "compatibilidade de versões mais antigas dos servidores serem, frequentemente, capazes de servir como slaves de versões mais novas;",
+    "E": "compatibilidade com o servidor anterior, isto é, um servidor mais novo poder normalmente ser um escravo de um servidor mais velho sem nenhum problema."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  }
+ ]
+}

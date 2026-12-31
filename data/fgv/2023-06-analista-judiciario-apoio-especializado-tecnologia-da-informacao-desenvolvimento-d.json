@@ -1,0 +1,1189 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-AP 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça do Amapá",
+   "sigla": "TJ-AP",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "AP",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-AP 2023 – Analista Judiciário - Área Apoio Especializado - Especialidade Tecnologia da Informação - Desenvolvimento de Sistemas",
+  "cargo": "Analista Judiciário - Área Apoio Especializado - Especialidade Tecnologia da Informação - Desenvolvimento de Sistemas",
+  "ano": 2024,
+  "dataAplicacao": "2024-03-24",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O dicionário de Antônio Houaiss, na pág. 284, registra no verbete “biblioteconomia”: “1. parte da bibliotecologia que trata dos aspectos da armazenagem, do acesso e da circulação das coleções de livros, 2. conjunto de conhecimentos e técnicas necessários à gestão de uma biblioteca. ETIM fr. bibliothéconomie.”\n\nSobre a estruturação e conteúdo desse verbete, é correto afirmar que:",
+   "alternativas": {
+    "A": "sendo uma definição, o segmento 1 parte de um termo geral e acrescenta especificações;",
+    "B": "os segmentos numerados mostram, em ordem cronológica, os significados adquiridos pelo termo “biblioteconomia”;",
+    "C": "apesar de veiculado em linguagem culta, o verbete traz um erro de concordância nominal;",
+    "D": "segundo o que se apreende do verbete, a bibliotecologia faz parte da biblioteconomia;",
+    "E": "a informação sobre a etimologia da palavra “biblioteconomia” nos indica o significado dos segmentos componentes do vocábulo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um conto moderno do escritor paranaense Dalton Trevisan começa com a seguinte frase:\n\n“Primeira noite ele conheceu que Santina não era moça.”\n\nA marca essencial desse segmento que o insere no conjunto dos textos literários de ficção e não entre os textos informativos, é:",
+   "alternativas": {
+    "A": "a seleção vocabular de linguagem erudita;",
+    "B": "a absoluta correção gramatical na estruturação das frases;",
+    "C": "o emprego da linguagem popular como sinal de inclusão;",
+    "D": "a presença inicial de termos sem referentes na realidade;",
+    "E": "a necessidade de situar no tempo e no espaço o fato referido."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os textos, independentemente de seu modo de organização, possuem um conjunto de marcas específicas; entre as frases abaixo, aquela que mostra coesão e coerência, é:",
+   "alternativas": {
+    "A": "O invisível é real. As almas têm seu mundo;",
+    "B": "A palavra é dom de todos. A sabedoria cabe a Deus;",
+    "C": "Em qualquer abundância há falta;",
+    "D": "A melhor maneira de ir devagar é não ir;",
+    "E": "O caminho que sobe é o mesmo que desce."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Numa peça teatral ou romance, uma palavra imprópria é apenas uma palavra: e a impropriedade, seja ou não percebida, não acarreta consequência alguma. Num código legal – especialmente composto de leis tidas como fundamentais – uma palavra imprópria pode ser uma calamidade nacional: e a guerra civil, a consequência disso. De uma palavra tola podem irromper mil punhais.” (Bentham, 1796)\n\nA finalidade básica desse fragmento textual é:",
+   "alternativas": {
+    "A": "alertar contra o uso impróprio de palavras, especialmente em textos de grande aplicabilidade social;",
+    "B": "mostrar o uso irresponsável das palavras em textos modernos, mesmo naqueles produzidos por pessoas cultas;",
+    "C": "indicar que a impropriedade vocabular é fruto da inadequação entre o significado da palavra e a situação em que é empregada;",
+    "D": "demonstrar a absoluta necessidade de que os usuários das palavras tenham perfeito conhecimento de seus significados;",
+    "E": "aconselhar que os autores dos textos verifiquem a possibilidade de ambiguidade no uso dos vocábulos a fim de evitarem consequências desastrosas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Conectores e relações lógicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“O estudo dos textos argumentativos ocupa um lugar importante no ensino de textos. Isso parece amplamente justificado, porque é essencial dominar a argumentação antes de entrar na vida adulta. De um lado, isso permite não se deixar influenciar de maneira inconsciente por aqueles que dominam a argumentação, sejam eles políticos ou publicitários, por exemplo. De outro lado, saber argumentar permite fazer-se entender e realizar seus desejos. Assim, entre dois candidatos a um emprego, se os perfis são idênticos, aquele que sabe argumentar será certamente favorecido.”\n\nSobre o fragmento argumentativo acima, é correto afirmar que:",
+   "alternativas": {
+    "A": "a tese do texto é a de que se deve aprender argumentação antes de entrar-se na vida adulta;",
+    "B": "o primeiro período do texto mostra a opinião do argumentador sobre o tema discutido;",
+    "C": "ao citar políticos e publicitários, o argumentador aponta pessoas que desonestamente manipulam argumentos;",
+    "D": "o argumentador limita-se a citar exemplos, substituindo os argumentos por eles;",
+    "E": "o público-alvo do texto acima é, prioritariamente, os candidatos a alguma entrevista de emprego."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“O que eu poderia fazer para vos demonstrar, senhores, a utilidade da agricultura? Quem atende nossas necessidades? Quem fornece meios para nossa subsistência? Não é o agricultor? O agricultor, senhores, que semeia os campos, faz nascer o trigo, o qual, transformado em farinha e levado para as cidades e aos padeiros, torna-se alimento para os ricos e pobres. Não é ainda o agricultor que alimenta, para nossas roupas, seus rebanhos nas pastagens? Como nos vestiríamos ou nos alimentaríamos sem o agricultor?”\n\nSobre o fragmento argumentativo acima, é correto afirmar que:",
+   "alternativas": {
+    "A": "o argumento utilizado para a defesa da tese é o da autoridade, fundamentada na opinião do argumentador;",
+    "B": "a tese defendida se apoia em dois argumentos, fundamentados no conhecimento livresco dos cidadãos;",
+    "C": "o termo “ainda” mostra a passagem do primeiro para o segundo argumento empregado na defesa da tese;",
+    "D": "a última pergunta do texto tenta convencer o leitor sobre a tese proposta, apoiada na intimidação;",
+    "E": "o convencimento do ouvinte, nesse texto, é feito exclusivamente por meio da racionalidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Num texto argumentativo, aparecem argumentos e exemplos; a opção abaixo que traz um exemplo e não um argumento, é:",
+   "alternativas": {
+    "A": "O dinheiro faz nascer maus sentimentos em relação aos outros homens;",
+    "B": "Tarzan é um dos heróis de ficção mais amados pelos brasileiros;",
+    "C": "O conhecimento do passado é importante para a compreensão do presente;",
+    "D": "Sonhar nos faz suportar a mediocridade da vida cotidiana;",
+    "E": "É indispensável a adoção de um projeto de combate à poluição do meio ambiente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Se você escolher a cidade como local de residência, você deve estar preparado para escutar a bela música das buzinas e a respirar um ar saudável, enriquecido de fumaça de todas as espécies. Por outro lado, viver no campo é benéfico porque isso permite que você se aproxime da natureza, que escute os belos cantos dos pássaros, sem contar a solidariedade dos vizinhos em caso de aborrecimento ou doença.”\n\nSobre esse segmento textual, é correto afirmar que:",
+   "alternativas": {
+    "A": "a tese defendida no texto é a de que a vida no campo e na cidade apresentam diferentes vantagens;",
+    "B": "o conector “Por outro lado”, empregado entre os dois principais segmentos do texto, indica semelhança entre a vida na cidade e a vida no campo;",
+    "C": "o processo utilizado pelo argumentador na desvalorização da vida na cidade é a ironia;",
+    "D": "os argumentos utilizados na defesa da tese pelo argumentador se apoiam em valores humanos, sociais e econômicos;",
+    "E": "o argumentador apresenta de forma imparcial as vantagens e desvantagens de viver-se no campo e na cidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe a seguinte frase:\n\n“Deus deve amar os homens medíocres. Fez vários deles.”\n\nSobre o significado e a estruturação dessa frase, é correto afirmar que:",
+   "alternativas": {
+    "A": "o primeiro período funciona como causa do segundo;",
+    "B": "o segundo período é um fato deduzido do primeiro;",
+    "C": "considerando a frase como texto argumentativo, a tese defendida é verbalizada no segundo período;",
+    "D": "o argumento que defende a tese exposta no período é de caráter opinativo;",
+    "E": "em lugar do ponto separando os dois períodos, poderia estar empregado o conector “já que”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A frase abaixo em que a retomada com o pronome pessoal é feita de forma catafórica, ou seja, referindo-se a algo posterior na frase, é:",
+   "alternativas": {
+    "A": "Velhice é quando vamos a restaurantes que têm sommeliers, e não aos servidos por garçonetes;",
+    "B": "Ainda que a expulses com um forcado, a natureza voltará a aparecer;",
+    "C": "Só os poetas e as mulheres sabem usar o dinheiro como ele merece;",
+    "D": "Quando nós o fizermos, nós o teremos;",
+    "E": "Onde aumentam os bens, aumentam aqueles que os devoram."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Pronomes e coesão",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A única frase de construção aceitável, é:",
+   "alternativas": {
+    "A": "A seção do equipamento de informática evolui numa velocidade incrível e, a cada ano, eles põem no mercado produtos cada vez mais desenvolvidos.",
+    "B": "A exposição apresenta ao público obras pouco conhecidas, pois eles as produziram no início de suas carreiras.",
+    "C": "A reunião dos operários ocorrerá depois do meio-dia, diante do hospital do bairro. De lá, eles irão bloquear a entrada da fábrica.",
+    "D": "Esta manhã, faltava entusiasmo aos alunos. Então, após a recreação, ele começou seu curso de história, propondo uma discussão interessante.",
+    "E": "Estes aviões servem para o treinamento básico. Devem ser efetuadas ao menos cem horas de voo antes de eles passarem à etapa seguinte."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Leia o pequeno texto a seguir.\n\n“Antônio tem sete anos, talvez. Ele sai de um shopping, inteiramente vestido com roupas novas, como para enfrentar uma nova vida. Mas, no momento, ele ainda é uma criança que dá a mão à babá, numa avenida paulista.\n\nEle não é grande e só vê diante de si pernas de homens e saias muito enfeitadas. No asfalto, centenas de pneus, que rodam ou param diante de policiais nos cruzamentos.”\n\nSobre a estruturação narrativa desse segmento, é correto afirmar que:",
+   "alternativas": {
+    "A": "trata-se do texto inicial de uma narrativa, composto exclusivamente de segmentos descritivos;",
+    "B": "esse fragmento inicial mostra a primeira fase de um enredo, um estado inicial em que ainda não ocorreu a intervenção de um fato transformador, que dê início à narrativa;",
+    "C": "o narrador do segmento é de ponto de vista externo, não participa do enredo e tem olhar onisciente, dominando as informações sobre os personagens;",
+    "D": "o personagem Antônio é descrito por aspectos físicos e psíquicos, de forma exaustiva;",
+    "E": "a localização dos fatos narrados no segmento é feita de forma precisa, com preocupações de justificarem-se fatos futuros."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Tipos e gêneros textuais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todos os pensamentos abaixo são compostos de dois segmentos, separados por um ponto. A relação lógica entre esses segmentos que é corretamente indicada, é:",
+   "alternativas": {
+    "A": "A ostra pode não ser um modelo de beleza. A ostra é sempre uma esperança de pérola / relação de oposição;",
+    "B": "O elefante deixa-se acariciar. O piolho, não / relação de explicação;",
+    "C": "Eu adoro répteis. Eles têm uma pele maravilhosa / relação de comparação;",
+    "D": "Gatos nos olham com superioridade. Cachorros nos olham com docilidade / relação de conformidade;",
+    "E": "Eu prefiro a companhia dos animais. Eles são muito mais simples / relação de causa e consequência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Conectores e relações lógicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o texto predominantemente descritivo a seguir.\n\n“Depois de ter passado o sinal de trânsito da esquina, eu perdi de vista a catedral. Eu não via mais que árvores. Atrás delas apareciam as chaminés das usinas. Alguns quilômetros mais adiante, eu percebi com alívio os primeiros prédios da cidade universitária. Dois estudantes com que cruzei na estrada me olharam de forma curiosa. Tinham as mãos nos bolsos e pareciam sentir muito frio debaixo de seus pesados sobretudos.”\n\nEm relação ao texto descritivo acima, é correto afirmar que:",
+   "alternativas": {
+    "A": "não estão em movimento nem o observador nem os objetos da descrição;",
+    "B": "a descrição é feita com base nos sentidos da visão e do tato;",
+    "C": "nesse texto, as limitações no ato de descrever são causadas pelo distanciamento em relação ao que é descrito;",
+    "D": "o observador responsável pela descrição não interfere com o que é por ele descrito;",
+    "E": "a finalidade básica dessa descrição é identificar economicamente o local observado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todas as frases abaixo mostram a estrutura de uma definição, mas a única que corresponde, de fato, a uma definição, é:",
+   "alternativas": {
+    "A": "A História é uma destilação de intrigas;",
+    "B": "O presente é a viva soma total do passado;",
+    "C": "História é a ciência que estuda eventos passados;",
+    "D": "A história é a filosofia em exemplos;",
+    "E": "Tempo é o suspiro de adeus do sol à terra."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A pontuação foi criada para que os textos se tornassem mais claros. Uma das regras do emprego da vírgula é sua utilização para marcar uma oração adverbial antecipada, como na seguinte frase:",
+   "alternativas": {
+    "A": "Como seriam venturosos os agricultores, se conhecessem a sua fortuna;",
+    "B": "A natureza é grande nas grandes coisas, mas é grandiosa nas pequenas coisas;",
+    "C": "O trabalho do lavrador é o trabalho natural do homem, o único que acalma as paixões e vigoriza o corpo;",
+    "D": "Sentar-se à sombra, num belo dia, e repousar o olhar sobre a verdura é o repouso mais perfeito;",
+    "E": "Quando a última árvore morrer e o último rio for envenenado, você vai perceber que o dinheiro não alimenta."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Pontuação",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe a pequena narrativa a seguir.\n\n“João estava sentado no degrau do portão de casa, enrolando a linha da pipa, quando Lila se aproximou e lhe disse que estava fugindo de casa, porque já estava cheia de tudo e perguntou se ela podia ficar escondida na casa dele até ver o que acontecia. João ficou atrapalhado, pois tinha que falar com a mãe, mas ia ver se dava um jeito. De repente surge a mãe de Lila, com um chinelo na mão e gritando com a filha para que ela voltasse imediatamente para casa. Amedrontada, Lila obedeceu e João voltou a enrolar o carretel de linha.”\n\nConsiderando as fases do enredo dessa narrativa, a única afirmativa que está em desacordo com o texto é:",
+   "alternativas": {
+    "A": "o estado inicial da narrativa mostra João enrolando um carretel de linha de pipa na porta de casa;",
+    "B": "o fato que vai perturbar o fato inicial é a chegada de Lila, que estava fugindo de casa;",
+    "C": "o fato culminante da narrativa é o pedido de Lila para ser abrigada na casa de João;",
+    "D": "o estado final da narrativa mostra o estado inicial melhorado, pois João ficou livre do problema apresentado por Lila;",
+    "E": "um novo fato narrativo é a chegada da mãe de Lila, que obriga a que ela volte para casa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Tipos e gêneros textuais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "AO ENCONTRO DE / DE ENCONTRO A são expressões semelhantes, mas muito diferentes no significado. A frase abaixo em que uma dessas expressões está empregada em lugar da outra, é:",
+   "alternativas": {
+    "A": "O acidente causado pelo motoqueiro fez com que o caminhão se desgovernasse e fosse ao encontro do poste;",
+    "B": "Todo o mercado ficou excitado com as notícias de alívio econômico que iam ao encontro de suas expectativas otimistas;",
+    "C": "O novo carro, por seu desempenho e conforto magníficos, ia ao encontro dos desejos do casal, que acabava de adquiri-lo;",
+    "D": "O horóscopo da semana previa muitas dificuldades, o que ia de encontro às notícias agradáveis que estavam surgindo;",
+    "E": "Os resultados obtidos pelo time em campo iam de encontro aos sonhos dos torcedores, que já estavam preocupados com a queda da equipe para a série B."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Eliane, servidora ocupante de cargo de provimento efetivo, em atuação em determinado órgão do Poder Executivo do Estado do Amapá, consultou o Departamento de Recursos Humanos em relação à possibilidade de requerer a sua “movimentação”, a pedido, para outro órgão do Poder Executivo.\n\nNa situação descrita na narrativa, a “movimentação” almejada por Eliane é:",
+   "alternativas": {
+    "A": "admitida, sendo denominada remoção;",
+    "B": "admitida, sendo denominada realocação;",
+    "C": "admitida, sendo denominada transferência;",
+    "D": "denominada relotação e tem sempre caráter temporário;",
+    "E": "expressamente vedada, por importar em burla à exigência de prévia aprovação em concurso público."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Olga ocupa o cargo de juíza de direito auxiliar no âmbito do Poder Judiciário do Estado do Amapá, enquanto Renata ocupa o cargo de juíza de direito substituta no âmbito da mesma estrutura de poder.\n\nA partir da análise da Lei de Organização e Divisão Judiciárias do Estado do Amapá, é correto concluir que:",
+   "alternativas": {
+    "A": "ambas podem assistir o corregedor-geral;",
+    "B": "Olga pode servir em qualquer comarca do Estado do Amapá;",
+    "C": "Renata pode ter domicílio e residência em qualquer cidade do Estado do Amapá;",
+    "D": "ambas podem ser designadas, pelo presidente do tribunal, para dirimir conflitos agrários;",
+    "E": "ambas, no momento oportuno, serão promovidas para varas das comarcas de primeira entrância."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Hélio, líder comunitário no Estado do Amapá, tinha interesse em mobilizar a população visando à apresentação, à Assembleia Legislativa, de um projeto de lei de iniciativa popular.\n\nAo analisar a Constituição do Estado do Amapá, Hélio concluiu, corretamente, que:",
+   "alternativas": {
+    "A": "o projeto de lei deve ser assinado por, no mínimo, 1% dos eleitores do Estado;",
+    "B": "a iniciativa popular se dá por meio dos deputados estaduais, representantes eleitos pela população;",
+    "C": "o projeto de lei deve ser assinado por, no mínimo, 3% dos eleitores do Estado, distribuídos pelo menos por cinco municípios;",
+    "D": "a apresentação de projeto de lei não é possível, embora se possa submeter proposta de emenda constitucional por iniciativa parlamentar;",
+    "E": "o projeto alvitrado não só pode ser apresentado como ainda é garantida a sua defesa em plenário por um dos cidadãos subscritores, na forma do Regimento Interno da Assembleia."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro, estudante de direito, foi questionado por seu professor em relação às fases do processo legislativo para a elaboração de uma lei orgânica municipal. De acordo com Pedro:\n\n(1) o projeto deve ser aprovado em dois turnos de votação;\n\n(2) pelo voto de dois terços dos membros da Câmara Municipal; e\n\n(3) com a sanção do chefe do Poder Executivo.\n\nAo analisar as afirmações de Pedro em relação ao processo legislativo, o professor observou, corretamente, que:",
+   "alternativas": {
+    "A": "todas estão certas;",
+    "B": "apenas a afirmação 2 está certa;",
+    "C": "apenas a afirmação 3 está certa;",
+    "D": "apenas a afirmação 1 e 2 estão certas;",
+    "E": "apenas a afirmação 1 e 3 estão certas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Jonas foi preso em flagrante pela prática do crime de tráfico ilícito de substâncias entorpecentes. Ao ser conduzido à delegacia de polícia, foi qualificado e comunicado por um agente policial que, embora portasse sua carteira de identidade, deveria ser submetido à identificação dactiloscópica. O advogado de Jonas, por sua vez, afirmou que essa prática não seria correta.\n\nÀ luz da sistemática constitucional, com abstração de qualquer regulamentação legal, é correto afirmar que:",
+   "alternativas": {
+    "A": "é vedada, em qualquer caso, a identificação de Jonas;",
+    "B": "é compulsória a identificação de qualquer preso, inclusive de Jonas;",
+    "C": "é obrigatória a identificação de Jonas, considerando as circunstâncias indicadas na narrativa;",
+    "D": "é vedada a identificação nas circunstâncias indicadas, ressalvadas as hipóteses previstas em lei;",
+    "E": "é imperativa a identificação de Jonas, sendo resguardado o seu direito de se negar a colaborar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João foi condenado em sentença transitada em julgado pela prática de uma infração penal. Poucos meses após o cumprimento da pena, decidiu que iria concorrer a um cargo eletivo nas próximas eleições.\n\nAo analisar exclusivamente a Constituição da República, não a legislação infraconstitucional, com o objetivo de verificar se a condenação anterior constituiria óbice à realização do seu objetivo, João concluiu, corretamente, que:",
+   "alternativas": {
+    "A": "está inelegível;",
+    "B": "está com os direitos políticos suspensos;",
+    "C": "pode ser considerado inelegível por lei complementar;",
+    "D": "está inabilitado para o exercício de outra função pública;",
+    "E": "perdeu os direitos políticos, mas pode readquiri-los com a reabilitação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Nair, servidora pública ocupante de cargo de provimento efetivo, logrou ser eleita vereadora no município em que é domiciliada.\n\nPreocupada com a possibilidade de conciliar o cargo público com a vereança, analisou os balizamentos estabelecidos pela Constituição da República, tendo concluído corretamente que:",
+   "alternativas": {
+    "A": "deve ser afastada do cargo de provimento efetivo durante o mandato;",
+    "B": "deve optar por um ou outro, pois a acumulação de cargos públicos é vedada;",
+    "C": "deve receber a contraprestação estipendial correspondente a ambos, caso acumule os cargos;",
+    "D": "pode acumular ambos os cargos caso tenha obtido a estabilidade no cargo de provimento efetivo;",
+    "E": "tem o direito subjetivo de acumular os cargos, independentemente do cumprimento de qualquer requisito específico."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, Ana e Antônia realizaram um debate em relação às características comuns aos recursos especial e extraordinário. Maria defendia que ambos deveriam ser processados e julgados pelo Supremo Tribunal Federal. Ana sustentava que ambos exigiriam que a causa fosse julgada em única ou última instância. Por fim, Antônia observou que ambos poderiam ser interpostos, respectivamente, após o julgamento de recursos ordinários, pelo Superior Tribunal de Justiça e pelo Supremo Tribunal Federal.\n\nÀ luz da sistemática constitucional, é correto afirmar, em relação aos argumentos de Maria, Ana e Antônia, que:",
+   "alternativas": {
+    "A": "todos estão errados;",
+    "B": "apenas o de Ana está certo;",
+    "C": "apenas o de Antônia está certo;",
+    "D": "apenas os de Maria e Ana estão certos;",
+    "E": "apenas os de Maria e Antônia estão certos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assembleia Legislativa do Estado Alfa recebeu uma proposição legislativa que tem por objeto a alteração das atribuições de certo órgão colegiado da Administração Superior do Ministério Público do Estado.\n\nConsiderando os balizamentos estabelecidos pela Constituição da República a respeito das normas que estabelecem a organização, as atribuições e o estatuto de cada Ministério Público, é correto afirmar que a proposição legislativa precisa ter a natureza de:",
+   "alternativas": {
+    "A": "projeto de lei ordinária, de iniciativa privativa do governador do Estado;",
+    "B": "projeto de lei ordinária, de iniciativa privativa do Colégio de Procuradores de Justiça;",
+    "C": "projeto de lei complementar, de iniciativa privativa do procurador-geral de Justiça;",
+    "D": "proposta de emenda constitucional, podendo ter sido apresentada por qualquer legitimado para a reforma;",
+    "E": "projeto de lei complementar, podendo ter sido apresentado pelo procurador-geral de Justiça ou pelo governador do Estado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joyce acabou de ler certo edital que veiculou a realização de um processo administrativo de chamamento público por meio do qual a Administração Pública convocou profissionais interessados em prestar determinado serviço, para que, preenchidos os requisitos necessários devidamente delimitados, se habilitem junto ao órgão ou entidade para executar o objeto quando convocados, viabilizando a sua contratação direta, mediante critérios determinados.\n\nNo âmbito da Lei nº 14.133/2021, tal edital versa sobre:",
+   "alternativas": {
+    "A": "credenciamento, que caracteriza hipótese de licitação dispensável;",
+    "B": "pré-qualificação, que caracteriza hipótese de licitação inexigível;",
+    "C": "catálogo eletrônico de padronização de serviços, que caracteriza hipótese de licitação inexigível;",
+    "D": "credenciamento, que caracteriza hipótese de licitação inexigível;",
+    "E": "pré-qualificação, que caracteriza hipótese de licitação dispensável."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Semana passada, Adroaldo, no exercício das atribuições do cargo efetivo em que está lotado no Estado do Amapá, praticou a conduta de negar publicidade a determinado ato oficial, sob o fundamento de que ele está gravado de sigilo, classificado como informação secreta, que, mediante a devida motivação, foi considerada imprescindível para a segurança da sociedade e do Estado.\n\nAcerca dessa situação hipotética, considerando o disposto na Lei nº 8.429/1992, com a redação conferida pela Lei nº 14.230/2021, é correto afirmar que:",
+   "alternativas": {
+    "A": "caso caracterizado o dolo na realização de tal conduta, ficará configurado o ato de improbidade que atenta contra os princípios da Administração Pública, diante da previsão específica no respectivo dispositivo da Lei de Improbidade;",
+    "B": "independentemente da caracterização de dolo, a conduta em questão não configura ato de improbidade que atenta contra os princípios da Administração Pública, tanto que excepcionada pela própria Lei de Improbidade Administrativa;",
+    "C": "considerando que o rol atinente aos atos de improbidade que atentam contra os princípios da Administração Pública é exemplificativo, a conduta em análise deve assim ser caracterizada, ainda que o servidor tenha agido com culpa;",
+    "D": "considerando que a negativa de publicidade não consta do rol taxativo das condutas que configuram o ato de improbidade que atenta contra os princípios da Administração Pública, a conduta em apreço não poderia ser assim caracterizada ainda que a informação não estivesse gravada de sigilo;",
+    "E": "considerando que a conduta em cotejo não pode ser caracterizada como ato de improbidade que atenta contra os princípios da Administração Pública, para tanto, é imprescindível o enriquecimento sem causa ou a lesão ao erário."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Improbidade administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao estudar ponto específico de edital para concurso público atinente à organização administrativa, notadamente com relação à descentralização, Ofélia observou que, dentre as entidades dotadas de personalidade jurídica de direito privado que integram a Administração Pública indireta, é correto apontar:",
+   "alternativas": {
+    "A": "as autarquias;",
+    "B": "as prefeituras;",
+    "C": "as associações públicas;",
+    "D": "os tribunais de contas;",
+    "E": "as sociedades de economia mista."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Licitações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pérola é servidora estável do Estado Delta e viu sua colega de trabalho Açucena, ocupante de semelhante cargo efetivo, investida após a realização de concurso público, ser demitida, após a garantia do contraditório e da ampla defesa, em decorrência de falta grave funcional por ela cometida após dois anos de efetivo exercício, em decorrência de procedimento instaurado uma semana depois da ocorrência da conduta.\n\nDiante dessa situação hipotética, considerando as disposições constitucionais acerca da estabilidade dos servidores públicos, Pérola concluiu, corretamente, que Açucena:",
+   "alternativas": {
+    "A": "apenas poderia ter sido demitida por sentença judicial transitada em julgado em decorrência da garantia da estabilidade a ela assegurada pela Constituição;",
+    "B": "poderia ter sido posta em disponibilidade, independentemente do preenchimento de requisitos para a aquisição da estabilidade;",
+    "C": "pode, eventualmente, demonstrar a ilegalidade do procedimento que levou à sua demissão, hipótese em que terá direito à recondução ao cargo que ocupava, independentemente da garantia da estabilidade;",
+    "D": "tem direito à estabilidade, diante do transcurso do prazo de dois anos de efetivo exercício, em razão do que era necessária a instauração do procedimento administrativo disciplinar pertinente para a sua demissão;",
+    "E": "foi demitida com a observância dos princípios do contraditório e da ampla defesa, que é indispensável mesmo para as hipóteses em que o servidor ainda não alcançou a estabilidade."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TJ-AP",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na qualidade de servidora pública ocupante do cargo de analista do Tribunal de Justiça do Estado do Amapá, Marieva foi questionada acerca de qual teoria foi adotada para responsabilidade civil do Estado pela conduta dos respectivos agentes públicos, à luz do disposto no Art. 37, §6º, da Constituição da República de 1988 e as peculiaridades decorrentes de tal orientação.\n\nNesse contexto, considerando o entendimento do Supremo Tribunal Federal acerca da matéria, Marieva respondeu, corretamente, que se tratava da:",
+   "alternativas": {
+    "A": "teoria do risco administrativo, que consagra a responsabilidade subjetiva do Estado e não admite excludentes do nexo de causalidade;",
+    "B": "teoria do risco integral, que consagra a responsabilidade objetiva do Estado e não admite excludentes do nexo de causalidade;",
+    "C": "teoria da culpa administrativa, que consagra a responsabilidade subjetiva do Estado e não admite excludentes do nexo de causalidade;",
+    "D": "teoria do risco administrativo, que consagra a responsabilidade objetiva do Estado e admite excludentes do nexo de causalidade;",
+    "E": "teoria do risco integral, que consagra a responsabilidade subjetiva do Estado e admite excludentes do nexo de causalidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Responsabilidade civil do Estado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A autoridade competente no âmbito da atividade de controle sugeriu a revogação de todos os atos administrativos que não mais atendam ao interesse público, mas foi indagada acerca da existência de atos que não seriam passíveis de tal modalidade de extinção.\n\nDiante dessa situação hipotética, é correto afirmar que:",
+   "alternativas": {
+    "A": "todos os atos administrativos são passíveis de revogação;",
+    "B": "apenas os atos vinculados são passíveis de revogação;",
+    "C": "nenhum ato administrativo é passível de revogação;",
+    "D": "somente os atos discricionários são passíveis de revogação;",
+    "E": "apenas os atos administrativos que já exauriram os seus efeitos não podem ser revogados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Atos administrativos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "No contexto do jQuery, analise o script a seguir.\n<script>\n$(document).ready(function(){\n$(\"button\").click(function(){\nalert($(\"#xpto\").val());\n});\n});\n</script>\nA função do termo “#xpto”, utilizado nesse código, é:",
+   "alternativas": {
+    "A": "detectar o acionamento do evento “xpto”;",
+    "B": "provocar o acionamento do evento “#xpto”;",
+    "C": "acionar uma função JavaScript intitulada “xpto”;",
+    "D": "referenciar um elemento HTML que pertence à class “xpto”;",
+    "E": "referenciar um elemento HTML que possui o valor do atributo id igual a “xpto”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Analise o código Python a seguir.\nL=[1,2]\nwhile len(L) < 10:\nL.append(L[-1] + L[-2])\nprint (L[-1])\nO valor exibido na execução desse código é:",
+   "alternativas": {
+    "A": "-1;",
+    "B": "1;",
+    "C": "2;",
+    "D": "89;",
+    "E": "144."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Considere uma tabela relacional criada a partir do script SQL a seguir.\ncreate table xpto (\na int primary key,\nb int not null,\nc int not null,\nd int not null)\nDe acordo com as formas normais das tabelas relacionais, o conjunto de dependências funcionais que deve necessariamente ser verificado é:",
+   "alternativas": {
+    "A": "a -> b, a -> c, a -> d;",
+    "B": "a -> b, b -> c, c -> d;",
+    "C": "a -> b, c, d;",
+    "D": "b -> a, c -> a, d -> a;",
+    "E": "b, c, d -> a."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Considere um esquema relacional criado com o seguinte script SQL.\ncreate table E1(\na int not null primary key,\n        b int not null)\ncreate table E2(\nc int not null,\n        d int not null\n        foreign key references E1(a))\nPara evitar a introdução de erros de integridade na tabela E2 decorrentes da remoção de registros da tabela E1, a cláusula complementar na definição da chave estrangeira seria:",
+   "alternativas": {
+    "A": "no action;",
+    "B": "on delete cascade;",
+    "C": "on delete raiserror;",
+    "D": "on delete restrict;",
+    "E": "set null."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Considere as variáveis A, B e C contendo os seguintes números com as suas respectivas bases.\n\nA = 16₁₆\n\nB = 10₁₀\n\nC = 10₂\n\nO cálculo da soma de A + B + C é:",
+   "alternativas": {
+    "A": "34₁₀",
+    "B": "30₈",
+    "C": "100011₂",
+    "D": "AB₁₆",
+    "E": "36₁₀"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Em computação, o sistema numérico hexadecimal ou base 16 é representado por todos os símbolos do conjunto:",
+   "alternativas": {
+    "A": "{0, 1}",
+    "B": "{0, 1, 2, 3, 4, 5, 6, 7}",
+    "C": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}",
+    "D": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F}",
+    "E": "{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F, G, H, I, J}"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Um documento XML é estruturado como uma árvore rotulada ordenada. Cada nó da árvore é um elemento XML. O elemento mais alto da árvore por onde se inicia a formação do documento XML é o:",
+   "alternativas": {
+    "A": "sibling;",
+    "B": "schema;",
+    "C": "attribute;",
+    "D": "leaf node;",
+    "E": "root node."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Observe os seguintes fragmentos de um documento XML.\n\nFragmento 1:\n<table>\n<tr>\n<td>Fruta</td>\n<td>Quantidade</td>\n</tr>\n</table>\nFragmento 2:\n<table>\n<name>Manga</name>\n<quantidade>10</quantidade>\n</table>\nAmbos os fragmentos possuem o elemento <table>. Para evitar\nconflito entre os nomes dos elementos no mesmo documento XML, deve-se usar um:",
+   "alternativas": {
+    "A": "XSLT;",
+    "B": "Parser;",
+    "C": "Tag;",
+    "D": "Comments;",
+    "E": "Namespace."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Laura precisa modelar o processo de negócio do seu setor, explicitando o fluxo de trabalho (workflow), visando sua automatização via desenvolvimento de um Sistema de Informação.\n\nPara isso, o diagrama comportamental da UML que Laura deve usar é o(a):",
+   "alternativas": {
+    "A": "Use Case;",
+    "B": "Atividade;",
+    "C": "Comunicação;",
+    "D": "Sequência;",
+    "E": "Máquina de Estado."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": "document.getElementById(\"xpto\").innerHTML = p;\n   }",
+   "enunciado": "Observe os dados do seguinte documento XML.\n<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n<root>\n        <Pessoa>\n               <Hospede>\n        <Nome>Ana</Nome>\n        <Acompanhantes>Bia</Acompanhantes>\n        <Acompanhantes>Maitê</Acompanhantes>\n               </Hospede>\n        </Pessoa>\n</root>\nOs dados no formato JSON correspondente é:",
+   "alternativas": {
+    "A": "{\"Pessoa\":{\"Hospede\":[{\"Nome\":\"Thomas\"},{\"Nome\":\n  \"Ana\",\"Acompanhantes\":[\"Bia\",\"Maitê\"]}]}}",
+    "B": "<\"Pessoa\":<\"Hospede\":[{\"Nome\":\"Thomas\"};{\"Nome\":\n   \"Ana\";\"Acompanhantes\":[\"Bia\";\"Maitê\"]}]/>/>",
+    "C": "[\"Pessoa\":[\"Hospede\":[[\"Nome\":\"Thomas\"],[\"Nome\":\n   \"Ana\",\"Acompanhantes\":[\"Bia\",\"Maitê\"]]]]]",
+    "D": "{\"Pessoa\"{\"Hospede\"[{\"Nome\";\"Thomas\"},{\"Nome\";\n\"Ana\",\"Acompanhantes\"(\"Bia\";\"Maitê\")}]}}",
+    "E": "<\"Pessoa\"{\"Hospede\":[{\"Nome\";\"Thomas\"},{\"Nome\":"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "De acordo com a LGPD, a manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada é realizada por meio do(a):",
+   "alternativas": {
+    "A": "livre acesso;",
+    "B": "transparência;",
+    "C": "consentimento;",
+    "D": "não discriminação;",
+    "E": "responsabilização e prestação de contas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "Maria, analista de TI, observou que o tipo mais primitivo de linguagem de programação é a linguagem que o computador entende diretamente, isto é, as instruções que podem ser diretamente executadas pelo hardware, ou seja, pela UCP (processador). Para criar um programa em linguagem de máquina, Maria deve conhecer todas as instruções disponíveis para aquela máquina e seus respectivos códigos de operação e formatos, assim como os registradores da UCP disponíveis e os endereços das células de memória onde serão armazenadas as instruções e os dados.\n\nNesse contexto, Maria pretende converter para linguagem de máquina um programa escrito em linguagem de mais alto nível do que o da linguagem de montagem e que gera o código-objeto.\n\nPara tal Maria utilizará o método:",
+   "alternativas": {
+    "A": "execução;",
+    "B": "montagem;",
+    "C": "compilação;",
+    "D": "interpretação;",
+    "E": "linkedição ou ligação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "Breno está criando um serviço REST, que será disponibilizado por meio de um aplicativo Spring Boot. Como ele já conhece o padrão do REST, criou um método de inclusão no controlador, tendo como parâmetro uma entidade do tipo gerenciado pelo serviço.\n\nPara que o parâmetro receba corretamente os dados fornecidos pela requisição, no formato JSON, Breno irá utilizar nesse parâmetro a anotação:",
+   "alternativas": {
+    "A": "PostMapping;",
+    "B": "RestController;",
+    "C": "GetMapping;",
+    "D": "RequestBody;",
+    "E": "PathParam."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "Silvia está desenvolvendo o front-end do novo sistema de ordens de serviço de sua empresa, onde foi especificado o uso do framework Angular no projeto.\n\nA nova interface utilizará o roteamento do Angular e, para incluir o componente da rota corrente no template HTML da tela principal, Silvia irá definir a área de apresentação através de uma tag:",
+   "alternativas": {
+    "A": "pathMatch;",
+    "B": "router-outlet;",
+    "C": "snapshot;",
+    "D": "nav;",
+    "E": "routerLink."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "O paradigma funcional, evidenciado na linguagem LISP, criada em 1958, voltou com muita força atualmente, sendo incluído em diversas linguagens, como o Java. Considere o trecho de código apresentado a seguir.\nList<String> lista =\nArrays.asList(\"UM\",\"DOIS\",\"TRES\");\nfor(int i=0; i<lista.size(); i++){\nSystem.out.println(lista.get(i));\n}\nPara utilizar o paradigma funcional, o loop para apresentação dos valores deve ser reescrito da seguinte forma:",
+   "alternativas": {
+    "A": "for(String s: lista){\nSystem.out.println(s);\n}",
+    "B": "for (Iterator<String> it =\nlista.iterator(); it.hasNext();) {\nSystem.out.println(it.next());\n}",
+    "C": "lista.forEach(s -> {\nSystem.out.println(s);\n});",
+    "D": "Iterator<String> it = lista.iterator();\nwhile(it.hasNext()) {\nSystem.out.println(it.next());\n}",
+    "E": "for(var s: lista){\n       System.out.println(s);\n   }"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "A análise orientada a objetos utiliza diagramas da UML para representar os diversos elementos de um projeto de software. Ana está modelando um sistema para Web, na arquitetura MVC, e agora precisa descrever o fluxo de mensagens entre os componentes View, Controller e DAO, segundo a cronologia com a qual ocorrem, para um processo de consulta aos dados na base e apresentação na interface de usuário.\n\nPara que possa desenhar corretamente o processo, Ana irá utilizar o diagrama de:",
+   "alternativas": {
+    "A": "classes;",
+    "B": "componentes;",
+    "C": "estados;",
+    "D": "implantação;",
+    "E": "sequência."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "Cláudia precisa estimar o custo do novo software para o setor de logística, e utilizou a metodologia de pontos de função para o cálculo dos recursos financeiros necessários. No entanto, ela observou que muitos custos não eram expressos apenas com a análise das funcionalidades do sistema.\n\nPara lidar com esses custos ocultos, Cláudia precisará fazer uma análise adicional, com base na metodologia:",
+   "alternativas": {
+    "A": "SNAP;",
+    "B": "WSDL;",
+    "C": "UDDI;",
+    "D": "REST;",
+    "E": "CI/CD."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "Um dos integrantes da equipe de sistemas do TJAP, analisando a documentação de um sistema de um fornecedor, deparou-se com o acrônimo ODBC (Open Database Connectivity).\n\nO ODBC é:",
+   "alternativas": {
+    "A": "uma linguagem de programação usada para criar interfaces gráficas em bancos de dados MySQL;",
+    "B": "uma biblioteca específica para o processamento de transações distribuídas em bancos de dados Postgres;",
+    "C": "um padrão aberto que permite a conectividade entre aplicativos e diferentes bancos de dados;",
+    "D": "um gerenciador de bancos de dados utilizado para otimizar consultas e transações em grandes volumes de dados;",
+    "E": "exclusivo para bancos de dados Oracle, facilitando a conexão e a interoperabilidade entre sistemas heterogêneos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "A equipe de sistemas do TJAP precisa analisar o papel das camadas de persistência em bancos de dados e como elas contribuem para o desenvolvimento dos sistemas.\n\nPara tanto, com a intenção de ajudar nesse processo de análise, as camadas de persistência:",
+   "alternativas": {
+    "A": "são exclusivas para bancos de dados NoSQL, utilizando bibliotecas como HBase e Cassandra;",
+    "B": "proporcionam interfaces que permitem a leitura, gravação e manipulação dos dados armazenados, como JDBC e ADO.NET;",
+    "C": "são responsáveis pela interface gráfica dos sistemas de bancos de dados, usando bibliotecas como Hibernate e Entity Framework;",
+    "D": "gerenciam a persistência de dados no armazenamento e as bibliotecas SQLite e MongoDB são exemplos dessa abordagem;",
+    "E": "focam exclusivamente a otimização de consultas SQL, e bibliotecas como LINQ e Django ORM são amplamente utilizadas nesse contexto."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "NoSQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "A equipe de desenvolvimento de sistemas do TJAP está implementando uma aplicação de acordo com o Processo Unificado (PU). A equipe atribuiu cada disciplina do PU a um analista diferente. O analista José ficou responsável pela disciplina do PU que é iniciada no começo da fase de concepção, intensificada ao máximo na fase de elaboração e amenizada ao longo da fase de construção.\n\nJosé ficou responsável pela disciplina do PU de:",
+   "alternativas": {
+    "A": "teste;",
+    "B": "análise;",
+    "C": "projeto;",
+    "D": "requisitos;",
+    "E": "modelagem."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "Observe a seguinte requisição em Hypertext Transfer Protocol (HTTP) feita a uma Application Programming Interface (API) RESTful:\n\nPUT http://webservice.tjapp/recursos/1\n\nA respectiva resposta HTTP da API RESTful apresentou o código de status 204.\n\nOs dados apresentados acima indicam que a API RESTful processou a solicitação de:",
+   "alternativas": {
+    "A": "obtenção de um recurso de forma bem-sucedida;",
+    "B": "atualização de um recurso de forma malsucedida;",
+    "C": "criação de um novo recurso de forma malsucedida;",
+    "D": "atualização de um recurso de forma bem-sucedida;",
+    "E": "criação de um novo recurso de forma bem-sucedida."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "A analista Joelma está desenvolvendo o web service tjapRest utilizando o Spring Boot. Determinadas operações de tjapRest devem ser executadas assincronamente. Para implementar as operações assíncronas de forma simples e direta, Joelma recorreu a duas anotações padrões do Spring. A primeira anotação habilita o suporte do Spring à execução de métodos assíncronos. A segunda anotação marca determinado método como um candidato à execução assíncrona.\n\nJoelma recorreu às anotações do Spring:",
+   "alternativas": {
+    "A": "@EnableAsync e @Async;",
+    "B": "@AsyncConfigurer e @Async;",
+    "C": "@EnableAsync e @Asynchronous;",
+    "D": "@AsyncConfigurer e @EnableAsync;",
+    "E": "@AsyncConfigurer e @Asynchronous."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "O analista João administra o servidor de autenticação Keycloak do TJAP. A aplicação TJApp está registrada como um client OpenID Connect do Keycloak, sob o nome tjapp-client. João recebeu a solicitação de habilitar em tjapp-client o recurso que permite a própria aplicação cliente, TJApp, obter um token de acesso de forma autônoma, sem envolver nenhum usuário final.\n\nJoão habilitou em tjapp-client o recurso:",
+   "alternativas": {
+    "A": "direct grants;",
+    "B": "client adapters;",
+    "C": "token mappers;",
+    "D": "identity brokers;",
+    "E": "service accounts."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "A analista Ana administra o cluster Kubernetes do TJAP. Ana percebeu que o nó ANode do cluster está recusando a criação de containers de forma indevida. Para mitigar o problema, Ana deve verificar no ANode o status do agente do Kubernetes que é executado em cada nó, sendo responsável pela garantia da execução dos containers em um pod do Kubernetes.\n\nAna deve verificar no ANode o status do:",
+   "alternativas": {
+    "A": "kubectl;",
+    "B": "kubelet;",
+    "C": "kadvisor;",
+    "D": "kube-apiserver;",
+    "E": "kube-scheduler."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "A analista Cátia criou o branch tarefa10 em um repositório Git local. Logo após, Cátia alternou o branch de trabalho atual para o branch recém-criado, tarefa10. Estando no branch local tarefa10, Cátia precisou renomear o branch para t10_concluida, com um único comando da ferramenta git.\n\nPara renomear o branch de trabalho atual com um único comando, Cátia executou no repositório Git local o comando do git:",
+   "alternativas": {
+    "A": "mv t10_concluida;",
+    "B": "reset t10_concluida;",
+    "C": "rebase t10_concluida;",
+    "D": "branch -m t10_concluida;",
+    "E": "checkout -b t10_concluida."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "De acordo com a Resolução CNJ nº 396/2021, que institui a Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ), no seu Art. 18, estabelece que a Rede de Cooperação do Judiciário na área de segurança cibernética tem o seguinte objetivo:",
+   "alternativas": {
+    "A": "evitar ambiente colaborativo com outros órgãos do Poder Judiciário, de forma a manter em segredo quaisquer ameaças e eventuais ataques ou incidentes cibernéticos;",
+    "B": "estimular o compartilhamento de informações sobre incidentes e vulnerabilidades cibernéticas, exceto as do âmbito do Poder Judiciário;",
+    "C": "realizar exercícios cibernéticos com a participação de entes restritos ao Poder Judiciário, no intuito de evitar vazamento de dados sensíveis;",
+    "D": "fortalecer o Centro de Prevenção, Tratamento e Resposta a Incidentes Cibernéticos (CPTRIC-PJ) do CNJ;",
+    "E": "desestimular a estrutura judiciária quanto ao aprimoramento de investigações de crimes cibernéticos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "A Resolução CNJ nº 335, de 29 de setembro de 2020, que institui política pública para a governança e a gestão de processo judicial eletrônico, no seu Art. 4º, considera que a plataforma digital do Poder Judiciário Brasileiro (PDPJ-BR) adotará obrigatoriamente soluções que abranjam o(s) seguinte(s) conceito(s):",
+   "alternativas": {
+    "A": "utilização preferencial de tecnologias com código fechado;",
+    "B": "desenvolvimento que possibilite o compartilhamento em segmentos específicos e esferas do Poder Judiciário;",
+    "C": "ampla cobertura de testes, alto acoplamento, baixa coesão e modularização;",
+    "D": "processo eletrônico em plataforma privada;",
+    "E": "adaptável ao uso de ferramentas de aprendizado de máquina (machine learning) e de I.A. (Inteligência Artificial)"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": "\"Ana\",\"Acompanhantes\":(\"Bia\";\"Maitê\")}]}/>",
+   "enunciado": "Considere o seguinte código em Java:\nMap<String, String> cidades =\nMap.of(\"11\",\"Amapá\",\"13\",\"Itaubal\",\"15\",\"Cutias\");\nString texto =\ncidades.entrySet().stream().sorted(\n(e1, e2) -> e1.getKey().compareTo(e2.getKey()))\n.map(e-> Arrays.asList(e.getKey(), e.getValue()))\n.map(e-> String.join(\", \", e))\n.collect(Collectors.joining(\": \"));\nSystem.out.println(texto);\nAo ser executado com as importações necessárias, o código Java acima imprime na saída padrão:",
+   "alternativas": {
+    "A": "Cutias: 15, Amapá: 11, Itaubal: 13",
+    "B": "Amapá: 11, Cutias: 15, Itaubal: 13",
+    "C": "11, Amapá: 13, Itaubal: 15, Cutias",
+    "D": "11: Amapá, 13: Itaubal, 15: Cutias",
+    "E": "15: Cutias, 13: Itaubal, 11: Amapá"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  }
+ ]
+}

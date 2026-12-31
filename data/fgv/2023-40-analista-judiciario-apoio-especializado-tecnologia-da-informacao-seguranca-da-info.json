@@ -1,0 +1,714 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-AP 2023",
+  "ano": 2023,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça do Amapá",
+   "sigla": "TJ-AP",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "AP",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-AP 2023 – Analista Judiciário - Área Apoio Especializado - Especialidade Tecnologia da Informação - Segurança da Informação",
+  "cargo": "Analista Judiciário - Área Apoio Especializado - Especialidade Tecnologia da Informação - Segurança da Informação",
+  "ano": 2024,
+  "dataAplicacao": "2024-03-24",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Internet é uma rede de computadores que interconecta centenas de milhões de dispositivos de computação ao redor do mundo. Cada vez mais sistemas finais modernos da Internet, como TVs, laptops, consoles para jogos, telefones celulares, webcams, automóveis, dispositivos de sensoriamento ambiental, quadros de imagens, e sistemas internos elétricos e de segurança, estão sendo conectados à rede. Assim, a estratégia de atribuição de endereços da Internet é conhecida como roteamento interdomínio sem classes (Classless Inter-Domain Routing — CIDR).\n\nNesse contexto, a máscara de rede/sub-rede de uma rede IPv4 CIDR /29 é:",
+   "alternativas": {
+    "A": "255.255.240.0",
+    "B": "255.255.255.240",
+    "C": "255.255.255.192",
+    "D": "255.255.255.224",
+    "E": "255.255.255.248"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Redes Wi-Fi se tornaram populares pela mobilidade que oferecem e pela facilidade de instalação e de uso em diferentes tipos de ambientes. Embora sejam muito convenientes, há alguns riscos que você deve considerar ao usá-las.\n\nPara resolver alguns desses riscos, foram desenvolvidos mecanismos de segurança, e o primeiro mecanismo de segurança a ser lançado que, atualmente, é considerado frágil e, por isso, o seu uso deve ser evitado é o:",
+   "alternativas": {
+    "A": "WEP (Wired Equivalent Privacy);",
+    "B": "WPA (Wi-Fi Protected Access);",
+    "C": "WPA-2;",
+    "D": "Bluetooth;",
+    "E": "Modem ADSL."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma propriedade interessante dos endereços MAC (Media Access Control — controle de acesso ao meio) é que não existem dois adaptadores de rede com o mesmo endereço. O endereço MAC, utilizado para designar unicamente o endereço de um dispositivo de rede, é composto de bits e pertence a uma camada específica do modelo de referência OSI (Open Systems Interconnection).\n\nNesse contexto, a quantidade de bits de que o MAC é composto e a camada do modelo OSI a que ele pertence são, respectivamente:",
+   "alternativas": {
+    "A": "32 e rede;",
+    "B": "64 e física;",
+    "C": "48 e física;",
+    "D": "32 e aplicação;",
+    "E": "48 e enlace de dados."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Redes de Computadores podem ser classificadas de diversas formas, como de acordo com o tamanho da área geográfica que elas abrangem.\n\nQuanto à abrangência, a rede que ocupa o espaço de uma sala, escritório ou mesmo um prédio inteiro, porém sem o uso de cabos, usando transmissões em radiofrequência, chama-se:",
+   "alternativas": {
+    "A": "PAN (Personal Area Network);",
+    "B": "WAN (Wide Area Network);",
+    "C": "LAN (Local Area Network);",
+    "D": "IEEE 802.11;",
+    "E": "IEEE 802.3."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A comunicação óptica comumente utiliza três bandas de comprimentos de onda. Elas são centralizadas em 0,85; 1,30 e 1,55 mícron, respectivamente. As três bandas têm entre 25.000 e 30.000 GHz de largura.\n\nA banda de 0,85 mícron foi pioneira e o primeiro padrão de redes Ethernet usando fibras ópticas com taxa de transferência máxima de 10 Mbps foi o:",
+   "alternativas": {
+    "A": "10Base-FL",
+    "B": "100Base-FX",
+    "C": "10GBase-ER",
+    "D": "10GBase-LR",
+    "E": "10GBase-LX4"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura do TCP/IP é composta de quatro camadas, são elas:",
+   "alternativas": {
+    "A": "Interface com a rede, Internet (Rede), Transporte e Aplicação;",
+    "B": "Interface com a rede, Apresentação, Transporte e Internet (Rede);",
+    "C": "Física, Enlace, Internet (Rede) e Transporte;",
+    "D": "Física, Rede, Transporte e Aplicação;",
+    "E": "Interface com a rede, Sessão, Transporte e Apresentação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um especialista em infraestrutura foi contratado para otimizar a transmissão de dados em uma rede local.\n\nPela premissa de que a camada de rede oferece serviços à camada de transporte, os serviços precisam ser cuidadosamente planejados tendo em vista os objetivos a seguir.\n\n1. Os serviços devem ser independentes da tecnologia presente nos roteadores.\n\n2. A camada de transporte deve ser isolada do número, do tipo e da topologia dos roteadores presentes.\n\n3. Os endereços de rede que tornam os pacotes disponíveis para a camada de transporte devem usar um plano de numeração uniforme, mesmo nas LANs e WANs.\n\nA camada de rede deve fornecer serviço orientado a conexões.\n\nPara tal, o especialista poderá optar pelas tecnologias:",
+   "alternativas": {
+    "A": "MPLS e VLANs;",
+    "B": "Rede de datagramas e ATM;",
+    "C": "VLANs e Rede de datagramas;",
+    "D": "UDP e Rede de circuitos virtuais;",
+    "E": "Rede de datagramas e Rede de circuitos virtuais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os protocolos DNS, HTTPS, DHCP e SSH utilizam, respectivamente, as portas:",
+   "alternativas": {
+    "A": "22, 80, 53 e 21;",
+    "B": "67, 80, 22 e 443;",
+    "C": "53, 443, 67 e 22;",
+    "D": "443, 53, 143 e 67;",
+    "E": "79, 80, 67 e 21."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O cabeçalho IPv4 é composto por 12 campos fixos, podendo conter ou não opções, fazendo com que seu tamanho possa variar em função das opções usadas.\n\nNesse contexto, o menor comprimento possível de um cabeçalho IPv4, em bytes, é:",
+   "alternativas": {
+    "A": "16;",
+    "B": "20;",
+    "C": "24;",
+    "D": "32;",
+    "E": "60."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Dado o endereço IPv4: 10.2.3.4/25, o endereço de broadcast nesta rede é:",
+   "alternativas": {
+    "A": "10.2.3.0;",
+    "B": "10.2.3.127;",
+    "C": "10.2.3.198;",
+    "D": "10.2.3.255;",
+    "E": "10.2.3.256."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "À luz das características dos principais protocolos de rede TCP/IP, o Protocolo de Mensagens de Controle da Internet (ICMP) é utilizado para:",
+   "alternativas": {
+    "A": "traduzir o endereço web para um dado nome de host;",
+    "B": "determinar a rota apropriada para um datagrama;",
+    "C": "determinar o endereço do hardware de um dado nome de host;",
+    "D": "comunicar informações de camada de rede entre si, por hospedeiros e roteadores para comunicação de erros;",
+    "E": "determinar o endereço IP de um dado nome de host."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Itamar foi designado para fazer a instalação de uma fibra óptica no Tribunal de Justiça, durante a noite. Ele e sua equipe foram até o local e verificaram que precisariam passar cabos de fibra por uma tubulação. Estavam escritos no cabo as siglas CFOI e SM.\n\nItamar explicou a sua equipe que as siglas significam, respectivamente:",
+   "alternativas": {
+    "A": "cabo com baixa emissão de fumaça e multimodo;",
+    "B": "cabo de fibra óptica de acesso e multimodo;",
+    "C": "cabo óptico aéreo dielétrico autossustentável e monomodo;",
+    "D": "cabo de fibra óptica para uso interno e monomodo;",
+    "E": "cabo com alta emissão de fumaça e monomodo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O IPv6 em substituição do IPv4 será, em breve, o protocolo mais utilizado em redes. Nesse contexto, um endereço IP é uma sequência de números separados por pontos (IPv4) ou dois pontos (IPv6).\n\nA respeito do endereço especial de Loopback e suas representações em IPv6 e IPv4, é correto afirmar que:",
+   "alternativas": {
+    "A": "nunca deve ser atribuído a nenhum nó, indicando apenas a ausência de endereço; IPv6=0:0:0:0:0:0:0:0 e IPv4=0.0.0.0;",
+    "B": "nunca deve ser atribuído a nenhum nó, indicando apenas a ausência de endereço; IPv6=0:0:0:0:0:0:0:1 e IPv4=0.0.0.1;",
+    "C": "é utilizado para representar a própria máquina, principalmente em testes internos; IPv6=0:0:0:0:0:0:0:1 e IPv4=0.0.0.1;",
+    "D": "é utilizado para representar a própria máquina, principalmente em testes internos; IPv6=0:0:0:0:0:0:0:1 e IPv4=127.0.0.1;",
+    "E": "nunca deve ser atribuído a nenhum nó, indicando apenas a ausência de endereço; IPv6=0:0:0:0:0:0:0:0 e IPv4=127.0.0.1."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Internet das Coisas, ou IoT (Internet of Things) como muitos conhecem, está dentro do tema casa inteligente, uma vez que faz com que “coisas” possam se comunicar, trocar informações e tomar decisões pré-programadas.\n\nNesse contexto, o protocolo sem fio muito usado em dispositivos de casa inteligente, principalmente pela facilidade de transmitir pequenos pacotes de dados, com baixo consumo de energia e que não depende do Wi-Fi para funcionar, é o:",
+   "alternativas": {
+    "A": "zigbee;",
+    "B": "gateway;",
+    "C": "relé smart;",
+    "D": "6lowPAN;",
+    "E": "tuya."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A internet só é possível porque todos os seus participantes concordam em seguir um conjunto comum de padrões tecnológicos. É importante lembrar que a internet é construída sobre a infraestrutura de telecomunicações tradicional, a mesma infraestrutura que é usada para telefonia, rádio e TV.\n\nNesse contexto, a respeito do IPv6, é correto afirmar que:",
+   "alternativas": {
+    "A": "possui 4.294.967.296 endereços;",
+    "B": "a Network Address Translation (NAT) foi criada para resolver o esgotamento dos seus endereços;",
+    "C": "realiza a fragmentação e remontagem dos pacotes apenas na origem e no destino;",
+    "D": "é compatível com o IPv4 e eles podem interoperar diretamente;",
+    "E": "possui 132 bits para endereçamento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de gestão de riscos de um órgão público está atualizando seu Plano de Gestão de Riscos (PGR). Na atual fase de trabalho, a equipe está executando o processo de avaliação de riscos das atividades constantes do escopo do PGR, descrevendo, analisando e avaliando os riscos identificados.\n\nDurante a identificação dos riscos, a equipe deve considerar o fator:",
+   "alternativas": {
+    "A": "mudanças nos contextos externo e interno do órgão;",
+    "B": "natureza e magnitude das consequências;",
+    "C": "probabilidade de eventos e consequências;",
+    "D": "opções existentes para tratamento de riscos;",
+    "E": "recursos requeridos, incluindo contingências."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O diretor do órgão público X instaurou o processo de auditoria interna visando verificar a conformidade de seus processos e atividades com os requisitos legais e regulatórios definidos para os órgãos públicos, bem como com sua própria política interna de segurança da informação. A equipe de auditoria foi formalmente estabelecida para dar legalidade a essa tarefa. Durante a auditoria, a equipe identificou algumas vulnerabilidades nos processos e controles de segurança, atividade constante da etapa de:",
+   "alternativas": {
+    "A": "testes e procedimentos de auditoria;",
+    "B": "scanner de redes;",
+    "C": "teste de penetração;",
+    "D": "coleta de informações;",
+    "E": "avaliação de riscos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ) define, em seu Art. 12, um modelo centralizado de governança nacional na segurança cibernética para os órgãos no âmbito do Poder Judiciário, à exceção do Supremo Tribunal Federal.\nUm dos objetivos desse modelo centralizado é:",
+   "alternativas": {
+    "A": "realizar exercícios cibernéticos com a participação de múltiplos entes;",
+    "B": "estabelecer norma sobre a definição dos requisitos metodológicos para a implementação da gestão de risco dos ativos da informação no Poder Judiciário;",
+    "C": "estabelecer rotinas de verificações de conformidade em segurança cibernética;",
+    "D": "elaborar a Política de Segurança da Informação e normas internas correlatas ao tema, observadas as normas de segurança da informação editadas pelo CNJ;",
+    "E": "promover ações de capacitação e profissionalização dos recursos humanos em temas relacionados à segurança da informação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um Sistema de Continuidade de Negócios (SCN), a organização deve considerar vários aspectos internos e externos ao órgão para determinar as consequências das paralisações das suas atividades, definindo planos de recuperação em caso de incidentes, permitindo a sua operação durante o momento de crise e no retorno à normalidade. O SCN envolve vários processos e planos formalmente estabelecidos.\n\nO estabelecimento dos prazos priorizados dentro do período máximo tolerável de interrupção para a retomada das atividades suspensas a uma capacidade mínima aceitável é definido no(a):",
+   "alternativas": {
+    "A": "procedimento de continuidade de negócios;",
+    "B": "processo de análise de impacto nos negócios;",
+    "C": "plano de continuidade de negócios;",
+    "D": "processo de avaliação de riscos;",
+    "E": "seleção de estratégias e soluções."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O setor de Tecnologia da Informação (TI) realiza as cópias de segurança (backup) de acordo com as políticas de backup definidas para cada sistema, conforme os requisitos estabelecidos pelos seus gestores. A fim de agilizar a cópia dos dados e diminuir o tempo da janela de backup diária, o setor de TI implementou um tipo de backup que copia nos dias úteis somente os dados modificados desde o último backup. Essa estratégia implementa um backup:",
+   "alternativas": {
+    "A": "híbrido;",
+    "B": "completo;",
+    "C": "diferencial;",
+    "D": "incremental;",
+    "E": "em disco."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de Segurança da Informação (SI) de um órgão público realizou varreduras de vulnerabilidades em seus ativos a fim de reduzir a exposição dos sistemas aos riscos. Durante a varredura, a equipe de SI identificou que um dos sistemas tinha uma vulnerabilidade que permitia a inserção de scripts maliciosos na aplicação, alterando o conteúdo dinâmico que o usuário recebia em seu navegador, redirecionando-o para um site falso. A vulnerabilidade identificada permitia um ataque de:",
+   "alternativas": {
+    "A": "backdoor;",
+    "B": "rootkit;",
+    "C": "session hijacking;",
+    "D": "cross-site scripting;",
+    "E": "SQL injection."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de resposta e tratamento de incidentes (ETIR) de um órgão público detectou, por meio de suas ferramentas de monitoramento da rede, um aumento no número de acessos a um determinado domínio de internet. Como resultado do processo de investigação de um possível incidente de segurança, a ETIR identificou que os usuários que acessaram o determinado domínio haviam recebido e-mails com orientação para trocarem suas senhas no sistema de Single Sign-On (SSO) do órgão. O domínio acessado continha uma página de internet, com características similares à página do SSO do órgão, porém, com domínio diferente, cujo objetivo era capturar as credenciais de acesso dos usuários.\nA ETIR identificou que o órgão sofreu um ataque do tipo:",
+   "alternativas": {
+    "A": "advanced fee fraud;",
+    "B": "phishing;",
+    "C": "email spoofing;",
+    "D": "scanning;",
+    "E": "snifing."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um centro de estudos, resposta e tratamento de incidentes (CERT) possui, dentre suas atribuições, a manutenção da consciência situacional relativa à segurança cibernética. O CERT atua correlacionando eventos a fim de permitir a detecção precoce de incidentes e ataques no espaço cibernético.\n\nUma atividade que contribui para a manutenção ou incremento da consciência situacional é:",
+   "alternativas": {
+    "A": "a coleta e o compartilhamento de informações que possam ser usadas pela comunidade;",
+    "B": "o desenvolvimento de materiais de boas práticas para administradores de redes por meio da Internet e para usuários finais;",
+    "C": "a fomentação da cooperação entre CSIRTs através da organização de fóruns específicos;",
+    "D": "o suporte ao processo de mitigação de danos causados por um incidente e de recuperação de sistemas comprometidos;",
+    "E": "o suporte ao processo de análise de atividades maliciosas e de sistemas comprometidos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura de firewall da empresa APP.TI utiliza uma sub-rede para isolar a rede interna e a internet. Essa é uma arquitetura de firewall do tipo:",
+   "alternativas": {
+    "A": "Packet Filter;",
+    "B": "Screened Host;",
+    "C": "Screened Subnet;",
+    "D": "Dual-Homed Host;",
+    "E": "Stateful Inspection."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Amanda trabalha em uma consultoria X e está implementando um NAP (proteção de acesso à rede) em um cliente. O objetivo de Amanda com tal implementação é manter a integridade dos computadores da rede corporativa.\n\nPara proteger o acesso à rede de forma adequada, deve existir uma infraestrutura de rede que forneça à área de funcionalidade:",
+   "alternativas": {
+    "A": "validação de integridade: determina se os computadores estão em conformidade com os requisitos de integridade do sistema;",
+    "B": "zona desmilitarizada: impede que um usuário autorizado com um computador em conformidade carregue um programa mal-intencionado na rede;",
+    "C": "restrição de rede: permite o acesso à rede, desde que o computador do usuário atenda aos requisitos de política de integridade;",
+    "D": "correção: restringe o acesso à rede ou à comunicação para clientes que não estão em conformidade com os requisitos de integridade do sistema;",
+    "E": "conformidade contínua: fornece as atualizações necessárias para permitir que o computador corrija seu estado de integridade não compatível."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Walace foi contratado pelo Tribunal de Justiça do Amapá (TJAP) para verificar as configurações no firewall existente. Ele recebeu como reclamação que não se conseguia conectar via SSH nas máquinas que passavam pelo firewall. Outra demanda solicitada foi que o servidor do TJAP não deveria responder a ping, não deixando que ele entre, com o objetivo de evitar o ataque de Flooding.\n\nDe forma a atender à demanda solicitada pelo Tribunal, Walace deverá implementar as regras, respectivamente:",
+   "alternativas": {
+    "A": "<1> # iptables -A INPUT -p tcp --dport 22 -j ACCEPT <2> # iptables -A OUTPUT -p icmp --icmp-type echo-request -j DROP;",
+    "B": "<1> # iptables -A INPUT -p tcp --dport 22 -j ACCEPT <2> # iptables -A INPUT -p icmp --icmp-type echo-request -j DROP;",
+    "C": "<1> # iptables -I INPUT 1 -i lo -j ACCEPT <2> # iptables -A INPUT -m mac --mac-source 00:12:A1:24:BB:0C -j ACCEPT;",
+    "D": "<1> # iptables -A INPUT -m state --state NEW -p tcp --dport 80 -j ACCEPT <2> # iptables -A OUTPUT -p tcp --dport 22 -j ACCEPT;",
+    "E": "<1> # iptables -A INPUT -m state --state NEW -m tcp -p tcp --dport 5100:5150 -j ACCEPT <2> # iptables -A INPUT -p icmp --icmp-type echo-request -j DROP."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Davi é o coordenador de TI da empresa X e está efetuando uma prova de conceito (POC) para a computação em nuvem de alguns serviços e informações. Durante esse processo, Davi identificou alguns riscos de segurança que são específicos aos ambientes de nuvem. Dentre eles, há as questões tecnológicas partilhadas, que consistem na entrega dos serviços de forma escalável através da partilha de infraestrutura. Muitas vezes, essa infraestrutura não foi projetada para oferecer o isolamento necessário para uma arquitetura multilocatária.\n\nAlgumas contramedidas que devem ser implementadas por Davi para evitar os riscos da partilha são:",
+   "alternativas": {
+    "A": "especificação dos requisitos de recursos humanos como parte de contrato legal e determinação dos processos de notificação de violação de segurança;",
+    "B": "análise do modelo de interfaces de segurança do provedor de nuvem e compreensão da cadeia de dependência associada à API;",
+    "C": "implantação de técnicas de autenticação fortes de dois fatores, sempre que possível, e monitoramento proativo para detectar atividades não autorizadas;",
+    "D": "monitoramento do ambiente para atividades não autorizadas e a promoção de forte autenticação para o controle de acesso administrativo e de operações;",
+    "E": "implementação de uma forte API de controle de acesso e encriptação e proteção da integridade dos dados em trânsito."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana trabalha na empresa Y em home office. Ao retornar do almoço, ela verificou uma mensagem pop-up com o logo de uma empresa de antivírus informando que sua máquina havia sido invadida e que para resolver o problema deveria clicar na verificação de malware solicitada na mensagem. Ana acabou clicando no local solicitado e a mensagem sumiu. Após alguns dias, Ana notou que seus dados pessoais haviam sido roubados e que compras foram feitas em seu nome.\n\nAna entrou em contato com a empresa Y, informando que tinha sofrido um ataque de:",
+   "alternativas": {
+    "A": "scareware;",
+    "B": "spyware;",
+    "C": "adware;",
+    "D": "malware sem arquivo;",
+    "E": "ransomware."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Gilberto trabalha no setor de segurança do Tribunal de Justiça do Amapá (TJAP) e está fazendo a modelagem de possíveis ameaças aos seus sistemas, aplicativos, redes e serviços. Após pesquisar alguns modelos, decidiu realizar a modelagem seguindo o STRIDE (Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege). O modelo relaciona as ameaças do acrônimo STRIDE com as propriedades de segurança. Inicialmente, Gilberto trabalhará na propriedade de integridade.\n\nLogo, dentro do acrônimo STRIDE, a ameaça a ser trabalhada por Gilberto será:",
+   "alternativas": {
+    "A": "spoofing;",
+    "B": "tampering;",
+    "C": "repudiation;",
+    "D": "information disclosure;",
+    "E": "denial of service."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa Z criou uma nova aplicação web, mas foi atacada após disponibilizá-la na Internet. A equipe de segurança da empresa Z identificou que a configuração do servidor de aplicações permitia que os detalhes das mensagens de erro fossem retornados aos usuários. Tal fato exibe informações confidenciais ou falhas subjacentes. Para a elaboração do relatório de ataque a ser entregue à empresa Z, a equipe de segurança usou o OWASP.\n\nAo verificar o OWASP, a equipe definiu o ataque como pertencente à categoria:",
+   "alternativas": {
+    "A": "A09:2021 – Falhas de Registro e Monitoramento de Segurança;",
+    "B": "A08:2021 – Falhas de Software e Integridade de Dados;",
+    "C": "A07:2021 – Falhas de Identificação e Autenticação;",
+    "D": "A06:2021 – Componentes Vulneráveis e Desatualizados;",
+    "E": "A05:2021 – Configuração Incorreta de Segurança."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere as seguintes competências da Autoridade Nacional de Proteção de Dados (ANPD):\n• monitorar e realizar análise do mercado e do desenvolvimento de novas tecnologias que possam gerar impactos na proteção de dados e privacidade;\n• editar e publicar estudos e notas técnicas informativas realizadas pela Autoridade;\n• conscientizar e orientar sobre desenvolvimento de tecnologias relevantes para a proteção de dados, privacidade e segurança da informação; e\n• acompanhar e participar das discussões técnicas em fóruns internacionais de matérias relacionadas a tecnologias utilizadas na proteção e no tratamento de dados pessoais e privacidade.\nO elemento da estrutura organizacional da ANPD que possui as competências apresentadas é:",
+   "alternativas": {
+    "A": "Coordenação-geral de administração;",
+    "B": "Coordenação-geral de normatização;",
+    "C": "Coordenação-geral de tecnologia e pesquisa;",
+    "D": "Conselho nacional de proteção de dados pessoais e da privacidade;",
+    "E": "Coordenação-geral de relações institucionais e internacionais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão público, vinculado à União, contratou a solução de inteligência artificial da empresa SmartDecisionIA com a finalidade específica de realizar o tratamento automatizado de decisões com base em um banco de dados gerido pelo órgão. Seguindo as instruções fornecidas pelo gestor público responsável e estabelecidas em contrato, a SmartDecisionIA realiza as operações necessárias para viabilizar o tratamento dos dados em questão.\n\nNesse cenário, o papel da empresa SmartDecisionIA é:",
+   "alternativas": {
+    "A": "operadora;",
+    "B": "controladora;",
+    "C": "órgão de pesquisa;",
+    "D": "encarregada;",
+    "E": "data protection officer."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão público realiza tratamento dos dados pessoais dos seus servidores para implementar o módulo de autenticação de usuários de seus sistemas de informação e para prevenir ataques de softwares maliciosos na sua rede interna.\n\nNesse cenário, é correto afirmar que:",
+   "alternativas": {
+    "A": "o órgão público deve recorrer à base legal do legítimo interesse adotando medidas para garantir a transparência do tratamento dos dados dos seus funcionários;",
+    "B": "o órgão público deve anonimizar os dados dos funcionários para poder usar no módulo de autenticação;",
+    "C": "a Autoridade Nacional de Proteção de Dados deverá autorizar o tratamento dos dados sensíveis dos funcionários do órgão público;",
+    "D": "o registro de um incidente de segurança é requisito para justificar o tratamento dos dados do servidor para o módulo de segurança;",
+    "E": "cada funcionário deve manifestar seu consentimento concordando com o tratamento de seus dados pessoais para serem usados pelo módulo de autenticação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A metodologia Scrum é um framework que apoia o desenvolvimento de soluções adaptativas para problemas complexos utilizando diversos artefatos.\n\nO artefato do Scrum composto pela Meta da Sprint (por que), o conjunto de itens do Product Backlog selecionados para a Sprint (o que), bem como um plano de ação para entregar o Incremento (como) é o:",
+   "alternativas": {
+    "A": "kanban;",
+    "B": "incremento;",
+    "C": "sprint backlog;",
+    "D": "product owner;",
+    "E": "meta do produto."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Como parte da Governança e Gestão de Tecnologia da Informação (TI), um Tribunal de Justiça desenvolveu novos serviços digitais para a sociedade. Após a entrega dos serviços digitais, foram criados meios para o monitoramento da qualidade com o intuito de capturar a percepção de benefícios pela sociedade e atender a melhoria contínua dos serviços.\n\nO monitoramento da qualidade dos serviços digitais disponibilizados à sociedade representa uma ação estratégica de:",
+   "alternativas": {
+    "A": "implantação dos serviços;",
+    "B": "sustentação dos serviços;",
+    "C": "otimização do processo do serviço;",
+    "D": "priorização de serviços;",
+    "E": "abrangência dos resultados dos serviços."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Governança de Tecnologia da Informação (TI) deverá ser implantada com base no(a):",
+   "alternativas": {
+    "A": "área focal tecnológica;",
+    "B": "gestão por projetos;",
+    "C": "ativo operacional;",
+    "D": "colaboração da sociedade;",
+    "E": "transparência e prestação de contas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

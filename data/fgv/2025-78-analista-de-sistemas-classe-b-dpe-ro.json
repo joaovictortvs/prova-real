@@ -1,0 +1,524 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "DPE-RO 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Defensoria Pública do Estado de Rondônia",
+   "sigla": "DPE-RO",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "RO",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "DPE-RO 2025 – Analista de Sistemas - Classe B",
+  "cargo": "Analista de Sistemas - Classe B",
+  "ano": 2025,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "TDD é uma das práticas de programação propostas dentro do escopo das metodologias ágeis.\n\nCom relação aos objetivos propostos pelo TDD, analise os itens a seguir.\n\nI. Favorecer a escrita de códigos com alta testabilidade. Essa característica é uma consequência natural da manutenção do fluxo de trabalho proposta pela metodologia XP. Por exemplo, como o desenvolvedor sabe que ele terá que escrever a classe C e depois o teste T, é natural que desde o início ele planeje C\nde forma a facilitar a escrita de T.\nII. Prática relacionada não apenas com testes, mas também com a melhoria do design de um sistema. Isso acontece porque o desenvolvedor, coloca-se na posição de um usuário da classe C para escrever um teste T\nIII. Evitar que os desenvolvedores esqueçam de escrever testes.\nTDD promove testes à primeira atividade de qualquer tarefa de programação, seja ela corrigir um bug ou implementar o código de uma nova funcionalidade.\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "XP é um método leve, recomendado para desenvolver software com requisitos vagos ou sujeitos a mudanças, sendo definido por meio de um conjunto de valores, princípios e práticas de desenvolvimento.\n\nOs três principais valores do XP são",
+   "alternativas": {
+    "A": "comunicação, simplicidade e feedback.",
+    "B": "humanidade, economicidade e benefícios mútuos.",
+    "C": "criatividade, responsabilidade e qualidade de vida.",
+    "D": "melhorias contínuas, falhas acontecem e baby steps.",
+    "E": "design incremental, programação pareada e build automatizado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Scrum é um método ágil, iterativo e incremental para gerenciamento de projetos que foi proposto por Sutherland e Schwaber. A definição do Scrum inclui um conjunto bem definido de papéis, artefatos e eventos.\n\nSão eventos Scrum:",
+   "alternativas": {
+    "A": "desenvolvimento de produto e lançamento do produto, apenas.",
+    "B": "planejamento dos sprints, sprints, reuniões diárias, revisões dos sprints e retrospectivas, apenas.",
+    "C": "validação dos sprints, manutenção dos backlogs dos sprints e atualização dos gráficos de burndown, apenas.",
+    "D": "manutenção do backlog do produto, dos backlogs dos sprints e dos quadros scrum e lançamento do produto, apenas.",
+    "E": "desenvolvimento do produto, execução dos sprints, manutenção dos backlogs, reuniões de pé, atualização dos gráficos de burndown e lançamento do produto, apenas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os pods do kubernets são a base da modernização de aplicativos e permitem que se desenvolvam aplicativos rapidamente.\n\nCom relação aos pods, analise os itens a seguir.\n\nI. Um Pod representa uma coleção de imagens de aplicativos e volumes que podem ser executados em um mesmo ambiente de produção.\nII. Pods, e não os contêineres, são o menor artefato implementável em um cluster Kubernetes. Ou seja, todas as imagens em um Pod estão em uma mesma máquina. Cada imagem dentro de um Pod é executada em seu próprio cgroup, no entanto, compartilham uma série de namespaces do Linux.\nIII. Os aplicativos em execução no mesmo Pod compartilham o mesmo endereço IP, o mesmo conjunto de portas (namespace de rede), têm o mesmo nome de hostname (namespace UTS) e podem se comunicar usando canais de comunicação entre processos nativos em filas de mensagens do System V IPC ou POSIX (namespace IPC). No entanto, os aplicativos em diferentes Pods são isolados uns dos outros; possuem diferentes endereços IP e hostnames distintos. Está correto o que se afirma em:",
+   "alternativas": {
+    "A": "II e III, apenas.",
+    "B": "I e II, apenas.",
+    "C": "III, apenas.",
+    "D": "II, apenas.",
+    "E": "I, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O padrão arquitetural MVC foi proposto na década de 70 e desde então vem sendo amplamente utilizado no mercado. Com relação às afirmativas sobre o padrão, avalie as afirmativas a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Visão - são as classes responsáveis pela apresentação da interface gráfica do sistema, incluindo janelas, botões, menus, barras de rolagem. A interface gráfica é formada por objetos de visão e contêineres.\n( ) Conteiner - são as classes que tratam e interpretam eventos gerados por dispositivos de entrada, como mouse e teclado.\nComo resultado de tais eventos, contêineres podem solicitar uma alteração no estado do Modelo ou da Visão. Suponha, por exemplo, uma Calculadora. Quando o usuário clica em um botão +, uma classe Controladora deve capturar esse evento e chamar um método do Modelo.\n( ) Modelo - são as classes que armazenam os dados manipulados pela aplicação e que têm a ver com o domínio do sistema em construção. Assim, classes de Modelo não têm qualquer conhecimento ou dependência para classes de Visão e Contêineres. Além de dados, classes de Modelo podem conter métodos que alteram o estado dos objetos de domínio.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – F.",
+    "B": "V – F – F.",
+    "C": "F – V – F.",
+    "D": "F – V – V.",
+    "E": "F – F – V."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Git é um sistema de controle de versões distribuído que possui vários comandos.\n\nO comando que copia os commits mais recentes do repositório local para um repositório remoto é o",
+   "alternativas": {
+    "A": "pull.",
+    "B": "push.",
+    "C": "fetch.",
+    "D": "save.",
+    "E": "merge."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ferramenta do framework Selenium que permite a execução de testes paralelos em múltiplas máquinas em diferentes plataformas é o",
+   "alternativas": {
+    "A": "web driver.",
+    "B": "remote.",
+    "C": "cloud.",
+    "D": "grid.",
+    "E": "IDE."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O tipo de falha de segurança mais comum nos aplicativos web são as falhas de validação na entrada de dados. Essa vulnerabilidade abre a possibilidade de ocorrem diversos tipos de ataques. Com relação aos requisitos de segurança que um aplicativo web devem adotar, analise os itens a seguir.\n\nI. A validação dos dados de entrada e codificação dos dados de saída nas aplicações web deve ser bem definida para evitar ataques do tipo injeção.\nII. Os dados de entrada devem ser fortemente tipados e validados, devem ter intervalo e comprimento verificados e, na pior das hipóteses devem ser higienizados ou filtrados.\nIII. Os dados de saída dever ser criptografados em infraestruturas de PKI e armazenados em bancos de dados seguros, tornando-se pouco disponíveis para maus usos.\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "II e III, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "III, apenas.",
+    "E": "II, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Segundo a OWASP, os três elementos-chave para uma robusta proteção de dados em aplicações Web são",
+   "alternativas": {
+    "A": "acessibilidade, consistência e durabilidade.",
+    "B": "confidencialidade, integridade e disponibilidade.",
+    "C": "autenticação dupla, integridade e segurança lógica.",
+    "D": "consistência forte, integralidade e segurança virtual.",
+    "E": "criptografia, validação em vários fatores e auditabilidade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma das ferramentas amplamente utilizadas para controlar e testar a segurança de Web Services é o SoapUI. Com relação aos tipos de testes oferecidos pela ferramenta, analise os itens a seguir.\n\nI. Os testes do tipo to-be oferecem como vantagem a possibilidade de criação de código e testes antes da criação dos serviços web reais. os desenvolvedores podem criar testes para operações que ainda não foram implementadas enquanto desenvolvem o aplicativo.\nII. Os testes do tipo load permitem que os desenvolvedores avaliem os serviços web de forma rápida e fácil usando diferentes estratégias para verificar se as funcionalidades não quebram sob cargas de trabalho distintas.\nIII. Os testes do tipo as-is permitem que os desenvolvedores melhorem a eficiência, segurança contra ciberataques e a usabilidade dos serviços web.\nEstá correto, o que se afirma em",
+   "alternativas": {
+    "A": "I e III, apenas.",
+    "B": "I e II, apenas.",
+    "C": "III, apenas.",
+    "D": "II, apenas.",
+    "E": "I, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A modelagem de processos de negócio, também conhecida como Business Process Modeling (BPM), é uma metodologia que representa os processos de uma empresa.\n\nCom relação ao BPM, analise os itens a seguir.\n\nI. É uma metodologia voltada para administrar todo o ciclo de vida dos processos, desde a concepção, a modelagem e simulação, passando pela execução e alcançando o monitoramento e controle dos processos\nII. O propósito da modelagem é criar uma representação parcial e estimada do funcionamento do processo.\nIII. O principal orientador do BPM é o Guia ‘Corpo Comum de Conhecimento em Gerenciamento de Processos de Negócio’\n(ou BPM CBOK, Business Process Management Common Body of Knowledge).\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "III apenas.",
+    "B": "I e II, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma notação padrão para os casos de modelagem de processos de negócio é o Modelo e Notação de Processos de Negócio (ou BPMN, Business Process Model and Notation; anteriormente conhecido como Notação de Modelagem de Processos de Negócio, ou Business Process Modeling Notation).\n\nCom relação ao BPMN, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Foi desenvolvido originalmente pela Business Process Management Initiative (BPMI) como uma notação exclusiva textual e precisa para documentar processos de negócios.\n( ) Corresponde a uma maneira padronizada de demonstrar processos completos que ocorrem em um negócio.\n( ) O BPMN permite que os stakeholders visualizem os setores e facilita a otimização dos fluxos de trabalho.\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – F.",
+    "B": "V – V – F.",
+    "C": "F – V – F.",
+    "D": "F – F – V.",
+    "E": "V – F – V."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Programação Orientada a Objetos (POO, ou Object-oriented programming, OOP) é um paradigma de programação utilizado para representar dados e métodos, que é baseada na noção de criar um modelo do problema de destino em seus programas.\n\nRelacione os elementos de Programação Orientada a Objetos (POO) com suas respectivas definições:\n\n1. Classe\n2. Objeto\n3. Atributo\n4. Método\n( ) É qualquer módulo que contém rotinas (ou módulos de procedimentos e/ou funções) e estruturas de dados capaz de interagir com outros módulos similares, trocando mensagens (como uso de passagem de parâmetros por referência).\n( ) É uma categoria descritiva geral, que abrange o conjunto de objetos que compartilham uma ou mais características quanto a seus itens de dados e procedimentos associados.\n( ) É a característica que possibilita alterar a funcionalidade de um atributo, realizando o controle lógico que refletirá uma ação (designar um comportamento).\n( ) É cada uma das propriedades que definem um objeto ou entidade.\nAssinale a opção que indica a relação correta na ordem apresentada.",
+   "alternativas": {
+    "A": "4 – 2 – 3 – 1.",
+    "B": "3 – 4 – 1 – 2.",
+    "C": "1 – 3 – 2 – 4.",
+    "D": "2 – 1 – 4 – 3.",
+    "E": "2 – 4 – 3 – 1."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Programação Orientada a Objetos (POO, ou Object-oriented programming, OOP) é um paradigma de programação que usa objetos para organizar e reutilizar código.\n\nCom relação a Programação Orientada a Objetos, analise os itens a seguir.\n\nI. A abstração define a interface de uma classe e de seus elementos, determinando o processo de identificação de um objeto, e permite concentrar-se no que o objeto é, no que o objeto faz, sem se preocupar em como ele faz.\nII. O encapsulamento contém a definição de como implementar atributos e métodos de uma classe, que serão instanciados a certo objeto\nIII. O acoplamento estabelece medida para avaliar o quanto duas ou mais classes estão conectadas, possibilitando executarem operações comuns, ou seja, generalização.\nIV. A coesão se refere a capacidade de medir o quanto uma determinada classe ou método faz sentido.\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "I e III, apenas.",
+    "B": "II e IV, apenas.",
+    "C": "I, II e III, apenas.",
+    "D": "II, III e IV, apenas.",
+    "E": "I, II, III e IV."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No desenvolvimento de software, a arquitetura de aplicações web é a estrutura e organização de um sistema web, que define como os componentes interagem entre si.\n\nDentre diversos arranjos, o padrão de arquitetura hexagonal (também conhecido como padrão de portas e adaptadores)\nobjetiva",
+   "alternativas": {
+    "A": "implementar bloqueio tecnológico de armazenamentos de dados.",
+    "B": "criar arquiteturas fracamente acopladas nas quais os componentes do aplicativo possam ser testados de forma independente, sem dependências de armazenamentos de dados ou interfaces de usuário.",
+    "C": "alterar a pilha de tecnologia ao longo do tempo, ampliado impacto na lógica de negócios.",
+    "D": "estabelecer arquitetura fortemente acoplada.",
+    "E": "usar adaptadores para realizar trocas técnicas com componentes internos e usar interfaces chamadas portas para promover a comunicação do aplicativo com esses componentes."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Design Orientado por Domínio (ou DDD, Domain Driven Design) é uma metodologia de desenvolvimento de software que visa criar um modelo de software que corresponda ao domínio de negócios.\n\nCom relação a Design Orientado por Domínio, analise os itens a seguir\n\nI. O DDD se opõe à ideia de ter um único modelo para todo o sistema; em vez disso, incentiva a divisão do sistema em contextos limitados, cada um dos quais tem seu próprio modelo.\nII. Durante a fase estratégica de DDD, você está mapeando fora do domínio empresarial e definindo contextos limitados para seus modelos de domínio.\nIII. DDD tático é quando você define os modelos de domínio com mais precisão, sendo estes padrões aplicados dentro de um único contexto limitado.\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação a arquitetura e desenvolvimento em nuvem, analise os itens a seguir.\n\nI. IaaS, PaaS e SaaS são tecnologias populares conhecidas como modelos de serviço de nuvem (ou modelos de computação em nuvem) que fornecem, respectivamente, infraestrutura, plataforma e aplicações.\nII. CaaS, é utilizado para desenvolver e implantar aplicativos usando contêineres como serviço, promovendo entrega e gerenciamento de todos os recursos de hardware e software.\nIII. O desenvolvimento em nuvem é a abordagem para criar aplicações e ferramentas de TI usando a computação em nuvem.\nIV. A adoção da nuvem não é ideal para todos os casos, sendo necessário considerar que tipo de nuvem se quer criar com base nos investimentos em tecnologia, nos requisitos de negócios específicos e nas metas gerais que espera alcançar. Está correto o que se afirma em",
+   "alternativas": {
+    "A": "I e IV, apenas.",
+    "B": "I e, III, apenas.",
+    "C": "II e III, apenas.",
+    "D": "III e IV, apenas.",
+    "E": "I, II, III e IV."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma interface de programação de aplicativos (API, Application Programming Interface) fornece uma maneira de integrar aplicações e conectar componentes em arquiteturas de microsserviços.\n\nUma API REST (Representational State Transfer, ou transferência de estado representacional)",
+   "alternativas": {
+    "A": "proporciona conformidade integrada, fazendo com que seja uma opção recomendada para casos empresariais.",
+    "B": "é um protocolo.",
+    "C": "possibilita comunicação entre aplicações através de métodos HTTP.",
+    "D": "é um conjunto de regras e diretrizes sobre como você deve criar uma API DESKTOP.",
+    "E": "implementa a linguagem de descrição de serviços web (WSDL, Web Services Description Language)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No universo do desenvolvimento de software são muito empregados o Desenvolvimento Orientado a Testes (TDD, Test-\nDriven Development) e o Desenvolvimento Guiado por Comportamento (BDD, Behavior-Driven Development).\n\nCom relação ao desenvolvimento de software empregando TDD\nou BDD, analise os itens a seguir.\n\nI. No TDD busca-se basicamente escrever um teste automatizado antes de começar a desenvolver o código de fato.\nII. No TDD existe a garantia de que cobertura de testes para 100%\ndo código, já que nada é desenvolvido sem que um teste exista antes.\nIII. No BDD temos a definição do que deve ser feito tecnicamente ao invés da descrição de como a funcionalidade deve se comportar.\nIV. O BDD trabalha para definir como uma demanda chega ao desenvolvedor, integrar diferentes áreas da empresa e pensar a partir do ponto de vista do comportamento esperado de uma funcionalidade pelo usuário.\nEstá correto o que se afirma em.",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II e, III, apenas.",
+    "C": "II e IV, apenas.",
+    "D": "I, II e IV, apenas.",
+    "E": "I, II, III e IV."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um framework é uma estrutura predefinida que reúne ferramentas, diretrizes e práticas para facilitar a execução de tarefas ou a gestão de processos\n\nRelacione os frameworks de testes de software com suas respectivas características.\n\n1. JUnit\n2. Mockito\n3. Selenium\n4. Jest\n( ) Se concentra principalmente em testar interações entre objetos e dependências externas, em vez de testar unidades individuais de código.\n( ) É uma estrutura de teste JavaScript projetada para garantir a exatidão de qualquer base de código JavaScript.\n( ) Se concentra principalmente em testar unidades individuais de código, como métodos ou classes, isoladamente.\n( ) Automatiza teste de aplicativos da web em navegadores. Assinale a opção que indica a relação correta na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 3 – 2 – 4.",
+    "B": "4 – 1 – 3 – 2.",
+    "C": "2 – 4 – 1 – 3.",
+    "D": "3 – 2 – 4 – 1.",
+    "E": "4 – 2 – 1 – 3."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A modelagem de processos de negócio é uma prática essencial para compreender e aprimorar as operações de uma organização. Dentro desse contexto, os modelos AS-IS desempenham um papel fundamental ao representar o estado atual dos processos, permitindo uma análise detalhada e a identificação de oportunidades de melhoria.\n\nO principal objetivo de um modelo AS-IS na modelagem de processos de negócio é",
+   "alternativas": {
+    "A": "monitorar continuamente o processo após melhorias.",
+    "B": "analisar os indicadores de desempenho do processo.",
+    "C": "identificar falhas e ineficiências no processo atual.",
+    "D": "descrever o estado futuro desejado do processo.",
+    "E": "implementar melhorias no processo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O design responsivo é uma abordagem essencial no desenvolvimento web moderno, garantindo que páginas sejam exibidas de forma adequada em dispositivos com diferentes tamanhos de tela, desde smartphones até desktops.\n\nQual a técnica central utilizada para garantir que uma página web seja exibida adequadamente em dispositivos de diferentes tamanhos de tela?",
+   "alternativas": {
+    "A": "Definição de tamanhos fixos para elementos.",
+    "B": "Implementação de scripts server-side.",
+    "C": "Uso de tabelas para layout.",
+    "D": "Aplicação de CSS responsivo.",
+    "E": "Utilização de imagens fixas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na programação orientada a objetos, princípios fundamentais desempenham um papel específico na construção de software modular, reutilizável e de fácil manutenção.\n\nCom base no exposto, o princípio que permite que objetos de diferentes classes sejam tratados de maneira uniforme através de uma interface comum é",
+   "alternativas": {
+    "A": "encapsulamento.",
+    "B": "polimorfismo.",
+    "C": "composição.",
+    "D": "abstração.",
+    "E": "herança."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A partir do lançamento do PHP 7 e do ECMAScript 2021 foram introduzidos novos recursos que impactaram a forma como os desenvolvedores escrevem e mantêm código.\n\nCom relação ao lançamento destas novas versões, analise os itens a seguir:\n\nI. ECMAScript 2021 introduziu o operador de encadeamento opcional, representado pelo codificador “ ?. “.\nII. ECMAScript 2021 removeu o suporte para funções assíncronas.\nIII. PHP 7 introduziu o operador de coalescência nula, representado pelo codificador “ ?? “.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A análise e a simulação de processos de negócio são fundamentais para compreender, avaliar e aprimorar a eficiência operacional de uma organização.\n\nA técnica que busca identificar as causas fundamentais de problemas ou falhas dentro de um processo é",
+   "alternativas": {
+    "A": "simulação de eventos discretos.",
+    "B": "simulação de Monte Carlo.",
+    "C": "análise de séries temporais.",
+    "D": "análise de valor agregado.",
+    "E": "análise de causa raiz."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No desenvolvimento de aplicações web, a escolha do framework adequado é essencial para garantir eficiência, escalabilidade e manutenção do projeto.\n\nCom relação aos frameworks, assinale (V) para afirmativa verdadeira e (F) para a falsa.\n\n( ) Django: um framework para desenvolvimento rápido para web, escrito em PHP.\n( ) Laravel: um framework Python gratuito e de código aberto para desenvolvimento de aplicações web que segue o padrão MVC.\n( ) React: uma biblioteca JavaScript de código aberto com foco em criar interfaces de usuário em páginas web.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – V.",
+    "B": "V – V – V.",
+    "C": "V – F – F.",
+    "D": "F – F – V.",
+    "E": "F – V – F."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  }
+ ]
+}

@@ -1,0 +1,733 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "MPU 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Ministério Público da União",
+   "sigla": "MPU",
+   "categoria": "ministerio_publico",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "MPU 2025 – Analista do MPU - Perito em Tecnologia da Informação e Comunicação",
+  "cargo": "Analista do MPU - Perito em Tecnologia da Informação e Comunicação",
+  "ano": 2025,
+  "dataAplicacao": "2025-05-04",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O juiz deferiu, de ofício, a produção de prova pericial em uma demanda previdenciária. Para cumprir o encargo, o perito designou dia, hora e local para colher o depoimento do autor e de testemunhas, comunicando às partes e aos assistentes técnicos que realizaria uma teleperícia (perícia virtual).\nApresentado o laudo pericial no processo, é correto afirmar que essa prova:",
+   "alternativas": {
+    "A": "não será admitida, uma vez que foi determinada de ofício pelo juiz;",
+    "B": "não será admitida, uma vez que houve colheita de depoimento de testemunhas pelo perito;",
+    "C": "não será admitida, uma vez que designada teleperícia (perícia virtual);",
+    "D": "será admitida, desde que as testemunhas sejam ouvidas novamente em juízo;",
+    "E": "será admitida, uma vez que o perito pode valer-se de todos os meios de coleta necessários."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Processual Civil",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um processo que admitia autocomposição, as partes, plenamente capazes, escolheram de comum acordo o perito da causa. Outrossim, ainda indicaram seus assistentes técnicos para acompanhar a realização da perícia.\nNesse cenário, é correto afirmar que essa perícia consensual:",
+   "alternativas": {
+    "A": "não substitui a perícia que seria realizada pelo perito do juízo;",
+    "B": "não será admitida, uma vez que cabe exclusivamente ao juiz a nomeação do perito;",
+    "C": "não será admitida, uma vez que é vedado negócio processual quanto à produção de prova;",
+    "D": "será admitida, devendo o perito e os assistentes entregar o laudo e pareceres em prazo fixado pelo juiz;",
+    "E": "será admitida, dispensando o perito a indicação de qual análise técnica ou científica foi realizada."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Processual Civil",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Determinado perito elaborou seu laudo pericial de forma incorreta. Informou no processo um valor aquém do devido. O perito, de forma negligente, não percebeu a metragem correta do imóvel objeto da perícia. Com base nessa prova, o juiz condenou a parte no valor afirmado no laudo pericial. Nesse cenário, é correto afirmar que o perito:",
+   "alternativas": {
+    "A": "responderá pelos prejuízos que causou à parte e ficará inabilitado para atuar em outras perícias pelo prazo de dois a cinco anos;",
+    "B": "responderá pelos prejuízos que causou à parte e ficará inabilitado para atuar em outras perícias pelo prazo de um a dez anos;",
+    "C": "responderá pelos prejuízos que causou à parte, mas não ficará inabilitado para atuar em outras perícias por qualquer prazo;",
+    "D": "não responderá pelos prejuízos causados à parte, mas ficará inabilitado para atuar em outras perícias por qualquer prazo;",
+    "E": "não responderá pelos prejuízos causados à parte, mas ficará inabilitado para atuar em outras perícias pelo prazo de um a cinco anos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Processual Civil",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria não concordou com as conclusões da perícia realizada em um processo, que afirmara que não havia compatibilidade genética entre ela e o réu. Concluiu-se que estava afastada a paternidade alegada, uma vez que as informações genéticas dos envolvidos eram incompatíveis. Desse modo, Maria requereu ao juiz que fosse determinada outra perícia, já que afirmou não concordar com o resultado do laudo pericial, pois acreditava ser filha do réu.\nSobre a possibilidade da realização dessa segunda perícia, é correto afirmar que:",
+   "alternativas": {
+    "A": "não deve ser produzida, pois a parte somente tem direito a uma perícia no processo, podendo juntar parecer dos assistentes técnicos;",
+    "B": "não deve ser produzida, pois a parte apenas não se conformou com o resultado obtido, sem apresentar omissão ou inexatidão naquele laudo;",
+    "C": "deve ser produzida, pois é direito da parte produzir outros laudos, para que o juiz possa buscar a verdade formal;",
+    "D": "deve ser produzida, desde que a parte se comprometa a arcar com as custas da produção desse laudo pericial;",
+    "E": "deve ser produzida, sabendo-se que a segunda perícia vai substituir a primeira perícia produzida no processo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Processual Civil",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No julgamento de um processo, em que a questão controvertida era a extensão de um dano, o juiz acolheu como fundamento de sua sentença, a conclusão do parecer do assistente técnico do autor, que afirmava ser devido o valor do ressarcimento de 100\nmil reais. Todavia, o perito judicial apontava para um dano de 70\nmil reais, enquanto o parecer do assistente técnico do réu dizia ser o valor de 30 mil reais. Em grau de recurso, foi arguido que o autor e o seu assistente técnico eram irmãos, pelo que havia um impedimento para este atuar no processo. Logo, requereu-se que a prova fosse desconsiderada e desentranhada dos autos do processo.\nNesse cenário, é correto afirmar que:",
+   "alternativas": {
+    "A": "assiste razão ao recorrente, pois o assistente técnico do autor é parcial, submetendo-se às regras de impedimento do processo;",
+    "B": "assiste razão ao recorrente, pois deveria o juiz acolher o laudo pericial elaborado pelo perito do juiz, por quem fora nomeado;",
+    "C": "não assiste razão ao recorrente, pois o juiz não está vinculado ao laudo pericial e o assistente técnico não se submete à alegação de impedimento;",
+    "D": "não assiste razão ao recorrente, pois mesmo com o impedimento do assistente técnico, o laudo não é desentranhado dos autos do processo;",
+    "E": "não assiste razão ao recorrente, pois o assistente técnico não se submete à alegação de impedimento; todavia, o juiz está vinculado à conclusão do laudo pericial."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Processual Civil",
+   "assunto": "Intervenção de terceiros e litisconsórcio",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Otávio está avaliando a solução de Business Intelligence do MPU desenvolvida por uma empresa contratada.\nAo observar o banco de dados implementado, Otávio verificou que havia um esquema estrela, e que os dados armazenados estavam desnormalizados e alimentavam um cubo de dados para serem acessados e analisados via ferramenta OLAP.\nA partir do observado, Otávio concluiu que o banco de dados era um:",
+   "alternativas": {
+    "A": "ETL;",
+    "B": "ODS;",
+    "C": "Data Mart;",
+    "D": "Dashboad;",
+    "E": "Repositório de Metadados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A biblioteca Pandas da linguagem de programação Python é utilizada para analisar dados e possui diversos recursos para realizar a limpeza inicial dos dados. Observe o código Python a seguir.\nimport pandas as pd\na={\"id_processo\":[1,2],\"tipo\":['A',pd.NA]}\ndf=pd.DataFrame(a)\ndf.dropna()\ndf.loc[1, 'tipo'] = 'B'\nprint(df.to_string())\ndf.dropna(inplace = True)\nprint(df.to_string())\nO resultado da execução do código é:",
+   "alternativas": {
+    "A": "id_processo tipo\n   0 1 A\n   1 2 <NA>\n   id_processo tipo\n   0 1 A",
+    "B": "id_processo tipo\n   0 1 A\n   1 2 <NA>\n   id_processo tipo\n   0 1 B\n   1 2 <NA>",
+    "C": "id_processo tipo\n   0 1 A\n   1 2 <NA>\n   id_processo tipo\n   0 1 A\n   1 2 <NA>",
+    "D": "id_processo tipo\n   0 1 B\n   1 2 B\n   id_processo tipo\n   0 1 B\n   1 2 B",
+    "E": "id_processo tipo\n   0 1 A\n   1 2 B\n   id_processo tipo\n   0 1 A\n   1 2 B"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe a consulta SQL a seguir.\nALTER TABLE Processos\nADD data_criacao DATETIME;\nA consulta apresentada que corresponde à consulta MongoDB:",
+   "alternativas": {
+    "A": "db.Processos.updateMany({ },\n   {$set:{data_criacao:new Date()}})",
+    "B": "db.Processos.add({all()},\n   {$set:{data_criacao:new Date()}})",
+    "C": "db.Processos.insertOne({find()},\n   {$set:{data_criacao:new Date()}})",
+    "D": "db.Processos.createField({ },\n   {$set:{data_criacao:new Date()}})",
+    "E": "db.Processos.addField({find()},\n   {$unset:{data_criacao:new Date()}})"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Jonas está desenvolvendo um Large Language Model (LLM) para ser utilizado nas soluções de inteligência artificial do MPU. Para isso, Jonas utilizou o modelo pré-treinado BERTimbau, mas observou que as respostas eram genéricas e não específicas para o domínio.\nPara treinar um modelo pré-treinado adaptando-o às tarefas e aos conjuntos de dados específicos do domínio do MPU, Jonas deve realizar um(a):",
+   "alternativas": {
+    "A": "overfitting;",
+    "B": "regression;",
+    "C": "discretization;",
+    "D": "model fine-tuning;",
+    "E": "feature engineering."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Fernanda, analista de rede, ao analisar a topologia de rede da empresa onde trabalha, constatou os fatos a seguir.\nI. O Switch BT-01, que não realiza roteamento, possui uma VLAN “X” com duas máquinas conectadas:\n• Máquina ALFA com IP 10.0.0.1, máscara 255.255.255.0 e gateway 10.0.0.10; e\n• Máquina BRAVO com IP 10.0.0.2, máscara 255.255.255.0 e gateway 10.0.0.10.\nII. O Switch BT-01 possui também uma VLAN “Y” com duas máquinas conectadas:\n• Máquina CHARLIE com IP 20.0.0.1, máscara 255.255.255.0 e gateway 20.0.0.254; e\n• Máquina DELTA com IP 20.0.0.2, máscara 255.255.255.0 e gateway 20.0.0.254.\nIII. O Switch BT-01 está conectado ao roteador RWT_03 por meio da porta Gi1/0/24 do switch.\nIV. O Switch BT-01 está conectado ao roteador RWT_02 por meio da porta Gi1/0/23 do switch.\nV. O roteador RWT_03 está configurado corretamente com o IP 10.0.0.10/24 na porta Gi0/0/1, que é conectada ao Switch BT-01.\nVI. O roteador RWT_02 está configurado corretamente com o IP 20.0.0.254/24 na porta Gi0/0/1, que é conectada ao Switch BT-01.\nVII. O roteador RWT_02 está interligado diretamente ao roteador RWT_03 por meio das portas Gi0/0/2 de cada dispositivo, utilizando os endereços IP 10.30.0.1/29 e 10.30.0.2/29, respectivamente.\nDiante desse cenário, Fernanda concluiu, corretamente, que:",
+   "alternativas": {
+    "A": "mesmo que todas as conexões estejam operacionais, as máquinas BRAVO e DELTA não conseguirão se comunicar, pois pertencem a VLANs distintas e, portanto, não deveriam estar conectadas ao mesmo switch;",
+    "B": "caso todas as conexões estejam operacionais, exceto a conexão entre o switch BT-01 e o roteador RWT_03, as máquinas ALFA e BRAVO não estabelecerão comunicação, uma vez que dependem do gateway para tal;",
+    "C": "caso todas as conexões estejam operacionais, exceto a conexão entre switch BT-01 e o roteador RWT_02, as máquinas CHARLIE e DELTA não poderão se comunicar, uma vez que dependem do gateway para tal;",
+    "D": "caso todas as conexões estejam operacionais, exceto a conexão entre switch BT-01 e o RWT_03, as máquinas ALFA e BRAVO poderão se comunicar normalmente, pois estão conectadas ao mesmo switch e independem do gateway;",
+    "E": "caso todas as conexões estejam operacionais, exceto a conexão entre switch BT-01 e o RWT_03, as máquinas ALFA e CHARLIE poderão se comunicar normalmente, pois estão conectadas ao mesmo switch e independem do gateway."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao estabelecer uma VPN institucional entre o MPT, o MPF e n procuradores com notebooks conectados remotamente, é necessário configurar associações de segurança (SAs) para suportar o tráfego IPsec bidirecional. Essas associações são estabelecidas entre:\n• o roteador de borda do MPF e o roteador de borda do MPT;\n• o roteador de borda do MPF e cada notebook dos n procuradores.\nNesse caso, o número total de associações de segurança necessárias para suportar o tráfego IPsec bidirecional é de:",
+   "alternativas": {
+    "A": "2n;",
+    "B": "4n;",
+    "C": "2+n;",
+    "D": "2+2n;",
+    "E": "2+3n."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O MPF processa milhares de requisições diárias e está preocupado com ataques cibernéticos, como varreduras de porta, ataques de negação de serviço (DoS) e a disseminação de malware. Para proteger sua infraestrutura, o MPF decide implementar um sistema IDS que:\n• detecte ataques conhecidos rapidamente;\n• reconheça padrões de tráfego anormais que possam indicar novos tipos de ataques; e\n• minimize alarmes falsos que possam sobrecarregar a equipe de resposta.\nO tipo mais adequado para atender essas necessidades é um sistema IDS:",
+   "alternativas": {
+    "A": "baseado em anomalias;",
+    "B": "baseado em assinaturas;",
+    "C": "com implementação de controle de acesso baseado em identidade;",
+    "D": "que combine assinaturas e detecção baseada em anomalias;",
+    "E": "baseado em assinaturas, configurado para ignorar alarmes de anomalias."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de segurança cibernética está implementando um sistema de autenticação para verificar a integridade de arquivos baixados do servidor do MPM. A ideia é que cada arquivo seja acompanhado por um hash que permita verificar se o conteúdo foi alterado durante o processo de download. A equipe decide utilizar um algoritmo de hash que gere resumos de mensagem de 128 bits.\nDiante dessa decisão, o algoritmo a ser utilizado é o:",
+   "alternativas": {
+    "A": "AES;",
+    "B": "RSA;",
+    "C": "MD5;",
+    "D": "SHA-1;",
+    "E": "SHA-256."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Maria está avaliando a compra do computador VN para o MPU. O hardware do VN implementa a arquitetura de Von Neumann, trazendo preocupação quanto ao impacto do gargalo de Von Neumann no desempenho do computador.\nPorém, Maria se tranquilizou após lembrar que esse gargalo tem sido mitigado pela indústria, de forma direta, por meio do(a):",
+   "alternativas": {
+    "A": "implementação de memória cache;",
+    "B": "implementação de coprocessadores;",
+    "C": "aumento da velocidade do processador;",
+    "D": "redução do barramento entre o processador e a memória principal;",
+    "E": "aumento da capacidade de armazenamento da memória principal."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Pedro foi incumbido de aumentar a capacidade de processamento para o treinamento de redes neurais profundas (RNP) no MPU. Ele concluiu serem necessárias mais unidades de processamento (UP) com pleno suporte a números de ponto flutuante de 64 bits, após verificar que os modelos de RNP usados pelo MPU apresentam respostas melhores se treinados com esse nível de precisão numérica. O analista também foi avisado de que deve adquirir dois tipos diferentes de UP, a fim de aumentar a heterogeneidade do parque de máquinas.\nAssim, Pedro deve adquirir para o MPU mais:",
+   "alternativas": {
+    "A": "tensor processing units e neural processing units;",
+    "B": "central processing units e neural processing units;",
+    "C": "tensor processing units e graphics processing units;",
+    "D": "graphics processing units e neural processing units;",
+    "E": "central processing units e graphics processing units."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista José está definindo um array redundante de discos independentes (RAID), utilizando 4 discos. Para escolher o nível de RAID a ser aplicado ao array, José estabeleceu as seguintes condições: espaço utilizável de no mínimo 50% com 4 discos e espaço utilizável maior que 60% ao acrescentar mais um disco. Diante dessas condições, José deve escolher o nível de RAID:",
+   "alternativas": {
+    "A": "1;",
+    "B": "5;",
+    "C": "6;",
+    "D": "0+1;",
+    "E": "1+0."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Carla preparou o disco FDisk para operar com um sistema Linux. Ela escolheu formatar o FDisk com um sistema de arquivos disponível nativamente no kernel do Linux, sem descartar soluções mais antigas. O sistema de arquivos escolhido por Carla apresenta certos benefícios ao ser usado em memórias flash, pois emprega a técnica copy-on-write, tanto para dados quanto para metadados.\nSendo assim, Carla formatou o FDisk com o sistema de arquivos:",
+   "alternativas": {
+    "A": "F2FS;",
+    "B": "EXT2;",
+    "C": "EXT3;",
+    "D": "EXT4;",
+    "E": "BTRFS."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Pedro foi incumbido de analisar o mau funcionamento do compilador de software CMP+, utilizado no MPU. O CMP+ está apresentando erros na fase da compilação na qual é gerada a árvore de derivação, que guarda uma representação hierárquica do código-fonte.\nSabendo disso, Pedro deve concentrar sua análise do CMP+ na fase de:",
+   "alternativas": {
+    "A": "análise léxica;",
+    "B": "análise sintática;",
+    "C": "análise semântica;",
+    "D": "geração de código objeto;",
+    "E": "geração de código de máquina."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista João está implementando a comunicação entre dois sistemas digitais do MPU. O analista concluiu que a melhor técnica para a comutação entre os dois sistemas é aquela baseada em células.\nJoão sabe que a técnica escolhida tem características consideradas como desvantagens, sendo uma delas o fato de a comutação de células:",
+   "alternativas": {
+    "A": "não garantir a ordem de chegada dos dados;",
+    "B": "não ser capaz de dividir os dados em pacotes de tamanho fixo;",
+    "C": "exigir largura de banda constante durante toda a transmissão dos dados;",
+    "D": "exigir o estabelecimento de uma conexão fim a fim, antes da transmissão dos dados;",
+    "E": "apresentar latência considerável, devido ao processamento inerentemente complexo no transmissor e no receptor."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Juliana deve promover, no MPU, a realização de certas atividades previstas na norma NBR ISO/IEC 27001. Ela deve se certificar de que o MPU realize, de forma periódica, a avaliação de riscos da segurança da informação. A analista deve promover ainda a realização efetiva de auditorias internas, de forma recorrente.\nAs atividades que Juliana deve promover são, de fato, exigidas pela norma, nas seções principais de:",
+   "alternativas": {
+    "A": "Planejamento e Melhoria;",
+    "B": "Planejamento e Operação;",
+    "C": "Operação e Contexto da Organização;",
+    "D": "Avaliação de Desempenho e Melhoria;",
+    "E": "Operação e Avaliação de Desempenho."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Joana deve investigar anomalias no tráfego da rede B do MPU. A rede B interliga os dispositivos por um switch padrão. A fim de facilitar a investigação, Joana decidiu capturar todos os pacotes trafegados por qualquer dispositivo da rede B (sniffing geral), utilizando apenas um software sniffer no computador PC, conectado à rede B. A analista executou um ataque controlado à rede B, fazendo com que o switch padrão se comportasse como um simples hub. Joana avaliou ainda se havia necessidade de definir a única placa de rede do PC, a IBNet, para operar no modo promíscuo.\nPara cumprir o objetivo de investigar toda a rede B, Joana realizou um ataque do tipo:",
+   "alternativas": {
+    "A": "ARP spoofing, e precisou alterar o modo de operação da IBNet;",
+    "B": "MAC flooding, e precisou alterar o modo de operação da IBNet;",
+    "C": "ARP flooding, e não precisou alterar o modo de operação da IBNet;",
+    "D": "MAC flooding, e não precisou alterar o modo de operação da IBNet;",
+    "E": "MAC spoofing, e não precisou alterar o modo de operação da IBNet."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Carlos está recuperando dados de um arquivo hive do registro do Windows, que está danificado. A fim de otimizar as chances de recuperação de dados legíveis do hive, Carlos decidiu recuperar o arquivo por blocos, tomando como base o tamanho de bloco padrão de um hive do registro do Windows. O analista Carlos tomou como base o tamanho de bloco, em bytes, igual a:",
+   "alternativas": {
+    "A": "8;",
+    "B": "64;",
+    "C": "512;",
+    "D": "1024;",
+    "E": "4096."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista André está avaliando a consistência do drive de dados de um dispositivo que roda o sistema iOS. Para apoiar tecnicamente sua avaliação, ele deve empregar ferramentas especializadas no sistema de arquivos utilizado atualmente pelo iOS.\nSendo assim, André deve empregar ferramentas especializadas em:",
+   "alternativas": {
+    "A": "Unix File System;",
+    "B": "Apple File System;",
+    "C": "Extended File System;",
+    "D": "Hierarchical File System;",
+    "E": "Hierarchical File System Plus."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Embora simples, o comando dd no Linux é de grande uso na computação forense, pois está presente mesmo nas distribuições mais simples e permite a cópia de dados com grande flexibilidade.\nA respeito do comando dd, é correto afirmar que:",
+   "alternativas": {
+    "A": "ele é a opção mais recomendada para cópia do conteúdo de dispositivos de armazenamento, pois automaticamente comprime os dados de forma segura e eficiente, poupando espaço no dispositivo de destino;",
+    "B": "executando o comando \"dd if=/dev/hdb of=inicio.raw bs=512K\", serão copiados os primeiros 512 kB do dispositivo \"hdb\" no arquivo \"inicio.raw\" na pasta corrente;",
+    "C": "com o comando \"dd if=/dev/zero of=/dev/sda1\", todo o conteúdo do dispositivo de destino será sobrescrito com o caractere \"0\" (ASCII 0x30);",
+    "D": "para se realizar uma cópia integral do conteúdo do dispositivo \"sda\" em um arquivo binário de nome \"img.dd\" na pasta \"/media\", deve ser utilizado o comando \"dd if=/dev/sda of=/media/img.dd\";",
+    "E": "os operandos \"if\" e \"of\" são opcionais, sendo os comandos \"dd if=/dev/hda of=/dev/sdb\" e \"dd /dev/hda /dev/sdb\"\nequivalentes."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A utilização de funções de resumo (hash) consiste na aplicação de algoritmos matemáticos que, dada uma entrada de dados de qualquer tamanho, produzem um único valor de tamanho fixo correspondente, com diversos empregos na computação.\nEm relação ao uso de funções de hash em evidências digitais, é correto afirmar que:",
+   "alternativas": {
+    "A": "o cálculo de hashes de evidências digitais é fundamental para a preservação da cadeia de custódia, pois permite a verificação de integridade dos dados e a exatidão das cópias;",
+    "B": "o uso de hashes é extremamente útil em procedimentos forenses, pois permite a recuperação dos dados em casos de erros de gravação;",
+    "C": "deve-se priorizar o emprego dos hashes MD5 ou SHA1, pois são seguros e de cálculo mais rápido;",
+    "D": "o uso de hashes permite a busca e identificação de arquivos suspeitos dispensando a necessidade de verificação visual, mesmo no caso de imagens e vídeos;",
+    "E": "no caso de cópias integrais de conteúdos de dispositivos de armazenamento, um único valor de hash total é suficiente, visto que os dispositivos modernos raramente apresentam erros de acesso."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O procedimento forense denominado carving, que consiste em algoritmos de reconstrução de arquivos com base na recuperação de fragmentos e reconhecimento de conteúdos típicos, é oferecido em muitas ferramentas forenses.\nSobre esse procedimento, o analista forense deve considerar que:",
+   "alternativas": {
+    "A": "a opção de carving deve ser empregada quando disponível na ferramenta de recuperação de dados, já que garante a recuperação de todos os dados que o usuário do dispositivo tenha apagado, incidental ou propositadamente, permitindo relacioná-los diretamente a ele;",
+    "B": "o procedimento de carving deve ser utilizado com critério, pois há o risco de se recuperarem dados de usos anteriores de um dispositivo de armazenamento, sem relação com o usuário ou os fatos sob investigação, podendo ser desaconselhável em algumas situações;",
+    "C": "uma das vantagens do uso de carving é que os algoritmos de reconhecimento seguem um padrão, garantindo o mesmo resultado, independentemente da ferramenta ou versão utilizadas;",
+    "D": "dados recuperados por carving são interessantes para subsidiar uma investigação, mas não têm valor forense real, devido à variabilidade de resultados (a depender da ferramenta ou versão utilizada), além de não recuperarem metadados como nomes dos arquivos ou datas de acesso;",
+    "E": "na maioria dos casos, ele não é de grande utilidade, pois recupera apenas fragmentos de arquivos removidos pelo usuário, não sendo útil no caso de uma formatação lógica do dispositivo, ainda que recente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a RFC 3227, que define diretrizes para coleta e arquivamento de evidências, a ordem de volatilidade das evidências deve ser considerada em uma coleta, iniciando-se pela mais volátil e seguindo até a menos volátil.\nSegundo essa RFC, a ordem deve ser:",
+   "alternativas": {
+    "A": "Tabela de roteamento, cache ARP, tabela de processo, estatísticas do kernel, memória - Registros, cache - Sistemas de arquivos temporários - Disco - Registro remoto e dados de monitoramento relevantes - Configuração física, topologia de rede - Mídias externas;",
+    "B": "Registros, cache - Tabela de roteamento, cache ARP, tabela de processo, estatísticas do kernel, memória - Sistemas de arquivos temporários - Disco - Registro remoto e dados de monitoramento relevantes - Mídias externas - Configuração física, topologia de rede;",
+    "C": "Configuração física, topologia de rede - Registros, cache -Tabela de roteamento, cache ARP, tabela de processo, estatísticas do kernel, memória - Sistemas de arquivos temporários - Disco - Registro remoto e dados de monitoramento relevantes - Mídias externas;",
+    "D": "Registro remoto e dados de monitoramento relevantes -Registros, cache - Tabela de roteamento, cache ARP, tabela de processo, estatísticas do kernel, memória - Sistemas de arquivos temporários - Disco - Configuração física, topologia de rede - Mídias externas;",
+    "E": "Registros, cache - Tabela de roteamento, cache ARP, tabela de processo, estatísticas do kernel, memória - Sistemas de arquivos temporários - Disco - Registro remoto e dados de monitoramento relevantes - Configuração física, topologia de rede - Mídias externas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A norma ISO/IEC 27037 define as diretrizes acerca dos procedimentos adotados em evidências digitais.\nEssa sequência de procedimentos é:",
+   "alternativas": {
+    "A": "Identificação, Coleta, Aquisição e Preservação;",
+    "B": "Coleta, Identificação, Preservação e Análise;",
+    "C": "Coleta, Identificação, Análise e Preservação;",
+    "D": "Coleta, Identificação, Aquisição e Análise;",
+    "E": "Aquisição, Coleta, Identificação e Análise."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, agente público federal competente, compareceu ao local de determinado crime de grande repercussão nacional, ocasião em que, iniciados os trabalhos periciais, distinguiu um elemento como de potencial interesse para a produção da prova pericial.\nNesse cenário, considerando as disposições do Código de Processo Penal, a atuação de João caracteriza a seguinte etapa na cadeia de custódia:",
+   "alternativas": {
+    "A": "reconhecimento;",
+    "B": "processamento;",
+    "C": "recebimento;",
+    "D": "isolamento;",
+    "E": "fixação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Processual Penal",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante o cumprimento de mandado de prisão expedido pela autoridade judiciária competente, Matheus, policial federal, foi atingido por um golpe de arma branca desferido por João, causando-lhe lesões corporais. Nesse contexto, dois dias após os eventos, Matheus realizou exame de corpo de delito, constatando-se, posteriormente, que este foi incompleto.\nNesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que:",
+   "alternativas": {
+    "A": "na falta de perito oficial, o exame complementar será realizado por uma pessoa idônea, preferencialmente portadora de diploma de curso superior na área específica, dentre as que tiverem habilitação técnica relacionada com a natureza do exame;",
+    "B": "se, além do exame complementar, houver a necessidade de verificar eventual incapacidade para as ocupações habituais por mais de 30 dias, o exame deverá ser feito logo que decorra o prazo de 30 dias, contado da data da realização da perícia inicial;",
+    "C": "como o primeiro exame pericial foi incompleto, proceder-se-á a exame complementar por determinação da autoridade policial ou judiciária, de ofício, não se admitindo requerimento por parte do ofendido ou do acusado;",
+    "D": "caso não seja realizado exame complementar, o auto de corpo de delito inicial será inutilizado, vedando-se a utilização da prova testemunhal como forma de suprir a ausência constatada;",
+    "E": "no exame complementar, os peritos terão presente o auto de corpo de delito, a fim de suprir-lhe a deficiência ou retificá-lo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Processual Penal",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante uma ação penal que tramita junto à Justiça Federal no Estado de Minas Gerais, verificou-se que a vítima, a testemunha de acusação e o acusado, que foram devidamente intimados para a instrução processual, não compareceram e não apresentaram motivo justificado.\nNesse cenário, considerando as disposições do Código de Processo Penal e o entendimento do Supremo Tribunal Federal, será admitida a condução coercitiva do(a):",
+   "alternativas": {
+    "A": "vítima e da testemunha, mas não do acusado;",
+    "B": "testemunha, mas não da vítima e do acusado;",
+    "C": "testemunha e do acusado, mas não da vítima;",
+    "D": "acusado, mas não da vítima e da testemunha;",
+    "E": "vítima, mas não da testemunha e do acusado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Processual Penal",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Guilherme, juiz federal, determinou, de ofício e por meio de decisões fundamentadas, que os interrogatórios de três réus, em diferentes e complexas ações penais, fossem realizados, excepcionalmente, por sistema de videoconferência, argumentando que as medidas eram necessárias para atender as seguintes finalidades:\ni) prevenir risco à segurança pública, por existir fundada suspeita de que o preso integra organização criminosa e de que possa fugir durante o deslocamento (primeiro processo); ii) viabilizar a participação do réu no referido ato processual, por existir relevante dificuldade para seu comparecimento em juízo, por enfermidade (segundo processo);\niii) impedir a influência do réu no ânimo das testemunhas e da vítima, não sendo possível colher o depoimento destas por videoconferência (terceiro processo).\nNesse cenário, considerando as disposições do Código de Processo Penal, é correto afirmar que:",
+   "alternativas": {
+    "A": "no primeiro e no segundo processos, era possível a realização dos interrogatórios dos acusados por videoconferência, de forma que as decisões judiciais estão em conformidade com a legislação processual. Contudo, no terceiro processo, o interrogatório do réu por videoconferência não encontra amparo legal;",
+    "B": "no terceiro processo, era juridicamente cabível a realização do interrogatório do acusado por videoconferência, de forma que a decisão judicial está em conformidade com a legislação processual. Contudo, no primeiro e no segundo processos, os interrogatórios dos réus por videoconferência não encontram amparo legal;",
+    "C": "no segundo processo, era juridicamente cabível a realização do interrogatório do acusado por videoconferência, de forma que a decisão judicial está em conformidade com a legislação processual. Contudo, no primeiro e no terceiro processos, os interrogatórios dos réus por videoconferência não encontram amparo legal;",
+    "D": "nos três processos, era juridicamente cabível a realização dos interrogatórios dos acusados por videoconferência, de forma que as decisões judiciais estão em conformidade com a legislação processual;",
+    "E": "nos três processos, não era juridicamente cabível a realização dos interrogatórios dos acusados por videoconferência, de forma que as decisões judiciais não encontram amparo legal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Processual Penal",
+   "assunto": "Provas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No âmbito de uma ação penal em curso, o representante do Ministério Público Federal, visando à instrução processual, requereu, ao juízo competente, a decretação da captação ambiental de sinais eletromagnéticos, ópticos e acústicos envolvendo os acusados.\nNesse cenário, considerando as disposições da Lei nº 9.296/1996, é correto afirmar que a medida requerida poderá ser autorizada pelo juiz se:",
+   "alternativas": {
+    "A": "houver elementos probatórios razoáveis de autoria e participação em infrações criminais cujas penas máximas sejam superiores a quatro anos ou em infrações penais conexas, ainda que a prova possa ser feita por outros meios disponíveis e igualmente eficazes;",
+    "B": "a prova não puder ser feita por outros meios disponíveis e igualmente eficazes e houver elementos probatórios razoáveis de autoria e participação em infrações criminais cujas penas máximas sejam superiores a quatro anos ou em infrações penais conexas;",
+    "C": "houver elementos probatórios razoáveis de autoria e participação em infrações criminais punidas com reclusão, ainda que a prova possa ser feita por outros meios disponíveis e igualmente eficazes;",
+    "D": "a prova não puder ser feita por outros meios disponíveis e igualmente eficazes e houver elementos probatórios razoáveis de autoria e participação em infrações criminais punidas com detenção;",
+    "E": "a prova não puder ser feita por outros meios disponíveis e igualmente eficazes e houver elementos probatórios razoáveis de autoria e participação em infrações criminais punidas com reclusão."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Caio, procurador da República, tomou conhecimento da prática de um grave crime contra o meio ambiente, objeto de apuração por parte da polícia judiciária. Registre-se que, muito embora haja justa causa para a ação penal, o inquérito policial ainda não foi concluído pela autoridade policial.\nNesse cenário, considerando as disposições do Código de Processo Penal e o entendimento doutrinário e jurisprudencial dominante, é correto afirmar que o representante do Ministério Público Federal:",
+   "alternativas": {
+    "A": "não poderá oferecer denúncia sem a conclusão do inquérito policial, admitindo-se, contudo, que requeira ao juízo competente a fixação de prazo para que a autoridade policial conclua as investigações;",
+    "B": "não poderá oferecer denúncia sem a conclusão do inquérito policial, admitindo-se, contudo, a fixação, por si só, de prazo para que a autoridade policial conclua as investigações;",
+    "C": "poderá oferecer denúncia sem a conclusão do inquérito policial, desde que demonstre, objetivamente, desídia da autoridade policial na condução das investigações;",
+    "D": "não poderá oferecer denúncia sem a conclusão do inquérito policial, já que o caderno investigativo deve estar apensado aos autos da ação penal;",
+    "E": "poderá oferecer denúncia sem a conclusão do inquérito policial, em razão da dispensabilidade deste."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Processual Penal",
+   "assunto": "Inquérito policial",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A tecnologia Blockchain tem se tornado cada vez mais presente em diversas áreas, impulsionando a inovação e a transformação digitais. Essa tecnologia permite a criação de tokens não fungíveis (NFTs), que podem funcionar como certificados digitais de autenticidade e propriedade de itens digitais. O crescente interesse global por essa tecnologia reflete seu potencial para revolucionar diversos setores, impulsionando a economia digital e criando novas possibilidades.\nA tecnologia Blockchain é adequada para uso, quando consideramos suas limitações e características, no cenário de:",
+   "alternativas": {
+    "A": "registro e execução de votação em uma sociedade anônima (S/A);",
+    "B": "organização e armazenamento de dados multimídia de alta fidelidade;",
+    "C": "agendamento de consultas médicas em consultórios privados;",
+    "D": "organização e armazenamento de mensagens instantâneas entre usuários de um aplicativo;",
+    "E": "edição de textos e documentos sigilosos de forma colaborativa em tempo real."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Carteiras digitais são ferramentas essenciais para armazenar e gerenciar criptomoedas, como Bitcoin e Ethereum. Considere uma equipe de desenvolvimento de um novo aplicativo móvel financeiro. Durante uma reunião para definir a arquitetura do sistema, surge a necessidade de escolher uma forma segura e eficiente para armazenar as chaves privadas dos usuários. Considerando as características de cada tipo de carteira digital, é correto afirmar que:",
+   "alternativas": {
+    "A": "carteiras frias não permitem a realização de transações em dispositivos móveis;",
+    "B": "carteiras quentes são mais seguras, pois exigem autenticação de dois fatores para acesso;",
+    "C": "carteiras frias possuem interface mais simples e são recomendadas para usuários menos experientes;",
+    "D": "carteiras frias possuem taxas de transação mais baixas que carteiras quentes;",
+    "E": "carteiras quentes só podem ser acessadas por meio de aplicativos móveis registrados e autorizados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Bluetooth e BLE (Bluetooth Low Energy) são tecnologias essenciais para a Internet das Coisas, pois permitem a conexão sem fio de dispositivos de forma simples e eficiente. O Bluetooth tradicional é ideal para transmitir grandes volumes de dados em curtas distâncias, como em fones de ouvido e caixas de som. Já o BLE, com seu baixo consumo de energia, viabiliza a conexão de dispositivos compactos e com bateria limitada, como sensores e wearables, que coletam e transmitem dados por longos períodos.\nEssas tecnologias facilitam a comunicação e a interação entre os objetos do nosso dia a dia, impulsionando a expansão da Internet das Coisas em áreas como casas inteligentes, cidades inteligentes e saúde. Torna-se importante, então, selecionar adequadamente a tecnologia considerando seu uso.\nO que justifica, corretamente, a escolha de BLE para uma rede de sensores sem fio é:",
+   "alternativas": {
+    "A": "sua baixa latência em relação ao Bluetooth tradicional e seu baixo consumo de energia;",
+    "B": "a operação em uma banda de frequência inferior ao Bluetooth tradicional – menos sujeita à interferência – e seu baixo consumo de energia;",
+    "C": "seu baixo consumo de energia, desde que sua alta latência não seja um impedimento para a aplicação projetada;",
+    "D": "sua capacidade de transmissão contínua de dados, desde que sua estatégia de utilização de grandes pacotes de dados não inviabilize a aplicação projetada;",
+    "E": "sua estatégia de utilização de grandes pacotes de dados, especialmente adequada para dados de sensores, desde que sua limitação de segurança e criptografia não inviabilizem a aplicação projetada."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

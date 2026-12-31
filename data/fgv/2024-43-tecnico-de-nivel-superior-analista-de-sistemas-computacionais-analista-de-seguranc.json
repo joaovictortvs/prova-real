@@ -1,0 +1,619 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-MS 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Mato Grosso do Sul",
+   "sigla": "TJ-MS",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "MS",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-MS 2024 – Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Segurança de TI",
+  "cargo": "Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Segurança de TI",
+  "ano": 2024,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao analisar como o HTTP define como os clientes requisitam páginas aos servidores e como eles as transferem aos clientes, é correto afirmar que:",
+   "alternativas": {
+    "A": "o cliente HTTP primeiro inicia uma conexão HTTP com o servidor. Uma vez estabelecida, os processos do navegador e do servidor acessam o HTTP por meio de suas interfaces de socket;",
+    "B": "TCP oferece ao HTTP um serviço confiável de transferência de dados, o que implica que toda mensagem de requisição TCP emitida por um processo cliente chegará intacta ao servidor;",
+    "C": "toda mensagem de resposta TCP emitida pelo processo servidor chegará intacta ao cliente. O TCP não precisa se preocupar com dados perdidos ou com detalhes de como o HTTP se recupera da perda de dados ou os reordena dentro da rede;",
+    "D": "o servidor envia ao cliente os arquivos solicitados e armazena qualquer informação de estado sobre o cliente. Se determinado cliente solicita o mesmo objeto duas vezes em um período de poucos segundos, o servidor não responde dizendo que acabou de enviá-lo;",
+    "E": "o cliente envia mensagens de requisição HTTP para sua interface socket e recebe mensagens de resposta HTTP de sua interface socket. Já o servidor HTTP recebe mensagens de requisição de sua interface socket e envia mensagens de resposta para sua interface socket."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Bruna, analista de rede do TJMS, foi acionada via Help Desk devido a uma questão relacionada a aplicações P2P, em que qualquer par A participante deve poder iniciar uma conexão TCP com qualquer outro par B participante. Contudo, o problema é que, se o par B estiver por trás de um NAT, não poderá agir como um servidor e aceitar conexões TCP.\n\nPara contornar o problema, Bruna pode utilizar a técnica de:",
+   "alternativas": {
+    "A": "NAT dinâmico para fazer a tradução 1:1;",
+    "B": "NAT estático para fazer a tradução 1:1;",
+    "C": "NAT dinâmico para fazer a tradução 1:N;",
+    "D": "tradução da conexão para fazer o NAT reverso;",
+    "E": "reversão de conexão para fazer a travessia de NAT."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao examinar o funcionamento do servidor de correio eletrônico e os protocolos empregados na transmissão de mensagens, é correto afirmar que o SMTP:",
+   "alternativas": {
+    "A": "é um protocolo de recuperação de informações;",
+    "B": "utiliza conexões não persistentes ao transferir arquivos;",
+    "C": "restringe o corpo, e não apenas o cabeçalho, de todas as mensagens de correio ao simples formato ASCII de 8 bits;",
+    "D": "permite, em geral, o diálogo direto entre o agente de usuário do remetente e o servidor do correio do destinatário;",
+    "E": "é utilizado, também, para transferir correspondência do agente de usuário remetente para o servidor de correio remetente."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um projetista de rede, ao justificar a adoção de fibras ópticas em um determinado projeto, expôs algumas características desse meio de transmissão.\n\nEm relação a essas características, é correto afirmar que:",
+   "alternativas": {
+    "A": "o meio de transmissão gera um pulso elétrico quando a luz incide sobre ele;",
+    "B": "a luz é refratada de volta para a sílica para ângulos de incidência acima de um certo valor crítico;",
+    "C": "um sistema de transmissão óptico tem dois componentes-chave: a fonte de luz e o meio de transmissão;",
+    "D": "a atenuação de luz através do vidro depende da largura de onda da luz. Ela é definida como a razão da potência do sinal de entrada elevado à perda;",
+    "E": "um sistema de transmissão de dados bidirecional se forma através da conexão entre uma fonte de luz em uma ponta de uma fibra óptica e um detector na outra."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao investigar um problema na rede, um especialista utilizou um utilitário que emprega o método de enviar uma sequência de pacotes para o destino, primeiro com um TTL de 1, depois um TTL de 2, 3 e assim por diante. Os contadores nesses pacotes alcançarão zero em roteadores sucessivos ao longo do caminho. Cada um desses roteadores enviará fielmente uma mensagem TIME EXCEEDED de volta ao host.\n\nÉ correto afirmar que o especialista utilizou:",
+   "alternativas": {
+    "A": "ping;",
+    "B": "nslookup;",
+    "C": "traceroute;",
+    "D": "source quench;",
+    "E": "timestamp request."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Camila, analista do TJMS, foi incumbida de conceber uma solução de IoT capaz de otimizar o consumo de energia e estabelecer rotinas alinhadas com as operações do Tribunal. Camila recomendou a adoção de um protocolo que opera mediante a criação de pontos repetidores, permitindo, por exemplo, que uma tomada inteligente atue como um amplificador de sinal.\n\nO protocolo de comunicação sugerido foi:",
+   "alternativas": {
+    "A": "wi-fi;",
+    "B": "itead;",
+    "C": "zigbee;",
+    "D": "ewelink;",
+    "E": "arduíno."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao examinar um datagrama IPv6, verificou-se a presença do cabeçalho de extensão denominado \"tamanho\".\n\nO datagrama que incorpora essa extensão de cabeçalho é denominado:",
+   "alternativas": {
+    "A": "diffserv;",
+    "B": "jumbograma;",
+    "C": "fragmentation;",
+    "D": "content-length;",
+    "E": "datagrama de controle."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante o processo de identificação de riscos, a organização deve identificar os riscos associados à perda de confidencialidade, integridade e disponibilidade de suas informações.\n\nUma organização adotou, em seu processo, a abordagem para identificação de riscos com base em eventos.\n\nEssa abordagem consiste em:",
+   "alternativas": {
+    "A": "refletir uma avaliação das consequências herdadas diretamente dos eventos envolvidos;",
+    "B": "identificar cenários operacionais, detalhados em termos de ativos, ameaças e vulnerabilidades;",
+    "C": "identificar cenários estratégicos, considerando as fontes de riscos e seus impactos no alcance dos riscos;",
+    "D": "construir, com base na análise de diferentes caminhos, cenários operacionais que as fontes de risco podem usar para alcançar seu objetivo;",
+    "E": "monitorar eventos relacionados ao risco, identificando fatores que podem influenciar um cenário de risco de segurança da informação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Equipe de Gestão de Riscos (EGR) de uma organização está realizando a análise de riscos a fim de determinar o nível dos riscos identificados para definir seu tratamento. A EGR adotou a técnica de análise baseada em consequências e probabilidades que utiliza escalas qualitativas com valores atribuídos.\n\nA técnica utilizada é a:",
+   "alternativas": {
+    "A": "híbrida;",
+    "B": "qualitativa;",
+    "C": "quantitativa;",
+    "D": "semiquantitativa;",
+    "E": "semiqualitativa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Estratégia Nacional de Segurança Cibernética do Poder Judiciário (ENSEC-PJ), instituída pela Resolução CNJ 396/2021, estabelece objetivos para que o nível de maturidade em segurança cibernética seja incrementado nos órgãos do Poder Judiciário.\n\nUm dos objetivos da ENSEC-PJ é:",
+   "alternativas": {
+    "A": "permitir a manutenção e a continuidade dos serviços, ou o seu restabelecimento no menor tempo possível;",
+    "B": "alcançar a excelência em segurança cibernética no Poder Judiciário;",
+    "C": "fortalecer as ações de governança cibernética;",
+    "D": "estabelecer um Sistema de Gestão em Segurança da Informação baseado em riscos, de acordo com recomendação do Conselho Nacional de Justiça (CNJ);",
+    "E": "estabelecer rede de cooperação do Judiciário para a segurança cibernética."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para implementar a continuidade de negócios em um órgão, a Alta Administração designou uma equipe para realizar a análise de impacto nos negócios da organização (Business Impact Analysis – BIA). O processo de BIA analisa os efeitos de uma disrupção na organização, a fim de definir as prioridades e os requisitos para a sua continuidade de negócios.\n\nNa fase de planejamento da BIA, a equipe designada deve:",
+   "alternativas": {
+    "A": "explorar, de forma consistente, o impacto organizacional que resulta da disrupção nas entregas de produtos e serviços;",
+    "B": "definir limites para a aceitação do impacto;",
+    "C": "determinar os produtos e serviços prioritários que são fornecidos aos clientes;",
+    "D": "estabelecer RTO (Recovery Time Objective) para as atividades;",
+    "E": "agrupar produtos e serviços quando estes tiverem características similares."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A implementação de um sistema de gestão de continuidade de negócios (SGCN) visa a proteger a organização, reduzindo a probabilidade de ocorrências de disrupções e definido formas para responder e se recuperar de interrupções no negócio. A definição de um escopo para o SGCN é importante para limitar e definir sua aplicabilidade.\n\nNa definição do escopo, a organização deve:",
+   "alternativas": {
+    "A": "determinar as partes interessadas que sejam pertinentes para o SGCN;",
+    "B": "identificar os produtos e serviços que devem ser incluídos no SGCN;",
+    "C": "ignorar as justificativas das exclusões do SGCN;",
+    "D": "assegurar a integração dos requisitos do SGCN nos processos da organização;",
+    "E": "considerar as mudanças e suas potenciais consequências."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um servidor sofreu um ataque de DDOS (ataque distribuído de negação de serviço) por inundação SYN (SYN flooding), levando-o a negar as solicitações lícitas por falta de recursos disponíveis.\n\nSobre o método de inundação SYN utilizado no ataque sofrido, é correto afirmar que:",
+   "alternativas": {
+    "A": "utilizou a sequência completa de three-way handshake no estabelecimento da conexão TCP;",
+    "B": "utilizou a sequência completa de three-way handshake no estabelecimento da conexão UDP;",
+    "C": "não foi recebido o pacote ACK no three-way handshake para estabelecimento da conexão TCP;",
+    "D": "não foi recebido o pacote ACK no three-way handshake para estabelecimento da conexão UDP;",
+    "E": "as conexões completamente estabelecidas no three-way handshake foram recicladas para liberar recursos do servidor."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão implementou sua Equipe de Tratamento e Resposta de Incidentes de Segurança Cibernética (ETIR) utilizando a sua equipe de Tecnologia da Informação (TI) com atuação primordialmente reativa e não exclusiva. As atividades reativas da ETIR terão prioridade sobre as outras determinadas pelos setores específicos de seus membros. A ETIR participará do processo de tomada de decisão sobre quais medidas deverão ser adotadas e poderá recomendar os procedimentos a serem executados ou as medidas de recuperação durante um ataque.\n\nQuanto ao modelo de implementação de ETIR e sua autonomia, o órgão optou, respectivamente, por:",
+   "alternativas": {
+    "A": "modelo centralizado na equipe de TI e autonomia completa;",
+    "B": "modelo descentralizado com equipe multidisciplinar e autonomia completa;",
+    "C": "modelo descentralizado com equipe multidisciplinar e autonomia compartilhada;",
+    "D": "modelo utilizando a equipe de TI e autonomia compartilhada;",
+    "E": "modelo utilizando a equipe de TI e autonomia completa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao estabelecer um Plano de Continuidade de Negócios (PCN), a organização deve implementar um programa de exercícios para validar as ações definidas para a recuperação, assim como a solução de continuidade adotada.\n\nOs testes do PCN devem:",
+   "alternativas": {
+    "A": "ser baseados em cenários apropriados, ser bem planejados e possuir escopo e objetivos claramente definidos;",
+    "B": "englobar todas as atividades da organização não priorizadas para recuperação;",
+    "C": "ser desconsiderados no contexto de promover a melhoria contínua;",
+    "D": "limitar o impacto de disrupção nos produtos e serviços da organização;",
+    "E": "atender aos requisitos para continuar e recuperar as atividades priorizadas dentro do prazo e capacidade aceitável."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa X, prestadora de serviços de consultoria em sistemas de pessoal, foi contratada pelo Tribunal de Justiça do Mato Grosso do Sul (TJMS) para avaliar o conhecimento das equipes do tribunal e sua distribuição de pessoal. O objetivo é garantir que a organização tenha as pessoas certas com as habilidades e conhecimentos apropriados nas funções corretas para apoiar seus objetivos de negócios.\n\nPara essa avaliação, a empresa X está aplicando a prática geral de gerenciamento de:",
+   "alternativas": {
+    "A": "conhecimento;",
+    "B": "força de trabalho e talento;",
+    "C": "projeto;",
+    "D": "relacionamento;",
+    "E": "arquitetura."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma fábrica de software está abrindo uma filial. A fim de identificar antecipadamente possíveis vulnerabilidades na arquitetura de suas aplicações, e seguindo orientações da matriz, ela está implementando o modelo de ameaças STRIDE. Para verificar a correta implementação, a matriz encaminhou um projeto para execução na filial. Esta identificou que a aplicação encaminhada fazia alterações em dados persistentes no banco de dados.\n\nNa abordagem STRIDE, a filial está trabalhando na categoria:",
+   "alternativas": {
+    "A": "falsificação;",
+    "B": "elevação de privilégios;",
+    "C": "adulteração;",
+    "D": "divulgação de informações confidenciais;",
+    "E": "repúdio."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça do Mato Grosso de Sul (TJMS) identificou a necessidade de compreender os ataques cibernéticos sofridos. Com o objetivo de observar o comportamento de invasores, decidiu implementar um honeypot, de forma a permitir análises detalhadas das motivações, das ferramentas utilizadas e das vulnerabilidades exploradas pelos atacantes.\n\nA opção por implementar um honeypot de alta interatividade se deve ao fato de este possuir:",
+   "alternativas": {
+    "A": "baixo risco de comprometimento e não exigir mecanismos de contenção;",
+    "B": "um processo de instalação complexo, porém, com um processo de manutenção facilitado;",
+    "C": "aplicações e serviços oferecidos emulados, apesar de poder ser comprometido pelo atacante;",
+    "D": "uma difícil instalação e manutenção trabalhosa, além de poder ser comprometido pelo atacante;",
+    "E": "um bloqueio do atacante ao sistema operacional real (em teoria) e baixo risco de comprometimento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Davi está executando o planejamento estratégico da empresa X. O método utilizado por ele é a análise SWOT (Strengths, Weaknesses, Opportunities e Threats), uma técnica usada para identificar forças, oportunidades, fraquezas e ameaças para a empresa.\n\nDavi encontra-se na fase de identificação dos desafios que a empresa X poderá enfrentar. Após algumas perguntas sobre o que a concorrência está fazendo, ele obteve a seguinte resposta:",
+   "alternativas": {
+    "A": "nosso principal concorrente está lançando um produto com características semelhantes;",
+    "B": "nenhum concorrente vende nosso produto fora do país, de modo que este pode ser expandido;",
+    "C": "nosso tráfego orgânico é menor do que o de nossos concorrentes;",
+    "D": "temos um excelente suporte ao cliente, bem melhor que o da concorrência;",
+    "E": "nossos processos são ineficientes e nossos concorrentes têm processos melhores."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana foi contratada para fazer o marketing digital da empresa Z. Para que sua campanha alcance o maior número de pessoas, os e-mails a serem disparados para os prováveis clientes não devem ser reconhecidos como spam.\n\nPara isso, Ana deverá:",
+   "alternativas": {
+    "A": "usar listas de divulgação de terceiros, ou comprá-las de fornecedores de mala direta;",
+    "B": "ignorar as opções do cliente no preenchimento de formulários de cadastramento em listas de divulgação, por escrito ou on-line;",
+    "C": "iniciar o primeiro contato com o cliente por e-mail;",
+    "D": "reutilizar listas de divulgação, ou seja, enviar informações de determinado serviço aos clientes cadastrados na lista de divulgação de outro serviço;",
+    "E": "respeitar as solicitações de descadastramento de suas listas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma reunião de governança da empresa K, o setor estratégico decidiu migrar alguns serviços para nuvem. A empresa buscou uma prestadora de serviço de nuvem que atenda à arquitetura de referência proposta pelo NIST (National Institute of Standards and Technology), a qual define cinco atores principais (consumidor, provedor, agente, auditor e operador). Em virtude da complexidade do serviço, houve um foco maior no agente da nuvem, que oferece tipos de suporte diferentes. A empresa K identificou que precisará de suporte na arbitragem de serviço.\n\nA arbitragem de serviço caracteriza-se pelo fato de que:",
+   "alternativas": {
+    "A": "apresenta serviço de valor agregado, tal como gerenciamento de identidade, relatórios de desempenho e segurança reforçada;",
+    "B": "os serviços fornecidos podem ser avaliados por um provedor em termos de controles de segurança, impacto de privacidade, desempenho, dentre outros;",
+    "C": "um agente tem a flexibilidade de escolher dentre serviços de várias agências;",
+    "D": "vários serviços na nuvem podem ser combinados a fim de atender às necessidades dos consumidores que não sejam especificamente atendidas por um único provedor;",
+    "E": "podem ser fornecidos conectividade e transporte de serviços de nuvem entre os consumidores da nuvem e os provedores de serviços."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Aline estava atualizando os dados de funcionários de sua empresa quando surgiu uma tela pop up no seu notebook informando que seu dispositivo estava infectado. A tela dizia que Aline deveria clicar em um botão logo abaixo para instalar um antivírus que faria a limpeza do malware.\n\nAline clicou no botão e acabou por ser infectada por um:",
+   "alternativas": {
+    "A": "remote acess trojan (RAT);",
+    "B": "scareware;",
+    "C": "stalkerware;",
+    "D": "ransomware;",
+    "E": "backdoor."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com o intuito de melhorar a segurança para usuários que trabalham remotamente e evitar a exposição de senhas privilegiadas na Internet, o Tribunal de Justiça do Mato Grosso do Sul (TJMS) está contratando uma solução de gerenciamento de acesso privilegiado (PAM).\n\nO TJMS adquiriu uma solução com a funcionalidade de cofre de senhas, que:",
+   "alternativas": {
+    "A": "oferece um fluxo de aprovação para um administrador ter acesso a uma credencial;",
+    "B": "oferece um serviço de acesso compartilhado por dois administradores simultaneamente;",
+    "C": "realiza acesso privilegiado a sistemas sem a necessidade de revelar as senhas;",
+    "D": "oferece um gerenciador de senhas para armazenar as chaves privadas, senhas e credenciais de contas privilegiadas;",
+    "E": "permite a avaliação do comportamento dos administradores e efetua a detecção de possíveis desvios de conduta."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador de segurança do Tribunal de Justiça do Mato Grosso do Sul está implementando algumas regras no sistema de prevenção de intrusão (IPS) da rede local. Ele definiu um controle de acesso que determina quais usuários e dispositivos podem acessar um determinado host. Assim, se um usuário não autorizado tentar se conectar ao host, o IPS irá interrompê-lo.\n\nO administrador de segurança está configurando um IPS baseado em:",
+   "alternativas": {
+    "A": "assinatura;",
+    "B": "anomalias;",
+    "C": "políticas;",
+    "D": "reputação;",
+    "E": "análise de protocolo estável."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Wallace é um administrador de empresas e, em virtude do seu trabalho, viaja com frequência. Nesse processo, ele acessa redes sem fio tanto públicas quanto privadas. Ao chegar a um local de embarque, como aeroporto ou rodoviária, Wallace já começa a buscar por uma rede wifi disponível; caso haja uma rede aberta, ele efetua a conexão, acreditando que a rede pertence ao local de embarque.\n\nCom essa atitude, Wallace deixa de atender a uma boa prática de segurança em redes sem fio, na medida em que:",
+   "alternativas": {
+    "A": "não utiliza VPN para a conexão;",
+    "B": "ignora a verificação da legitimidade da conexão;",
+    "C": "não evita o uso de sites específicos;",
+    "D": "usa a rede wifi pública, e não a rede do celular;",
+    "E": "acessa a rede sem fio sem um antimalware instalado no seu dispositivo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante uma varredura na rede interna, a equipe de segurança do Tribunal de Justiça de Mato Grosso do Sul detectou a ocorrência de alguns incidentes de segurança. Como forma de mitigar a ocorrência de incidentes, um membro da equipe foi orientado, pelo Chefe de Departamento de Segurança, a fazer uma notificação dos incidentes ocorridos ao CERT.BR (Centros de estudos, resposta e tratamento de incidentes de segurança no Brasil).\n\nPorém, em virtude da falta de respostas às notificações anteriores, a equipe de desenvolvimento utilizou como método(s) alternativo(s):",
+   "alternativas": {
+    "A": "o email;",
+    "B": "o formulário web;",
+    "C": "o telefone;",
+    "D": "o VoIP INOC-DBA;",
+    "E": "o chat e redes sociais."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante uma auditoria na rede de computadores da empresa XXX Ltda, foi identificado que um hacker insider não autorizado realizou alteração no programa de pagamento de funcionários da empresa para que ele rodasse de modo diferente do habitual.\n\nA alternativa que indica corretamente o nome desse tipo de ataque e sua caracterização é:",
+   "alternativas": {
+    "A": "ataque de interceptação – ocorre quando um ativo é destruído ou torna-se indisponível (ou inutilizável), caracterizando um ataque contra a disponibilidade;",
+    "B": "ataque de interrupção – ocorre quando um ativo é acessado por uma parte não autorizada (pessoa, programa ou computador), caracterizando um ataque contra a confidencialidade;",
+    "C": "ataque de modificação – ocorre quando um ativo é acessado por uma parte não autorizada (pessoa, programa ou computador) e ainda alterado, caracterizando um ataque contra a integridade;",
+    "D": "ataque de fabricação – ocorre quando uma parte não autorizada (pessoa, programa ou computador) insere objetos falsificados em um ativo, caracterizando um ataque contra a disponibilidade;",
+    "E": "ataque de negação – ocorre quando um ativo é acessado por uma parte não autorizada (pessoa, programa ou computador) negando ao sistema a capacidade de ser executado do modo habitual."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O setor de pagamento da empresa XIMLINTO Ltda foi criptografado após a ação de um grupo hacker denominado Fancy Bear. Para remover a criptografia, o grupo está solicitando um pagamento em bitcoins para uma conta em um país do leste europeu. Durante a auditoria no sistema, foi identificado que um dos maiores diretores da empresa, fanático por motos e carros, acessou um link malicioso com uma oferta imperdível de compra de insumos para moto e carro com 50% de desconto de dentro de um dos computadores da empresa.\n\nNessa situação, os tipos de ataque utilizados pelo grupo Fancy Bear foram:",
+   "alternativas": {
+    "A": "adware e backdoor;",
+    "B": "ransomware e phishing;",
+    "C": "força bruta e trojan;",
+    "D": "malware e engenharia social;",
+    "E": "ransomware e spear phising."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um projeto de grande importância para o TJMS, durante o processo de planejar as respostas aos riscos, foi identificada uma ameaça, risco negativo, de alta prioridade.\n\nO gerente do projeto decidiu por tratar a ameaça estabelecendo uma reserva de contingência, incluindo valores para tempo, dinheiro ou recursos para cuidar do risco, caso ocorra.\n\nA estratégia empregada pelo gerente para lidar com a ameaça é do tipo:",
+   "alternativas": {
+    "A": "prevenir;",
+    "B": "escalar;",
+    "C": "mitigar;",
+    "D": "transferir;",
+    "E": "aceitar."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Maria é gerente do projeto XYZ, que possui grande complexidade e não possui similaridades com outros projetos já executados em seu órgão. Durante o processo de determinar o orçamento do projeto , ela utilizou a técnica de estimativa bottom-up, estimando os valores de cada pacote de trabalho.\n\nDiante desse cenário, para produzir a linha de base dos custos e o orçamento do projeto, Maria deve:",
+   "alternativas": {
+    "A": "somar todos os valores de cada pacote de trabalho, pois o resultado encontrado representará a linha de base dos custos e o orçamento do projeto, que são sinônimos;",
+    "B": "estimar a reserva de contingência das atividades e somar com os valores de cada pacote de trabalho, pois o resultado encontrado representará a linha de base dos custos e o orçamento do projeto, que são sinônimos;",
+    "C": "somar todos os valores de cada pacote de trabalho, para determinar a linha de base dos custos, e estimar a reserva de contingência das atividades, que, adicionada à linha de base dos custos, determina o orçamento do projeto;",
+    "D": "estimar a reserva de contingência das atividades e somar com os valores de cada pacote de trabalho, pois o resultado encontrado representará a linha de base dos custos, e estimar a reserva de contingência, que, adicionada à linha de base dos custos, determina o orçamento do projeto;",
+    "E": "estimar as reservas de contingência das atividades e de contingência e somar com os valores de cada pacote de trabalho, pois o resultado encontrado representará a linha de base dos custos, e estimar a reserva gerencial, que, adicionada à linha de base, determina o orçamento do projeto."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro trabalha em uma empresa onde o desenvolvimento dos processos é acompanhado de forma gráfica, por meio de cartões coloridos, que indicam o nível de urgência ou completude de cada tarefa.\n\nA empresa de Pedro utiliza a metodologia:",
+   "alternativas": {
+    "A": "Extreme Programming;",
+    "B": "Rational Unified Process;",
+    "C": "Scrum;",
+    "D": "Cascade Development;",
+    "E": "Kanban."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "BANESTES 2021",
+  "ano": 2021,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Banco do Estado do Espírito Santo",
+   "sigla": "BANESTES",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "ES",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "BANESTES 2021 – Analista em Tecnologia da Informação - Segurança da Informação",
+  "cargo": "Analista em Tecnologia da Informação - Segurança da Informação",
+  "ano": 2021,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Num ambiente Oracle, considere o acionamento de um utilitário por meio do prompt de comando, como exibido a seguir.\n\n% rman\n\nRMAN> CONNECT TARGET SYS@prod\n\nÉ correto afirmar que o comando disparado refere-se ao(s):",
+   "alternativas": {
+    "A": "acesso aos manuais de utilização do Oracle;",
+    "B": "monitoramento da performance em tempo real;",
+    "C": "critérios para criação de índices para bancos de dados;",
+    "D": "mecanismos para criação de backups e recuperação de bancos de dados;",
+    "E": "procedimentos e facilidades para uso/acesso remoto."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Nos ambientes de bancos de dados corporativos de alta disponibilidade, o termo failover refere-se:",
+   "alternativas": {
+    "A": "à migração planejada de dados e sistemas de uma plataforma para outra;",
+    "B": "ao balanceamento de carga oriunda das requisições de acesso aos bancos de dados;",
+    "C": "ao uso de um sistema redundante que é acionado automaticamente em caso de falhas;",
+    "D": "aos mecanismos de proteção contra ataques de fontes externas;",
+    "E": "aos procedimentos de recuperação de dados devido a erros decorrentes de operações incorretas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com referência à sintaxe do formato XML, um elemento (XML element) pode conter:",
+   "alternativas": {
+    "A": "atributos, texto e formato;",
+    "B": "atributos, texto e outros elementos XML;",
+    "C": "atributos, texto, outros elementos XML e arrays;",
+    "D": "texto, formato e outros elementos XML;",
+    "E": "texto, outros elementos XML e arrays."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o código Python a seguir.\ndef F(a, b, c):\nfor k in range(a,b):\nprint k ** c\nDado que uma execução da função F exibiu os números\n\n16, 9, 4, 1, 0, 1,\n\né correto afirmar que os valores dos parâmetros a, b, c empregados foram, respectivamente:",
+   "alternativas": {
+    "A": "-4, 1, 2;",
+    "B": "-4, 2, 2;",
+    "C": "-4, 0, 4;",
+    "D": "4, -1, 1;",
+    "E": "4, 2, 2."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Antônio recebeu uma mensagem SMS supostamente enviada pela segurança corporativa, orientando-o a clicar em um link para atualizar um cadastro. Ao fazê-lo, Antônio cai em um site falso, mas bastante parecido com o da sua empresa, e fornece dados sigilosos como nome de usuário e senha.\n\nEsse tipo de técnica de engenharia social que se aproveita da confiança depositada por um usuário para roubar dados é denominado:",
+   "alternativas": {
+    "A": "trojan;",
+    "B": "phishing;",
+    "C": "spoofing;",
+    "D": "backdoor;",
+    "E": "ransomware."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma técnica de criptografia largamente empregada para garantir segurança em transações digitais, que utiliza uma chave pública para ciframento de dados e uma outra chave privada para deciframento desses dados previamente cifrados, é:",
+   "alternativas": {
+    "A": "DES;",
+    "B": "AES;",
+    "C": "RSA;",
+    "D": "SHA;",
+    "E": "MD5."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "SQL Injection é uma técnica de ataque na qual o invasor se aproveita de falhas em aplicativos web que interagem com bases de dados para inserir uma instrução SQL personalizada e indevida.\n\nPara evitar essa ameaça de segurança, é necessário:",
+   "alternativas": {
+    "A": "utilizar expressões regulares para cifrar as variáveis enviadas para o sistema;",
+    "B": "concatenar diretamente o input do usuário com a consulta SQL;",
+    "C": "encapsular as entradas de dados dentro de aspas simples ao montar dinamicamente consultas SQL;",
+    "D": "retornar no corpo das respostas HTTP as mensagens de erro em bancos de dados;",
+    "E": "validar todas as entradas de dados, como formulários ou URL da aplicação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ferramenta iptables é comumente utilizada para limitar o tráfego de dados como forma de proteção contra a entrada de intrusos e a saída de dados secretos.\n\nA expressão que inclui uma regra na iptables, definindo o descarte dos pacotes de dados HTTP que chegam na porta 80 em qualquer interface de rede de um dado servidor, é:",
+   "alternativas": {
+    "A": "iptables -A OUTPUT -p all --dport 80 -j REJECT",
+    "B": "iptables -A INPUT -p tcp --dport 80 -j DROP",
+    "C": "iptables -A OUTPUT -o eth1 --dport 80 -j DROP",
+    "D": "iptables -A INPUT -i eth1 --dport 80 -j RETURN",
+    "E": "iptables -A OUTPUT -p tcp --dport 80 -j REJECT"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para acessar a intranet corporativa, um colaborador informa seu CPF, senha pessoal e um código enviado para o seu celular cadastrado.\n\nO mecanismo de reforço implementado nessa intranet para confirmar a identidade do usuário contra acessos indevidos é a autenticação:",
+   "alternativas": {
+    "A": "biométrica;",
+    "B": "Kerberos;",
+    "C": "Oauth2;",
+    "D": "2FA;",
+    "E": "Openid."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre funções de um Proxy Reverso, analise os itens a seguir.\n\nI. Manter cache de conteúdo estático das requisições originadas na Internet com destino à rede local.\n\nII. Distribuir a carga de requisições para uma lista rotativa de servidores.\n\nIII. Autenticar clientes web como uma precondição para encaminhar o tráfego para servidores backend.\n\nEstá correto o que se afirma em:",
+   "alternativas": {
+    "A": "somente I;",
+    "B": "somente II;",
+    "C": "somente III;",
+    "D": "somente I e II;",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A implementação correta de redes VPN pode permitir a comunicação segura através de redes públicas inseguras.\n\nSobre redes VPN, é correto afirmar que:",
+   "alternativas": {
+    "A": "quando usadas por meio de dispositivo móvel, impedem que a operadora de telefonia determine a sua localização;",
+    "B": "protegem as informações em trânsito pela internet e em repouso armazenadas no computador do usuário que a utiliza;",
+    "C": "uma VPN pode ser usada para interconectar duas redes IPv6 a uma rede IPv4;",
+    "D": "VPNs site-to-site são conexões diretas estabelecidas por redes físicas próprias por meio de cabos de fibra ótica;",
+    "E": "são similares a antivírus, pois examinam, detectam e protegem computadores contra softwares maliciosos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O conceito de hardening caracteriza-se principalmente por medidas e ações que visam:",
+   "alternativas": {
+    "A": "permitir a recuperação de sistemas computacionais na sequência de um desastre natural;",
+    "B": "criar ambientes similares ao de servidores físicos, de modo que sistemas computacionais operem independentes do hardware;",
+    "C": "mapear ameaças, mitigar riscos e tornar sistemas computacionais preparados para enfrentar tentativas de ataque;",
+    "D": "distribuir a carga de trabalho uniformemente entre dois ou mais computadores para aumentar a confiabilidade através da redundância;",
+    "E": "construir sistemas computacionais sem preocupação com a infraestrutura em que esses sistemas estão rodando."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um plano consistente de continuidade de negócios deve possuir índices RTO e RPO bem dimensionados.\n\nUm plano que estabelece uma meta RTO de 24 horas e um RPO de 5 horas significaria que:",
+   "alternativas": {
+    "A": "é aceitável um sistema ficar indisponível por até 24 horas depois de um desastre, seja natural ou ocasionado por erro humano;",
+    "B": "as operações devem retornar à normalidade em até 5 horas após a identificação de um desastre, sem perder nenhuma transação de negócio;",
+    "C": "uma perda de até as últimas 24 horas de transações de negócios seria tolerável;",
+    "D": "é esperado perder mais de 5 horas de transações de negócios diante de um desastre natural;",
+    "E": "as operações devem retornar à normalidade em até 5 horas quando as falhas são provocadas por erro humano, e em até 24 horas quando decorrentes de desastres naturais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Lei Geral de Proteção de Dados Pessoais (LGPD) em vigor no Brasil tem por fundamento o respeito à privacidade e a autodeterminação informativa.\n\nSegundo a legislação brasileira, a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais é denominada:",
+   "alternativas": {
+    "A": "controlador;",
+    "B": "operador;",
+    "C": "titular;",
+    "D": "encarregado;",
+    "E": "programador."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um pequeno dispositivo que contém um código de proteção precisa necessariamente ficar conectado à porta USB do computador para que determinado software possa ser utilizado.\n\nEsse dispositivo utilizado para prevenir o uso não autorizado de determinado software é conhecido como:",
+   "alternativas": {
+    "A": "Vault;",
+    "B": "Keycloak;",
+    "C": "KeePass;",
+    "D": "Keylogger;",
+    "E": "Hardlock."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Monitorar e auditar o tráfego de informação corporativa é uma prática comumente utilizada por organizações para detectar atividades não autorizadas de processamento da informação.\n\nA técnica utilizada nas atividades de gerência para capturar e interpretar as informações sobre aquilo que trafega em cada segmento de rede é:",
+   "alternativas": {
+    "A": "NTP;",
+    "B": "SMI;",
+    "C": "Kibana;",
+    "D": "Sniffing;",
+    "E": "Vishing."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  }
+ ]
+}

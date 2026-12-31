@@ -1,0 +1,562 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TJ-MS 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Justiça de Mato Grosso do Sul",
+   "sigla": "TJ-MS",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "MS",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TJ-MS 2024 – Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Infraestrutura de Redes",
+  "cargo": "Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Infraestrutura de Redes",
+  "ano": 2024,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O administrador da rede do TJMS pretende ocultar a seção “Firewall & proteção de rede” de forma que ela não seja exibida na página inicial da “Segurança do Windows” dos computadores com Windows 11.\n\nPara isso, o administrador deve alterar a configuração no:",
+   "alternativas": {
+    "A": "Defender Firewall;",
+    "B": "GPMC;",
+    "C": "MSConfig;",
+    "D": "Prompt;",
+    "E": "RegEdit."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No Ubuntu 20.04 LTS, a ferramenta padrão para a configuração do firewall é o “ufw”. Para que sejam listadas as aplicações que instalaram um perfil ufw, é executado o comando:",
+   "alternativas": {
+    "A": "sudo ufw app info;",
+    "B": "sudo ufw app list;",
+    "C": "sudo ufw app profiles;",
+    "D": "sudo ufw info profiles;",
+    "E": "sudo ufw list profiles."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No Red Hat Enterprise Linux 9.0, o modo como o SELinux atua como se estivesse aplicando as políticas de segurança sem, no entanto, negar nenhuma operação é o modo:",
+   "alternativas": {
+    "A": "autorizativo;",
+    "B": "coercitivo;",
+    "C": "desativado;",
+    "D": "passivo;",
+    "E": "permissivo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao acessar um computador usando o Windows Admin Center, um usuário final tem acesso à maioria dos recursos, mas não tem acesso à Área de Trabalho Remota.\n\nSabendo que está implementado o controle de acesso baseado em função, a função desse usuário é:",
+   "alternativas": {
+    "A": "administrador;",
+    "B": "administrador do Hyper-V;",
+    "C": "escritor;",
+    "D": "leitor;",
+    "E": "semiadministrador."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Sistema de Nomes de Domínio (DNS) desempenha um papel fundamental na infraestrutura da Internet, funcionando como um diretório distribuído que traduz nomes de domínio legíveis por humanos em endereços IP numéricos utilizados pelas máquinas para se comunicarem entre si.\n\nSobre esse sistema, é correto afirmar que:",
+   "alternativas": {
+    "A": "pode ser usado para realizar distribuição de carga entre servidores, tais como os servidores Web replicados;",
+    "B": "não trabalha com registros em cache por uma questão de segurança;",
+    "C": "é descentralizado e não distribuído;",
+    "D": "é usado exclusivamente em redes públicas;",
+    "E": "atua principalmente na camada de transporte."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista João está em processo de análise de alternativas para integrar a rede de algumas localidades remotas do Tribunal de Justiça.\n\nDurante sua análise da tecnologia e arquitetura de SD-WAN, João descobriu que ela:",
+   "alternativas": {
+    "A": "assim como o MPLS, requer que o acesso das localidades que precisam se integrar pertençam à mesma operadora;",
+    "B": "usa uma função de controle descentralizado para direcionar o tráfego de forma inteligente por meio da WAN;",
+    "C": "pode reduzir os custos de conectividade ao permitir o uso de conexões de internet de menor custo, como banda larga, em vez de depender exclusivamente de links dedicados;",
+    "D": "tem como principal função o isolamento de tráfego, garantindo que o tráfego de aplicativos críticos seja priorizado e protegido contra interferências de outros tipos de tráfego;",
+    "E": "utiliza protocolos complexos, razão pela qual as alterações da topologia da rede convergem mais lentamente."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A administradora de rede Claudia recebeu um bloco de endereços IP no formato CIDR para uma nova sub-rede. O bloco de endereços CIDR atribuído é 192.168.10.0/24. Claudia precisa dividir esse bloco de endereços em quatro sub-redes menores para atender às necessidades específicas da organização. Considerando que se precise ocupar todo o bloco de endereços e que a quantidade de endereços IP deve ser igual, os novos prefixos CIDR de cada sub-rede resultante após a subdivisão serão:",
+   "alternativas": {
+    "A": "192.168.10.0/26, 192.168.10.64/26, 192.168.10.128/26 e 192.168.10.192/26;",
+    "B": "192.168.10.0/27, 192.168.10.32/27, 192.168.10.64/27 e 192.168.10.96/27;",
+    "C": "192.168.10.0/28, 192.168.10.16/28, 192.168.10.32/28 e 192.168.10.48/28;",
+    "D": "192.168.10.0/29, 192.168.10.8/29, 192.168.10.16/29 e 192.168.10.24/29;",
+    "E": "192.168.10.0/30, 192.168.10.4/30, 192.168.10.8/30 e 192.168.10.12/30."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista de infraestrutura César é responsável pela implementação de acesso remoto à rede corporativa do Tribunal de Justiça. César está analisando o protocolo de rede IPSec, comumente utilizado nessas conexões.\n\nSobre as características do IPSec, é correto afirmar que:",
+   "alternativas": {
+    "A": "por ser um protocolo da camada Internet, é não orientado a conexões;",
+    "B": "seus serviços incluem a codificação do cabeçalho, mas não o sigilo da carga útil;",
+    "C": "seus serviços incluem a autenticidade dos dados, mas não a integridade dos dados;",
+    "D": "seus serviços incluem o acordo criptográfico e a autenticação de origem;",
+    "E": "no modo túnel, o pacote IP, com exceção do cabeçalho, é encapsulado no corpo de um novo pacote."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Internet dsa Coisas (Internet of Things – IoT) está revolucionando a forma como interagimos com o mundo, possibilitando maior automação, eficiência e conveniência em diversos aspectos da vida cotidiana.\n\nDentre as características fundamentais da IoT, incluem-se:",
+   "alternativas": {
+    "A": "segurança, conectividade e heterogeneidade;",
+    "B": "privacidade, uniformidade de arquitetura e escalabilidade;",
+    "C": "adaptabilidade, autoconfiguração e homogeneidade dos dispositivos;",
+    "D": "imobilidade, identidade e interoperabilidade;",
+    "E": "escalabilidade, impessoalidade e disponibilidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Suponha que o Tribunal de Justiça esteja analisando implementar o protocolo de roteamento OSPF (Open Shortest Path First) em sua rede corporativa.\n\nSobre o OSPF, é correto afirmar que se trata de um protocolo de roteamento:",
+   "alternativas": {
+    "A": "de vetor de distância que utiliza o algoritmo Dijkstra para calcular as rotas mais curtas em uma rede;",
+    "B": "que não pode ser implementado em uma rede corporativa, sendo incapaz de lidar com ambientes complexos de rede;",
+    "C": "que utiliza o algoritmo Bellman-Ford para determinar as rotas mais curtas e troca informações de roteamento de forma dinâmica e frequente;",
+    "D": "que calcula rotas com base na contagem de saltos e atualizações periódicas;",
+    "E": "baseado em estado de enlace que utiliza informações detalhadas sobre a topologia da rede para calcular rotas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o padrão IEEE 802.11, que define especificações para redes locais sem fio (WLAN).\n\nO método de acesso ao meio empregado nesse padrão é o:",
+   "alternativas": {
+    "A": "CSMA/CD;",
+    "B": "FDMA;",
+    "C": "TDMA;",
+    "D": "CSMA/CA;",
+    "E": "CDMA."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Lívia, arquiteta de soluções de cloud do Tribunal de Justiça de Mato Grosso de Sul, está estudando a possibilidade de o atual sistema on-premisse ser migrado para uma computação em nuvem. Nesse processo, Lívia está fazendo a verificação das características essenciais de modo a manter conformidade com o serviço de computação em nuvem. Ela identificou que uma premissa para a migração é que a empresa precisa ter o controle exato do hardware disponibilizado em um menor valor de abstração.\n\nPortanto, Lívia não conseguirá ter seu serviço de computação em nuvem por não atender à característica do(a):",
+   "alternativas": {
+    "A": "agrupamento de recursos;",
+    "B": "amplo acesso à rede;",
+    "C": "elasticidade rápida;",
+    "D": "serviço mensurável;",
+    "E": "autosserviço sob demanda."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ester estava verificando sua caixa de entrada quando notou um e-mail com o nome de seu chefe, porém com um domínio diferente. Acreditando se tratar de um e-mail pessoal, ela o abriu e baixou um arquivo em anexo. Tal fato possibilitou a um atacante remoto acessar um dispositivo infectado de forma direta e interativa. O computador de Ester começou a apresentar lentidão, o que a levou a fazer varredura com um antivírus.\n\nO antivírus utilizado identificou o malware como sendo um:",
+   "alternativas": {
+    "A": "remote acess trojan (RAT);",
+    "B": "worm;",
+    "C": "adware;",
+    "D": "spyware;",
+    "E": "backdoor."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça do Mato Grosso do Sul (TJMS) está adquirindo uma solução de hiperconvergência com o objetivo de adequar seu Centro de Dados (CD) a sua nova política de hospedagem de máquinas, em que todas as máquinas serão virtuais. Foi escolhido um hipervisor que é executado em modalidade de kernel, tirando partido da proteção de hardware, e cuja CPU hospedeira permite o uso de múltiplas modalidades para dar aos sistemas operacionais convidados seu próprio controle e desempenho aperfeiçoado.\n\nÉ correto concluir que o TJMS escolheu o(a):",
+   "alternativas": {
+    "A": "hipervisor tipo 0;",
+    "B": "hipervisor tipo 1;",
+    "C": "hipervisor tipo 2;",
+    "D": "paravirtualização;",
+    "E": "emulação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana foi contratada pela empresa K para identificar pontos de vulnerabilidades na rede local. Ela identificou uma brecha de segurança que visava a comprometer os dados transmitidos a um dispositivo conectado a um switch de rede com o objetivo de estourar a tabela de endereços MAC para os dispositivos e seus segmentos de rede correspondentes.\n\nO possível ataque que usaria a brecha de segurança identificada por Ana é o:",
+   "alternativas": {
+    "A": "phishing;",
+    "B": "spoofing;",
+    "C": "DoS;",
+    "D": "DDoS;",
+    "E": "flood."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça do Mato Grosso do Sul (TJMS) está enviando uma mensagem criptografada para o Conselho Nacional de Justiça (CNJ). Como a mensagem possui um cabeçalho padronizado, o TJMS irá usar, como forma de dificultar qualquer identificação, duas cifras diferentes: uma para o corpo da mensagem (transposição) e outra para o cabeçalho (substituição). Para cifrar o cabeçalho que contém apenas o nome tribunaldejusticadomatogrossodosul, o Tribunal usará a cifra de césar, que é uma cifra de substituição, com chave = 3.\n\nApós a cifração, será anexado na mensagem:",
+   "alternativas": {
+    "A": "wulexqdoghmxvwlfdghpdwrjurvvrqruwh;",
+    "B": "wulexqdoghhvsruwhghpdwrjurvvrqruwh;",
+    "C": "wulexqdoghhvsruwhghpdwrjurvvrgrvxo;",
+    "D": "wulexqdoghdfdghpldhpdwrjurvvrgrvxo;",
+    "E": "wulexqdoghmxvwlfdgrpdwrjurvvrgrvxo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Justiça do Mato Grosso do Sul (TJMS) está trabalhando para obter um novo certificado digital emitido pela ICP-Brasil, em virtude da expiração do certificado antigo. Por essa razão, entrou em contato com a autoridade de registro para encaminhar os documentos necessários.\n\nO Tribunal foi informado, no entanto, de que havia problema em alguma funcionalidade da Autoridade Certificadora (AC), pois:",
+   "alternativas": {
+    "A": "durante a verificação da chave privada do titular do certificado, identificou-se que ela não correspondia à chave pública que fazia parte do certificado;",
+    "B": "houve um problema na validação e no encaminhamento da solicitação para a emissão de certificados digitais;",
+    "C": "havia atividades discrepantes nas políticas do certificado da Autoridade Certificadora vinculada;",
+    "D": "houve um problema com relação ao fornecimento do carimbo de tempo do Certificado Digital;",
+    "E": "ainda não havia sido publicada a lista de certificados revogados corretamente, não estando em conformidade com as normas técnicas do Comitê Gestor da ICP-Brasil."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para compartilhar sua chave simétrica com Sônia para a troca de mensagens criptografadas, João usará um algoritmo de chave pública RSA. Este garante uma boa confiança na troca de mensagens curtas, porém pode sofrer ataques que tenham como objetivo decifrar sua chave. Uma das formas de defesa encontradas por João é modificar o texto claro usando um procedimento conhecido como optimal asymmetric encryption padding (OAEP).\n\nEssa técnica de ataques ao RSA é do tipo:",
+   "alternativas": {
+    "A": "força bruta;",
+    "B": "ataques matemáticos;",
+    "C": "texto cifrado escolhido;",
+    "D": "ataques de temporização;",
+    "E": "baseados em falha de hardware."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na multinacional em que Mateus trabalha, foi definido que ele criaria uma \"Wikipédia\" interna, isto é, acessível somente aos colaboradores internos. Ele deverá manter o mesmo modelo de segurança de uma página web comum que use o protocolo TLS/SSL para a navegação segura entre o servidor e os navegadores.\n\nPara garantir a segurança, Mateus deverá usar a cifra de fluxo simétrica:",
+   "alternativas": {
+    "A": "AES;",
+    "B": "RC4;",
+    "C": "Twofish;",
+    "D": "Blowfish;",
+    "E": "IDEA."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa K está montando uma network attached storages (NAS) como sistema de armazenamento voltado para conexões em redes locais. O NAS não precisa de um computador hospedeiro para funcionar, possui sistema operacional próprio e funciona como uma unidade de armazenamento em rede autônoma.\n\nApós a montagem dessa NAS, a empresa K poderá usar:",
+   "alternativas": {
+    "A": "a rede de armazenamento para aplicações corporativas;",
+    "B": "espaço de armazenamento para todos os pontos autorizados da rede após conectados os computadores da empresa a uma rede local;",
+    "C": "unificação dos recursos de armazenamento numa infraestrutura de dados através de uma rede exclusiva;",
+    "D": "capacidade de armazenamento para alguma aplicação de um sistema computacional, dependendo de um servidor para acesso;",
+    "E": "as informações armazenadas disponíveis para acesso direto de seu computador host, facilitando o gerenciamento."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um rootkit tem a capacidade de efetuar diversas modificações em um sistema com o intuito de dissimular sua presença, tornando, assim, mais árdua a tarefa do usuário de detectar sua existência e discernir as alterações realizadas.\n\nA classificação de um rootkit pode ser determinada com base nas seguintes características:",
+   "alternativas": {
+    "A": "persistente e resiliente;",
+    "B": "modo local e persistente;",
+    "C": "modo local e modo de kernel;",
+    "D": "baseado em máquina virtual e resiliente;",
+    "E": "modo de kernel e baseado em máquina virtual."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao elaborar um plano de continuidade do negócio, um analista deve observar algumas exigências.\n\nEm relação às exigências pertinentes, é correto afirmar que:",
+   "alternativas": {
+    "A": "cada usuário de informação da organização precisa ter conhecimento de todo o plano de continuidade do negócio;",
+    "B": "a análise de impacto nos negócios deve identificar as atividades que não suportam o fornecimento de produtos e serviços;",
+    "C": "o plano deve conter os papéis e as responsabilidades de cada usuário, os recursos necessários para a sua execução e as empresas que possuem os melhores preços;",
+    "D": "a análise de impacto nos negócios exige uma forte participação das áreas de negócio da organização, pois seus executivos são quem tem a responsabilidade de indicar o tempo máximo de indisponibilidade de cada uma;",
+    "E": "a organização deve definir, implementar e manter um processo formal ou informal para a análise de impacto nos negócios que especifique os critérios para que essas informações sejam confidenciais e mantenham-se atualizadas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um especialista está estabelecendo o mecanismo de autenticação para os novos analistas recém-contratados por sua organização, sendo a senha o método de autenticação mais utilizado.\n\nA senha requer controles adicionais, dentre os quais:",
+   "alternativas": {
+    "A": "somente as tentativas de acesso devem ser registradas permitindo a rastreabilidade dessas ações e geração de evidências;",
+    "B": "o arquivo de senhas deve ser criptografado com possibilidade de reversão ao valor original quando necessário;",
+    "C": "um número máximo de tentativas incorretas de senha deve ser estipulado, após o qual a entrada do usuário deve ser excluída;",
+    "D": "o usuário pode mudar ou não a senha no primeiro acesso toda vez que um responsável pelo controle de acesso lhe atribuir uma senha;",
+    "E": "a atribuição de senha para o usuário no ambiente computacional somente deve ser feita pelo sistema de controle de acesso e deve registrar a data e hora/minuto/segundo, dentre outras informações."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um determinado invasor utilizou a opção de fragmentação do IP para criar fragmentos extremamente pequenos e forçar que a informação do cabeçalho TCP fique em um fragmento de pacote separado.\n\nUma contramedida efetiva para tal cenário é impor uma regra que:",
+   "alternativas": {
+    "A": "descarte todos os pacotes que usem a opção de roteamento baseado na origem;",
+    "B": "descarte pacotes cujo endereço de origem seja interno se esses pacotes chegarem a uma interface externa;",
+    "C": "estabeleça que o primeiro fragmento de um pacote deve conter uma quantidade mínima predefinida do cabeçalho de transporte;",
+    "D": "estabeleça que o último fragmento de um pacote deve conter uma quantidade mínima predefinida do cabeçalho de transporte;",
+    "E": "estabeleça que o primeiro fragmento de um pacote deve conter uma quantidade máxima predefinida do cabeçalho de transporte."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um especialista em segurança identificou um ataque que emprega códigos inseridos em um site comprometido para explorar vulnerabilidades em navegadores, visando a atacar um sistema cliente quando o site é visitado.\n\nÉ correto afirmar que foi(ram) empregado(s):",
+   "alternativas": {
+    "A": "flooders;",
+    "B": "keyloggers;",
+    "C": "downloaders;",
+    "D": "vírus de macro;",
+    "E": "drive-by-download."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Algumas das razões que justificam que uma organização autorize o desenvolvimento e implantação de políticas e normas de segurança da informação são:",
+   "alternativas": {
+    "A": "avanço tecnológico, explicitação das regras e legislação;",
+    "B": "patrocínio, avanço tecnológico e treinamento das pessoas;",
+    "C": "adequação às melhores práticas, legislação e explicitação das regras;",
+    "D": "exigência do mercado, necessidade do negócio e patrocínio;",
+    "E": "exigência do cliente, adequação às melhores práticas e necessidade do negócio."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A área de segurança do TJMS utilizou uma ferramenta automatizada para procurar vulnerabilidades nos ativos de rede do Tribunal. A ferramenta gerou um relatório que foi entregue para a área de infraestrutura e redes. Esta, após analisar o teor do relatório, agradeceu a atitude proativa da área de segurança, mas decidiu não adotar nenhuma ação, no momento, por estar atuando em outras atividades prioritárias.\n\nA decisão da área de infraestrutura e redes estaria correta se as vulnerabilidades registradas:",
+   "alternativas": {
+    "A": "estivessem presentes na avaliação e testes de segurança (ATS) realizados durante o processo de avaliação de riscos e ressurgissem;",
+    "B": "representassem zero day, razão pela qual não precisariam ser tratados com prioridade;",
+    "C": "representassem uma falha de configuração crítica que a equipe repararia assim que possível;",
+    "D": "representassem falsos positivos em decorrência de uma configuração requerida por seu ambiente;",
+    "E": "representassem propriedades extrínsecas do ativo, razão pela qual não precisariam ser consideradas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de infraestrutura e redes do TJMS constatou que a quantidade de spams recebidos por meio do serviço de correio eletrônico aumentou recentemente. Para reduzir o recebimento de spam, a equipe implementou novos filtros de verificação na ferramenta antispam existente.\n\nDe acordo com o previsto no processo de tratamento de riscos, estabelecido na Norma ISO 27005, a opção de tratamento do risco escolhido pela equipe de infraestrutura e redes foi:",
+   "alternativas": {
+    "A": "modificação do risco;",
+    "B": "retenção do risco;",
+    "C": "ação de evitar o risco;",
+    "D": "compartilhamento do risco;",
+    "E": "aceitação do risco."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  }
+ ]
+}

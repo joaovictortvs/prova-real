@@ -1,0 +1,1075 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "Senado 2022",
+  "ano": 2022,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Senado Federal",
+   "sigla": "Senado",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "Senado 2022 – Analista Legislativo - Informática Legislativa - Análise de Sistemas",
+  "cargo": "Analista Legislativo - Informática Legislativa - Análise de Sistemas",
+  "ano": 2022,
+  "dataAplicacao": "2022-11-06",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Leia o texto a seguir.\n\n“Certos alpinistas possuem um sentido de tato extraordinário.\nEles quase acariciam a montanha. Seus dedos tocam as rochas, apalpam docemente as suas partes lisas. Dir-se-ia que eles têm medo de queimar as mãos. Quando tocam uma ‘tomada’, um ponto de apoio, eles esfregam um pouco o rochedo, o arranham para retirar a terra e encontrar uma parte mais dura, mais rugosa. Então, é o instante de uma última carícia para verificar que a ‘tomada’ é boa e os dedos apertam o apoio. O alpinista pode subir um pouco mais...”\n\nSobre esse segmento textual, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Trata-se de um texto argumentativo cuja tese é a de que os bons alpinistas conhecem profundamente as montanhas.",
+    "B": "Exemplifica um texto injuntivo, pois, por meio de sua leitura, motiva os leitores para experiências semelhantes.",
+    "C": "Mostra um texto narrativo cujas ações são apresentadas em ordem sucessiva, cronológica.",
+    "D": "Trata-se de um texto dissertativo expositivo cujo tema é o valor do tato para os alpinistas, comunicando conhecimentos.",
+    "E": "Classifica-se como um texto descritivo, pois sua preocupação básica é indicar detalhes das ações dos alpinistas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em todos os segmentos a seguir ocorre um processo de nominalização que permite retomar a frase precedente.\n\nAssinale a opção em que essa retomada foi feita de forma semanticamente adequada.",
+   "alternativas": {
+    "A": "O Ministro da Educação escapou por pouco de uma colisão aérea; a ocorrência lhe poderia ter sido fatal.",
+    "B": "Um tenista brasileiro subiu para o sétimo lugar na classificação mundial do tênis; essa involução deve servir de encorajamento para o brasileiro.",
+    "C": "Um automóvel explodiu num dos quarteirões muçulmanos de Beirute; a desgraça fez 30 vítimas.",
+    "D": "A fuselagem do Boeing japonês acidentado já teria apresentado fissuras; o acidente já teria sido denunciado por alguns especialistas.",
+    "E": "A França protegerá pela força suas pesquisas nucleares na Polinésia; a coação foi contestada pelo partido comunista."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Português",
+   "assunto": "Pronomes e coesão",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma das características marcantes de um texto informativo é a sua objetividade.\n\nAssinale a opção em que a segunda estruturação da frase é mais objetiva que a primeira.",
+   "alternativas": {
+    "A": "Foi decidido que essa lei seria emendada. / Nós decidimos emendar essa lei.",
+    "B": "O conserto do carro custou caro. / Consertou-se o carro, o que custou caro.",
+    "C": "O autor do livro concedeu ontem uma entrevista. / Aquele que escreveu o livro concedeu uma entrevista ontem.",
+    "D": "Nossa empresa só considerará os recursos dos candidatos detentores de um diploma universitário. / Só serão considerados os recursos dos candidatos detentores de um diploma universitário.",
+    "E": "Três encomendas foram despachadas ontem. / Nosso serviço de encomendas despachou três ontem."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em todas as opções a seguir o enunciador fornece uma explicação sobre o que enuncia.\n\nAssinale a opção que apresenta a frase em que o processo indicado para a explicação dada está identificado corretamente.",
+   "alternativas": {
+    "A": "“Um método consiste em introduzir um pequeno balão na artéria (ou artéria coronariana, como dizem os médicos).” /\na utilização de uma perífrase.",
+    "B": "“Para falar por imagens, eu diria que você tem o hábito de comer o bolo e deixar as migalhas para os outros.” /\no emprego de uma explicação, seguida de um comentário.",
+    "C": "“A maioria dos legumes, como o chuchu, tem um gosto suave.” / o uso de mais precisão por meio de uma exemplificação.",
+    "D": "“Eu te responderia: Punir, não. Penalizar objetivamente, sim.\nE não estou jogando com as palavras.” / utilização de uma definição de caráter individual.",
+    "E": "“O cugar, também conhecido sob o nome de leão da montanha ou de puma, é, em regra geral, um solitário que evita qualquer contato com o homem.” / apelo a uma explicação por meio da etimologia da palavra."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Se o contato entre o enunciador e seu interlocutor deixa de existir, a comunicação fracassa.\n\nAssinale a opção em que não ocorre qualquer processo de estabelecer-se uma tentativa de efetivar ou manter esse contato.",
+   "alternativas": {
+    "A": "Senhores deputados, sejam bem-vindos a esse encontro.",
+    "B": "Senhor Presidente, gostaria de pedir a palavra.",
+    "C": "Viva a ignorância!",
+    "D": "Você já imaginou as consequências de seu voto?",
+    "E": "Nunca escreveram um livro tão bom."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João propõe a Maria um jogo de apostas. Ele joga dois dados, pagando a ela 5 reais se saírem dois números não consecutivos.\n\nPara que o jogo seja honesto, Maria deve, caso perca a aposta, pagar a João a quantia de",
+   "alternativas": {
+    "A": "12 reais.",
+    "B": "13 reais.",
+    "C": "14 reais.",
+    "D": "15 reais.",
+    "E": "16 reais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma peça é colocada inicialmente na casa 1 de um tabuleiro composto de dez casas, numeradas de 1 a 10. A peça avança uma casa se um número par é obtido no lançamento de um dado. Caso o número obtido seja ímpar, a peça avança duas casas. O procedimento é repetido sucessivamente.\n\nA probabilidade de a peça saltar a casa 8, indo direto para a casa 9, é de",
+   "alternativas": {
+    "A": "13/128.",
+    "B": "23/128.",
+    "C": "33/128.",
+    "D": "43/128.",
+    "E": "53/128."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Associação e verdades e mentiras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Três candidatos disputam uma eleição presidencial. Segundo pesquisas eleitorais, no primeiro turno, os candidatos X, Y e Z têm 42%, 30% e 8% das preferências, respectivamente. Votarão em branco 13% dos eleitores, enquanto 7% votarão nulo. Votos brancos e nulos não são considerados votos válidos.\n\nHá pressões para que Z desista da disputa, em particular porque um candidato que recebe mais da metade dos votos válidos é eleito, sem a necessidade de um segundo turno.\n\nEm caso de desistência de Z, as pesquisas indicam que 50% de seus eleitores migrariam para a candidatura X e 40% optariam por Y, ficando o restante dividido entre votos brancos e nulos.\n\nNesse cenário de apenas dois candidatos, assinale a opção que, com base nos resultados das pesquisas, melhor aproxima o percentual de votos válidos que seriam dados a X.",
+   "alternativas": {
+    "A": "53%.",
+    "B": "55%.",
+    "C": "58%.",
+    "D": "61%.",
+    "E": "64%."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Razão, proporção e porcentagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A negativa do dito\n\n“Quem tudo quer tudo perde”\n\né",
+   "alternativas": {
+    "A": "Quem tudo quer nem tudo perde.",
+    "B": "Quem tudo quer nada perde.",
+    "C": "Quem algo quer nem tudo perde.",
+    "D": "Quem algo quer algo perde.",
+    "E": "Quem algo quer nada perde."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João dispõe de objetos de madeira na forma de triângulos com um ângulo reto. Há triângulos de dois tipos: os de tipo 1 possuem dois catetos iguais medindo 1cm, os de tipo 2 também possuem dois catetos iguais, mas medindo 3cm.\n\nPara montar um quadrado com 9cm de lado todo preenchido de triângulos, João pode escolher usar",
+   "alternativas": {
+    "A": "70 triângulos de tipo 1 e 10 triângulos de tipo 2.",
+    "B": "81 triângulos de tipo 1 e 8 triângulos de tipo 2.",
+    "C": "102 triângulos de tipo 1 e 6 triângulos de tipo 2.",
+    "D": "88 triângulos de tipo 1 e 8 triângulos de tipo 2.",
+    "E": "72 triângulos de tipo 1 e 10 triângulos de tipo 2."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Geometria e medidas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria foi desafiada a calcular quantos números naturais que sejam múltiplos de 3 ou de 7 existem entre 1000 e 2000.\nMaria refletiu um pouco e respondeu corretamente:",
+   "alternativas": {
+    "A": "47",
+    "B": "284",
+    "C": "369",
+    "D": "428",
+    "E": "512"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Associação e verdades e mentiras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "The gist of this comic strip is the fact that",
+   "alternativas": {
+    "A": "Dilbert set too many hurdles quite wittingly.",
+    "B": "Tina believed Dilbert was too clever to be of help.",
+    "C": "Dilbert thought the request was unreasonably odd.",
+    "D": "Dilbert realized Tina would be asking something trivial.",
+    "E": "Tina knew beforehand that the favour she asked was very complex."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Língua Inglesa",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "The main verb in “I might harbor negative feelings” is similar in meaning to",
+   "alternativas": {
+    "A": "feign.",
+    "B": "voice.",
+    "C": "rouse.",
+    "D": "hold.",
+    "E": "vent."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Língua Inglesa",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana e Juliana travaram intenso debate a respeito do controle concentrado de constitucionalidade realizado no Brasil, direcionando sua análise a alguns diplomas normativos que usaram como paradigmas de análise.\n\nAo final de suas reflexões, concluíram que, preenchidos os demais requisitos exigidos pelo sistema:\n\n1. a Lei municipal nº XX/1992 pode ser objeto de arguição de descumprimento de preceito fundamental;\n2. a Lei estadual nº YY/2020 pode ser objeto de ação declaratória de constitucionalidade; e\n3. a Lei estadual nº WW/1987 pode ser objeto de ação direta de inconstitucionalidade.\n\nÀ luz da sistemática vigente, é correto afirmar, em relação às conclusões alcançadas, que",
+   "alternativas": {
+    "A": "todas estão corretas.",
+    "B": "apenas as conclusões 1 e 2 estão corretas.",
+    "C": "apenas as conclusões 2 e 3 estão corretas.",
+    "D": "apenas a conclusão 1 está correta.",
+    "E": "apenas a conclusão 2 está correta."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Controle de constitucionalidade",
+   "subassunto": "Controle concentrado",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana, brasileira e moradora do Município Alfa, tomou conhecimento de que uma indústria localizada no Município Beta vinha despejando grande quantidade de resíduos sólidos no principal rio da região. Embora tivesse vinte e cinco anos de idade, sequer havia tirado o seu título de eleitor, permanecendo alheia a todos os eventos de interesse da coletividade, o que desejava mudar a partir de agora.\n\nÀ luz desse quadro, Ana consultou um advogado a respeito da existência de alguma ação constitucional, que ela própria pudesse ajuizar, para obstar a continuidade dos despejos realizados no principal rio da região e para que a indústria fosse condenada à reparação dos danos causados.\n\nFoi corretamente informado a Ana que",
+   "alternativas": {
+    "A": "por estar com os direitos políticos suspensos, ela não teria legitimidade para ajuizar a ação constitucional cabível.",
+    "B": "uma vez adquiridos os direitos políticos, o que ocorreria com o alistamento eleitoral, ela teria legitimidade para ajuizar a ação constitucional cabível.",
+    "C": "a legitimidade para ajuizar a ação constitucional cabível, na hipótese em tela, consubstancia um direito fundamental, ao alcance de todo brasileiro, mas não dos estrangeiros.",
+    "D": "no âmbito da iniciativa privada, somente as associações sem fins lucrativos têm legitimidade para ajuizar a ação constitucional cabível, não pessoas naturais como Ana.",
+    "E": "a legitimidade para ajuizar a ação constitucional cabível, na hipótese em tela, consubstancia um direito fundamental, ao alcance de todo brasileiro, bem como do estrangeiro residente no território nacional."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Organização do Estado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Prefeito do Município Beta editou o Decreto nº XX dispondo que a Lei Federal nº XX, que estabelecia normas de proteção ao meio ambiente, não deveria ser executada pela Administração Pública municipal. Em sua justificativa, argumentava que as normas eram muito rigorosas, dificultando sobremaneira a ocupação do solo do Município Beta, pois boa parte do seu território era formado por florestas.\n\nAo tomar conhecimento dos fatos, o Partido Político Alfa consultou o seu advogado a respeito da possibilidade de ser decretada intervenção no Município Beta, sendo-lhe corretamente respondido que",
+   "alternativas": {
+    "A": "é possível que o Estado decrete a intervenção em Beta, o que pressupõe o provimento de representação pelo Tribunal de Justiça para prover a execução de lei.",
+    "B": "por se tratar de descumprimento de lei federal, é possível que a União decrete a intervenção em Beta, o que depende de provimento de representação pelo Supremo Tribunal Federal.",
+    "C": "é possível que o Estado decrete a intervenção em Beta, o que consubstancia ato espontâneo do Governador do Estado, que não carece de prévio acolhimento de representação pelo Tribunal de Justiça.",
+    "D": "é possível que a União decrete a intervenção em Beta, o que consubstancia ato espontâneo do Presidente da República, que não carece de prévio acolhimento de representação pelo Supremo Tribunal Federal.",
+    "E": "não é cabível a decretação de intervenção no Município Beta, quer pela União, quer pelo Estado, possibilidade só admitida em se tratando de desequilíbrio das finanças ou descumprimento dos direitos fundamentais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Organização do Estado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, servidora pública ocupante de cargo de provimento efetivo no Município Alfa, logrou ser eleita vereadora no Município Beta, situado em caráter contíguo a Alfa.\n\nNesse caso, à luz da sistemática constitucional, é correto afirmar que Maria",
+   "alternativas": {
+    "A": "sempre pode optar pela remuneração mais elevada, ainda que só exerça uma das funções.",
+    "B": "deve ser necessariamente afastada do seu cargo efetivo durante todo o exercício da vereança.",
+    "C": "pode continuar a desempenhar ambas as funções públicas, recebendo as respectivas remunerações, desde que haja compatibilidade de horários.",
+    "D": "deve necessariamente exercer ambas as funções, podendo receber as respectivas remunerações até o limite do teto remuneratório constitucional.",
+    "E": "pode continuar a desempenhar ambas as funções públicas, desde que haja compatibilidade de horários, devendo receber a remuneração mais elevada, acrescida de 50%."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Organização do Estado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, Antônio e Pedro travaram intenso debate em relação à participação do Poder Legislativo nas nomeações de ocupantes de cargos públicos realizadas pelo Presidente da República. João defendia que tanto a Câmara dos Deputados como o Senado Federal receberam a incumbência de aprovar as nomeações para certos cargos, conforme rol não exaustivo previsto na Constituição da República, que pode ser ampliado. Antônio, por sua vez, defendia que essa incumbência foi outorgada ao Senado Federal, não sendo possível que a lei ordinária amplie o rol de nomeações a serem previamente aprovadas.\n\nPor fim, Pedro, embora reconhecesse que essa incumbência foi atribuída ao Senado Federal, tendo a ordem constitucional contemplado um rol não exaustivo de nomeações a serem aprovadas, passível de ser ampliado pela lei ordinária, ressaltava que a aprovação somente era necessária em relação a certas autoridades do Poder Executivo e do Poder Judiciário.\n\nConsiderando os balizamentos estabelecidos pela ordem constitucional, é possível afirmar que",
+   "alternativas": {
+    "A": "João está certo e Antônio e Pedro estão parcialmente certos.",
+    "B": "Antônio está certo e João e Pedro estão parcialmente certos.",
+    "C": "Pedro está certo e João e Antônio estão parcialmente certos.",
+    "D": "Pedro somente está errado em relação às autoridades cuja nomeação pressupõe aprovação.",
+    "E": "João apenas está errado em relação à menção à existência de um rol não exaustivo das nomeações que exigem aprovação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Poder Legislativo",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Como fora noticiado pela imprensa internacional, João, pessoa muito controversa e ex-Primeiro-Ministro do País XX, seria designado para atuar como embaixador junto à República Federativa do Brasil, o que gerou grande desconforto junto às autoridades brasileiras.\n\nÀ luz da ordem constitucional brasileira, é correto afirmar que a atuação de João, como embaixador do País XX, junto à República Federativa do Brasil",
+   "alternativas": {
+    "A": "é ato de soberania do País XX, cuja eficácia não pode ser obstada pelo Estado brasileiro.",
+    "B": "pressupõe a edição do ato formal de recepção, de competência privativa do Presidente da República e suscetível de delegação.",
+    "C": "pressupõe a edição do ato formal de acreditação, de competência privativa do Presidente da República e insuscetível de delegação.",
+    "D": "pressupõe a edição do ato formal de reenvio, de competência privativa do Senado Federal e que não carece de chancela pelo Presidente da República.",
+    "E": "pressupõe a edição do ato formal de aceitação, de competência privativa do Presidente da República, após aprovação pelo Senado Federal."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Organização do Estado",
+   "subassunto": "Repartição de competências",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, estudante de Direito, questionou o seu professor de Direito Constitucional a respeito do papel dos Tribunais de Justiça na elaboração da lei orçamentária anual, considerando o caráter hierarquizado do Poder Judiciário e a autonomia que ostenta perante o Poder Legislativo.\n\nO professor respondeu corretamente que",
+   "alternativas": {
+    "A": "o Poder Judiciário deve encaminhar a sua proposta orçamentária ao Poder Legislativo, que irá apreciá-la em conformidade com os balizamentos oferecidos pelo sistema.",
+    "B": "a autonomia do Poder Judiciário não afasta a sua sujeição às normas editadas pelo Poder Legislativo, inclusive daquelas de natureza orçamentária, embora não participe do respectivo processo legislativo.",
+    "C": "o Poder Judiciário deve encaminhar a sua proposta orçamentária ao Poder Executivo, o qual irá compatibilizá-la com as demais propostas recebidas, fazendo os ajustes que se fizerem necessários.",
+    "D": "o Poder Judiciário deve se reunir com os demais Poderes e instituições constitucionalmente autônomas, de modo a elaborar uma proposta orçamentária de consenso, que será analisada pelo Poder Legislativo.",
+    "E": "o Poder Judiciário deve encaminhar a sua proposta orçamentária ao Poder Executivo, o qual, caso não sejam observados os limites da lei de diretrizes orçamentárias, procederá aos ajustes necessários."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Poder Judiciário e funções essenciais à Justiça",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Carla, servidora pública ocupante do cargo de Analista Legislativo do Senado Federal, no exercício da função, praticou conduta que causou danos materiais a Joana, usuária do serviço público. Joana ajuizou ação indenizatória e, no curso do processo, restou comprovado que a citada usuária do serviço agiu com culpa concorrente para o resultado danoso.\n\nNo caso em tela, aplica-se a responsabilidade civil",
+   "alternativas": {
+    "A": "subjetiva, de maneira que é necessária a comprovação do dolo ou culpa de Carla e, apesar de não haver exclusão da responsabilidade do Senado Federal, haverá redução do valor indenizatório em razão da culpa concorrente de Joana.",
+    "B": "subjetiva, de maneira que seria necessária a comprovação do dolo ou culpa de Carla, mas o pleito indenizatório deve ser julgado improcedente pela ruptura do nexo de causalidade, em razão da culpa concorrente de Joana.",
+    "C": "objetiva, de maneira que é desnecessária a comprovação do dolo ou culpa de Carla e, apesar de não haver exclusão da responsabilidade da União, haverá redução do valor indenizatório em razão da culpa concorrente de Joana.",
+    "D": "objetiva, de maneira que seria desnecessária a comprovação do dolo ou culpa de Carla, mas o pleito indenizatório deve ser julgado improcedente pela ruptura do nexo de causalidade, em razão da culpa concorrente de Joana.",
+    "E": "objetiva, de maneira que seria desnecessária a comprovação do dolo ou culpa de Carla, mas o pleito indenizatório deve ser julgado improcedente pela ocorrência de caso fortuito ou força maior, em razão da culpa concorrente de Joana."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Responsabilidade civil do Estado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em tema de controle externo da administração pública, a fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo",
+   "alternativas": {
+    "A": "Congresso Nacional, com o auxílio da Procuradoria-Geral da República.",
+    "B": "Congresso Nacional, com o auxílio do Tribunal de Contas da União.",
+    "C": "Senado Federal, com o auxílio da Controladoria-Geral da União.",
+    "D": "Senado Federal, com o auxílio do Ministério Público Federal.",
+    "E": "Tribunal de Contas da União, com o auxílio da Procuradoria da Fazenda Nacional."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Controle da Administração e processo administrativo",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Jorge praticou determinada infração de trânsito em rodovia federal, de maneira que, como não havia urgência a recomendar o imediato guincho do veículo, policiais rodoviários federais, observadas as formalidades legais, apenas lavraram o correlato auto de infração. Em seguida, a Administração Pública Federal promoveu o regular processo administrativo para imposição de multa em desfavor do administrado Jorge, inclusive com as necessárias notificações da autuação e da aplicação da pena decorrente da infração, atendidos o contraditório e a ampla defesa.\n\nNão obstante ter sido regularmente aplicada a citada multa, Jorge não a pagou, razão pela qual o caso foi encaminhado ao órgão responsável por promover sua cobrança, mediante ajuizamento de execução judicial.\n\nNo caso em tela, a imposição da multa de trânsito a Jorge decorre do atributo ato administrativo da",
+   "alternativas": {
+    "A": "exigibilidade, como meio indireto de coação ao administrado, mas a necessidade de sua execução judicial afasta a presença do atributo da autoexecutoridade.",
+    "B": "imperatividade, com necessidade de chancela do Poder Judiciário para validade da sanção, mediante a presença do atributo da autoexecutoridade.",
+    "C": "executoriedade, como meio indireto de coação ao administrado, mas a necessidade de sua execução judicial afasta a presença do atributo da imperatividade.",
+    "D": "tipicidade, que decorre da supremacia do interesse público, sem necessidade de prévia previsão legal, e a necessidade de sua execução judicial decorre do atributo da exigibilidade.",
+    "E": "autoexecutoriedade, como meio indireto de coação ao administrado e necessidade de sua execução judicial decorre do atributo da coercibilidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Poderes administrativos",
+   "subassunto": "Poder de polícia",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em agosto de 2022, Cássio, servidor público ocupante do cargo de Analista Legislativo do Senado Federal, no exercício da função, de forma dolosa, facilitou a aquisição de determinados bens por preço superior ao de mercado, causando lesão ao erário.\n\nConsoante dispõe a atual redação da Lei nº 8.429/92, após o devido processo legal no bojo de ação de improbidade administrativa, Cássio está sujeito, entre outras, à sanção de",
+   "alternativas": {
+    "A": "perda da função pública, que atinge apenas o cargo de Analista Legislativo do Senado Federal.",
+    "B": "pagamento de multa civil equivalente a até cem vezes o valor da remuneração percebida pelo agente.",
+    "C": "suspensão dos direitos políticos até 8 (oito) anos, que somente poderá ser executada após o trânsito em julgado da sentença condenatória.",
+    "D": "pagamento de multa civil equivalente ao dobro do valor do dano ao erário, podendo o magistrado aumentá-la até o quádruplo, se o juiz considerar que, em virtude da situação econômica do réu, o valor inicial é ineficaz para reprovação e prevenção do ato de improbidade.",
+    "E": "perda da função pública, que atinge, em regra, o cargo de Analista Legislativo do Senado Federal, podendo o magistrado, contudo, e em caráter excepcional, estendê-la aos demais vínculos, consideradas as circunstâncias do caso e a gravidade da infração."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Improbidade administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Instituto do Patrimônio Histórico e Artístico Nacional – IPHAN, ente da administração indireta, foi criado pela União, por lei específica, para exercer atividade típica de Estado de preservação do patrimônio cultural do país.\n\nConsoante ensina a doutrina de Direito Administrativo, a União",
+   "alternativas": {
+    "A": "exerce controle de legalidade sobre o IPHAN, mediante o exercício do poder hierárquico.",
+    "B": "exerce controle finalístico sobre o IPHAN, mediante a supervisão ministerial, que não constitui exercício do poder hierárquico.",
+    "C": "detém controle formal sobre o IPHAN, mediante o exercício do poder de estruturação interna de sua atividade decorrente do poder regulamentar.",
+    "D": "não detém controle de legalidade sobre o IPHAN, mas exerce o poder de estruturação externa de sua atividade em decorrência do poder disciplinar.",
+    "E": "não detém controle material sobre o IPHAN, por sua autonomia administrativa, mas possui o poder de estruturação interna de sua atividade, mediante o exercício do poder hierárquico."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Poderes administrativos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Antônio, servidor público ocupante do cargo de Analista Legislativo do Senado Federal, cometeu falta disciplinar e, após cumpridas as formalidades legais, lhe foi aplicada a sanção de suspensão por 30 (trinta) dias.\n\nNo caso em tela, de acordo com a Lei nº 8.112/1990, a penalidade de suspensão",
+   "alternativas": {
+    "A": "será convertida em multa, na base de 50% (cinquenta por cento) por dia de vencimento, diante da natureza e extensão da sanção, ficando Antônio obrigado a permanecer em serviço.",
+    "B": "poderá ser convertida em multa, na base de 50% (cinquenta por cento) por dia de vencimento, se assim desejar Antônio, que tem direito subjetivo à conversão.",
+    "C": "será convertida em multa, na base de 75% (setenta e cinco por cento) por dia de vencimento, diante da natureza e extensão da sanção, ficando Antônio obrigado a permanecer em serviço.",
+    "D": "poderá ser convertida em multa, na base de 50% (cinquenta por cento) por dia de vencimento, quando houver conveniência para o serviço, ficando Antônio obrigado a permanecer em serviço.",
+    "E": "poderá ser convertida em multa, na base de 75% (setenta e cinco por cento) por dia de vencimento, quando houver conveniência para o serviço, desde que Antônio concorde com a conversão."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em junho de 2022, o Senado Federal iniciou processo administrativo tendente a verificar a possibilidade de contratação do serviço técnico especializado de natureza predominantemente intelectual com empresa de notória especialização na área de auditoria financeira. Após estudos sobre a economicidade da contratação, concluiu-se que o valor estimado do contrato administrativo a ser firmado é de seiscentos mil reais.\n\nAuxiliando na instrução do mencionado processo administrativo, Fernanda, servidora pública ocupante do cargo de Analista Legislativo do Senado Federal, constatou que, conforme disposto na Lei nº 14.133/2021, a contratação pretendida",
+   "alternativas": {
+    "A": "não pode ser feita sem prévia licitação, diante da natureza dos serviços a serem contratados.",
+    "B": "não pode ser feita sem prévia licitação, na modalidade pregão, diante do valor de mercado estimado.",
+    "C": "não pode ser feita sem prévia licitação, na modalidade diálogo competitivo, diante da natureza do objeto contratual.",
+    "D": "pode ser feita sem prévia licitação, mediante dispensa de licitação, observadas as formalidades legais.",
+    "E": "pode ser feita sem prévia licitação, mediante inexigibilidade de licitação, observadas as formalidades legais."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Licitações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No bojo de determinado processo administrativo que tramita no Senado Federal, Joaquim, parte interessada no processo, apresentou no Supremo Tribunal Federal (STF) reclamação alegando violação de enunciado de súmula vinculante da Suprema Corte.\n\nConsoante dispõe a Lei nº 9.784/1999,",
+   "alternativas": {
+    "A": "não será conhecida a reclamação, porque a decisão impugnada ocorreu no âmbito de processo administrativo e não de processo judicial.",
+    "B": "será conhecida a reclamação, apenas se a decisão impugnada tiver formado coisa julgada administrativa e envolver direito coletivo ou individual indisponível.",
+    "C": "não será acolhida a reclamação, porque a legitimidade para propô-la junto ao STF é ostentada apenas pelo Ministério Público, partidos políticos e associações constituídas na forma da lei.",
+    "D": "acolhida pelo STF a reclamação, dar-se-á ciência à autoridade prolatora para imediata adequação das decisões administrativas em casos semelhantes tomadas nos últimos cinco anos, sob pena de responsabilização pessoal na esfera administrativa.",
+    "E": "acolhida pelo STF a reclamação, dar-se-á ciência à autoridade prolatora e ao órgão competente para o julgamento do recurso, que deverão adequar as futuras decisões administrativas em casos semelhantes, sob pena de responsabilização pessoal nas esferas cível, administrativa e penal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Controle da Administração e processo administrativo",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": "A empresa Brasil Eventos, especializada em produções artísticas, vem trabalhando fortemente na padronização de seus projetos segundo o Guia PMBOK® e na adoção de boas práticas ITIL®.\nO objetivo destas ações visa melhorar os serviços de Tecnologia da Informação (TI) para seus departamentos internos e seus consumidores finais.\n\nVocê trabalha nesta empresa há muitos anos, na equipe de infraestrutura de TI, e participa ativamente dessas ações e em diversos projetos.\n\nApesar de ter iniciado pequena e ser familiar, a Brasil Eventos hoje possui muitas áreas. Uma de suas metas para o ano é a conclusão do Conselho Administrativo a ser formado por integrantes da família e executivos de mercado.\n\nAlguns destes executivos possuem certificações internacionais e experiências alinhadas aos objetivos descritos e desejam implementar melhorias e novos processos, porém isso tem sido visto com bastante resistência pelos membros familiares da empresa, que entendem que as práticas atuais já são bem executadas. Isso tem gerado, desde então, diversos conflitos internos.\n\nCom base nesse cenário, responda às duas questões a seguir",
+   "enunciado": "Ao longo de uma das reuniões para definição do Escritório de Projetos (PMO), foi solicitado aos seus responsáveis que explicassem, ao Conselho Administrativo, como os projetos podem dar um retorno tangível aos negócios da Brasil Eventos segundo o Guia PMBOK®.\n\nCom base nisso, analise os exemplos de elementos de valor de negócio a seguir.\n\nI. Criação e registro de marcas das produções realizadas pela Brasil Eventos.\nII. Construção de um espaço físico para divulgação de produções artísticas da Brasil Eventos.\nIII. Aumento na participação de mercado da Brasil Eventos.\n\nSobre elementos tangíveis, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I, II e III.",
+    "D": "II e III, apenas.",
+    "E": "II, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": "A empresa Brasil Eventos, especializada em produções artísticas, vem trabalhando fortemente na padronização de seus projetos segundo o Guia PMBOK® e na adoção de boas práticas ITIL®.\nO objetivo destas ações visa melhorar os serviços de Tecnologia da Informação (TI) para seus departamentos internos e seus consumidores finais.\n\nVocê trabalha nesta empresa há muitos anos, na equipe de infraestrutura de TI, e participa ativamente dessas ações e em diversos projetos.\n\nApesar de ter iniciado pequena e ser familiar, a Brasil Eventos hoje possui muitas áreas. Uma de suas metas para o ano é a conclusão do Conselho Administrativo a ser formado por integrantes da família e executivos de mercado.\n\nAlguns destes executivos possuem certificações internacionais e experiências alinhadas aos objetivos descritos e desejam implementar melhorias e novos processos, porém isso tem sido visto com bastante resistência pelos membros familiares da empresa, que entendem que as práticas atuais já são bem executadas. Isso tem gerado, desde então, diversos conflitos internos.\n\nCom base nesse cenário, responda às duas questões a seguir",
+   "enunciado": "Um dos projetos mais importantes da Brasil Eventos, da qual você faz parte como membro do time do projeto, tem enfrentado diversas dificuldades com relação às suas entregas.\n\nA Expert – Soluções em TI, consultoria contratada para auxiliar na solução, diagnosticou que o principal problema se refere à forma como o Gerente de Projetos (GP) tem se posicionado. Sugere, então, aos responsáveis da Brasil Eventos que, para as próximas duas semanas, o GP foque seu comportamento priorizando apenas atitudes e habilidades de liderança de equipe e não de gerenciamento.\n\nDiante disso, seu gerente imediato, sabendo que você conhece o Guia PMBOK®, solicita que você indique a ele como deverá ser o comportamento do GP, com base na recomendação da consultoria.\n\nSobre o comportamento do GP, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) Precisará influenciar e guiar as equipes, utilizando seu poder de relacionamento dentro da Brasil Eventos em vez de utilizar-se de sua posição de Gerente de Projetos.\n( ) Deverá se manter focado nas metas de curto prazo do projeto e não ter foco e visão de longo alcance durante as duas próximas semanas.\n( ) Deverá sempre manter o alinhamento e a motivação da equipes, além de inspirar sua confiança.\n( ) Durante o período recomendado pela consultoria, o GP deverá administrar o projeto e não inovar em sua forma de atuar.\n( ) Apenas ao longo das duas semanas, o GP deverá manter o foco nos sistemas e na estrutura da organização para que o projeto alcance os resultados e não no relacionamento com as pessoas e com o time.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F, F, V, F e V.",
+    "B": "V, F, V, F e F.",
+    "C": "V, F, V, V e V.",
+    "D": "F, V, F, F e V.",
+    "E": "V, F, V, V e F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Você foi convidado a auxiliar o time de Governança de TI que defenderá a adoção de boas práticas ITIL® dentro da Brasil Eventos.\n\nEm meio aos debates, uma parte do conselho administrativo questiona a adoção dos processos de Transição do Serviço, argumentando que seus controles poderão atrasar as entregas e consequentemente os negócios da empresa.\n\nCom base nestes questionamentos, o time de Governança de TI\nirá elaborar um relatório para a defesa das boas práticas e você ficou responsável por elencar os objetivos do processo de planejamento e suporte da transição do serviço segundo a ITIL®.\n\nCom relação aos objetivos do processo de planejamento e suporte da transição do serviço que, segundo a ITIL®, deverão constar no relatório.\n\nAvalie se são objetivos do relatório:\n\nI. fazer com que os recursos planejados nas fases de Estratégia de Serviço e Desenho do Serviço sejam realizados na fase de Operação de Serviço.\nII. contribuir para a melhoria da qualidade dos serviços de TI.\nIII. garantir que o acesso aos serviços de TI acordados seja fornecidos apenas aos autorizados a receber por estes serviços.\nIV. coordenar as atividades de fornecedores, equipes de suporte através de projetos, sempre que necessário.\nV. identificar e gerenciar riscos do serviço de TI.\n\nEstão corretos, apenas",
+   "alternativas": {
+    "A": "III e V.",
+    "B": "I, II e IV.",
+    "C": "I e IV.",
+    "D": "I, II e V.",
+    "E": "III e IV."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante a definição da fase de Melhoria Contínua do Serviço, foi solicitado ao time de Governança de TI da Brasil Eventos, que apresentasse ao conselho administrativo exemplos de interação entre esta e as demais fases do ciclo de vida de um serviço, segundo a ITIL®.\n\nOs exemplos abaixo representam saídas das demais fases e ao mesmo tempo são entradas para a fase de Melhoria Contínua do Serviço.\n\nRelacione os exemplos com suas respectivas fases:\n\n( ) Relatório de erros conhecidos da central de serviços da Brasil Eventos.\n( ) Plano estratégico e a visão e missão da Brasil Eventos.\n( ) Catálogo de serviços de TI da Brasil Eventos para seus departamentos internos.\n( ) Relatório de Mudanças emergências realizadas ao longo do ano corrente na Brasil Eventos para o departamento de Marketing.\n1. Desenho do Serviço\n2. Estratégia do Serviço\n3. Transição do Serviço\n4. Operação do Serviço\n\nAnalise a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "2, 4, 1 e 3.",
+    "B": "4, 2, 3 e 1.",
+    "C": "4, 3, 1 e 2.",
+    "D": "3, 2, 4 e 3.",
+    "E": "4, 2, 1 e 3."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Segundo o livro Operações de Serviço da ITIL®, o Gerenciamento de Problemas é o processo responsável por gerenciar o ciclo de vida de todos os problemas, sendo problema a causa de um ou mais incidentes.\n\nConsidere que você é o gerente de problemas da Brasil Eventos e precisa justificar a adoção deste processo para seus superiores apresentando a eles os objetivos do processo de Gerenciamento de Problemas.\n\nSelecione a opção que apresenta apenas exemplos de objetivos deste processo.",
+   "alternativas": {
+    "A": "Eliminar incidentes recorrentes; minimizar o impacto de incidentes que eventualmente não possam ser prevenidos.",
+    "B": "Eliminar incidentes recorrentes; aumentar a visibilidade e comunicação dos incidentes para a equipe de suporte de TI e para o negócio.",
+    "C": "Manter o alinhamento e prioridade dos incidentes com as prioridades do negócio; minimizar o impacto de incidentes que não possam ser prevenidos.",
+    "D": "Aumentar a visibilidade e comunicação dos incidentes para a equipe de suporte de TI e para o negócio; minimizar o impacto de incidentes que não possam ser prevenidos.",
+    "E": "Eliminar incidentes recorrentes; manter o alinhamento e prioridade dos incidentes com as prioridades do negócio."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante o processo de monitoramento do progresso de entregas no SCRUM, normalmente são utilizadas várias práticas úteis, como burndown e burnup. Essas práticas, contudo, não devem substituir",
+   "alternativas": {
+    "A": "a medição de apontamento de horas e estimativa de entrega alinhada entre o Product Ower e o Scrum Master.",
+    "B": "o cronograma estabelecido em contrato com o cliente.",
+    "C": "o conhecimento prático do processo, principalmente em ambientes complexos onde não é possível prever os resultados.",
+    "D": "a estimativa prevista no processo de planejamento da sprint alinhado com o Product Owner e definido pelo Time de Desenvolvimento.",
+    "E": "o acompanhamento do Scrum Master em identificar possíveis impedimentos durante a execução da sprint."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os princípios de Orientação a Objetos e Design de Código são guiados pelos conceitos do acrônimo SOLID, em que cada letra descreve um princípio.\n\nAssinale a opção que indica o princípio que tem a preocupação com a falta de coesão e alto acoplamento.",
+   "alternativas": {
+    "A": "Princípio da Substituição de Liskov.",
+    "B": "Princípio da Segregação de Interface.",
+    "C": "Princípio Aberto-fechado.",
+    "D": "Princípio da Responsabilidade Única.",
+    "E": "Princípio da Inversão de Dependência."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na configuração de uma aplicação que irá utilizar múltiplos contêineres, queremos definir o método de balanceamento adequado, no qual o tempo de resposta de cada servidor é usado para calcular o seu peso.\n\nO nome desse método é",
+   "alternativas": {
+    "A": "menor tempo de início lento de conexão.",
+    "B": "ponderado fixo.",
+    "C": "round robin ponderado.",
+    "D": "round robin.",
+    "E": "resposta ponderada."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante o processo de construção de software, a metodologia de Desenvolvimento Orientado a Testes é muito aplicada.\n\nA ordem utilizada na prática do TDD é",
+   "alternativas": {
+    "A": "escrever a funcionalidade após escrever os testes unitários e, por fim, refatorar o código implementado.",
+    "B": "escrever os testes unitários após escrever a funcionalidade e, por fim, refatorar o código implementado.",
+    "C": "escrever a funcionalidade após refatorar o código implementado e por fim escrever os testes unitários.",
+    "D": "escrever os testes unitários após escrever a funcionalidade e, por fim, escrever os testes de integração.",
+    "E": "escrever os testes de integração após escrever a funcionalidade e, por fim, refatorar o código."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta apenas diagramas de UML\nclassificados como diagramas de estrutura.",
+   "alternativas": {
+    "A": "Diagrama de Sequência, Diagrama de Componente, Diagrama de Implantação e Diagrama de Classe.",
+    "B": "Diagrama de Pacote, Diagrama de Componente, Diagrama de Implantação e Diagrama de Classe.",
+    "C": "Diagrama de Atividades, Diagrama de Componente, Diagrama de Colaboração e Diagrama de Pacote.",
+    "D": "Diagrama de estado, Diagrama de Classe, Diagrama de Componente e Diagrama de Pacote.",
+    "E": "Diagrama de Pacote, Diagrama de Atividades, Diagrama de Caso de Uso e Diagrama de Sequência."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa do setor imobiliário está implantando uma nova infraestrutura de servidores para hospedar seus sites.\n\nConsidere os seguintes pré-requisitos:\n\nI. os sites serão acessíveis por um único IP público, por meio dos protocolos HTTP e HTTPS, porém estarão instalados em servidores diferentes em seu datacenter;\nII. deve-se evitar a comunicação direta entre usuários e servidores onde estarão hospedados os sites, impedindo ataques diretos a esses sites.\n\nEm relação à solução que atende os pré-requisitos listados acima, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Não é possível que vários servidores atendam a um único IP público.",
+    "B": "Configurar o switch da rede interna para os servidores responderem para o mesmo IP privado.",
+    "C": "Configurar o serviço de DNS para distribuir corretamente o conteúdo do site pela internet.",
+    "D": "Configurar um proxy-reverso para redirecionar o tráfego dos sites para o servidor correto de acordo com os cabeçalhos HTTP.",
+    "E": "Configurar um balanceador de carga da camada 4 para distribuir os pacotes TCP entre os servidores de acordo com os cabeçalhos HTTP."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Nos últimos anos, a adoção de ambientes em nuvem cresceu expressivamente. Modelos de serviço em nuvem facilitam a criação de soluções tecnológicas modernas de maneiras diferentes.\n\nA seguir, estão listadas algumas características de um desses modelos.\n\nI. O provedor de nuvem fica responsável pelo gerenciamento da infraestrutura de servidores, sistemas operacionais, atualizações e outras tarefas administrativas.\nII. Acessível pela internet por meio do navegador web.\nIII. Permite equipes de desenvolvimento colaborarem em todo o ciclo de vida de um aplicativo, incluindo codificação, integração, teste, entrega, implantação e feedback.\n\nAs características descritas referem-se a",
+   "alternativas": {
+    "A": "IAC.",
+    "B": "TaaS.",
+    "C": "SaaS.",
+    "D": "IaaS.",
+    "E": "PaaS."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os executivos responsáveis por uma empresa decidiram, recentemente, migrar toda sua força de trabalho para o modelo de home-office. Para facilitar essa migração, os serviços de diretório de identidades e armazenamento de arquivos foram migrados para provedores de serviços externos (nuvem pública), em que os usuários têm acesso diretamente aos serviços, sem necessidade de estar na rede da empresa.\n\nNesse sentido, assinale a opção que indica a ação efetiva para prover visibilidade sobre o uso dos serviços externos; controle sobre os cumprimentos das políticas de segurança da informação; e proteção contra vazamento de identidades.",
+   "alternativas": {
+    "A": "Implementar uma ferramenta de DLP no firewall da empresa e uma ferramenta de controle de contas com acesso privilegiado.",
+    "B": "Implementar uma ferramenta de CASB, uma ferramenta de controle de contas com acesso privilegiado e uma ferramenta de login centralizado (SSO) com uso de um segundo fator de autenticação.",
+    "C": "Implementar uma ferramenta de controle de configurações, implementar monitoramento na VPN corporativa.",
+    "D": "Implementar política solicitando que os usuários criptografem os dados antes de utilizarem os serviços externos.",
+    "E": "Implementar uma ferramenta de antivírus com sandboxing em todas as estações da rede da empresa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O particionamento em um SGBD geralmente é empregado em tabelas com grande volume de dados. Como resultado desse processo são gerados conjuntos menores de dados. Essa configuração pode contribuir para melhor desempenho de consultas.\n\nConsidere que, no banco de dados do sistema financeiro da empresa XPTO, exista uma tabela chamada Fatura. Essa tabela possui bilhões de tuplas e não está particionada. O Analista de banco de dados propõe particionar a tabela Fatura utilizando a coluna Ano.\n\nO SGBD utilizado para gerenciar o banco de dados do sistema é o SQL Server. Com relação aos itens que devem ser cumpridos para realizar o particionamento da tabela, analise as afirmativas a seguir:\n\nI. Os componentes fundamentais para particionar a tabela são:\nelaborar uma função de partição, criar um esquema de partição, especificar novo grupo de arquivos no banco de dados, criar arquivos de dados para cada ano e criar índice clusterizado contendo a coluna utilizada para o particionamento.\nII. A função de partição com RANGE RIGHT sobre uma coluna\n   datetime ou datetime2 indica que as tuplas registradas\nmeia noite ficaram em outra partição, ou seja, sendo o primeiro elemento da fragmentação seguinte.\nIII. A função de partição não permite parâmetro de input dos\n   tipos de dados varchar ou nvarchar.\nIV. Se não for especificado o método adotado para criar os intervalos de fragmentação na função de partição por padrão\n   é adotado o RANGE LEFT.\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, III e IV, apenas.",
+    "B": "I, apenas.",
+    "C": "III e IV, apenas.",
+    "D": "II, apenas.",
+    "E": "III, apenas."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O sistema de gerenciamento de banco de dados oferece ao administrador diferentes indicadores para obter informações sobre o ambiente. No caso do SGBD SQL Server, quando se trata de analisar a performance de consultas, um dos indicadores observados é o chamado tipo de espera (Wait Type).\n\nConsidere que o sistema de controle de pagamentos da metalúrgica Ferro Forte está no SGBD SQL Server, e vem apresentando perda de performance no processo de fechamento da folha de pagamento. O analista de banco de dados constata que o tipo de espera mais comum se refere ao paralelismo do\nplano de execução (CXPACKECT).\nVisando a otimizar a performance da consulta em relação aos recursos de CPU e de memória do servidor, assinale a opção que lista os parâmetros que devem ser ajustados para melhorar o paralelismo.",
+   "alternativas": {
+    "A": "Parâmetro da Instância Maximum worker threads.",
+    "B": "Parâmetro do banco de dados Query Optimizer Fixes.",
+    "C": "Parâmetro da Instância Maximun number of concurrent\n   connections.",
+    "D": "Parâmetro do banco de dados Cost Threshold for\n   Parallelism e MaxDOP.",
+    "E": "Parâmetro da Instância Cost Threshold for\n   Parallelism e MaxDOP, e o parâmetro no banco de dados\n   MaxDOP."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O SGBD Oracle permite utilizar um mecanismo chamado hint, cuja finalidade é interferir na decisão automática do otimizador de consultas, instruindo-o a tomar decisões específicas, e forçando a mudança do plano de execução padrão.\n\nO database link é um objeto de esquema de banco de dados que permite acessar remotamente objetos em um outro banco de dados.\n\nConsidere dois bancos de dados A e B. No banco de dados\nA, identificou-se uma consulta que possui na cláusula FROM duas\ntabelas, uma local e uma remota, que é acessada através de um\ndatabase link para o banco de dados B. Ao analisar as tabelas\nenvolvidas nesse join verificou-se que a tabela remota é maior\nque a tabela local.\n\nVisando a melhorar a performance da consulta e minimizar o trafego de dados na rede o hint que deve ser utilizado é:",
+   "alternativas": {
+    "A": "SELECT/*+PARALLEL(tl, 5) */ t1.nome FROM tabelaLocal tl,\n   tabelaRemota@dblink.gov.br tr WHERE tl.id = tr.id.",
+    "B": "SELECT/*+DRIVING_SITE(tr) */ t1.nome FROM tabelaLocal tl,\n   tabelaRemota@dblink.gov.br tr WHERE tl.id = tr.id.",
+    "C": "SELECT/*+PARALLEL tr, 5) */ t1.nome FROM tabelaLocal tl,\n   tabelaRemota@dblink.gov.br tr WHERE tl.id = tr.id.",
+    "D": "SELECT/*+INDEX (tl.id idx_nome) */ tl.nome FROM\n   tabelaLocal tl, tabelaRemota@dblink.gov.br tr WHERE tl.id =\ntr.id.",
+    "E": "SELECT/*+INDEX (tr.id idx_nome) */ t1.nome FROM\n   tabelaLocal tl, tabelaRemota@dblink.gov.br tr WHERE tl.id =\ntr.id."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O gitflow é recomendado para projetos que utilizam versionamento semântico.\n\nAssim sendo, ele propõe o uso dos branches master e develop para linha contínua de projeto, além de branches de suporte, que são do tipo",
+   "alternativas": {
+    "A": "feature, hotfix ou release.",
+    "B": "feature, test ou release.",
+    "C": "implement, fix ou release.",
+    "D": "hotfix, fix ou release.",
+    "E": "release, package ou test."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na implementação de uma API REST, se precisarmos fazer uma chamada idempotente, o verbo mais adequado é",
+   "alternativas": {
+    "A": "POST.",
+    "B": "PATCH.",
+    "C": "PUT.",
+    "D": "DELETE.",
+    "E": "OPTIONS."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A linguagem Angular utiliza algumas classes para representar comportamentos.\n\nA classe que representa um componente que ainda não foi visitado é:",
+   "alternativas": {
+    "A": "ng-dirty.",
+    "B": "ng-touched.",
+    "C": "ng-invalid.",
+    "D": "ng-untouched.",
+    "E": "ng-pristine."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma instituição acadêmica está desenvolvendo um ambiente de laboratório virtual em kubernetes, com alta disponibilidade. O sistema provisiona automaticamente um novo pod quando um aluno se autentica.\n\nUm dos pré-requisitos do projeto é isolar os pods dos alunos em um pool de nodes exclusivo em alta disponibilidade.\n\nAssinale a opção que indica a funcionalidade do kubernetes adequada a esse pré-requisito.",
+   "alternativas": {
+    "A": "Ingress.",
+    "B": "Node affinity.",
+    "C": "Limit Ranges.",
+    "D": "Pod Overhead.",
+    "E": "Node-pressure Eviction."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Você foi contratado para liderar uma equipe de DevOps. Um dos objetivos da sua liderança é aumentar a velocidade das entregas e a qualidade de novos recursos das aplicações utilizando o desenvolvimento orientado a testes.\n\nAssinale a opção que apresenta a ordem que descreve o ciclo de desenvolvimento orientado a testes.",
+   "alternativas": {
+    "A": "Refatorar - > Escrever um código funcional",
+    "B": "Escrever um caso de teste -> Refatorar",
+    "C": "Refatorar - > Escrever um código funcional - > Escrever um caso de teste",
+    "D": "Escrever um caso de teste -> Escrever um código funcional -> Refatorar",
+    "E": "Escrever um código funcional -> Escrever um caso de teste -> Refatorar"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O padrão SAML V2 define 3 tipos de declarações que podem ser transmitidas em uma afirmação.\n\nAs declarações de autenticação",
+   "alternativas": {
+    "A": "definem algo que o sujeito é autorizado a fazer.",
+    "B": "descrevem, no mínimo, o método usado para autenticar e quando a autenticação ocorreu.",
+    "C": "precisam ser codificadas utilizando o algoritmo XTEA antes do envio.",
+    "D": "são criadas pelo cliente que solicitou a autenticação.",
+    "E": "precisam ser transmitidas no formato JSON."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere os Controles CIS Versão 8, e a medida de segurança 3.1\n- Estabelecer e manter um processo de gestão de dados.\n\nSeu tipo de ativo, sua função de segurança e os perfis para os quais tal medida é recomendada são, respectivamente,",
+   "alternativas": {
+    "A": "Dados, Proteger, IG2 e IG3.",
+    "B": "Aplicações, Detectar, IG1, IG2 e IG3.",
+    "C": "Aplicações, Identificar, IG2 e IG3.",
+    "D": "Dados, Identificar, IG1, IG2 e IG3.",
+    "E": "Dispositivo, Identificar, IG1, IG2 e IG3."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Alfama Telecom oferece ao mercado de consumo, ao mesmo tempo, serviços de telefonia e de internet por banda larga. A fim de maximizar seus lucros, passa a privilegiar a qualidade das ligações telefônicas, deixando mais lenta para os usuários a velocidade de conexão da internet em serviços e aplicativos que realizam chamadas de vídeo e voz.\n\nÀ luz do Marco Civil da Internet (Lei nº 12.965/2014), essa prática é considerada",
+   "alternativas": {
+    "A": "lícita, porque a lei assegura a livre iniciativa e a livre concorrência.",
+    "B": "ilícita, porque viola a regra que impõe a neutralidade da rede.",
+    "C": "ilícita, porque viola a regra da inimputabilidade da rede.",
+    "D": "lícita, porque não configura conduta anticoncorrencial.",
+    "E": "ilícita, porque aplicações não configuram pacotes de dados."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao solicitar a concessão de crédito ao Banco Dínamo, Veridiana foi surpreendida com o oferecimento de taxa de juros muito acima daquela praticada pelo mercado. Inconformada ao descobrir que o cálculo fora feito unicamente com base em tratamento automatizado de seus dados pessoais, requereu à instituição financeira o acesso a tais dados, bem como às informações a respeito dos critérios e procedimentos utilizados para a tomada da decisão. No relatório apresentado pelo banco, verificou que boa parte dos dados pessoais coletados se referiam, em verdade, a uma sua homônima, que apresentava péssimos índices de crédito.\n\nA esse respeito, assinale a opção que indica o princípio da Lei Geral de Proteção de Dados Pessoais (Lei nº.13.709/2018) que teria sido violado pela instituição financeira.",
+   "alternativas": {
+    "A": "finalidade.",
+    "B": "não discriminação.",
+    "C": "segurança.",
+    "D": "adequação.",
+    "E": "qualidade dos dados."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A respeito do chamado direito ao esquecimento, é correto afirmar que",
+   "alternativas": {
+    "A": "consiste no poder de obstar, em razão da passagem do tempo, a divulgação de fatos ou dados verídicos e licitamente obtidos e publicados em meios de comunicação social, tanto analógicos como digitais.",
+    "B": "corresponde à quebra da vinculação eternizada pelos sites de busca, a fim de desassociar os dados pessoais do resultado cuja relevância se encontra superada pelo decurso do tempo.",
+    "C": "revela-se como garantia constitucional implícita, sendo decorrência direta da cláusula geral de tutela da dignidade da pessoa humana, que consiste em um dos fundamentos da República.",
+    "D": "é incompatível com a Constituição por violar a liberdade de expressão, sendo assegurada a prevalência desta última sobre a proteção da honra, da imagem, da privacidade e da personalidade em geral.",
+    "E": "é assegurado unicamente nos termos da legislação penal e eleitoral, obstando a divulgação de fatos referentes a crimes cuja punibilidade já foi extinta pelo cumprimento de pena."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Por um equívoco na checagem e apuração dos fatos, o principal telejornal do país divulgou em transmissão ao vivo em rede nacional um vídeo falso, consistente em montagem feita por meio de técnicas de Inteligência Artificial, no qual, supostamente, Jorge da Silva aparecia cometendo o crime de injúria racial em relação a famosa cantora. No programa do dia seguinte, diante da repercussão do caso, o telejornal, espontaneamente, retificou a informação, afirmando que o vídeo consistia em simulacro. Ainda inconformado, Jorge ingressou com ação judicial buscando a obtenção de direito de resposta.\n\nA esse respeito, indaga-se: a demanda poderá ser julgada procedente?",
+   "alternativas": {
+    "A": "Não, pois, nada obstante o equívoco, o telejornal realizou retificação na primeira oportunidade cabível.",
+    "B": "Sim, desde que exercido no prazo prescricional de 60 (sessenta) dias.",
+    "C": "Não, pois a ocorrência de erro jornalístico afasta a configuração do direito de resposta.",
+    "D": "Sim, pois mesmo após a retificação espontânea pelo veículo de comunicação social, remanesce o direito de resposta do ofendido.",
+    "E": "Não, pois, quando há retificação espontânea, o ofendido passa a ter direito apenas à retratação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

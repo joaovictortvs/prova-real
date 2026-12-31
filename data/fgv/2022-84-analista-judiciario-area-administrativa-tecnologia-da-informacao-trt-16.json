@@ -1,0 +1,1056 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TRT16 2022",
+  "ano": 2022,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal Regional do Trabalho da 16ª Região",
+   "sigla": "TRT16",
+   "categoria": "tribunal",
+   "esfera": "federal",
+   "uf": "MA",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TRT16 2022 – Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "cargo": "Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "ano": 2022,
+  "dataAplicacao": "2022-11-06",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Abaixo estão cinco silogismos. Assinale a opção que mostra uma estruturação válida.",
+   "alternativas": {
+    "A": "Todos os brasileiros gostam de Copacabana / Pedro é brasileiro / Pedro gosta de Copacabana.",
+    "B": "Todos os brasileiros gostam de Copacabana / Pedro não gosta de Copacabana / Pedro não é brasileiro.",
+    "C": "Se você é brasileiro, gosta de Copacabana / Você é brasileiro / Você gosta de Copacabana.",
+    "D": "Ou você não é brasileiro ou você gosta de Copacabana / Você não é brasileiro / Você gosta de Copacabana.",
+    "E": "Ou você não é brasileiro ou você gosta de Copacabana / Você é brasileiro / Você não gosta de Copacabana."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte raciocínio: A gramática portuguesa é de difícil aprendizagem, por isso acho conveniente a contratação de novos professores.\n\nNesse caso, a premissa inicial do raciocínio corresponde a",
+   "alternativas": {
+    "A": "um fato comprovado.",
+    "B": "uma opinião do enunciador.",
+    "C": "um testemunho de autoridade.",
+    "D": "uma dúvida sobre um fato.",
+    "E": "uma certeza comprovada."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que mostra uma premissa antes de uma conclusão.",
+   "alternativas": {
+    "A": "A passadeira não deve ter vindo / Minhas camisas estão amarrotadas.",
+    "B": "É possível que o Vasco seja promovido para a série A /O Vasco tem ganho vários jogos.",
+    "C": "O governo deve lançar novo plano contra a inflação / A inflação é uma das preocupações do governo.",
+    "D": "As ruas amanheceram inundadas / Choveu durante a noite.",
+    "E": "Pedro é mau professor / Muitos alunos de Pedro pediram transferência de turma."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Conectores e relações lógicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte texto: “’Há muita gente atrapalhando a vida do governador, inclusive o próprio governador’, costuma dizer um deputado muito conhecido. Trata-se de um comentário muito comum na Assembleia Legislativa”.\n\nA introdução utilizada nesse texto pode ser identificada como",
+   "alternativas": {
+    "A": "uma alusão histórica.",
+    "B": "uma interrogação.",
+    "C": "uma citação.",
+    "D": "uma definição.",
+    "E": "uma divisão de temas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em todas as opções abaixo mostram-se duas frases independentes, com termos repetidos; para evitar a repetição, elas foram unidas por meio de um pronome relativo.\n\nAssinale a frase em que essa modificação foi feita de forma adequada.",
+   "alternativas": {
+    "A": "Li o novo livro de Eduardo Gianetti / Comprei o novo livro de Eduardo Gianetti na nova livraria do bairro --- Li o novo livro de Eduardo Gianetti, cujo foi comprado na nova livraria do bairro.",
+    "B": "Estudei durante dois anos em Madrid / Em Madrid aprendi bastante --- Estudei durante dois anos em Madrid, aonde aprendi bastante.",
+    "C": "Comprei um carro novo na agência Oxford / O preço do carro foi baixo --- Comprei, na agência Oxford, um carro novo cujo preço foi baixo.",
+    "D": "Gostei muito da salada / Os legumes da salada são frescos ---Gostei muito de salada onde os legumes são frescos.",
+    "E": "Encontrei Maria e João / Maria é minha amiga --- Encontrei Maria e João, que é minha amiga."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Numa reunião de departamento, um professor mostrou os péssimos resultados de seus alunos no primeiro semestre para demonstrar a falência do ensino universitário.\n\nEssa argumentação do professor mostra um problema, que é",
+   "alternativas": {
+    "A": "um círculo vicioso, pois a primeira e a segunda parte do raciocínio mostram o mesmo significado.",
+    "B": "uma falsa relação de causa e efeito, pois a primeira parte indica uma causa não verdadeira para a conclusão.",
+    "C": "um estereótipo, pois hoje se consideram os alunos universitários como símbolos da incompetência.",
+    "D": "uma falsa analogia, já que os elementos comparados são diferentes em um ponto essencial.",
+    "E": "uma generalização excessiva, pois fez uma dedução para um todo (o ensino universitário), que pode ser injusta."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Conectores e relações lógicas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o parágrafo a seguir:\n\n“A imprensa brasileira está sendo criticada por todos os partidos políticos em função de seu partidarismo, de suas coberturas deficientes e de sua má redação dos textos”.\n\nIndique a opção em que seu desenvolvimento foi adequadamente identificado.",
+   "alternativas": {
+    "A": "pergunta e resposta.",
+    "B": "paralelo e contraste.",
+    "C": "enumeração de detalhes.",
+    "D": "exemplificação e ilustração.",
+    "E": "apresentação de razões."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Cinco pessoas formam uma fila. Essa fila será modificada com a seguinte sequência de trocas de posição: o 2º com o 4º, o 1º com o 3º, o 2º com o 5º e o 1º com o 4º.\n\nA pessoa que estava no 3º lugar na fila inicial estará, na fila final, no",
+   "alternativas": {
+    "A": "1º lugar.",
+    "B": "2º lugar.",
+    "C": "3º lugar.",
+    "D": "4º lugar.",
+    "E": "5º lugar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Sequências e padrões",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere verdadeira a afirmação:\n\n“Todos os corredores são magros”.\n\nObserve, a seguir, três conclusões da afirmação dada:\n\n1. Se João é magro então é corredor.\n2. Se João não é corredor, então não é magro.\n3. Se João não é magro então não é corredor.\n\nDenotando por V uma conclusão verdadeira e por F uma conclusão falsa, para as três conclusões dadas, temos, respectivamente,",
+   "alternativas": {
+    "A": "V, V, V.",
+    "B": "F, V, V.",
+    "C": "F, F, V.",
+    "D": "V, V, F.",
+    "E": "V, F, F."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Lógica proposicional",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um terreno de 1280 m² foi dividido em 3 partes, proporcionais aos números: 2, 5/2 e 7/2.\n\nA área da maior parte, em m², é",
+   "alternativas": {
+    "A": "400.",
+    "B": "440.",
+    "C": "480.",
+    "D": "520.",
+    "E": "560."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Razão, proporção e porcentagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Alberto deverá fazer um tratamento contínuo de fisioterapia durante longo tempo. Para isso, deverá fixar 2 dias na semana (de 7 dias) para realizar as atividades do tratamento, mas esses dias não podem ser seguidos.\n\nO número de maneiras diferentes em que esses 2 dias podem ser fixados é igual a",
+   "alternativas": {
+    "A": "12.",
+    "B": "14.",
+    "C": "15.",
+    "D": "18.",
+    "E": "20."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Contagem e combinatória",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um grupo de P pessoas, 54% são mulheres e as demais pessoas são homens. Trinta mulheres deixam o grupo e trinta novos homens passam a fazer parte do mesmo. Nesse novo grupo, os homens representam 61%.\n\nO valor de P é",
+   "alternativas": {
+    "A": "200.",
+    "B": "220.",
+    "C": "240.",
+    "D": "250.",
+    "E": "260."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Razão, proporção e porcentagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Horácio tem 5 filhos. Cada um desses 5 filhos, também tem 5 filhos ou não tem filho algum. Horácio não tem bisnetos.\n\nAo todo, somando filhos e netos, Horácio tem 20 descendentes.\n\nO número de descendentes de Horácio que não têm filhos é igual a",
+   "alternativas": {
+    "A": "3.",
+    "B": "6.",
+    "C": "9.",
+    "D": "15.",
+    "E": "17."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Diagramas e quantificadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em uma caixa há 18 bolas. A bola mais leve pesa 20 gramas e a mais pesada, 24 gramas. O peso de cada bola é um número inteiro de gramas.\n\nÉ correto concluir que:",
+   "alternativas": {
+    "A": "pelo menos uma bola pesa 22 gramas.",
+    "B": "nenhuma bola pesa 22 gramas.",
+    "C": "a média dos pesos de todas as bolas é 22 gramas.",
+    "D": "pelo menos 4 bolas têm o mesmo peso.",
+    "E": "a soma dos pesos de todas as bolas é maior do que 396 gramas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Diagramas e quantificadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As mudanças climáticas representam um desafio sem precedente para a política ambiental global, colocando em xeque a capacidade de articulação dos Estados, ao mesmo tempo em que evidencia desigualdades globais. O enfrentamento eficaz do problema deve ter em mente um acordo que combine responsabilidades e vulnerabilidades diferenciadas.\n\nSobre a lógica inaugurada no Acordo de Paris, analise as afirmativas a seguir.\n\nI. Centra-se nas contribuições nacionais, em que cada Estado determina, internamente, sua contribuição para a redução da emissão de gases de efeito estufa.\nII. Serve de base para uma ação global mais forte em relação às mudanças climáticas, impondo as mesmas obrigações a todos os países participantes.\nIII. Permite que circunstâncias nacionais sejam levadas em consideração e estabelece uma estrutura duradoura para uma cooperação de longo prazo.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Atualidades",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, Diretor de Licitações no âmbito da Administração Pública direta do Município Alfa, foi consultado por Maria sobre o documento necessário, previsto na Lei nº 14.133/2021, para a contratação de bens e serviços, isto com o objetivo de estabelecer os contornos básicos do objeto a ser contratado.\n\nJoão respondeu corretamente que",
+   "alternativas": {
+    "A": "o projeto básico é o documento necessário à contratação de bens.",
+    "B": "o anteprojeto é o documento necessário à contratação de bens e serviços.",
+    "C": "o termo de referência é o documento necessário à referida contratação.",
+    "D": "o projeto executivo é o documento necessário à contratação de bens e serviços.",
+    "E": "a matriz de objeto e riscos é o documento necessário à contratação de serviços."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A sociedade empresária Alfa recebeu dados cadastrais de um consumidor. Ato contínuo, decidiu que esses atos seriam avaliados, para determinados fins da atividade empresarial, por João, pessoa natural.\n\nConsiderando a sistemática estabelecida pela Lei nº 13.709/2018, é correto afirmar que Alfa deve ser considerada",
+   "alternativas": {
+    "A": "controladora, enquanto João é o operador, que realiza uma atividade de tratamento.",
+    "B": "operadora, enquanto João é o controlador, que realiza uma atividade de tratamento.",
+    "C": "repassadora, enquanto João é o controlador da avaliação, que realiza uma atividade de tratamento.",
+    "D": "operadora, enquanto João é o controlador, sendo que ambos realizaram uma atividade de tratamento.",
+    "E": "receptora, enquanto João é o destinatário, sendo que não há atividade de tratamento por nenhum dos dois."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro, pessoa com deficiência, após concluir a educação básica, almejava ingressar em uma instituição de ensino superior (IES). Ao se inteirar dos seus direitos, visando à participação no processo seletivo, foi-lhe informado que a Lei nº 13.146/2015 lhe assegurava:\n\n(1) disponibilização de provas em formatos acessíveis, para atendimento às suas necessidades especiais;\n\n(2) disponibilização, de ofício, pela IES, de recursos de acessibilidade, permitindo que ele possa escolher, entre essas opções, aquela que mais se aproxima da satisfação de suas necessidades;\n\n(3) dilação de tempo, em 20%, no exame de seleção, a ser oferecida a todas as pessoas com deficiência, incluindo Pedro; e\n\n(4) adoção de critérios de avaliação das provas escritas, discursivas ou de redação, que considerem a singularidade linguística de Pedro no domínio da escrita da língua portuguesa.\n\nÀ luz das informações fornecidas a Pedro, é correto afirmar que",
+   "alternativas": {
+    "A": "todas estão corretas.",
+    "B": "apenas as informações 1 e 4 estão corretas.",
+    "C": "apenas as informações 2 e 3 estão corretas.",
+    "D": "apenas as informações 1, 3 e 4 estão corretas.",
+    "E": "apenas as informações 2, 3 e 4 estão corretas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana, recém-empossada servidora do Tribunal Regional do Trabalho da 16ª Região, recebeu a incumbência de verificar, considerando o respectivo objeto, os processos a serem encaminhados à Procuradoria Regional do Trabalho para a emissão de parecer.\n\nApós analisar as normas de regência, Joana concluiu corretamente que deveriam ser obrigatoriamente encaminhados",
+   "alternativas": {
+    "A": "quaisquer processos em que a Procuradoria Regional do Trabalho entenda ser necessária a sua atuação.",
+    "B": "os processos administrativos afetos à responsabilidade funcional dos servidores do Tribunal.",
+    "C": "os processos administrativos em tramitação no Tribunal, qualquer que seja a matéria.",
+    "D": "os processos oriundos de ações de competência originária da qual o órgão foi autor.",
+    "E": "os conflitos de competência, exceto quando suscitados pelo órgão."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana, servidora de certo Tribunal de Justiça, foi incumbida da elaboração da minuta do Plano de Logística Sustentável (PLS), disciplinado pela Resolução CNJ nº 400/2021. Ao inteirar-se das normas a serem observadas para o cumprimento da tarefa recebida, Ana concluiu que o PLS deve:\n\n1. ser composto por um indicador de desempenho mínimo unitário, obtido a partir da diferença entre receita e despesa nos três últimos exercícios financeiros;\n2. ser instituído por ato do Tribunal Pleno, ou órgão especial, onde houver; e\n3. contar com uma pluralidade de planos de ações.\n\nÀ luz da sistemática estabelecida pela Resolução CNJ nº 400/2021, deve ser reconhecido, em relação às conclusões de Ana, que",
+   "alternativas": {
+    "A": "todas estão corretas.",
+    "B": "todas estão incorretas.",
+    "C": "apenas a conclusão 3 está correta.",
+    "D": "apenas a conclusão 2 está correta.",
+    "E": "apenas as conclusões 1 e 2 estão corretas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Antônio, agente público, foi acusado, por seu superior hierárquico, de ter causado dano ao Erário, o que foi reduzido a termo em representação na qual lhe atribuiu ato de improbidade tipificado na Lei nº 8.429/1992.\n\nÀ luz da sistemática legal, é correto afirmar que a tipologia da Lei nº 8.429/1992, na qual pode ser enquadrada a mencionada conduta de Antônio, é",
+   "alternativas": {
+    "A": "taxativa, admitindo apenas o dolo.",
+    "B": "taxativa, admitindo o dolo e a culpa.",
+    "C": "exemplificativa, admitindo apenas o dolo.",
+    "D": "exemplificativa, admitindo o dolo e a culpa.",
+    "E": "exemplificativa, sendo estruturada com base na responsabilidade objetiva."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro, servidor público federal ocupante de cargo de provimento efetivo, respondia a processo administrativo disciplinar sob a imputação de ter desviado recursos públicos. Para sua surpresa, pouco tempo depois, antes da conclusão do processo administrativo, tornou-se réu em um processo criminal, sendo acusado com base nos mesmos fatos.\n\nConsiderando a sistemática estabelecida no regime jurídico dos servidores públicos civis da União,",
+   "alternativas": {
+    "A": "Pedro não poderia ser responsabilizado em duas instâncias distintas com base nos mesmos fatos.",
+    "B": "Pedro somente poderia ser responsabilizado perante a instância criminal após o trânsito em julgado da decisão proferida na instância administrativa.",
+    "C": "Pedro somente poderia ser responsabilizado perante a instância administrativa após o trânsito em julgado da decisão proferida na instância criminal.",
+    "D": "a responsabilização administrativa e a penal se interpenetram caso seja reconhecida, em uma ou outra, que o fato não existiu ou que Pedro não foi o seu autor.",
+    "E": "a responsabilidade administrativa de Pedro será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria, mas a recíproca não é verdadeira em se tratando de absolvição administrativa."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana, servidora pública federal, solicitou o seu afastamento para participar de programa de pós-graduação stricto sensu no País.\n\nÀ luz da disciplina estabelecida no regime jurídico dos servidores públicos civis da União, a pretensão de Ana, preenchidos outros requisitos eventualmente exigidos,",
+   "alternativas": {
+    "A": "pode ser acolhida, mas apenas se Ana for ocupante de cargo de provimento efetivo.",
+    "B": "pode ser acolhida, caso Ana jamais tenha se afastado por licença para tratar de assuntos particulares.",
+    "C": "não pode ser acolhida, pois a legislação de regência somente permite o afastamento para participar de programa de pós-graduação lato sensu.",
+    "D": "pode ser acolhida, caso Ana seja titular de cargo no respectivo órgão ou entidade há pelo menos 5 (cinco) anos, incluído o período de estágio probatório.",
+    "E": "pode ser acolhida, desde que Ana se comprometa a permanecer no exercício de suas funções, após o retorno, por período correspondente ao dobro do afastamento concedido."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Inês, servidora pública federal investida em cargo de direção, foi afastada de suas funções, vindo a ser substituída por Bruna, conforme dispunha o regimento interno da estrutura orgânica em que atuava.\n\nConsiderando a sistemática estabelecida no regime jurídico dos servidores públicos civis da União, Bruna",
+   "alternativas": {
+    "A": "fará jus à retribuição pelo exercício do cargo de direção, desde o primeiro dia de substituição a Inês, independentemente do período de afastamento.",
+    "B": "somente fará jus à retribuição pelo exercício do cargo de direção caso o afastamento de Inês perdure mais de trinta dias consecutivos.",
+    "C": "somente fará jus à retribuição pelo exercício do cargo de direção quando deixar de ser interina e for investida no referido cargo.",
+    "D": "somente fará jus à retribuição pelo exercício do cargo de direção caso o afastamento de Inês perdure mais de quinze dias úteis.",
+    "E": "não fará jus à retribuição pelo exercício do cargo de direção, pois Inês foi tão somente afastada, não exonerada."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TRT16",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o trecho abaixo.\n<h1 id=\"teste\"></h1>\n<script>\n-----\nconst x = JSON.parse(xpto);\ndocument.getElementById(\"teste\").innerHTML =\nx.alunos[1].nome + \" \" + x.alunos[1].sobreNome;\n</script>\nPara que o nome Maria Bueno seja exibido no elemento da primeira linha (tag h1), o trecho tracejado deve ser substituído por:",
+   "alternativas": {
+    "A": "let '{\"alunos\":[' +\n   '{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" },' +\n   '{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" }]}';",
+    "B": "let '{\"xpto\":[' +\n   '{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' +\n   '{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';",
+    "C": "let alunos = '{\"xpto\":[' +\n   '{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' +\n   '{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';",
+    "D": "let xpto = '{\"alunos\":[' +\n   '{\"nome\":\"Edson\",\"sobreNome\":\"Arantes\" },' +\n   '{\"nome\":\"Maria\",\"sobreNome\":\"Bueno\" }]}';",
+    "E": "let xpto = alunos '{[' +\n   '{nome:\"Edson\",sobreNome:\"Arantes\" },' +\n   '{nome:\"Maria\",sobreNome:\"Bueno\" }]}';"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe a declaração abaixo no contexto de páginas Web.\n<div class=\"jumbotron\">\n<h1>Teste</h1>\n<p>Frase inicial...</p>\n</div>\nAssinale o framework usualmente associado à classe utilizada.",
+   "alternativas": {
+    "A": "Angular Material.",
+    "B": "Bootstrap.",
+    "C": "CSS.",
+    "D": "JSON.",
+    "E": "SpringBoot."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do Angular, considere o script a seguir.\n<body>\n<p style=\"font-size:40px\" ng-app=\"xpto\"\nng-controller=\"temp\">\nATENÇÃO: {{ param1 + \" \" + param2 }}\n</p>\n<script>\nvar app = angular.module(\"xpto\", []);\napp.controller(\"temp\", function($scope) {\n$scope.param1 = \"Temperatura\";\n$scope.param2 = \"30\";\n});\n</script>\n</body>\nAnalise o texto que é exibido no parágrafo quando esse script é executado.",
+   "alternativas": {
+    "A": "undefined",
+    "B": "ATENÇÃO:",
+    "C": "ATENÇÃO: Temperatura 30",
+    "D": "param1:Temperatura param2:30",
+    "E": "Temperatura 30"
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Node.JS, exibido a seguir, que estabelece um servidor HTTP que recebe e responde mensagens.\nvar http = require('http');\nhttp.createServer(function (req, res) {\nres.write('Ok');\nres.end();\n}).listen(8080);\nAssinale a afirmativa correta a respeito dessa operação.",
+   "alternativas": {
+    "A": "A função definida é executada somente em caso de erro de parâmetros.",
+    "B": "A função definida é sempre executada no lado cliente.",
+    "C": "O parâmetro req da função definida deve ser do tipo http.IncomingMessage object.",
+    "D": "O parâmetro req da função definida é opcional.",
+    "E": "O parâmetro res da função definida é opcional."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o código Java a seguir.\npublic class Main {\npublic static void main(String[] args) {\nint k = 0;\nwhile (k < 9) {\nk++;\nif (k == 4) {\nbreak;\n} else if (k % 2 == 0) {\ncontinue;\n}\nSystem.out.println(k);\n}\n}\n}\nAssinale a lista de números exibidos na execução desse código.",
+   "alternativas": {
+    "A": "1 3",
+    "B": "1 2 3",
+    "C": "1 2 3 4",
+    "D": "1 3 5 7",
+    "E": "1 3 5 7 9"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o trecho de código JavaScript a seguir.\nconst xxxxx = ...\nlet texto = \"\";\nfor (const x of xxxxx) {\ntexto += x;\n}\nAssinale a definição de xxxxx que não funciona para o código acima.",
+   "alternativas": {
+    "A": "const xxxxx = \"abcdefghijklmnopqrstuvwxyz\";",
+    "B": "const xxxxx = [undefined, null];",
+    "C": "const xxxxx = {10,12,14};",
+    "D": "const xxxxx = new Set([\"a\",\"b\",\"c\"]);",
+    "E": "const xxxxx =\n   new Map([[\"Um\", 1], [\"Dois\", 2]]);"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe os dois comandos de atribuição do JavaScript.\nlet X = -100;\nX <<= 5;\nAssinale o valor de X após a execução desses comandos.",
+   "alternativas": {
+    "A": "0",
+    "B": "3",
+    "C": "-100",
+    "D": "-200",
+    "E": "-3200"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": "ATENÇÂO: Nas próximas três questões, considere o esquema relacional de um banco de dados numa instalação SQL Server na qual os nulos são tratados como valores desconhecidos (unknow).\ncreate table X(A int not null primary key,\nB int)\ncreate table Y(A int not null UNIQUE,\nconstraint fk\nforeign key (A) references X(A)\non delete cascade)\nPara todos os efeitos, suponha que o número de linhas em cada tabela é diferente de zero.",
+   "enunciado": "Assinale a afirmativa correta a respeito do esquema relacional apresentado.",
+   "alternativas": {
+    "A": "a tabela X admite linhas duplicadas.",
+    "B": "a tabela X não pode ter mais linhas que a tabela Y.",
+    "C": "a tabela Y admite linhas duplicadas.",
+    "D": "a tabela Y não pode ter mais linhas que a tabela X.",
+    "E": "as tabelas X e Y não podem ter o mesmo número de linhas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": "ATENÇÂO: Nas próximas três questões, considere o esquema relacional de um banco de dados numa instalação SQL Server na qual os nulos são tratados como valores desconhecidos (unknow).\ncreate table X(A int not null primary key,\nB int)\ncreate table Y(A int not null UNIQUE,\nconstraint fk\nforeign key (A) references X(A)\non delete cascade)\nPara todos os efeitos, suponha que o número de linhas em cada tabela é diferente de zero.",
+   "enunciado": "Analise os três seguintes scripts de comandos SQL no contexto das tabelas X e Y definidas anteriormente.\nI. delete from X where A = 20;\n    delete from Y where A = 20;\nII.\n    delete from X where A = 20;\n    delete from X where A = 20;\nIII.\n    delete from Y where A = 20;\nAssinale o(s) script(s) que removeria(m), sem erros, as linhas de ambas as tabelas que contêm o valor 20 na coluna A.",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "Somente I.",
+    "C": "Somente II.",
+    "D": "Somente III.",
+    "E": "Somente I e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Num ambiente Oracle, considere os seguintes comandos:\ncreate sequence xpto;\nselect xpto.nextval from dual d1, dual d2, dual d3;\nselect xpto.currval from dual;\nAssinale o valor exibido pelo último comando.",
+   "alternativas": {
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "3",
+    "E": "NULL"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de análise de dados e cubos OLAP, assinale os quatro tipos de análises que são comuns nesse ambiente.",
+   "alternativas": {
+    "A": "Drill-down / ETL / Pivot / Roll up.",
+    "B": "Drill-down / ETL / Pivot / Slice.",
+    "C": "Drill-down / ETL / Roll up / Slice.",
+    "D": "Drill-down / Pivot / Roll up / Slice.",
+    "E": "ETL / Pivot / Roll up / Slice."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O SwaggerEditor permite editar e documentar APIs. Em relação ao tema, assinale V para a afirmativa verdadeira e F para a falsa.\n\nI. O editor pode ser utilizado online como uma ferramenta web de código aberto ou ser instalada e executada localmente a partir de um servidor.\nII. A página inicial da versão online é composta por quatro elementos de interface: um toolbar, um painel de edição de API, um painel de visualização de documentos e um painel para testar os webhooks e chamadas da API.\nIII. O editor, na versão online, salva os códigos da APIs nos formatos das especificações YAML, JSON e XML.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V, F e F.",
+    "B": "V, V e F.",
+    "C": "V, F e V.",
+    "D": "F, V e V.",
+    "E": "F, F e V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considerando o DevOps e suas boas práticas, analise os itens a seguir:\n\nI. Testes integrados são uma parte importante do processo DevOps. Esses testes devem levar em consideração as práticas de Test-Driven Development e Behavior-Driven Development, dessa forma a execução automática desses testes pode ser integrada ao pipeline de CI. No entanto, é importante integrar outros tipos de testes, como testes funcionais ou testes de integração, que permitem que o aplicativo seja testado funcionalmente do início ao fim com os outros componentes do seu ecossistema.\nII. Recomenda-se automatizar apenas as tarefas críticas que envolvam poucas atualizações na implementação e nos testes dos aplicativos nas infraestruturas. Essas tarefas devem ser automatizadas em scripts que podem ser facilmente integradas e executadas em pipelines de CI/CD.\nIII. A construção de pipelines de CI/CD envolvem a escolha de ferramentas de DevOps adequadas pelas equipes considerando a natureza da empresa. E necessário levar em conta aspectos financeiros, avaliar entre ferramentas de código aberto e gratuitas e as proprietárias, que são mais ricas em recursos e suporte, mas exigem um investimento significativo.\n\nEstá correto apenas o que se afirma em",
+   "alternativas": {
+    "A": "I e III.",
+    "B": "I.",
+    "C": "I e II.",
+    "D": "II e III.",
+    "E": "II."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O ElasticSearch é o motor de buscas e análises por trás da Elastic Stack. Ele é capaz de proceder a análises de textos em dois momentos distintos (tempo de indexação e tempo de busca).\n\nOs componentes analisadores de texto são denominados",
+   "alternativas": {
+    "A": "Filtros Padrão, Filtros de Características e Filtros Personalizados.",
+    "B": "Tokenizadores, Filtros de Log e Filtros Personalizados.",
+    "C": "Filtros de Caracteres, Tokenizadores e Filtros de Tokens.",
+    "D": "Filtros de Log, Filtros de Caracteres e Filtros de Tokens.",
+    "E": "Filtros Personalizados, Filtros de Características e Filtros de Log."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Swagger é uma plataforma que possui diversas ferramentas, entre as quais o SwaggerHub. Em relação ao SwaggerHub, analise os itens a seguir:\n\nI. Permite que os desenvolvedores definam suas APIs no formato OpenAPI ou AsyncAPI.\nII. É uma plataforma colaborativa capaz de hospedar todas as definições de APIs em um único local.\nIII. Para o AsyncAPI, gera códigos de servidor e cliente e envia-os por push para as plataformas GitHub, GitLab, Bitbucket ou Azure DevOps Services.\n\nEstá correto apenas o que se afirma em",
+   "alternativas": {
+    "A": "I.",
+    "B": "I e II.",
+    "C": "II e III.",
+    "D": "I e III.",
+    "E": "III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ferramenta de desenvolvimento e depuração, utilizada no Kibana 7.0, que permite que um analista faça parser de dados não estruturados presentes em diferentes tipos de arquivos de logs de servidores web ou de banco de dados se denomina",
+   "alternativas": {
+    "A": "logprofiler.",
+    "B": "logstach.",
+    "C": "timelion.",
+    "D": "beats.",
+    "E": "grok."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "JUnit é um framework que facilita o desenvolvimento e execução de testes unitários em códigos Java. Ao contrário das versões anteriores, o JUnit 5 é composto por muitos módulos oriundos de três subprojetos diferentes conhecidos como",
+   "alternativas": {
+    "A": "IntelliJ IDEA, Spring Boot e Ant.",
+    "B": "Plataforma JUnit, Maven e Eclipse.",
+    "C": "Gradle, Jupyter Notebook e Mockito.",
+    "D": "Plataforma JUnit, JUnit Jupiter e JUnit Vintage.",
+    "E": "Visual Studio Code, Gradle e Plataforma Vintage."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação aos tipos de backup suportados pelo SQL Server 2016, analise as afirmativas a seguir.\n\nI. Um backup incremental de transações inclui todos os registros de log dos quais não foi feito backup de dados anteriores.\nII. Um backup de logs registra apenas as extensões de dados que foram alteradas nos grupos de arquivos desde o último backup, conhecido como base para o backup diferencial.\nIII. Os backups de banco de dados completos representam todo o banco de dados quando o backup foi concluído.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O RPM Package Manager é um sistema executado em várias distribuições Linux e UNIX.\n\nO conjunto completo de modos básicos de operação do RPM é",
+   "alternativas": {
+    "A": "consulta, atualização e instalação de pacotes.",
+    "B": "instalação, atualização, criação e depuração de pacotes.",
+    "C": "valoração, reinstalação, consulta e desinstalação de pacotes.",
+    "D": "instalação, desinstalação, valoração, consulta, monitoramento e depuração de pacotes.",
+    "E": "criação, instalação, desinstalação, atualização, consulta e verificação de pacotes."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o script abaixo.\n#!/bin/bash\nNR=-31;\nuntil [ ${NR} -gt 273 ];\ndo echo \"NR=${NR}\"; NR=$[ ${NR} +49 ];\necho \" FIM=${NR}\";\necho \" Conta=$((count++))\";\ndone\nAssinale a opção que indica quantas linhas serão impressas na tela de um terminal Linux e quais os valores de ${NR} e de count ao término da execução do script.",
+   "alternativas": {
+    "A": "7, 273 e 6.",
+    "B": "14, 312 e 7.",
+    "C": "14, 263 e 7.",
+    "D": "21, 361 e 7.",
+    "E": "21, 312 e 6."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O tamanho em bits dos campos de endereços de origem ou de destino de um frame ethernet é",
+   "alternativas": {
+    "A": "32.",
+    "B": "48.",
+    "C": "64.",
+    "D": "128.",
+    "E": "1500."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A ferramenta Zabbix 6 é amplamente usada para monitoramento de redes; sua instalação e configuração requer pacotes de terceiros.\n\nCom relação aos seus requisitos de instalação, analise os itens a seguir.\n\nI. O Zabbix é construído em torno de servidores web, servidores de banco de dados e da linguagem de script Python.\nII. Os servidores de bancos de dados suportados, por padrão, são MySQL, PostreSQL ou MS SQL Server.\nIII. O frontend do Zabbix é suportado, por padrão, por servidores Web Apache.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I apenas.",
+    "C": "II apenas.",
+    "D": "III apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O RAID é um subsistema de armazenamento de dados composto por várias unidades de discos individuais de baixo custo.\n\nCom relação ao RAID 6, analise os itens a seguir.\n\nI. Provê elevada tolerância a falhas e pode sustentar várias falhas simultâneas em suas unidades, efetua dois cálculos independentes de paridades que são armazenados em duas unidades distintas.\nII. Como desvantagem requer controladoras de disco mais complexas, que em geral, possuem alta sobrecarga para computar os endereçamentos das paridades.\nIII. Essa configuração é recomendada para aplicações de missão crítica pois os dados dos usuários são espelhados unidades de disco pareadas.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O cmdlet do Powershell no Windows 10 capaz de exibir o modelo e o fabricante de uma máquina é o",
+   "alternativas": {
+    "A": "Get-CimInstance - ClassName Win32_QuickFixEngineering -Property HotFixID.",
+    "B": "Get-CimInstance - ClassName Win32_LogonSession.",
+    "C": "Get-CimInstance - ClassName Win32_ComputerSystem.",
+    "D": "Get-CimInstance - ClassName Win32_OperatingSystem | Select-Object - Property BuildNumber, BuildType, OSType, ServicePackMajorVersion, ServicePackMinorVersion.",
+    "E": "Get-CimInstance - ClassName Win32_BIOS."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os firewalls podem ser um meio eficaz de proteger sistemas e redes contra ameaças de segurança. Com relação às suas limitações, analise os itens a seguir.\n\nI. Não são capazes de proteger contra os ataques que contornam o firewall.\nII. Não protegem contra ameaças internas, como funcionários insatisfeitos ou que cooperam com um atacante externo.\nIII. Não protegem contra a transferência de programas ou arquivos infectados com vírus.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I, II e III.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Keras é uma API de aprendizado profundo escrita em Python e executada sobre a plataforma de aprendizado de máquina TensorFlow.\n\nAs principais estruturas de dados do Keras são",
+   "alternativas": {
+    "A": "tensor e pipes.",
+    "B": "layers e model.",
+    "C": "neuron e arrays.",
+    "D": "sets, model e frames.",
+    "E": "sequential, layers e optimizers."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação aos conceitos de aprendizado de máquina, assinale V para a afirmativa verdadeira e F para a falsa.\n\nI. Os três principais paradigmas de aprendizado de máquina são os de aprendizado supervisionado, não supervisionado e por inteligência profunda.\nII. os algoritmos de classificação e clusterização estão correlacionados com paradigma de aprendizado supervisionado.\nIII. os algoritmos de support vector machines e randon forest são paradigmas do aprendizado de inteligência profunda.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V, V e V.",
+    "B": "V, V e F.",
+    "C": "V, F e V.",
+    "D": "F, V e V.",
+    "E": "F, F e F."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os sistemas de chave pública são caracterizados pelo uso de um algoritmo criptográfico com duas chaves, uma privada e uma pública. Com relação às categorias de uso dos criptossistemas de chave pública, analise as afirmativas a seguir:\n\nI. Criptografia/descriptografia: um emissor criptografa uma mensagem com a chave pública do seu destinatário.\nII. Assinatura digital: um emissor assina uma mensagem com sua chave pública. A assinatura é feita por um algoritmo criptográfico aplicado à mensagem ou a um pequeno bloco de dados que é uma função da mensagem.\nIII. Troca de chave: dois lados cooperam para trocar uma chave de sessão. Várias técnicas diferentes são possíveis, envolvendo as chaves públicas de uma ou de ambas as partes.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O JavaScript Object Notation (JSON) é um formato de intercâmbio de dados baseado em texto.\n\nDe acordo com a gramática JSON, especificada na RFC 8259, é correto afirmar que",
+   "alternativas": {
+    "A": "um array é representado como colchetes em torno de zero ou mais elementos.",
+    "B": "uma string começa e termina com crases.",
+    "C": "nomes literais devem ser utilizados em caixa alta.",
+    "D": "um número é representado na base 16 usando símbolos alfanuméricos.",
+    "E": "um objeto é representado como um par de parênteses em torno de zero ou mais pares nome/valor."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O comando que pode ser executado na ferramenta de versionamento Git para exibir a lista dos arquivos alterados no diretório de trabalho local é",
+   "alternativas": {
+    "A": "git fetch",
+    "B": "git gc",
+    "C": "git status",
+    "D": "git prune",
+    "E": "git remote"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  }
+ ]
+}

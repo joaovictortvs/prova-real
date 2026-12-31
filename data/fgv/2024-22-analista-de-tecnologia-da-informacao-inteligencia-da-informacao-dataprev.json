@@ -1,0 +1,258 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "Dataprev 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Empresa de Tecnologia e Informações da Previdência",
+   "sigla": "Dataprev",
+   "categoria": "orgao_federal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "Dataprev 2024 – Analista de Tecnologia da Informação - Inteligência da Informação",
+  "cargo": "Analista de Tecnologia da Informação - Inteligência da Informação",
+  "ano": 2024,
+  "dataAplicacao": "2024-11-17",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma comissão é composta por analistas de diferentes áreas, sendo cinco em inteligência da informação, cinco em contabilidade, cinco em gestão econômico-financeira e cinco em engenharia. Dois analistas serão sorteados nessa comissão para ocupar as posições de presidente e vice-presidente.\n\nA probabilidade de os analistas sorteados pertencerem à mesma área é",
+   "alternativas": {
+    "A": "1/20",
+    "B": "4/19",
+    "C": "1/5",
+    "D": "1/4",
+    "E": "3/4"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma urna contém 3 bolas vermelhas e 4 bolas azuis indistinguíveis, exceto pela cor. Três bolas serão retiradas dessa urna, sucessivamente e sem reposição.\n\nSeja X a variável aleatória que representa a quantidade de bolas azuis retiradas da urna.\n\nO valor esperado de X é",
+   "alternativas": {
+    "A": "2,7",
+    "B": "2,1",
+    "C": "1,7",
+    "D": "1,3",
+    "E": "0,9"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Algoritmos de agrupamento podem ser classificados em diferentes categorias. Um algoritmo de agrupamento amplamente utilizado em aprendizado de máquina e mineração de dados é conhecido como K-Means.\n\nO K-Means, em sua versão original, é classificado como um tipo de algoritmo",
+   "alternativas": {
+    "A": "baseado em grade.",
+    "B": "baseado em grafo.",
+    "C": "hierárquico.",
+    "D": "partitivo.",
+    "E": "por densidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O algoritmo de redução de dimensionalidade conhecido como Análise de Componentes Principais (PCA – Principal Component Analysis) possui características importantes.\n\nDada a escolha de um número k de componentes principais e um conjunto de dados X com cinco variáveis A, B, C, D e E, o PCA",
+   "alternativas": {
+    "A": "adiciona a média de cada observação para cada dimensão de X, normalizando-a depois pelo desvio-padrão.",
+    "B": "constrói a matriz de confusão a partir de X, multiplicando-a pelos autovalores de seus vetores originais.",
+    "C": "escolhe k autovetores aleatórios do conjunto original de dados.",
+    "D": "preserva as distâncias geodésicas entre os pontos do espaço original dos dados por redução não linear.",
+    "E": "retorna k combinações lineares dos atributos do conjunto {A,B,C,D,E}."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte cenário: Uma empresa de telecomunicações está analisando os dados de uso de seus clientes, como frequência de chamadas, uso de dados móveis e envio de mensagens. Ela quer identificar grupos de clientes com comportamentos semelhantes para oferecer promoções personalizadas.\n\nEm uma escolha por uma solução de aprendizado de máquina, o cientista de dados deve observar que, se o aprendizado for",
+   "alternativas": {
+    "A": "híbrido, congregará as características dos modelos supervisionado e não supervisionado, em um modelo ensemble.",
+    "B": "não supervisionado oferecerá opções como os algoritmos back propagation, K-means e C4.5.",
+    "C": "não supervisionado demandará uma fase de pós-processamento que envolve visualização e análise do modelo.",
+    "D": "supervisionado considerará a abstração de um modelo de conhecimento da forma (entrada, saída desejada).",
+    "E": "supervisionado, os algoritmos partirão dos dados, buscando relacionamento entre eles."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um conjunto de dados foi particionado em dois subconjuntos, sendo um de treinamento e outro de testagem, ambos utilizados exclusivamente para serem usados em seus objetivos originais (dados de treino para treinamento, e de teste para testagem).\n\nEm relação ao ajuste e validação de modelos em aprendizado de máquina, um modelo sofre overfitting quando",
+   "alternativas": {
+    "A": "apresenta bom desempenho nos dados de treinamento, mas tem baixo desempenho nos dados de teste.",
+    "B": "é simples demais para capturar os padrões subjacentes nos dados.",
+    "C": "minimiza o erro nos dados de treinamento e os de teste, aumentando a correlação entre esses dois conjuntos.",
+    "D": "oferece uma matriz de confusão para um classificador detalhando seu desempenho.",
+    "E": "relaciona-se aos altos viés e variância do conjunto de dados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A validação cruzada é uma importante técnica em aprendizado de máquina, usada para obter uma estimativa mais robusta do erro de generalização. Dessa forma, ela contribui para a construção de modelos mais confiáveis, permitindo uma avaliação mais precisa de sua capacidade preditiva em diferentes cenários.\n\nUma das características da validação cruzada com k conjuntos é que esse método",
+   "alternativas": {
+    "A": "considera, na sua versão estratificada, a proporção de exemplos de cada classe quando da geração de subconjuntos mutuamente exclusivos.",
+    "B": "divide aleatoriamente registros em treinamento e teste em proporções p e (1-p), respectivamente.",
+    "C": "gera conjuntos cuja interseção é não vazia, utilizados a cada iteração como conjunto de treino e teste.",
+    "D": "penaliza os conjuntos de treino com k sorteios aleatórios, de modo a torná-lo equilibrado frente ao conjunto de teste.",
+    "E": "produz o conjunto de treinamento a partir de N sorteios aleatórios com reposição a partir dos dados originais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Support Vector Machines (SVMs) é um método de aprendizado de máquina que pode ser aplicado em áreas como reconhecimento de padrões, bioinformática e detecção de fraudes, devido à sua capacidade de lidar com dados complexos.\n\nNesse contexto, identificamos que o método SVM",
+   "alternativas": {
+    "A": "adequa-se a problemas de agrupamento de dados multidimensionais.",
+    "B": "apoia-se no princípio do “kernel trick”, que mapeia explicitamente dados não lineares em outros dados lineares.",
+    "C": "define margem como sendo a maior saturação de erro (bias) suportada pelo algoritmo na geração de hiperplanos concorrentes.",
+    "D": "inviabiliza o uso de abordagens para SVMs lineares com margens rígida e suave para utilização em SVMs não lineares em dados linearmente inseparáveis.",
+    "E": "usa um mapeamento não linear para transformar os dados de treino originais em um espaço de dimensão superior."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os modelos de dados desempenham um papel fundamental no processo de ETL (Extração, Transformação e Carga), pois são responsáveis por estruturar e organizar as informações de maneira eficiente e consistente. Eles garantem que os dados extraídos de diferentes fontes sejam integrados corretamente, facilitando a transformação e preparação para a análise posterior.\n\nNo contexto de modelos de dados em ETL, existe o conceito de tabela de fatos sem fato (factless fact), que se caracteriza por",
+   "alternativas": {
+    "A": "anotar falhas em transações intermediárias.",
+    "B": "apresentar ausência de medidas.",
+    "C": "registrar somente medidas que anulam os registros originais de dados.",
+    "D": "representar um intervalo de tempo regularmente repetido.",
+    "E": "revelar medições instantâneas em um ponto específico no tempo e espaço."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Apache Hadoop é uma plataforma amplamente utilizada no processamento de grandes volumes de dados. Ele se destaca por sua arquitetura distribuída e capacidade de lidar com grandes conjuntos de dados de forma eficiente.\n\nCom base nas capacidades e funcionalidades do Hadoop, assinale a opção que = descreve corretamente seu funcionamento e aplicação prática.",
+   "alternativas": {
+    "A": "O Hadoop é uma plataforma de banco de dados relacional, que utiliza o SQL para gerenciar grandes volumes de dados de maneira centralizada.",
+    "B": "O Hadoop possui uma arquitetura distribuída, composta principalmente pelo HDFS (Hadoop Distributed File System) e o MapReduce, permitindo o processamento de grandes volumes de dados de maneira escalável e paralela.",
+    "C": "O principal componente do Hadoop é o NoSQL, que possibilita o armazenamento de dados não estruturados em um único servidor, sem a necessidade de distribuição.",
+    "D": "O Hadoop foi projetado para pequenas empresas que possuem volumes reduzidos de dados e não requerem processamento paralelo, destacando-se por sua simplicidade de uso.",
+    "E": "O Hadoop se limita ao armazenamento de dados em clusters locais, não sendo compatível com ambientes de computação em nuvem ou distribuídos globalmente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Apache Spark é uma ferramenta amplamente utilizada para processamento de grandes volumes de dados.\n\nAssinale a opção que o descreve corretamente, assim como suas capacidades e suas funcionalidades.",
+   "alternativas": {
+    "A": "O Apache Spark é um sistema de armazenamento distribuído de arquivos que gerencia grandes volumes de dados por meio de replicação e fragmentação, com foco na segurança e no versionamento dos arquivos.",
+    "B": "O Apache Spark é um framework de computação distribuída que permite o processamento rápido de grandes volumes de dados, suportando operações em tempo real e por lote, além de fornecer bibliotecas para machine learning e gráficos.",
+    "C": "O Apache Spark é uma plataforma de análise de dados especializada em bancos de dados relacionais, permitindo consultas SQL em tempo real e fornecendo ferramentas de visualização integradas.",
+    "D": "O Apache Spark é um sistema de gerenciamento de filas que prioriza a execução de tarefas paralelas em ambientes distribuídos, garantindo que as tarefas sejam executadas de acordo com a capacidade da infraestrutura.",
+    "E": "O Apache Spark é um sistema de controle de versões distribuído que facilita o gerenciamento colaborativo de projetos de dados e código, permitindo a reversão de alterações e o controle detalhado de permissões."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um dos conceitos associados a coleções de objetos de dados e/ou arquivos de sistemas de bancos de dados NoSQL é o de sharding.\n\nNesse contexto, uma das características de sharding refere-se",
+   "alternativas": {
+    "A": "ao armazenamento de múltiplos itens com timestamps.",
+    "B": "à conciliação de gravação em operações conflitantes.",
+    "C": "a não exigência de um esquema prévio de dados.",
+    "D": "a oferta de uma linguagem de consulta menos poderosa.",
+    "E": "ao particionamento horizontal dos dados entre nós do sistema."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "NoSQL",
+   "classificacao": "automatica"
+  }
+ ]
+}

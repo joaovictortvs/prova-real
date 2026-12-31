@@ -1,0 +1,1474 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TRF1 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal Regional Federal da 1ª Região",
+   "sigla": "TRF1",
+   "categoria": "tribunal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TRF1 2024 – Analista Judiciário - Área Apoio Especializado - Especialidade: Suporte em Tecnologia da Informação",
+  "cargo": "Analista Judiciário - Área Apoio Especializado - Especialidade: Suporte em Tecnologia da Informação",
+  "ano": 2024,
+  "dataAplicacao": "2024-09-29",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A opção abaixo que mostra uma narrativa de sequência linear, sem interrupções, é:",
+   "alternativas": {
+    "A": "“Dvorak arrastou-se até o alto do morro e olhou a paisagem abaixo – lembrou-se da terra de onde saíra e sentiu saudades.\nViu um conjunto de grandes árvores e um monte de pedras”;",
+    "B": "“As águas invadiram o centro da cidade e trouxe preocupações aos moradores que procuraram proteger suas casas. Como já tinham passado por isso em anos passados, procuraram repetir as ações que tinham dado certo.\nTrancaram as portas com trancas pregadas nas soleiras das portas e nos batentes das janelas, colocaram os animais em lugares mais altos...”;",
+    "C": "“Os charreteiros abriram o desfile, com seus belos cavalos.\nEm seguida, conforme o hábito da região, estabelecido pelos primeiros habitantes alemães, fundadores da cidade, vieram as mulheres com seus trajes tradicionais e, por fim, os incontáveis grupos profissionais com suas roupas características”;",
+    "D": "“Os primeiros banhistas descobriram o corpo na areia e um deles chamou a polícia, que veio logo a seguir. Examinaram o corpo, mas ninguém foi capaz de identificar a vítima do assassinato”;",
+    "E": "“O freguês habitual do bar se sentou numa cadeira do balcão, pediu um drink e começou a reclamar dos preços do estabelecimento. Esse, aliás, é um hábito muito comum entre clientes habituais, o de reclamar de preços que sempre pagaram. O garçom explicou o que pôde e passou a fazer outra coisa”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Tipos e gêneros textuais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A frase abaixo, retirada do romance A Condessa Vésper, de Aluísio Azevedo, em que houve troca indevida entre as expressões “ao encontro de” e “de encontro a” é:",
+   "alternativas": {
+    "A": "Depois foi à janela respirar um pouco de ar, e viu na rua, encostado ao lampião, o homem que falara com Violante.\nDesceu sem ruído ao encontro dele.",
+    "B": "Apeou-se defronte da casa do Jorge. Um velho de longas barbas estava assentado ao limiar da porta, saiu-lhe ao encontro e perguntou com ar triste: — O senhor naturalmente é o Dr. Gabriel?",
+    "C": "Os homens, que V. S. tem defronte de si e que o guardam à vista, são de confiança e estão pagos para não o deixarem fugir; escusa, por conseguinte, tentar qualquer meio que for de encontro ao que determinei.",
+    "D": "Enquanto sucedia ao pobre Gabriel o que acabamos de ver, Melo Rosa tomava um carro de praça e mandava tocar à toda para Laranjeiras, correndo ao encontro de Ambrosina, que devia estar à sua espera...",
+    "E": "Esperava, por outro lado, que as suas recentes decisões não fossem ao encontro do que pretendia, o que lhe traria imensa decepção."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A frase abaixo que apresenta um exemplo de má argumentação, apoiado numa generalização excessiva, é:",
+   "alternativas": {
+    "A": "Esse homem, acusado de furto no supermercado, é pai de cinco filhos e funcionário público da Prefeitura.",
+    "B": "A turma visitou a fábrica de sorvetes e Marta voltou gripada, o que mostra irresponsabilidade dos diretores.",
+    "C": "Se todos os empregados chegassem na hora, a produção da fábrica seria mais alta e de preço mais baixo.",
+    "D": "Como alguns livros ensinam a viver, nada mais justo que ler mais.",
+    "E": "Os cariocas não gostam de trabalhar: basta ver a praias cheias de gente em dias úteis."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Nas frases abaixo há abreviaturas de vários símbolos; a forma abreviada que está corretamente empregada é:",
+   "alternativas": {
+    "A": "Cheguei à estação às 15hs;",
+    "B": "Percorri 25 km em meia hora;",
+    "C": "Eram 2h:15mins. quando o avião pousou;",
+    "D": "A régua tinha 30cms e era maior que as outras;",
+    "E": "A viagem durou cerca de 2h em função do acidente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“A melhor defesa contra a bomba atômica é não estar lá quando ela explodir”.\nO problema de construção dessa frase está:",
+   "alternativas": {
+    "A": "no emprego de “lá” sem antecedente;",
+    "B": "na utilização do pronome “ela” para substituir “bomba”;",
+    "C": "na falta de vírgula antes da última oração;",
+    "D": "no mau uso de “melhor” para adjetivar “defesa”;",
+    "E": "na incoerência interna entre segmentos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Pronomes e coesão",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Dentre as frases abaixo, a única que NÃO mostra valor humorístico, irônico ou crítico é:",
+   "alternativas": {
+    "A": "O paisagista pinta tranquilo porque a paisagem defronte não se pode aproximar do quadro para ver se está parecida;",
+    "B": "Alguns homens de criação são vulcões extintos;",
+    "C": "Professores e pais existem para serem suplantados;",
+    "D": "Aquele que costuma dar palpites sobre nossos jardins jamais cuida de suas plantas;",
+    "E": "Errar é humano. Culpar o computador é ainda mais humano."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Leia a frase abaixo com atenção:\n“As árvores genealógicas são a única espécie arbórea que teria razões para ocultar suas raízes”.\nA afirmativa correta sobre o significado ou estruturação da frase acima é:",
+   "alternativas": {
+    "A": "a frase não pode ser entendida por faltar lógica aos termos, já que uma árvore genealógica não é uma espécie arbórea;",
+    "B": "a finalidade da frase é criticar as pessoas demasiadamente preocupadas com sua origem familiar, nem sempre digna de ser valorizada;",
+    "C": "o referido ocultamento das raízes revela a necessidade de discrição sobre assuntos familiares;",
+    "D": "a frase foi estruturada na base de uma comparação entre uma árvore genealógica e uma árvore natural;",
+    "E": "a forma verbal “teria” indica uma certeza na afirmação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todos os textos abaixo mostram argumentos em defesa de uma tese.\nO argumento utilizado está corretamente identificado em:",
+   "alternativas": {
+    "A": "Como já sabe a grande maioria da população, o poder público não está resolvendo o problema de saúde do povo /\nargumento de autoridade;",
+    "B": "A Prefeitura distribuiu lixeiras pela cidade para que melhore a limpeza urbana / argumento estatístico;",
+    "C": "Alguns empresários estão evitando investimentos na Argentina em função da inflação alta / argumento apoiado em um estereótipo;",
+    "D": "Todos os empregados da empresa receberão assistência de saúde para que tenham melhor rendimento, diz o atual diretor / argumento apoiado em opinião pessoal;",
+    "E": "Os prefeitos de pequenas cidades devem imitar os das grandes cidades, pois os problemas são os mesmos /\nargumento apoiado numa relação defeituosa de causa-efeito."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A frase abaixo em que está mais bem empregada a palavra “maior” é:",
+   "alternativas": {
+    "A": "Os espíritos mais elevados são capazes dos maiores pecados;",
+    "B": "A roda mais deteriorada do carro é a que faz maior barulho;",
+    "C": "Dirijam-se à secretaria para maiores informações;",
+    "D": "O Corcovado é maior que o Pão de Açúcar;",
+    "E": "Está o maior frio nesta época do ano."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao final de uma exposição sobre medicamentos, o conferencista declara: “O melhor de todos os analgésicos é, sem dúvida, o NANDORE, pois foi o único a acabar com a minha dor”. Sobre a argumentação desse segmento, é correto afirmar que os argumentos apresentados:",
+   "alternativas": {
+    "A": "se fundamentam em bases científicas;",
+    "B": "são sólidos, já que fundamentados em vivências pessoais;",
+    "C": "procuram universalizar uma experiência individual;",
+    "D": "se apoiam em dados estatísticos;",
+    "E": "carecem de ética."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A frase publicitária abaixo que se apoia na sedução para o convencimento de leitor é:",
+   "alternativas": {
+    "A": "As roupas da loja X tornam você mais elegante!",
+    "B": "O CRAUV é o carro do futuro em tecnologia!",
+    "C": "O cachorro é o melhor amigo do homem: adote um!",
+    "D": "Acredite em Deus; compre o livro do pastor X.",
+    "E": "Persiga a riqueza: invista no Fundo de Investimentos ZUL!"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Tipos e gêneros textuais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todas as frases abaixo mostram comparações introduzidas por “como”; a única opção em que a comparação NÃO está explicada é:",
+   "alternativas": {
+    "A": "Se as pessoas agissem como as nações, seriam todas colocadas em camisa de força;",
+    "B": "Os reis são com seus ministros como os maridos traídos com suas mulheres: nunca sabem o que se passa;",
+    "C": "A vontade de um povo é como um relâmpago que dura um segundo;",
+    "D": "Ser presidente é como administrar um cemitério: há um monte de gente embaixo de você, mas ninguém escuta;",
+    "E": "Países são como frutas – os vermes estão dentro."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Figuras e funções da linguagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sabe-se que a sentença “Se a calça é verde e a camisa é rosa, então o sapato é branco ou o cinto é marrom” é FALSA.\nÉ correto concluir que:",
+   "alternativas": {
+    "A": "a camisa não é rosa ou o cinto é marrom;",
+    "B": "a calça é verde e o sapato é branco;",
+    "C": "se o sapato não é branco, então a camisa não é rosa;",
+    "D": "se o cinto não é marrom, então o sapato é branco;",
+    "E": "se a calça não é verde, então o cinto é marrom."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Lógica proposicional",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 17,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sérgio comprou um celular por R$ 3.000,00 e pagou em duas parcelas iguais de R$ 1.650,00 cada uma, sendo a primeira no ato da compra e a segunda um mês depois.\nA taxa de juros mensal cobrada pela loja foi de, aproximadamente:",
+   "alternativas": {
+    "A": "8%;",
+    "B": "10%;",
+    "C": "17%;",
+    "D": "22%;",
+    "E": "25%."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Razão, proporção e porcentagem",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um acampamento militar, o cozinheiro sabe que 50 soldados consomem 20 kg de feijão em 5 dias.\nA quantidade de feijão que 60 soldados consumirão em 15 dias é de:",
+   "alternativas": {
+    "A": "60 kg;",
+    "B": "64 kg;",
+    "C": "72 kg;",
+    "D": "80 kg;",
+    "E": "96 kg."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Aritmética e equações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para uma sessão de cinema, a primeira fila tem seis poltronas livres em sequência. Um casal e seus três filhos ocuparão cinco desses lugares. O casal ficará em lugares vizinhos e, naturalmente, uma poltrona ficará vazia.\nO número de maneiras diferentes como essa família poderá ocupar as poltronas disponíveis é:",
+   "alternativas": {
+    "A": "60;",
+    "B": "120;",
+    "C": "180;",
+    "D": "240;",
+    "E": "360."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Associação e verdades e mentiras",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No plano cartesiano, o quadrilátero convexo ABCD tem vértices A(0, 1), B(4, 8), C(9, 6), D(9, 1).\nA área do quadrilátero ABCD é:",
+   "alternativas": {
+    "A": "36;",
+    "B": "38;",
+    "C": "40;",
+    "D": "42;",
+    "E": "44."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Geometria e medidas",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Constituição Federal, em seu Art. 225, impõe ao Poder Público e à coletividade o dever de defender o meio ambiente ecologicamente equilibrado e preservá-lo para as presentes e futuras gerações. Buscando a adoção de políticas públicas de âmbito nacional, em prol da melhoria da prestação jurisdicional e do efetivo cumprimento da Carta Constitucional por parte dos administradores da Justiça, foi editada pelo CNJ a Resolução nº 400/2021, que dispõe sobre a política de sustentabilidade no âmbito do Poder Judiciário.\nDe acordo com o referido ato normativo, é correto afirmar que:",
+   "alternativas": {
+    "A": "os indicadores de desempenho do Plano de Logística Sustentável serão uniformes para todos os órgãos do Poder Judiciário, sendo vedada a inclusão de novos temas pelos órgãos do Poder Judiciário;",
+    "B": "a unidade de sustentabilidade dos órgãos do Poder Judiciário deve fomentar ações que estimulem o uso sustentável de recursos naturais e bens públicos, a promoção das contratações sustentáveis e a promoção da equidade e da diversidade;",
+    "C": "a adequada gestão dos resíduos gerados deve priorizar a disposição final dos resíduos segregados pelos órgãos do Poder Judiciário em aterros sanitários;",
+    "D": "é vedada a adoção das compras compartilhadas com outros órgãos, a fim de garantir a rastreabilidade e a origem dos insumos adquiridos, que devem ser apuradas nos indicadores do Plano de Logística Sustentável;",
+    "E": "a unidade de sustentabilidade deve ser criada pelos órgãos do Poder Judiciário por tempo determinado, pelo prazo necessário à elaboração do Plano de Logística Sustentável."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Sustentabilidade",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A gestão adequada dos resíduos sólidos é um desafio cada vez mais urgente e essencial para a preservação do meio ambiente e a sustentabilidade do planeta. A inadequada gestão de resíduos compromete não apenas o meio ambiente, mas a qualidade de vida da população e o desenvolvimento sustentável. Nesse contexto, a implementação de Planos Municipais de Gestão Integrada de Resíduos Sólidos é imprescindível para a adequada gestão dos resíduos.\nSobre esses planos, é correto afirmar que:",
+   "alternativas": {
+    "A": "devem prever expressamente a periodicidade de sua revisão, observado o período máximo de 30 anos;",
+    "B": "é facultada a previsão de sistema de cálculo dos custos da prestação dos serviços públicos de limpeza urbana e de manejo de resíduos sólidos, bem como a forma de cobrança desses serviços;",
+    "C": "devem contemplar ações específicas a serem desenvolvidas no âmbito dos órgãos da Administração Pública, com vistas à utilização racional dos recursos ambientais, ao combate a todas as formas de desperdício e à minimização da geração de resíduos;",
+    "D": "não é obrigatória sua elaboração para que os municípios tenham acesso a recursos financeiros e incentivos governamentais relacionados à limpeza urbana e ao manejo de resíduos sólidos, embora seja recomendada;",
+    "E": "devem prever as zonas favoráveis e desfavoráveis para a localização de unidades de tratamento de resíduos sólidos ou de disposição final de rejeitos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Sustentabilidade",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "À medida que a população cresce em larga escala, a produção industrial experimenta elevado incremento para acompanhar a nova demanda. Como resultado, temos uma crescente geração de resíduos. Nesse contexto, o gerenciamento de resíduos se mostra imprescindível para permitir o melhor aproveitamento das matérias-primas e a redução das agressões ao meio ambiente. Assim, em busca do desenvolvimento sustentável e a fim de propiciar padrões dignos de vida a esta e às futuras gerações, a Política Nacional de Resíduos Sólidos (PNRS)\nestabeleceu uma ordem de prioridade das ações que devem ser encaminhadas na gestão e no gerenciamento dos resíduos sólidos.\nA alternativa que contém práticas organizadas segundo a ordem de prioridade definida na PNRS é:",
+   "alternativas": {
+    "A": "reciclagem, comprar roupas em brechó, destinar resíduos ao aterro sanitário;",
+    "B": "recuperação energética de resíduos, reaproveitamento da matéria prima em outras cadeias produtivas, reduzir impressões em papel;",
+    "C": "embalagem retornável, reciclagem, destinar resíduos ao aterro sanitário;",
+    "D": "recuperação energética, reciclagem, utilizar copos de vidro no lugar de descartáveis;",
+    "E": "reciclagem, destinação a aterro, recuperação energética de resíduos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Sustentabilidade",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Determinado ente da federação, no âmbito de suas competências, resolve conceder incentivo fiscal a indústrias e entidades dedicadas à reciclagem de resíduos produzidos no território nacional, conforme autorizado pelo Art. 44 da Lei nº\n12.305/2010 (Política Nacional de Resíduos Sólidos – PNRS).\nTrata-se, portanto, de aplicação prática do seguinte princípio previsto na Política Nacional de Resíduos Sólidos:",
+   "alternativas": {
+    "A": "princípio do protetor-recebedor;",
+    "B": "princípio do poluidor-pagador;",
+    "C": "princípio da participação pública;",
+    "D": "princípio da responsabilidade;",
+    "E": "princípio da vedação ao retrocesso ambiental."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Sustentabilidade",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A coleta seletiva é um dos instrumentos da Política Nacional de Resíduos Sólidos (PNRS), juntamente com os sistemas de logística reversa e outras ferramentas relacionadas à implementação da responsabilidade compartilhada pelo ciclo de vida dos produtos. Sobre a coleta seletiva, é correto afirmar que:",
+   "alternativas": {
+    "A": "é facultado aos planos municipais de gestão integrada de resíduos sólidos o estabelecimento de metas de redução, reutilização, coleta seletiva e reciclagem, entre outras, com vistas a reduzir a quantidade de rejeitos encaminhados para disposição final ambientalmente adequada;",
+    "B": "o titular dos serviços públicos de limpeza urbana e de manejo de resíduos sólidos priorizará a destinação de materiais reutilizáveis e recicláveis oriundos da coleta seletiva às indústrias recicladoras que apresentem proposta mais vantajosa economicamente;",
+    "C": "são consideradas formas de coleta seletiva a coleta porta a porta, a coleta por pontos de entrega voluntária (PEVs) e as unidades de triagem de resíduos;",
+    "D": "para a implementação adequada da coleta seletiva, é imprescindível a contínua prática de educação ambiental e mobilização social que promovam a conscientização de que a gestão integrada de resíduos sólidos urbanos inicia-se com o gerador em sua residência, por meio da adequada separação e acondicionamento dos resíduos;",
+    "E": "dentre os desafios encontrados para a reciclagem, destacam-se o descarte incorreto dos materiais, a contaminação dos recicláveis e a prioridade legal conferida à incineração de resíduos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Sustentabilidade",
+   "assunto": "Geral",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na qualidade de servidor público federal estável, Manuel visa a defender, junto à Administração Pública Federal, interesse legítimo, que afeta interesse patrimonial, relativo a descontos que vêm sendo efetuados em sua remuneração, razão pela qual decidiu perquirir as normas previstas na Lei nº 8.112/1990 sobre o direito de petição.\nNesse contexto, é correto afirmar que:",
+   "alternativas": {
+    "A": "o direito de requerer de Manuel prescreve no prazo de três anos, na medida em que se trata de questão que afeta o interesse patrimonial;",
+    "B": "Manuel não poderá apresentar pedido de reconsideração à autoridade que houver expedido o ato ou proferido a primeira decisão;",
+    "C": "o prazo para a interposição de pedido de reconsideração ou de recurso por Manuel é de até 10 (dez) dias úteis, a contar da publicação ou da ciência pelo interessado da decisão recorrida;",
+    "D": "na hipótese de indeferimento do pedido de reconsideração de Manuel, caberá recurso, que poderá ser recebido com efeito suspensivo, a juízo da autoridade competente;",
+    "E": "eventual requerimento ou recurso de Manuel deve ser encaminhado diretamente à autoridade competente para a decisão, independentemente do intermédio daquela a que estiver imediatamente subordinado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Fernando, técnico judiciário do Tribunal Regional Federal da 1ª\nRegião, estava conversando com sua amiga Felícia, que é policial federal, acerca das peculiaridades da polícia administrativa em relação à polícia judiciária.\nO técnico pontua corretamente que:",
+   "alternativas": {
+    "A": "distinções entre polícia administrativa e polícia judiciária não existem, na medida em que o objeto e a finalidade de ambas são os mesmos;",
+    "B": "as autoridades que exercem a atividade de polícia administrativa não podem adotar quaisquer medidas sem a determinação judicial pertinente;",
+    "C": "ambas as polícias podem ter caráter preventivo ou repressivo, apesar de apresentarem peculiaridades;",
+    "D": "apenas a polícia judiciária pode incidir sobre bens, na medida em que a administrativa recai sobre pessoas;",
+    "E": "a polícia federal não tem atribuição de polícia judiciária, pois apenas exerce a de polícia administrativa."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao estudar as hipóteses de extinção do ato administrativo, Júlia verificou que há uma modalidade em que isso ocorre em razão da incompatibilidade do ato administrativo com outro posterior, tal como ocorre com a nomeação do servidor, que é extinta com a sua exoneração.\nTal modalidade de extinção corresponde a:",
+   "alternativas": {
+    "A": "recusa;",
+    "B": "renúncia;",
+    "C": "anulação;",
+    "D": "revogação;",
+    "E": "contraposição."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Atos administrativos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Tendo em vista que o Tribunal Regional da 1ª Região necessita adquirir determinados produtos, com muita frequência, para o adequado exercício de suas atribuições constitucionais, as autoridades competentes estão verificando as normas atinentes ao sistema de registro de preços, à luz do disposto na Lei nº\n14.133/2021, sendo certo que tais produtos são considerados bens comuns e que é viável a competição, por existirem diversos fornecedores.\nDiante dessa situação hipotética, à luz do mencionado diploma legal, é correto afirmar que:",
+   "alternativas": {
+    "A": "não é cabível a realização de licitação, por ser ela inexigível na situação descrita;",
+    "B": "é cabível a realização de licitação, em qualquer das modalidades previstas na norma em comento, admissíveis na situação descrita;",
+    "C": "não é cabível a realização de licitação, diante da possibilidade de escolha por qualquer das modalidades de contratação direta na situação descrita;",
+    "D": "é cabível a realização de licitação, que deverá ser na modalidade pregão, que é a pertinente para a situação descrita;",
+    "E": "não é cabível a realização de licitação, por ser ela dispensável, em essência, na situação descrita, independentemente do valor contrato ou do objeto a ser contratado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Licitações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Diante do incremento de seu patrimônio e do receio de levantar suspeitas sobre a origem lícita dos valores acrescidos, que foram declarados em seu imposto de renda, Josefine se recusou, de forma expressa, a apresentar a respectiva declaração de bens atinente dentro do prazo determinado pela Administração. Considerando a específica previsão acerca do tema, constante da Lei nº 8.429/1992, com a redação conferida pela Lei nº 14.230/2021, a recusa de Josefine será apenada com a sanção de:",
+   "alternativas": {
+    "A": "advertência;",
+    "B": "demissão;",
+    "C": "repreensão;",
+    "D": "suspensão de 15 (quinze) dias, com prejuízo da remuneração;",
+    "E": "suspensão por até 30 (trinta) dias, sem prejuízo da remuneração."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Acerca das normas atinentes ao sigilo das informações, da comunicação, da publicidade dos atos e das informações, bem como da imprensa oficial, nos termos em que dispõe o Código de Conduta dos servidores da Justiça Federal – Resolução nº 147/2011, do Conselho da Justiça Federal, é correto afirmar que:",
+   "alternativas": {
+    "A": "os servidores e gestores do Conselho e da Justiça Federal são proibidos de receber presentes, incluindo os brindes atribuídos por entidades a título de cortesia, por ocasião de eventos especiais ou datas comemorativas;",
+    "B": "o servidor ou gestor do Conselho e da Justiça Federal que, por força de seu cargo ou de suas responsabilidades, tiverem acesso a informações do órgão em que atuam ainda não divulgadas não são obrigados a manter sigilo quanto ao seu conteúdo;",
+    "C": "a comunicação entre os destinatários do Código ou entre esses e os órgãos governamentais, os clientes, os fornecedores e a sociedade deve ser indiscutivelmente clara, simples, objetiva e acessível a todos os legitimamente interessados;",
+    "D": "os contatos com os órgãos de imprensa serão promovidos por quaisquer servidores e gestores do Conselho e da Justiça Federal, tribunais regionais federais e seções judiciárias;",
+    "E": "é vedado aos servidores e gestores do Conselho e da Justiça Federal garantir a publicidade de seus atos e a disponibilidade de informações corretas e atualizadas que permitam o conhecimento dos aspectos relevantes da atividade sob sua responsabilidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As chamadas cláusulas exorbitantes correspondem às prerrogativas reconhecidas para a Administração Pública no âmbito dos contratos administrativos.\nAcerca do aludido tema, com base na Lei nº 14.133/2021, é correto afirmar que:",
+   "alternativas": {
+    "A": "a fiscalização do contrato não está expressamente consagrada no rol das cláusulas exorbitantes previstas no aludido diploma legal;",
+    "B": "o fato do príncipe e o fato da Administração estão expressamente consagrados no rol das cláusulas exorbitantes previstas no aludido diploma legal;",
+    "C": "a alteração unilateral do contrato não está expressamente consagrada no rol das cláusulas exorbitantes previstas no aludido diploma legal;",
+    "D": "a manutenção do equilíbrio econômico-financeiro do contrato está expressamente consagrada no rol das cláusulas exorbitantes previstas no aludido diploma legal;",
+    "E": "a viabilidade de ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto do contrato está expressamente consagrada no rol das cláusulas exorbitantes previstas no aludido diploma legal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Contratos administrativos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para além dos princípios previstos expressamente no Art. 37, caput, da CRFB/1988, as normas que versam sobre direito administrativo costumam elencar outros princípios relacionados às respectivas matérias (setoriais), tal como se observa no Art. 2º\nda Lei nº 9.784/1999, que trata do processo administrativo, e no Art. 5º da Lei nº 14.133/2021, que trata de licitações e contratos.\nNesse contexto, os princípios que NÃO estão no aludido dispositivo constitucional, mas que constam textualmente das referidas normas, são, respectivamente:",
+   "alternativas": {
+    "A": "impessoalidade e vinculação ao edital;",
+    "B": "segregação de funções e moralidade;",
+    "C": "motivação e publicidade;",
+    "D": "proporcionalidade e planejamento;",
+    "E": "probidade administrativa e eficiência."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Princípios da Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Art. 2º da Emenda Constitucional nº X, com o objetivo de aperfeiçoar o controle da qualidade dos direitos prestacionais oferecidos à coletividade, determinou a criação, por lei complementar, de um conselho nacional de natureza interfederativa, que seria responsável pelo referido controle.\nExtrai-se do Art. 2º da Emenda Constitucional nº X uma norma de eficácia:",
+   "alternativas": {
+    "A": "plena;",
+    "B": "contida;",
+    "C": "limitada, de princípio institutivo;",
+    "D": "limitada, de natureza programática;",
+    "E": "restringível, mas de exigência imediata."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Processo legislativo",
+   "subassunto": "Emenda à Constituição",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, servidora pública federal, foi condenada, em sentença transitada em julgado, pela prática de infração penal. No momento em que o regime de cumprimento da pena passou para o aberto, procurou se informar em relação aos atos que poderia, ou não, praticar enquanto estivesse cumprindo a pena. Ao final, Maria concluiu corretamente que, na perspectiva das eleições para cargos dos Poderes Executivo e Legislativo:",
+   "alternativas": {
+    "A": "não pode votar nem concorrer a cargo eletivo;",
+    "B": "pode votar, mas não pode concorrer a cargo eletivo;",
+    "C": "pode votar e concorrer apenas a cargos eletivos do Poder Executivo, não do Legislativo;",
+    "D": "pode votar e concorrer a cargo eletivo, apenas não podendo deixar o distrito da culpa;",
+    "E": "pode votar e concorrer apenas a cargos eletivos do Poder Legislativo, não do Executivo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João tem um emprego público na área administrativa da sociedade de economia mista federal Alfa, que explora atividade econômica em sentido estrito. Acresça-se que Alfa não recebe recursos públicos para o pagamento de suas despesas de custeio. Ao analisar se, à luz da Constituição da República, poderia vir a ter, de modo simultâneo, outro emprego público em sociedade de economia mista, João concluiu corretamente que é:",
+   "alternativas": {
+    "A": "vedada a acumulação pretendida;",
+    "B": "permitida a acumulação, independentemente de qualquer condicionante;",
+    "C": "vedada a acumulação, salvo se houver compatibilidade de horários na jornada de trabalho dos dois empregos;",
+    "D": "permitida a acumulação, desde que a soma de ambas as remunerações não ultrapasse o teto constitucional;",
+    "E": "permitida a acumulação, desde que as sociedades de economia mista estejam vinculadas a entes diversos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em determinada relação processual, o Tribunal Regional Federal X dispensou à lei federal interpretação diametralmente oposta àquela realizada pelo Tribunal Regional Federal Y. Ao tomar conhecimento desse fato, a parte, que não teve seus interesses atendidos pela interpretação realizada pelo Tribunal Regional Federal X, decidiu interpor o recurso cabível após o exaurimento da atividade jurisdicional por este último órgão.\nA narrativa indica que a referida parte almeja que o seu recurso seja julgado pelo:",
+   "alternativas": {
+    "A": "Supremo Tribunal Federal;",
+    "B": "Conselho da Justiça Federal;",
+    "C": "Superior Tribunal de Justiça;",
+    "D": "Conselho Nacional de Justiça;",
+    "E": "Turma de Uniformização de Jurisprudência."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Poder Judiciário e funções essenciais à Justiça",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, especialista em gestão pública, foi consultado pela deputada federal Maria em relação ao modelo de gestão a ser adotado na seguridade social, o que iria subsidiar a elaboração de uma proposição legislativa que pretendia apresentar.\nFoi corretamente informado a Maria que a referida gestão:",
+   "alternativas": {
+    "A": "deve ser centralizada na União, de modo a assegurar a uniformidade do sistema;",
+    "B": "será delineada pelo Congresso Nacional, podendo ser centralizada ou descentralizada;",
+    "C": "deve contar com a participação do governo e dos segurados do sistema nos órgãos colegiados;",
+    "D": "deve contar com a participação dos trabalhadores, dos empregadores, dos aposentados e do governo nos órgãos colegiados;",
+    "E": "deve contar com a participação da sociedade civil, dos trabalhadores, dos empregadores, dos aposentados e do governo nos órgãos colegiados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Poder Legislativo",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro, analista da Alfa e Ômega Consultoria e Realizações, foi consultado por uma sociedade empresária, com sede e operações na Suíça, em relação à existência, ou não, de óbice constitucional para que viesse a construir e a operar um moderno hospital no território brasileiro.\nAo responder à consulta, Pedro esclareceu corretamente que o objetivo almejado pela referida sociedade empresária:",
+   "alternativas": {
+    "A": "é peremptoriamente vedado;",
+    "B": "é peremptoriamente permitido;",
+    "C": "não é disciplinado pela Constituição da República;",
+    "D": "é permitido, mas a lei pode indicar as situações em que é vedado;",
+    "E": "é vedado, mas a lei pode indicar as situações em que é permitido."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, filho de Johan, alemão naturalizado brasileiro, e de Maria, espanhola naturalizada brasileira, nasceu quando seus pais se encontravam em solo belga a serviço da embaixada da França.\nLogo após alcançar a maioridade, ainda em solo belga, João consultou a Constituição da República Federativa do Brasil para verificar se teria a nacionalidade brasileira.\nAo fim de suas reflexões, João concluiu corretamente que:",
+   "alternativas": {
+    "A": "é brasileiro nato;",
+    "B": "é brasileiro naturalizado;",
+    "C": "pode se naturalizar brasileiro caso comprove a residência no território brasileiro por um ano ininterrupto;",
+    "D": "pode optar pela nacionalidade brasileira a qualquer tempo, desde que venha a residir no território brasileiro;",
+    "E": "somente será considerado brasileiro nato se tiver sido registrado em repartição brasileira em solo belga."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Constitucional",
+   "assunto": "Direitos e garantias fundamentais",
+   "subassunto": "Nacionalidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um tribunal precisa estabelecer uma conexão de rede com outro tribunal que está a 30 km de distância. Ambos os tribunais precisam de uma conexão que opere a uma velocidade de 10 Gbps. O analista responsável pelo projeto deve escolher o padrão adequado para garantir que a conexão funcione de forma eficiente sobre essa distância.\nO analista responsável pelo projeto deve utilizar o padrão:",
+   "alternativas": {
+    "A": "10GBase-T;",
+    "B": "10GBase-SR;",
+    "C": "10GBase-LR;",
+    "D": "10GBase-ER;",
+    "E": "10GBase-CX4."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um determinado usuário relatou que está utilizando endereço IPv6. Entretanto, por não saber descrever corretamente qual endereço estava sendo utilizado, ele enviou os endereços para o especialista analisar.\nO endereço IPv6 que pode estar sendo utilizado pelo usuário é o:",
+   "alternativas": {
+    "A": "224.0.0.1;",
+    "B": "192.168.0.1;",
+    "C": "::192.31.20.46;",
+    "D": "8000:123:4567:89AW:CDEF;",
+    "E": "8000:0000:0000:0000:0123:4567:89AB:DEFG."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um usuário abriu um chamado questionando por que, ao realizar um download a partir do servidor de arquivos, o tráfego estava sendo encaminhado por dois caminhos distintos. Márcia, analista do TRF, explicou que o protocolo de roteamento utilizado é o OSPF, que identificou dois caminhos com custos iguais. Durante o encaminhamento dos pacotes, o tráfego é distribuído entre esses caminhos, promovendo o balanceamento de carga.\nA técnica mencionada por Márcia é chamada de:",
+   "alternativas": {
+    "A": "ICMP;",
+    "B": "ECMP;",
+    "C": "MOSPF;",
+    "D": "roteamento estático;",
+    "E": "roteamento dinâmico."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma mensagem foi enviada com o objetivo de localizar um usuário que está longe de casa, e o servidor de localização do SIP\nconseguiu determinar a localização do usuário.\nO método que se relaciona com a habilidade do SIP em localizar e estabelecer conexão com um usuário é o:",
+   "alternativas": {
+    "A": "ACK;",
+    "B": "INVITE;",
+    "C": "LOOKUP;",
+    "D": "OPTIONS;",
+    "E": "REGISTER."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um estagiário recebeu a tarefa de documentar a topologia de uma rede atualmente em operação. Durante essa análise, identificou-se a presença de um único dispositivo de firewall localizado entre um roteador interno e um roteador externo. Esse firewall tem a capacidade de implementar filtros com estado e/ou proxies de aplicação.\nA configuração descrita é chamada de bastião:",
+   "alternativas": {
+    "A": "em sdrop;",
+    "B": "duplo em T;",
+    "C": "único em T;",
+    "D": "duplo em linha;",
+    "E": "único em linha."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os sistemas de informação que automatizam os processos de negócio de uma organização requerem bancos de dados transacionais para realizar uma operação. Com o crescimento das fontes de dados, os bancos de dados evoluíram para permitir a ingestão de grandes volumes de dados gerados a cada instante.\nCom isso, uma das propriedades de transações que precisa estar presente em bancos de dados NoSQL é:",
+   "alternativas": {
+    "A": "durabilidade;",
+    "B": "atomicidade;",
+    "C": "estado inflexível;",
+    "D": "isolamento seletivo;",
+    "E": "eventualmente consistente."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro está implementando um banco de dados a partir de um projeto lógico que recebeu dos desenvolvedores de Sistemas de Informação do Tribunal. No projeto, há relacionamentos entre diversas tabelas.\nNo SQL, para implementar os relacionamentos de modo a prevenir que alguma transação de banco de dados destrua os relacionamentos entre as tabelas, Pedro deve utilizar a cláusula:",
+   "alternativas": {
+    "A": "CHECK",
+    "B": "UNION",
+    "C": "DEFAULT",
+    "D": "ORDER BY",
+    "E": "FOREIGN KEY"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ana identificou que, em seu banco de dados, ocorria muita demora na execução de algumas transações específicas, que chegavam até a falhar algumas vezes. Ao efetuar uma análise, viu que não havia controle nas transações ocorridas. Como forma de garantir seus schedules estritos, Ana implementou um bloqueio em 2 fases rigoroso.\nEsse bloqueio implementado por Ana fará com que:",
+   "alternativas": {
+    "A": "uma transação bloqueie todos os itens que ela acessa antes que a transação inicie a execução;",
+    "B": "seja executado um downgrade do bloqueio ao se emitir uma operação read_lock(X), mesmo com a transação ainda em execução;",
+    "C": "uma transação T não libere nenhum de seus bloqueios exclusivos (gravação) até depois de confirmar ou abortar;",
+    "D": "seja gerado um rótulo de tempo, que será usado para garantir a serialização das transações;",
+    "E": "uma transação T não libere nenhum de seus bloqueios (exclusivo ou compartilhado) até depois de confirmar ou abortar."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João não sabe fazer consultas em banco de dados e buscou a literatura para fazer uma junção interna otimizada. Um dos pontos observados por João foi que suas relações não tinham seus registros fisicamente organizados, necessitando de uma ordenação externa. Os atributos de junção são atributos chave. Pares de blocos de arquivo são copiados para buffers de memória na ordem, e os registros de cada arquivo são varridos apenas uma vez cada um, para combinar com o outro arquivo. O método de implementação da junção utilizado por João foi o(a):",
+   "alternativas": {
+    "A": "loop alinhado;",
+    "B": "bloco alinhado;",
+    "C": "ordenação - intercalação;",
+    "D": "único loop;",
+    "E": "partição - hash."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Virgínia trabalha no Departamento de Pessoal do Tribunal Regional Federal da 1ª Região (TRF1). Seu dia a dia é a criação, encaminhamento e verificação de vários documentos feitos no Microsoft Word, que pertence ao pacote Office 365. No seu trabalho, Virgínia faz uso de uma funcionalidade do Word chamada “Opção de linha preta legal” para:",
+   "alternativas": {
+    "A": "efetuar a comparação entre dois ou mais parágrafos selecionados no documento;",
+    "B": "efetuar a comparação entre dois documentos e gerar um terceiro somente com as alterações existentes;",
+    "C": "verificar as fontes de ambos os documentos, substituindo o segundo de acordo com o primeiro;",
+    "D": "comparar dois documentos, visualizando apenas o que foi alterado entre eles;",
+    "E": "efetuar a comparação entre dois documentos e gerar um terceiro somente com as alterações existentes, além de deletar os documentos de origem."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Como forma de aumentar a segurança no tráfego de dados, o Departamento de Desenvolvimento do Tribunal Regional Federal da 1ª Região viu-se na necessidade de efetuar uma alteração na porta 8080, default no servidor Tomcat, para a porta 8086.\nPara que essa modificação seja possível, o departamento deverá ter acesso ao arquivo de configuração:",
+   "alternativas": {
+    "A": "web.xml;",
+    "B": "tomcat-users.xml;",
+    "C": "server.xml;",
+    "D": "catalina.sh;",
+    "E": "tomcat-properties.properties."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao implementar uma política de backup de sua empresa, João está definindo com a chefia a configuração de horários nos quais os backups rodarão. Em virtude de o ambiente computacional da empresa não ter muitas modificações, foi solicitado a João que agendasse o crontab para rodar o script todos os dias do mês às 19h10.\nConsiderando que o script está no caminho /var/log/script.txt, a crontab configurada corretamente por João é:",
+   "alternativas": {
+    "A": "10 19 * * * /var/log/script.txt;",
+    "B": "10 19 * * 2 * /var/log/script.txt;",
+    "C": "* * * 1,9,10 * /var/log/script.txt;",
+    "D": "0 * 19 10 * /var/log/script.txt;",
+    "E": "0 10,19 * * * /var/log/script.txt."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao criar um cluster vSphere HA, é possível configurar o monitoramento das VM e das aplicações hospedadas para aumentar a sua disponibilidade.\nA configuração de monitoramento de VM é realizada no painel:",
+   "alternativas": {
+    "A": "falhas e respostas;",
+    "B": "controle de admissão;",
+    "C": "datastores heartbeat;",
+    "D": "vSAN;",
+    "E": "alta disponibilidade proativa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma das vantagens de serviços providos na nuvem é a possibilidade de utilizar recursos físicos e virtuais compartilhados entre vários consumidores, os quais podem ser atribuídos e retirados dinamicamente de acordo com a demanda do consumidor.\nDe acordo com o NIST SP 800-145, a característica essencial da computação em nuvem descrita é:",
+   "alternativas": {
+    "A": "measured service;",
+    "B": "rapid elasticity;",
+    "C": "broad network Access;",
+    "D": "on-demand self-service;",
+    "E": "resource pooling."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de gestão de infraestrutura está analisando equipamentos de armazenamento de dados de diferentes arquiteturas para substituir o atual storage obsoleto. Uma vantagem do equipamento do tipo CAS (Content Addressable Storage) é:",
+   "alternativas": {
+    "A": "acesso aos dados por meio de WWN (World Wide Name);",
+    "B": "eliminação de duplicação de dados;",
+    "C": "recuperação dos dados com base no endereço lógico;",
+    "D": "hash criptográfico aplicado ao endereço físico do dado;",
+    "E": "hash criptográfico aplicado ao endereço lógico do dado."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para ministrar um treinamento, Ana precisará durante a apresentação:\n• ver o slide atual, o slide seguinte e anotações do orador;\n• ver o tempo atual para ajudá-la a definir o ritmo de sua apresentação;\n• escolher o ícone da caneta de anotações para desenhar na tela em tempo real, ou escolher um apontador laser;\n• escolher a lupa para aumentar o zoom em uma determinada parte de um slide.\nPara isso, no Microsoft Power Point, Ana deve:",
+   "alternativas": {
+    "A": "executar narrações;",
+    "B": "exibir slide mestre;",
+    "C": "configurar transições;",
+    "D": "mostrar controles de mídias;",
+    "E": "usar modo de exibição do apresentador."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O uso de criptografia na armazenagem ou tráfego de dados visa a garantir os pilares da segurança da informação. As ações a seguir podem ser garantidas com o uso da criptografia:\nI. proteção das informações armazenadas ou transmitidas;\nII. comprovação da ocorrência ou não ocorrência de um evento ou ação;\nIII. verificação da correção da informação;\nIV. validação de usuários nos sistemas.\nAssinale a alternativa que identifica, respectivamente, os pilares da segurança da informação associados a cada uma das ações acima:",
+   "alternativas": {
+    "A": "confidencialidade, não repúdio, integridade e autenticação;",
+    "B": "não repúdio, confidencialidade, autenticidade e integridade;",
+    "C": "integridade, autenticidade, autenticação e disponibilidade;",
+    "D": "autenticidade, integridade, disponibilidade e não repúdio;",
+    "E": "disponibilidade, integridade, autenticidade e confidencialidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão que realiza atendimento presencial ao público implementou três redes sem fio e configurou protocolos de segurança distintos nelas. Os protocolos foram implementados de acordo com os requisitos de segurança necessários para cada rede, conforme descritos abaixo:\n1. rede pública: protocolo com chave criptográfica única e estática de 128 bits que utiliza algoritmo de criptografia RC4;\n2. rede interna: protocolo com chave criptográfica AES, com senhas longas;\n3. rede terceirizada: protocolo com chave criptográfica gerada dinamicamente e alterada regularmente em tempos pré-\ndefinidos, com base no algoritmo de criptografia RC4, com senhas curtas.\nOs protocolos de segurança implementados na rede foram, respectivamente:",
+   "alternativas": {
+    "A": "WPA, EAP e WPA3;",
+    "B": "WPA, WEP e WPA2;",
+    "C": "WEP, WPA2 e WPA;",
+    "D": "WEP, WPA3 e EAP;",
+    "E": "EAP, WEP e WPA2."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de tecnologia da informação (TI) de um órgão está enfrentando dificuldades de disponibilidade de seu site de Internet após a divulgação de novos serviços com prazos rígidos para seus clientes. O site de Internet não está suportando o volume de acessos simultâneos. Para incrementar a disponibilidade do site, a equipe de TI replicou os servidores web e contratou uma solução que instalou um equipamento na frente das várias réplicas do site. Esse equipamento recebe as solicitações dos usuários da Internet, direcionando-as para os diversos servidores web internos, balanceando a carga entre eles.\nO certificado digital foi instalado nele para reduzir o processamento dos servidores web interno.\nO equipamento da solução contratada é um Proxy:",
+   "alternativas": {
+    "A": "de encaminhamento;",
+    "B": "transparente;",
+    "C": "anônimo;",
+    "D": "reverso;",
+    "E": "de distorção."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O ethical hacker contratado pelo órgão identificou um malware instalado em alguns computadores do órgão. Ele analisou o comportamento desse malware e identificou as seguintes características:\n1. foi recebido por email;\n2. foi instalado após sua execução explícita;\n3. sua propagação ocorreu por meio de envio de uma cópia de si próprio automaticamente por email;\n4. não furta informações sensíveis; e\n5. não envia SPAM e phishing.\nO malware identificado é do tipo:",
+   "alternativas": {
+    "A": "rootkit;",
+    "B": "backdoor;",
+    "C": "worm;",
+    "D": "trojan;",
+    "E": "vírus."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma empresa de consultoria foi contratada pela empresa X na tentativa de adequar a sua segurança à norma ABNT NBR ISO/IEC 27002:2013. Ao analisar o relatório final da consultoria, a empresa X notou algumas observações sobre o controle de acesso à informação e às funções dos sistemas de aplicações, necessários para que ela siga uma política de controle de acesso. Como forma de restrição de acesso à informação, o controle sugerido pela consultoria foi:",
+   "alternativas": {
+    "A": "limitar a informações contidas nas saídas;",
+    "B": "registrar tentativas de acesso ao sistema, incluindo as sem sucesso e as bem-sucedidas;",
+    "C": "obrigar os usuários a mudarem as suas senhas temporárias no primeiro acesso ao sistema;",
+    "D": "mostrar um aviso geral informando que o computador deve ser acessado somente por usuários autorizados;",
+    "E": "permitir que os usuários selecionem e modifiquem suas próprias senhas, incluindo um procedimento de confirmação para evitar erros."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O instrumento de diagnóstico, planejamento e gestão dos recursos e processos de tecnologia da informação e comunicação que tem por objetivo atender às necessidades finalísticas e de informação de um órgão para um determinado período é o plano:",
+   "alternativas": {
+    "A": "diretor de tecnologia da informação e comunicação (PDTIC), que está situado no nível tático;",
+    "B": "diretor de tecnologia da informação e comunicação (PDTIC), que está situado no nível operacional;",
+    "C": "diretor de tecnologia da informação e comunicação (PDTIC), que está situado no nível estratégico;",
+    "D": "estratégico de tecnologia da informação e comunicação (PETIC), que está situado no nível tático;",
+    "E": "estratégico de tecnologia da informação e comunicação (PETIC), que está situado no nível operacional."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Os princípios de governança do COBIT 2019® descrevem os principais requisitos de um sistema de governança para informações e tecnologia da organização.\nO princípio “sistema de governança dinâmico” determina que um sistema de governança deve:",
+   "alternativas": {
+    "A": "atender às necessidades das partes interessadas;",
+    "B": "distinguir claramente entre as atividades e estruturas de governança e gestão;",
+    "C": "ser construído a partir de vários componentes, que podem ser de diferentes tipos e que trabalham juntos;",
+    "D": "ser capaz de considerar os impactos da alteração de um ou mais fatores de desenho no sistema de governança;",
+    "E": "ser adaptado para as necessidades da organização usando um conjunto de fatores de desenho como parâmetros para adaptar e priorizar os componentes do sistema de governança."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A análise SWOT é uma ferramenta de gestão. No contexto do planejamento de tecnologia da informação e comunicação (TIC), tal ferramenta avalia as características:",
+   "alternativas": {
+    "A": "negativas, que podem restringir o desempenho da TIC\n(ameaça), em relação ao ambiente interno;",
+    "B": "positivas, que a TIC pode explorar para atingir suas metas (oportunidades), em relação ao ambiente interno;",
+    "C": "não controláveis pela TIC, que a podem impedir de atingir as metas planejadas e comprometer o crescimento organizacional (ameaças), em relação ao ambiente externo;",
+    "D": "não controláveis pela TIC, com potencial para ajudar a organização a crescer e atingir ou exceder as metas planejadas (oportunidades), em relação ao ambiente interno;",
+    "E": "não controláveis pela TIC, que a podem impedir de atingir as metas planejadas e comprometer o crescimento organizacional (vulnerabilidades), em relação ao ambiente externo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Paula foi designada como responsável por um projeto com as seguintes características: inovação, alto grau de incerteza, não ter sido realizado nenhum outro similar em seu órgão e provavelmente passar por muitas mudanças durante o processo.\nConsiderando essas características do projeto, Paula decidiu pela abordagem ágil usando o framework Scrum.\nA atividade empregada pelo framework Scrum que Paula deve utilizar, para tratar a alta incerteza do projeto, é:",
+   "alternativas": {
+    "A": "realização de sprints;",
+    "B": "manutenção da declaração de escopo;",
+    "C": "confecção de documentação abrangente;",
+    "D": "revisões periódicas de processos e ferramentas;",
+    "E": "acompanhamento permanente da equipe de desenvolvimento."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Maria é a gerente de um projeto do TRF1 em que foi identificado grande número de riscos, com elevada gravidade. A\nfim de diminuir o risco, a gerente solicitou que a equipe do projeto confeccionasse um conjunto de respostas para cada um dos riscos identificados. Após a confecção do conjunto de respostas, Maria determinou que o risco residual fosse revisado.\nA gerente do projeto deve solicitar a revisão do planejamento de respostas aos riscos até que:",
+   "alternativas": {
+    "A": "o risco residual seja baixo;",
+    "B": "todos os riscos tenham baixo impacto;",
+    "C": "todos os riscos tenham baixa probabilidade;",
+    "D": "todos os riscos tenham sido mitigados;",
+    "E": "o risco residual seja compatível com o apetite ao risco da organização."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "André acessou o serviço de correio eletrônico do TRF1 por meio de seu dispositivo móvel conectado a uma rede sem fio disponível no aeroporto.\nDurante o período de utilização dessa rede sem fio, o tráfego de rede foi monitorado e as credenciais de acesso de André foram capturadas.\nO comportamento irregular dessa conta de correio eletrônico foi observado pela equipe de suporte técnico, que a bloqueou preventivamente.\nA conduta de André possibilitou a exploração da:",
+   "alternativas": {
+    "A": "ameaça tráfego sensível desprotegido;",
+    "B": "ameaça armazenamento desprotegido;",
+    "C": "ameaça serviços desnecessários habilitados;",
+    "D": "vulnerabilidade uso incorreto de dispositivo;",
+    "E": "vulnerabilidade conexões de rede pública desprotegida."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Alexandre é um dos responsáveis pelo desenvolvimento de um novo serviço de suporte técnico remoto no TRF1. Alexandre e sua equipe estão analisando a melhor forma de implementar o serviço em operação.\nAnalisando os conceitos de gerenciamento de serviços de acordo com a ITIL 4, eles identificaram que a descrição formal de um ou mais serviços, projetados para atender às necessidades de um grupo de consumidores-alvo, podendo incluir mercadorias, acesso a recursos e ações de serviço, é conhecida como:",
+   "alternativas": {
+    "A": "garantia de serviços;",
+    "B": "portfólio de serviços;",
+    "C": "prática de serviços;",
+    "D": "oferta de serviços;",
+    "E": "marketing de serviços."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Governança e gestão de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com a ITIL 4, para criar valor, uma organização deve fazer mais do que simplesmente fornecer um serviço. Deve também cooperar com os consumidores nas relações de serviço. Assim, existem interações entre prestador de serviços e consumidores para criação de valor.\nO gerenciamento de relacionamento de serviços:",
+   "alternativas": {
+    "A": "são as atividades conjuntas realizadas por um prestador de serviços e um consumidor de serviços para garantir a cocriação contínua de valor com base em ofertas de serviços acordadas e disponíveis;",
+    "B": "é a cooperação entre um provedor de serviços e um consumidor de serviços, incluindo a prestação de serviços e o consumo de serviço;",
+    "C": "são ações implementadas por uma terceira parte, que elabora os relatórios de desempenho dos serviços prestados, assim como as sugestões dadas pelo consumidor para melhoria dos serviços;",
+    "D": "é uma das práticas realizadas pelo prestador de serviço, para garantir a cocriação contínua de valor com base no feedback dado pelo consumidor sobre o desempenho dos serviços prestados;",
+    "E": "inclui as ações implementadas para melhoria do relacionamento entre fornecedores e consumidores."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As contratações de solução de tecnologia da informação e comunicação (STIC) deverão ser precedidas de encaminhamento pela área demandante do projeto básico ou termo de referência.\nEsse documento deverá conter a fundamentação da contratação dispondo, entre outros elementos, sobre os(as):",
+   "alternativas": {
+    "A": "obrigações contratuais que o órgão e a empresa deverão observar;",
+    "B": "informações sobre o impacto social decorrente da contratação;",
+    "C": "alinhamentos entre a contratação e o planejamento de transformação digital do órgão;",
+    "D": "objetivos a serem alcançados por meio da plataforma digital do Poder Judiciário brasileiro - PDPJ-Br;",
+    "E": "benefícios diretos e indiretos resultantes da implementação da plataforma digital do Poder Judiciário brasileiro - PDPJ-Br."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Contratações de TI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A estratégia nacional de tecnologia da informação e comunicação do Poder Judiciário (ENTIC-JUD) é o principal instrumento de promoção da governança ágil e da transformação digital do Poder Judiciário.\nDe acordo com a ENTIC-JUD, cada órgão do Poder Judiciário deverá:",
+   "alternativas": {
+    "A": "classificar seus sistemas de informação, identificando quais são operacionais;",
+    "B": "elaborar e aplicar práticas de segurança da informação e proteção de dados a serem informadas para todos os órgãos do Poder Judiciário;",
+    "C": "executar ou contatar serviços de desenvolvimento e de sustentação de sistemas de informação obedecendo aos requisitos estabelecidos na ENTIC-JUD;",
+    "D": "elaborar o plano de gestão de continuidade de negócios e serviços, objetivando mitigar as ameaças mapeadas para atuar de forma preditiva e preventiva em relação às possíveis incertezas;",
+    "E": "elaborar o plano de gestão de riscos de tecnologia da informação e comunicação, no qual estejam estabelecidas as estratégias e os planos de ação que garantam o funcionamento dos serviços essenciais quando da ocorrência de falhas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A política de gestão e governança da plataforma digital do Poder Judiciário brasileiro (PDPJ-Br) estabelece requisitos para os dados e documentos no âmbito da plataforma.\nDentre esses requisitos, são estabelecidos padrões de:",
+   "alternativas": {
+    "A": "tabelas distribuídas;",
+    "B": "controle físico e financeiro;",
+    "C": "documentos e assinaturas digitais;",
+    "D": "bases distribuídas e independentes;",
+    "E": "dados públicos a serem armazenados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O gerente de recursos humanos está organizando uma atividade institucional que contará com a presença de familiares dos servidores do órgão.\nPara fins de controle de acesso e organização do evento, será necessário registrar o nome, idade e CPF de todos.\nAlém disso, a atividade contará com o apoio da equipe de marketing, que divulgará, após o seu término, uma notícia com fotos do evento na página de Internet da instituição. O gerente de recursos humanos solicita ao encarregado pelo tratamento de dados pessoais que o oriente sobre como proceder para coletar dados pessoais de crianças que venham a participar do evento.\nO encarregado esclarece corretamente que, nos termos da Lei Geral de Proteção de Dados Pessoais, deverá ser solicitado o consentimento:",
+   "alternativas": {
+    "A": "expresso e em destaque, dado pelo responsável legal;",
+    "B": "expresso e em destaque, dado por ambos os pais ou responsável legal;",
+    "C": "específico e em destaque, dado pelo servidor que acompanhará a criança no evento;",
+    "D": "expresso e em destaque, dado por pelo menos um dos pais ou responsável legal;",
+    "E": "específico, em destaque, dado por pelo menos um dos pais ou responsável legal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A política de segurança da cibernética do Poder Judiciário (PSEC-PJ) tem por finalidade prover princípios, objetivos e instrumentos capazes de assegurar a segurança cibernética no Poder Judiciário.\nDentre os instrumentos da PSEC-PJ, foi instituído o protocolo de gerenciamento de crises cibernéticas no âmbito do Poder Judiciário (PGCC-PJ).\nConsiderando o previsto na PSEC-PJ e no PGCC-PJ, ações responsivas devem ser colocadas em prática quando:",
+   "alternativas": {
+    "A": "um incidente de segurança impactar o processo judicial eletrônico;",
+    "B": "o computador de um analista judiciário do TRF1 for contaminado por vírus;",
+    "C": "a mídia noticiar o comprometimento de credenciais de acesso de um sistema descontinuado;",
+    "D": "o servidor de arquivos de backup do TRF1 ficar em manutenção por dois dias consecutivos;",
+    "E": "a contratação do serviço da nuvem nacional da plataforma digital do Poder Judiciário brasileiro atrair grande atenção da mídia e da população em geral."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A plataforma digital do Poder Judiciário brasileiro (PDPJ-Br) foi criada com o objetivo integrar e consolidar todos os sistemas eletrônicos do Judiciário brasileiro em um único ambiente unificado.\nPara tanto, a PDPJ-BR adota soluções que abrangem o conceito de computação em nuvem.\nA PDPJ-Br poderá ser provida por um serviço de computação em nuvem fornecido por uma empresa privada, desde que:",
+   "alternativas": {
+    "A": "o armazenamento dos dados ocorra em datacenter abrigado na sede da empresa contratada;",
+    "B": "atenda aos requisitos de disponibilidade, de escalabilidade, de redundância e de criptografia;",
+    "C": "permita o compartilhamento não oneroso do código-fonte dos artefatos que venham a ser hospedados na nuvem;",
+    "D": "permita a mensuração de uso dos recursos da nuvem conforme critérios pactuados pela empresa contratada;",
+    "E": "possibilite a conformidade com as normas técnicas e outras estabelecidas em ato próprio do coordenador do comitê gestor de segurança da informação do Poder Judiciário."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Nuvem e contêineres",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, agente público federal competente, deu ordem de parada a um veículo automotor que transitava em excesso de velocidade no interior do estado do Pará. Realizado o exame de alcoolemia (teste do bafômetro), constatou-se que o condutor havia ingerido grande quantidade de álcool, dando azo à caracterização de crime previsto no Código de Trânsito Brasileiro. Dessa forma, João solicitou ao condutor dez mil reais para liberá-lo, proposta aceita imediatamente e operacionalizada por meio de transferência bancária.\nNesse cenário, considerando as disposições do Código Penal, João responderá pelo(s) crime(s) de:",
+   "alternativas": {
+    "A": "corrupção passiva e corrupção ativa, em concurso;",
+    "B": "concussão e corrupção passiva, em concurso;",
+    "C": "corrupção passiva;",
+    "D": "corrupção ativa;",
+    "E": "concussão."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Luiz encontra-se preso, preventivamente, em um presídio federal de segurança máxima. Em razão de uma falha nos procedimentos de segurança do estabelecimento, João logrou êxito em fugir, sem auxílio de terceiros e sem empregar violência ou grave ameaça contra pessoa. Contudo, quando estava a dez metros do muro externo da penitenciária, dois policiais penais de plantão conseguiram capturá-lo, sem qualquer tipo de resistência. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Luiz:",
+   "alternativas": {
+    "A": "não responderá por qualquer crime, pois a legislação tipifica, apenas, a fuga consumada do preso, não verificada no caso apresentado;",
+    "B": "não responderá por qualquer crime, em razão da atipicidade formal da conduta;",
+    "C": "responderá pelo crime de fuga de pessoa presa, na modalidade consumada;",
+    "D": "responderá pelo crime de fuga de pessoa presa, na modalidade tentada;",
+    "E": "responderá pelo crime de arrebatamento de preso."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Teoria do crime: tipicidade",
+   "subassunto": "Tentativa, desistência e arrependimento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um particular se encaminhou à sede do Departamento de Trânsito (DETRAN) do estado Alfa com o objetivo de realizar a vistoria do seu veículo automotor. Contudo, em razão das diversas irregularidades constatadas, o automóvel não passou no exame conduzido pelo servidor Caio, que ocupa um cargo público junto ao DETRAN. Dessa forma, Matheus, despachante que presenciou os fatos, se aproximou do particular e solicitou dois mil reais, para si, a pretexto de influir e reverter a decisão tomada pelo agente público.\nNesse cenário, considerando as disposições do Código Penal, Matheus responderá pelo crime de:",
+   "alternativas": {
+    "A": "advocacia administrativa;",
+    "B": "exploração de prestígio;",
+    "C": "favorecimento pessoal;",
+    "D": "tráfico de influência;",
+    "E": "patrocínio infiel."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após o recebimento de uma intimação por parte da Polícia Federal, Fabiano compareceu à sede da instituição, sendo informado pela autoridade policial da existência de um inquérito policial em curso, no qual ele seria ouvido na qualidade de testemunha. Durante o depoimento, gravado em áudio e vídeo, Fabiano, em diversas ocasiões, calou a verdade sobre fatos juridicamente relevantes, embora não tenha feito afirmações falsas.\nNesse cenário, considerando as disposições do Código Penal, é correto afirmar que Fabiano:",
+   "alternativas": {
+    "A": "não responderá por qualquer crime, já que, apesar de ter calado a verdade, não fez uso de afirmações falsas;",
+    "B": "não responderá por qualquer crime, já que calou a verdade em inquérito policial, e não em processo judicial;",
+    "C": "responderá pelo crime de favorecimento real;",
+    "D": "responderá pelo crime de fraude processual;",
+    "E": "responderá pelo crime de falso testemunho."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Penal",
+   "assunto": "Crimes contra a Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}

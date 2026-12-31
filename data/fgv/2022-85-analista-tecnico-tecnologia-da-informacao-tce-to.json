@@ -1,0 +1,885 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TCE-TO 2022",
+  "ano": 2022,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal de Contas do Estado do Tocantins",
+   "sigla": "TCE-TO",
+   "categoria": "tribunal",
+   "esfera": "estadual",
+   "uf": "TO",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TCE-TO 2022 – Analista Técnico - Tecnologia da Informação",
+  "cargo": "Analista Técnico - Tecnologia da Informação",
+  "ano": 2022,
+  "dataAplicacao": "2022-10-16",
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, servidor público há mais de uma década, ocupante de cargo de provimento efetivo em determinada estrutura de poder no Estado do Tocantins, foi acusado e condenado, em processo administrativo, pela prática de grave infração disciplinar, o que culminou na sua demissão. Irresignado com a demissão, João ingressou com medida judicial buscando a sua anulação, no que obteve êxito, sendo acolhido o argumento de que as provas utilizadas eram nulas.\nConsiderando os dados da narrativa, deve ser aplicado a João o instituto da:",
+   "alternativas": {
+    "A": "reversão;",
+    "B": "recondução;",
+    "C": "reintegração;",
+    "D": "readaptação;",
+    "E": "disponibilidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 22,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao analisar a possível competência do Tribunal de Contas do Estado do Tocantins, em relação às operações de crédito a serem realizadas pelo Governo do Estado, João concluiu corretamente que essa atuação era não só necessária, como de indiscutível relevância.\nAto contínuo, consultou Pedro a respeito do iter procedimental a ser observado e do seu alcance, sendo-lhe corretamente respondido que:",
+   "alternativas": {
+    "A": "após a solicitação encaminhada pelo Governo, ao Poder Legislativo, para a realização da operação, o Tribunal de Contas emitirá parecer sobre a sua legalidade, legitimidade, economicidade e razoabilidade;",
+    "B": "o Governo deve solicitar a análise inicial ao Tribunal de Contas, que emitirá parecer sobre a legalidade, legitimidade, economicidade e razoabilidade da operação, encaminhando-o ao Poder Legislativo para a decisão final;",
+    "C": "após a solicitação encaminhada pelo Governo, ao Poder Legislativo, para a concretização da operação, o Tribunal de Contas decidirá sobre a sua realização, ou não, considerando a legalidade, legitimidade, economicidade e razoabilidade;",
+    "D": "o Governo deve solicitar a análise inicial ao Tribunal de Contas, que decidirá sobre a legalidade, legitimidade, economicidade e razoabilidade da operação, encaminhando a decisão ao Poder Legislativo, que avaliará a sua conveniência;",
+    "E": "após a solicitação encaminhada pelo Governo, ao Poder Legislativo, para a realização da operação, o Tribunal de Contas emitirá parecer apenas sobre a sua legalidade, cabendo ao Legislativo a análise de legitimidade, economicidade e razoabilidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 23,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana, recém-ingressa no quadro de servidores do Tribunal de Contas do Estado do Tocantins, analisou o rol de medidas cautelares passíveis de serem adotadas por esse Tribunal, sem necessidade de intervenção do Poder Judiciário. Em sua análise preliminar, chegou à conclusão de que essas medidas seriam:\n1. o arresto de bens;\n2. o afastamento temporário do dirigente do órgão ou entidade;\n3. a exibição de documentos ou dados e bens; e\n4. a produção antecipada de provas.\nAo se deparar com as conclusões de Joana, Maria, sua colega de setor, observou, corretamente, que não depende(m) da atuação do Poder Judiciário:",
+   "alternativas": {
+    "A": "somente a medida 3;",
+    "B": "somente a medida 4;",
+    "C": "somente as medidas 1 e 2;",
+    "D": "somente as medidas 2, 3 e 4;",
+    "E": "as medidas 1, 2, 3 e 4."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, embora tivesse nível superior, foi aprovada em concurso público e tomou posse em cargo de provimento efetivo de nível médio do Tribunal de Contas do Estado do Tocantins. À luz do Plano de Cargos, Carreiras e Remuneração dos Servidores do Tribunal de Contas do Estado do Tocantins, Maria tem assegurado o direito:",
+   "alternativas": {
+    "A": "à percepção de adicional de qualificação;",
+    "B": "à percepção de adicional de nível superior;",
+    "C": "ao enquadramento na classe que congrega os cargos de nível superior;",
+    "D": "ao enquadramento na classe imediatamente superior àquela em que se encontra;",
+    "E": "ao enquadramento no padrão imediatamente superior, na classe em que se encontra."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 25,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Pedro, servidor do Tribunal de Contas do Estado do Tocantins, durante uma fiscalização, suspeitou que Maria teria sonegado um documento que seria útil à análise a ser realizada pela equipe de fiscalização. Por tal razão, alertou-a das sanções aplicáveis em virtude de sonegação de processo, documento ou informação e obstrução ao livre exercício das atividades de controle externo. Irresignada com a suspeita de Pedro e com o “alerta” que recebera, solicitou que o seu advogado analisasse a compatibilidade dessa conduta com o Código de Ética dos Servidores do Tribunal de Contas do Estado do Tocantins. Foi corretamente respondido a Maria que Pedro agiu em:",
+   "alternativas": {
+    "A": "desacordo com o referido Código, pois deve observar um padrão de discrição na solicitação de documentos;",
+    "B": "harmonia com o referido Código, pois deve fazer alertas dessa natureza, ao fiscalizado, quando necessário;",
+    "C": "desacordo com o referido Código, pois deve manter-se neutro em relação à postura do fiscalizado no decorrer dos trabalhos;",
+    "D": "desacordo com o referido Código, pois somente deve agir em harmonia com juízos de certeza, não com a suposição característica da mera suspeita;",
+    "E": "harmonia com o referido Código, pois deve agir de modo inquisitorial em relação ao fiscalizado, em razão da superior hierarquia do controle externo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 26,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O regime jurídico dos servidores públicos do Estado Alfa foi alterado pela Lei nº XX/2020, sendo assegurado determinado benefício pecuniário, de caráter episódico, não contínuo, aos servidores que preenchessem os requisitos objetivos previstos na norma. Dois anos depois, ao ser advertido do crescimento exponencial das despesas com pessoal, o que fora parcialmente influenciado pela criação do referido benefício, o chefe do Poder Executivo apresentou projeto de lei, que resultou na Lei nº YY/2022, extinguindo-o.\nApós a extinção do benefício, Pedro, pessoa muito distraída, percebeu que preenchera os requisitos para a fruição do benefício, mas não apresentara o requerimento pertinente.\nAo procurar um advogado, foi informado, corretamente, que:",
+   "alternativas": {
+    "A": "pode requerer a fruição do benefício, observado o prazo prescricional afeto à Fazenda Pública, pois, uma vez inserido no regime jurídico dos servidores, é vedada a supressão por lei posterior, sob pena de afronta ao direito adquirido;",
+    "B": "não pode requerer a fruição do benefício, salvo se a Lei nº YY/2022 assegurou a sua fruição àqueles que não o tenham requerido em momento anterior, os quais tinham mera expectativa de direito;",
+    "C": "não pode requerer a fruição do benefício, já que a pretensão administrativa deve ser apresentada de modo contemporâneo ao direito, pois um não pode subsistir dissociado do outro;",
+    "D": "não pode requerer a fruição do benefício, já que a despesa pública está relacionada à previsão orçamentária, que não pode satisfazer benefícios relativos a exercícios pretéritos;",
+    "E": "pode requerer a fruição do benefício, observado o prazo prescricional afeto à Fazenda Pública, pois tem o direito adquirido à sua fruição."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 27,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Laura, diretora de recursos humanos na Secretaria de Educação do Estado Alfa, foi informada de que três atos administrativos exarados em seu setor foram objeto de alteração: (1) o primeiro foi considerado, pela autoridade hierarquicamente superior, incompatível com o interesse público, o que a levou a substituí-lo por ato de teor diverso; (2) o segundo teve identificado um vício de finalidade, sendo determinada a cessação dos seus efeitos pela autoridade competente; e (3) o terceiro padecia de vício de competência, mas a autoridade competente aquiesceu com os seus termos, subscrevendo-o.\nOs acontecimentos descritos em 1, 2 e 3 refletem, respectivamente, os institutos da:",
+   "alternativas": {
+    "A": "anulação, revogação e retificação;",
+    "B": "revogação, invalidação e convalidação;",
+    "C": "invalidação, revogação e confirmação;",
+    "D": "invalidação, contraposição e ratificação;",
+    "E": "revogação, retificação e retirada hierárquica."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 28,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Determinada repartição pública estadual tinha em seu poder informações a respeito da filiação partidária de Joana, a qual fora declinada para fins de verificação da presença, ou não, de impedimento ao exercício de determinada função pública. Em razão das características desse dado, o responsável pela repartição consultou sua assessoria a respeito de sua natureza e sobre a possibilidade desse dado ser submetido a tratamento, com o objetivo de serem realizados estudos por órgão de pesquisa. A assessoria respondeu, corretamente, que se está perante dado:",
+   "alternativas": {
+    "A": "consentido, já que fornecido voluntariamente por Joana, o que afasta a necessidade de nova autorização para o respectivo tratamento;",
+    "B": "pessoal sensível, não sendo necessário o fornecimento de consentimento do titular para tratamento, caso seja indispensável à realização da referida finalidade;",
+    "C": "anonimizado, pois originário da relação funcional, tendo se incorporado à base de dados administrativa e não carecendo de consentimento do titular para a sua utilização;",
+    "D": "público, pois originário da relação funcional, tendo se incorporado à base de dados administrativa e não carecendo de consentimento do titular para a sua utilização;",
+    "E": "pessoal, sendo imprescindível o fornecimento de consentimento do titular para a realização de qualquer tratamento, inclusive para os fins descritos na narrativa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Adalto, diretor de licitações no âmbito do Poder Executivo do Estado Alfa, recebeu comunicação de que esse ente federativo almejava realizar operação de crédito interno, havendo dúvida em relação à modalidade de procedimento licitatório a ser observado, considerando os balizamentos estabelecidos pela Lei nº 14.133/2021, que vinha sendo observada pela generalidade dos órgãos dessa estrutura de poder.\nÀ luz dessa narrativa, Adalto concluiu, corretamente, em razão do disposto na Lei nº 14.133/2021, que o contrato que verse sobre o referido objeto:",
+   "alternativas": {
+    "A": "não está sujeito ao regime do referido diploma normativo;",
+    "B": "deve ser antecedido de licitação na modalidade de diálogo competitivo;",
+    "C": "deve ser antecedido de licitação na modalidade de concorrência;",
+    "D": "não precisa ser antecedido de licitação, que é dispensável, estando adstrito, apenas, aos balizamentos incidentes sobre o contrato administrativo;",
+    "E": "não precisa ser antecedido de licitação, que é inexigível, estando adstrito, apenas, aos balizamentos incidentes sobre o contrato administrativo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Contas do Estado do Tocantins, em decisão transitada em julgado, rejeitou as contas apresentadas por João, ordenador de despesas no Município Alfa. Com isso, imputou-lhe um débito, além da aplicação de multa.\nIrresignado com a decisão, João consultou o seu advogado sobre a existência de alguma medida, a ser manejada no âmbito do próprio Tribunal, para que a decisão fosse alterada, já que, a seu ver, ocorrera um manifesto erro de cálculo nas contas.\nO advogado respondeu, corretamente, que:",
+   "alternativas": {
+    "A": "estavam exauridas as medidas passíveis de serem adotadas no âmbito do Tribunal de Contas;",
+    "B": "pode ser proposta a ação de revisão, a ser manejada no biênio subsequente ao trânsito em julgado da decisão;",
+    "C": "é cabível o pedido de reexame, a qualquer tempo, desde que baseado em perícia contábil, indicativa do erro de cálculo alvitrado por João;",
+    "D": "é cabível a ação rescisória, a ser manejada nos cinco anos subsequentes ao trânsito em julgado da decisão, sendo facultada a produção de novas provas;",
+    "E": "embora seja prevista a possibilidade de ser proposta ação rescisória contra decisões transitadas em julgado, ela só seria cabível em se tratando de falsidade de documentos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O governador do Estado Alfa apresentou à Assembleia Legislativa o projeto de lei orçamentária anual. Após as discussões no âmbito da Comissão de Orçamento e Finanças, deliberou-se pela aprovação de diversas emendas individuais que buscavam viabilizar o desenvolvimento de determinada política pública. Apesar dessas emendas serem plenamente compatíveis com o plano plurianual e a lei de diretrizes orçamentárias, surgiram dúvidas em relação à origem dos recursos a serem utilizados. Após analisar as opções jurídica e politicamente viáveis, o presidente da Comissão observou, corretamente, que esses recursos poderiam resultar de anulação de despesas associadas:",
+   "alternativas": {
+    "A": "às dotações relativas à contribuição previdenciária;",
+    "B": "às transferências voluntárias para os Municípios;",
+    "C": "aos benefícios contínuos devidos aos servidores;",
+    "D": "aos juros devidos em razão da dívida pública;",
+    "E": "às transferências tributárias constitucionais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O chefe do Poder Executivo do Estado Beta, em cujo território estava localizado o Município Alfa, almejava realizar uma transferência voluntária de recursos para esse ente federativo com o fim de viabilizar a realização de objetivos de interesse comum e amenizar os efeitos da grave crise financeira que assolava a municipalidade, cujo potencial turístico fora afetado por fortes chuvas.\nAo analisar a arrecadação tributária do Município Alfa, que se mostrava elevada e supria suas despesas regulares, isto em momento anterior às fortes chuvas, a Procuradoria do Estado constatou que, por decisão das maiorias ocasionais, esse ente federativo não tinha instituído: (1) o imposto de transmissão inter vivos, a qualquer título, por ato oneroso, de bens imóveis; (2) nenhuma contribuição de melhoria, embora já tivesse realizado diversas obras públicas que poderiam justificá-la; e (3) a taxa associada ao recolhimento de lixo.\nConsiderando a sistemática estabelecida pela Lei Complementar nº 101/2000, é correto afirmar que:",
+   "alternativas": {
+    "A": "a presença das situações descritas em 1, 2 e 3 é requisito indispensável à realização de transferências voluntárias pelo Estado Beta ao Município Alfa;",
+    "B": "as situações descritas em 1, 2 e 3 acarretam, como consequência, a impossibilidade de ser realizada a transferência voluntária alvitrada;",
+    "C": "apenas a situação descrita em 2 acarreta, como consequência, a impossibilidade de ser realizada a transferência voluntária alvitrada;",
+    "D": "apenas a situação descrita em 1 acarreta, como consequência, a impossibilidade de ser realizada a transferência voluntária alvitrada;",
+    "E": "as situações descritas em 1, 2 e 3 são projeções da autonomia política do Município Alfa, não constituindo óbice à realização de transferência voluntária pelo Estado Beta."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em auditoria realizada pelo Tribunal de Contas do Estado do Tocantins, no âmbito de determinada estrutura estatal de poder, foi constatada a inexistência de comprovação de vultosas despesas realizadas na referida estrutura, sendo fortes os indícios de que os recursos públicos foram desviados e de que os atos ilícitos terão continuidade se o servidor público responsável pela estrutura não for cautelarmente afastado.\nO referido afastamento:",
+   "alternativas": {
+    "A": "pode ser promovido, em caráter temporário, pelo Tribunal de Contas, de ofício ou a requerimento do Ministério Público especial;",
+    "B": "pode ser promovido, em caráter definitivo, pelo Tribunal de Contas, mas apenas se houver requerimento do Ministério Público especial;",
+    "C": "não pode ser promovido, mesmo em caráter temporário, em momento anterior à decisão definitiva do Tribunal de Contas, o que decorre da presunção de inocência;",
+    "D": "não pode ser promovido pelo Tribunal de Contas, apenas pelo Poder Judiciário, em caráter temporário, o que pressupõe requerimento do Ministério Público comum;",
+    "E": "não pode ser promovido pelo Tribunal de Contas, apenas pelo Poder Judiciário, em caráter definitivo ou temporário, o que pressupõe requerimento do Ministério Público, especial ou comum."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após amplos debates entre seus membros, o Tribunal de Justiça do Estado Alfa apresentou uma proposição à Assembleia Legislativa, veiculando o Estatuto da Magistratura do Estado Alfa. Ato contínuo, diversos parlamentares argumentaram com a inconstitucionalidade formal da respectiva proposição.\nO relator da matéria no âmbito da Comissão de Constituição e Justiça, após analisar os argumentos apresentados, concluiu, corretamente, que:",
+   "alternativas": {
+    "A": "a forma federativa de Estado autoriza que o Poder Judiciário de cada ente tenha o seu Estatuto, observados, sempre, os balizamentos estabelecidos pela Constituição da República de 1988;",
+    "B": "a proposição somente será constitucional se tiver a forma de proposta de emenda constitucional, que observará os balizamentos estabelecidos pela Constituição da República de 1988;",
+    "C": "o Estatuto da Magistratura tem sede exclusivamente constitucional, não sendo possível que a legislação infraconstitucional, federal ou estadual, trate da matéria;",
+    "D": "a proposição somente será constitucional se tiver a forma de projeto de lei complementar, que complementará as normas estabelecidas pelo Estatuto Nacional da Magistratura;",
+    "E": "a proposição é inconstitucional, já que a Constituição da República de 1988 somente dispõe sobre a existência do Estatuto Nacional da Magistratura."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, servidora pública que, há cerca de dez anos, ocupava cargo de provimento efetivo no Estado do Tocantins, após regular aprovação em concurso público, tomou posse e entrou em exercício em cargo público diverso, vinculado ao mesmo ente federativo. Para sua decepção, foi inabilitada no estágio probatório relativo ao último cargo.\nNesse caso, Maria deve ser:",
+   "alternativas": {
+    "A": "reintegrada ao cargo anterior, desde que este último esteja vago;",
+    "B": "exonerada, cessando o seu vínculo funcional com o poder público;",
+    "C": "readaptada ao cargo anterior, caso assim requeira, desde que este último esteja vago;",
+    "D": "reconduzida ao cargo anterior e, se este último tiver sido provido, será aproveitada em outro;",
+    "E": "revertida ao cargo anterior, ainda que este último esteja ocupado, o que pressupõe a prévia colocação em disponibilidade do respectivo ocupante."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de TCE-TO",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na notação complemento para dois, numa palavra de 8 bits, o número binário\n   10000111\ncorresponde ao valor decimal:",
+   "alternativas": {
+    "A": "-123",
+    "B": "-120",
+    "C": "-7",
+    "D": "7",
+    "E": "120"
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do Linux, observe os quatro comandos a seguir.\n   mv xpto xxxx.a\n   mv abc abcd\n   mv intro livro/capítulos\n   mv manual/* .\nSobre esses comandos, está correto concluir que são válidos:",
+   "alternativas": {
+    "A": "todos, exceto o primeiro;",
+    "B": "todos, exceto o segundo;",
+    "C": "todos, exceto o terceiro;",
+    "D": "todos, exceto o quarto;",
+    "E": "todos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do Linux, a simbologia de redirecionamento de saída de dados que adiciona dados no final de um arquivo é:",
+   "alternativas": {
+    "A": "|",
+    "B": "||",
+    "C": ">",
+    "D": "->",
+    "E": ">>"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Python a seguir.\n   x = [0, 1, 1, 2, 3, 5, 8]\n   print (x[-4])\nA saída exibida pela execução desse código é:",
+   "alternativas": {
+    "A": "[]",
+    "B": "[2, 3, 5, 8]",
+    "C": "[8, 5, 3, 2]",
+    "D": "1",
+    "E": "2"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Python a seguir.\n   class ClasseX:\n      a = 10\n......\n\nPara que esse código exiba o número 20, o trecho pontilhado deve ser substituído por:",
+   "alternativas": {
+    "A": "print(classeX.a * 2)",
+    "B": "print(this.a * 2)",
+    "C": "X = ClasseX()\n   print(X.a * 2)",
+    "D": "X = new(ClasseX)\n   print(X.a * 2)",
+    "E": "X = object of ClasseX\n   print(X.[a * 2])"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o trecho de página Web a seguir.\n  <body>\n  <button\n  onclick=\"xpto(1,2,3);xpto(0);xpto();\">?</button>\n  <script>\n  function xpto() {\n  if (arguments.length == 0) {\n        text = \"ERRO\";\n  }\n  else {\n  text = \"OK\";\n  }\n  alert(text);\n  }\n  </script>\n  </body>\nTomando como referência apenas esse trecho, um clique no botão com a página carregada provoca a exibição de:",
+   "alternativas": {
+    "A": "três alertas, com as mensagens “OK”, “OK” e “ERRO”;",
+    "B": "três alertas, com as mensagens “undefined”, “undefined” e “ERRO”;",
+    "C": "um alerta apenas, com a mensagem “ERRO”;",
+    "D": "um alerta apenas, com a mensagem “OK”;",
+    "E": "um alerta apenas, com a mensagem “undefined”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto de HTML e JavaScript, na construção\n   function myFunction() {\n      document.getElementById(\"xxxx\").submit();\n   }\no elemento xxxx deve identificar:",
+   "alternativas": {
+    "A": "o path completo de um arquivo;",
+    "B": "um elemento da classe EntryData;",
+    "C": "um Form object;",
+    "D": "um link externo;",
+    "E": "uma página Web."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o HTML de uma página Web exibido a seguir.\n   <!DOCTYPE html>\n   <html>\n   <head>\n   <style>\n   td {\n   border: 1px solid #dddddd;\n   padding: 20px;\n   }\n   </style>\n   <h2>Tabela UM</h2>\n   <table>\n   <tr>\n   <td>A</td>\n   <td>B</td>\n   </tr>\n   <td>C</td>\n   <td>B2</td>\n   </tr>\n   </table>\n   </body>\n   </html>\nSobre esse script, é correto afirmar que:",
+   "alternativas": {
+    "A": "#dddddd representa a cor da borda de uma tabela;",
+    "B": "a página renderiza duas tabelas, com uma linha em cada tabela;",
+    "C": "nenhuma tabela seria renderizada, pois as tags td e tr estão invertidas;",
+    "D": "a página renderiza corretamente uma tabela com duas linhas e três colunas;",
+    "E": "o trecho delimitado pelas tags style está fora do lugar, pois deveria estar localizado antes da tag head."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código jQuery a seguir.\n   <script>\n   $(document).ready(function(){\n   $(\"p\").click(function(){\n   $(this).hide();\n   });\n   });\n   </script>\nÉ correto concluir que o termo this refere-se:",
+   "alternativas": {
+    "A": "a um elemento HTML cujo id é “p”, que tenha sido clicado;",
+    "B": "ao documento HTML recém-carregado;",
+    "C": "ao método ready;",
+    "D": "a um elemento HTML cuja tag é “p”, que tenha sido clicado;",
+    "E": "a um elemento HTML cuja classe é “p”, que tenha sido clicado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere um banco relacional com duas tabelas declaradas como abaixo.\n   CREATE TABLE T1(A1 int not null UNIQUE,\n   B1 int not null)\n   CREATE TABLE T2(A2 int not null UNIQUE,\n   B2 int,\n   FOREIGN KEY (B2) references T1(A1))\nPara n >= 1, está correto concluir que:",
+   "alternativas": {
+    "A": "cada linha de T1 está relacionada a exatamente 1 linha de T2;",
+    "B": "cada linha de T1 está relacionada a 0 ou 1 linha de T2;",
+    "C": "cada linha de T2 está relacionada a exatamente 1 linha de T1;",
+    "D": "cada linha de T2 está relacionada a 0 ou 1 linha de T1;",
+    "E": "cada linha de T2 está relacionada a n linhas de T1."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A caixa de execução (run box) intitulada Executar do Windows 10, por meio da qual é possível abrir pastas, documentos, programas e recursos da Internet, pode ser acionada pela combinação das teclas:",
+   "alternativas": {
+    "A": "Alt + E;",
+    "B": "Alt + W;",
+    "C": "Ctrl + Alt + Del;",
+    "D": "Esc + Home;",
+    "E": "Windows + R."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Caio preparou o comando SQL exibido a seguir para deletar um conjunto de linhas de uma tabela.\n   delete from T1\n   where exists(select * from T2\n   where T1.A1 = T2.A2)\nPara testar seu comando e descobrir exatamente quais seriam as linhas deletadas, Caio pretende executar um comando sem alteração de dados que permita a identificação dessas linhas. Para isso, basta que Caio substitua no comando original o termo:",
+   "alternativas": {
+    "A": "“=” por “<>”;",
+    "B": "“delete from” por “show deleted rows from”;",
+    "C": "“delete” por “delete limit 0”;",
+    "D": "“delete” por “select *”;",
+    "E": "“exists” por “not exists”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do MySQL, o comando SQL que produz um desfecho diferente dos demais é:",
+   "alternativas": {
+    "A": "SELECT País, count(*) Contagem\n   FROM Países\n   GROUP BY País\n   HAVING count(*) > 5\n   ORDER BY count(*)",
+    "B": "SELECT País, count(*) Contagem\n   FROM Países\n   GROUP BY País\n   HAVING count(*) > 5\n   ORDER BY Contagem",
+    "C": "SELECT País, count(*) Contagem\n   FROM Países\n   GROUP BY País\n   HAVING count(*) > 5\n   ORDER BY 2",
+    "D": "SELECT País, count(*) Contagem\n   FROM Países\n   GROUP BY País\n   WHERE count(*) > 5\n   ORDER BY count(*)",
+    "E": "SELECT País, count(*) AS Contagem\n   FROM Países\n   GROUP BY País\n   HAVING count(*) > 5\n   ORDER BY count(*)"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Equipe de Desenvolvimento de Soluções (EDS) recebeu a solicitação de que um dos campos utilizados para entrada de dados da aplicação Web em construção apresente sugestões de palavras dinamicamente, conforme o usuário for digitando novos caracteres.\nA EDS recebeu a solicitação de um requisito de:",
+   "alternativas": {
+    "A": "confiança;",
+    "B": "eficiência;",
+    "C": "desempenho;",
+    "D": "usabilidade;",
+    "E": "desenvolvimento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Carlos é uma parte interessada em uma aplicação Web e solicitou à equipe de desenvolvimento uma funcionalidade capaz de emitir relatórios com cabeçalhos padronizados. Assim, os cabeçalhos devem ter cor de fundo, paleta de cores e tipografia, seguindo o padrão adotado em outros documentos emitidos pelo departamento responsável pela aplicação.\nA solicitação de Carlos refere-se a um requisito:",
+   "alternativas": {
+    "A": "funcional regulador;",
+    "B": "não funcional organizacional;",
+    "C": "funcional do processo operacional;",
+    "D": "não funcional de usabilidade;",
+    "E": "funcional de desenvolvimento."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "As credenciais de acesso dos usuários de um aplicativo são armazenadas em um banco de dados e são utilizadas unicamente para acesso às funcionalidades do aplicativo. A equipe de desenvolvimento definiu como requisito não funcional que o sistema deve evitar que as senhas sejam obtidas por um invasor mesmo que o aplicativo ou banco de dados esteja comprometido.\nPara implementar o requisito não funcional, um modo de proteger as senhas dos usuários é:",
+   "alternativas": {
+    "A": "ocultar o algoritmo utilizado para proteção das senhas;",
+    "B": "armazenar as senhas cifradas por meio de um algoritmo de chaves assimétricas;",
+    "C": "utilizar um algoritmo hash com salt antes de persistir as senhas no banco de dados;",
+    "D": "codificar um algoritmo próprio para cifrar as senhas com base em uma chave randômica segura;",
+    "E": "usar uma chave randômica gerada pelo aplicativo para cifrar as senhas por meio de um algoritmo de chave simétrica."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um dos objetivos da UML 5.2.1 é prover ferramentas para análise, projeto e implementação de sistemas de informação baseada em software. Para isso, diversos diagramas são utilizados.\nO diagrama estrutural que ilustra a estrutura estática dos objetos de um sistema é o de:",
+   "alternativas": {
+    "A": "classes;",
+    "B": "pacotes;",
+    "C": "atividades;",
+    "D": "casos de uso;",
+    "E": "máquinas de estado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na metodologia ágil SCRUM há diversos eventos formais que são realizados para inspecionar e adaptar artefatos. O evento SCRUM que tem como propósito planejar maneiras de aumentar a qualidade e a eficácia de diversos elementos, avaliando o que deu certo durante a Sprint, quais problemas foram encontrados e como esses problemas foram (ou não) resolvidos, é o:",
+   "alternativas": {
+    "A": "Daily Scrum;",
+    "B": "Sprint Review;",
+    "C": "Sprint Planning;",
+    "D": "Product Backlog;",
+    "E": "Sprint Retrospective."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura TCP/IP é composta por diversas camadas que permitem a comunicação entre computadores em uma rede. Na camada de aplicação são implementados diversos protocolos, como o login remoto seguro.\nNa camada de aplicação, o protocolo de rede que usa criptografia para proteger a conexão entre um cliente e um servidor, permitindo uma administração de rede segura por sobre uma rede insegura, é o:",
+   "alternativas": {
+    "A": "FTP;",
+    "B": "DNS;",
+    "C": "SSH;",
+    "D": "HTTP;",
+    "E": "SMTP."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "De acordo com o modelo de referência OSI, a camada que converte o formato de dado recebido em um formato comum, responsável pela formatação dos dados, conversão de códigos e caracteres, e que também pode ter outros usos como compressão e criptografia, é a camada:",
+   "alternativas": {
+    "A": "rede;",
+    "B": "enlace;",
+    "C": "sessão;",
+    "D": "aplicação;",
+    "E": "apresentação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "César foi contratado para desenvolver um sistema em uma empresa e deve usar seu próprio notebook. Por questões de segurança, apenas os notebooks cadastrados podem usar a rede local da empresa. Para isso, a equipe de suporte de redes solicitou a César o endereço exclusivo da placa de rede do seu notebook que contém 48 bits, normalmente escrito em notação hexadecimal, por exemplo: 00-C0-75-E2-B7-91.\nPara isso, César deve fornecer o endereço:",
+   "alternativas": {
+    "A": "IP;",
+    "B": "IPv6;",
+    "C": "MAC;",
+    "D": "IMAP;",
+    "E": "Netmask."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa Bravo, que produz softwares, utiliza o modelo de desenvolvimento de software em cascata e dedica atenção à segurança do software apenas nas fases finais do ciclo de desenvolvimento. A equipe de analistas de sistemas da Bravo está adotando o princípio DevSecOps shift left security para tornar a programação dos softwares mais segura.\nPara aplicar o princípio shift left security no modelo de desenvolvimento de software em cascata, a equipe deve mover a preocupação proativa com a segurança do software para o início da fase de:",
+   "alternativas": {
+    "A": "análise de requisitos;",
+    "B": "projeto;",
+    "C": "codificação;",
+    "D": "testes;",
+    "E": "manutenção."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Infraestrutura e nuvem",
+   "subassunto": "Armazenamento e virtualização",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Gideão instalou a ferramenta SecEval no cenário de integração contínua do TCE/TO. A SecEval analisa uma aplicação em execução buscando encontrar vulnerabilidades de segurança por meio de telemetrias coletadas em tempo real de sensores inseridos no interior da aplicação. Porém, SecEval não dispõe de recursos para bloquear ataques contra aplicações em execução. Portanto, SecEval é uma ferramenta de teste de segurança do tipo:",
+   "alternativas": {
+    "A": "Interactive Application Security Testing;",
+    "B": "Static Application Security Testing;",
+    "C": "Dynamic Application Security Testing;",
+    "D": "Software Composition Analysis;",
+    "E": "Runtime Application Self-Protection."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista de sistemas Carlos está desenvolvendo o software CharlieApp e implementou o teste C. O teste C consiste apenas em determinar se o método A do código de CharlieApp retorna o resultado esperado C ao chamar o método B que realiza uma consulta ao banco de dados de CharlieApp.\nPortanto, o teste C implementado por Carlos é de:",
+   "alternativas": {
+    "A": "unidade;",
+    "B": "aceitação;",
+    "C": "ponta a ponta;",
+    "D": "exploração;",
+    "E": "integração."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de analistas de infraestrutura de TI do TCE/TO está planejando o endereçamento lógico de dois novos departamentos. Uma única rede classe C empregando os últimos endereços IP (Internet Protocol) possíveis para redes desta classe atenderá ambos os departamentos. A rede será dividida em duas sub-redes de mesmo tamanho, uma para cada departamento. Portanto, na notação CIDR (Classes Inter-Domain Routing), a equipe utilizará os blocos de endereços:",
+   "alternativas": {
+    "A": "223.167.0.0/25 e 223.167.0.128/25",
+    "B": "224.255.255.0/28 e 224.255.255.128/28",
+    "C": "223.255.255.0/25 e 223.255.255.128/25",
+    "D": "224.0.1.0/28 e 224.0.1.128/28",
+    "E": "224.0.128.0/25 e 224.0.128.255/25"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Cátia foi incumbida de implantar o mais rápido possível, no TCE/TO, a autenticação na rede baseada em porta conforme padrão IEEE (Institute of Electrical and Electronics Engineers) 802.1X. Para tanto, Cátia optou por utilizar a variante básica do EAP (Extensible Authentication Protocol) que não dispõe de autenticação mútua entre suplicante e servidor de autenticação e não permite gerar chaves WEP (Wired Equivalent Privacy) de forma dinâmica.\nLogo, Cátia optou por utilizar a variante EAP:",
+   "alternativas": {
+    "A": "Tunneled Transport Layer Security;",
+    "B": "Transport Layer Security;",
+    "C": "Message Digest 5;",
+    "D": "Flexible Authentication Secure Tunneling;",
+    "E": "Protected Extensible Authentication Protocol."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O auditor José recebeu o arquivo AnexoJ em formato digital. Antes de proceder com a abertura do AnexoJ, José determinou a fidedignidade do referido arquivo, avaliando a conformidade dos dados do AnexoJ por ele recebido com os dados do AnexoJ transmitido pelo emissor.\nEssa avaliação feita por José em AnexoJ está diretamente relacionada com o seguinte princípio da segurança de informações:",
+   "alternativas": {
+    "A": "integridade;",
+    "B": "confidencialidade;",
+    "C": "autenticidade;",
+    "D": "disponibilidade;",
+    "E": "qualidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Ana instalou o sistema de segurança de rede ASec no TCE/TO. O ASec objetiva interromper automaticamente ataques distribuídos de negação de serviço ao observar o tráfego de toda a rede a fim de detectar e bloquear fluxos de tráfego incomuns. Sendo assim, ASec é caracterizado como um sistema de segurança de rede do tipo:",
+   "alternativas": {
+    "A": "Network Intrusion Detection System;",
+    "B": "Host Intrusion Detection System;",
+    "C": "Host Intrusion Prevention System;",
+    "D": "Network Behavior Analysis;",
+    "E": "Security Information and Event Management."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista Cléber instalou a rede sem fio MinhaWifi no prédio do TCE/TO. A MinhaWifi é uma rede aberta que não possui senha e aceita conexões de qualquer host. Cléber utilizou a MinhaWifi por alguns dias para navegar na Internet. Porém, nesse mesmo período, um atacante ingressou na MinhaWifi e passou a monitorar os dados de Cléber trafegados em claro, roubando informações confidenciais.\nPortanto, Cléber foi vítima de um ataque passivo do tipo:",
+   "alternativas": {
+    "A": "SYN flood;",
+    "B": "ping flood;",
+    "C": "spoofing;",
+    "D": "phishing;",
+    "E": "eavesdropping."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista Roberta instalou um novo firewall na infraestrutura de rede do TCE/TO. O firewall instalado por Roberta monitora os handshakes de três vias do TCP (Transmission Control Protocol) que envolvam hosts externos à rede, a fim de determinar a legitimidade das sessões de rede requisitadas por estes hosts. Sendo assim, esse firewall recém-instalado por Roberta é do tipo:",
+   "alternativas": {
+    "A": "cloud;",
+    "B": "application layer;",
+    "C": "web application;",
+    "D": "circuit-level gateway;",
+    "E": "packet filter."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  }
+ ]
+}

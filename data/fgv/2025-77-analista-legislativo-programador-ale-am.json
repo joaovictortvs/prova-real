@@ -1,0 +1,733 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "ALEAM 2025",
+  "ano": 2025,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Assembleia Legislativa do Estado do Amazonas",
+   "sigla": "ALEAM",
+   "categoria": "orgao_estadual",
+   "esfera": "estadual",
+   "uf": "AM",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "ALEAM 2025 – Analista Legislativo - Programador",
+  "cargo": "Analista Legislativo - Programador",
+  "ano": 2025,
+  "dataAplicacao": "2025-12-14",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assembleia Legislativa gera uma enorme quantidade de dados diariamente, incluindo registros de votação, transcrições de sessões e interações nas redes sociais. O volume desses dados é tão grande, e a velocidade de sua geração tão alta, que as ferramentas tradicionais de banco de dados não são suficientes para processá-los e armazená-los.\n\nNo contexto de Big Data, assinale a característica se refere à imensa quantidade de dados gerados, que ultrapassa a capacidade de processamento de sistemas convencionais.",
+   "alternativas": {
+    "A": "Volume.",
+    "B": "Velocity.",
+    "C": "Veracity.",
+    "D": "Variety.",
+    "E": "Value."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Ciência de dados e BI",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O setor de TI da Assembleia planeja desenvolver um sistema que possa prever a probabilidade de aprovação de um Projeto de Lei com base em dados históricos como autores, partidos, tema e resultado final. O sistema deve ser capaz de aprender padrões a partir desses dados sem ser explicitamente programado com regras para cada cenário.\n\nO subcampo da Inteligência Artificial que foca no desenvolvimento de algoritmos que permitem aos computadores aprender a partir de dados e fazer previsões ou tomar decisões é",
+   "alternativas": {
+    "A": "Robótica.",
+    "B": "Processamento de Linguagem Natural.",
+    "C": "Lógica Simbólica.",
+    "D": "Machine Learning.",
+    "E": "Visão Computacional."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Inteligência artificial e aprendizado de máquina",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas foi solicitado a gerar um relatório que sumarize os dados de acesso ao portal da Assembleia no último trimestre, mostrando o número total de visitantes e as páginas mais acessadas. Este relatório visa apenas entender o que aconteceu no período.\n\nO tipo de análise de dados é focado em sumarizar e descrever o que ocorreu historicamente nos dados é a Análise",
+   "alternativas": {
+    "A": "Preditiva.",
+    "B": "Prescritiva.",
+    "C": "Descritiva.",
+    "D": "Diagnóstica.",
+    "E": "Evolutiva."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista em desenvolvimento está avaliando o sistema de rotulação (labeling system) do portal da Assembleia. Ele percebe que o uso de rótulos muito genéricos, como Documentos Diversos e Recursos, gera ambiguidade e sobrecarga cognitiva, pois o usuário não sabe exatamente o que esperar ao clicar. Além disso, os rótulos internos nos metadados são diferentes dos rótulos visíveis no menu.\n\nAssinale em qual dos componentes da Arquitetura da Informação, essa ambiguidade e a falta de coerência entre os rótulos do menu e o conteúdo real estão relacionados.",
+   "alternativas": {
+    "A": "Navigation Systems.",
+    "B": "Searching Systems.",
+    "C": "Labeling Systems.",
+    "D": "Organization Systems.",
+    "E": "Metadata Systems."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O time de Desenvolvimento está projetando uma nova funcionalidade de Arquivamento Rápido para processos concluídos. No design inicial, o botão de arquivamento está posicionado longe do botão de Concluir Processo e usa o ícone de uma lixeira, que os usuários associam à Exclusão Irreversível. O feedback dos usuários revela confusão e hesitação antes de usar a função. A hesitação e a confusão na interação indicam uma falha no Desenho e Planejamento de Interação.\n\nAssinale qual princípio de UX é relacionado a essa falha:",
+   "alternativas": {
+    "A": "A falta de feedback imediato do sistema.",
+    "B": "A quebra do Modelo Mental do usuário, devido à incompatibilidade do ícone e da ação esperada.",
+    "C": "A violação do princípio de Usabilidade Heurística de Flexibilidade e Eficiência.",
+    "D": "A inadequação na implementação da Arquitetura da Informação pela Organização Sequencial.",
+    "E": "A ausência de suporte para Web Content Accessibility Guidelines."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em portais corporativos legislativos, o módulo de Workflow é crítico para a publicação de Atos Oficiais. O Analista de Sistemas precisa garantir que as regras de negócio sejam implementadas para que um documento nunca possa ser publicado antes de ser revisado por pelo menos dois chefes de setor e validado por um procurador.\n\nEm termos de Gestão de Conteúdo e Processos, este requisito é um exemplo clássico de como o workflow impõe",
+   "alternativas": {
+    "A": "a segregação de banco de dados entre o conteúdo privado e o público.",
+    "B": "a conformidade com o princípio de Mobile First para o editor de texto.",
+    "C": "o uso exclusivo de HTML semântico para o processo de revisão.",
+    "D": "regras de Negócio e Controles de Segurança/Conformidade no ciclo de vida da informação.",
+    "E": "o uso de Microservices para o backend do portal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas está aplicando a Metodologia de Ponto de Função (APF) para estimar o tamanho funcional do novo sistema de Protocolo Eletrônico. Ele identificou um arquivo lógico composto de dados mantidos exclusivamente pelo sistema de Protocolo e referenciados por diversos processos internos.\n\nEm APF, este arquivo lógico mantido e acessado internamente, que representa dados persistentes do sistema, é classificado como",
+   "alternativas": {
+    "A": "External Output – EO.",
+    "B": "External Inquiry – EQ.",
+    "C": "External Input – EI.",
+    "D": "Internal Logical File – ILF.",
+    "E": "External Interface File – EIF."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de desenvolvimento do sistema de votação remota na Assembleia definiu os seguintes requisitos:\n\n1. O sistema deve registrar o voto de cada parlamentar em até 1 segundo.\n2. O sistema deve permanecer operacional 99,99% do tempo durante as sessões plenárias.\n3. O sistema deve estar em conformidade com a Lei Geral de Proteção de Dados (LGPD).\n\nEstes requisitos acima, que descrevem critérios de desempenho, qualidade e restrição, são classificados como:",
+   "alternativas": {
+    "A": "Requisitos Não-Funcionais.",
+    "B": "Requisitos de Usuário.",
+    "C": "Regras de Negócio.",
+    "D": "Requisitos de Domínio.",
+    "E": "Requisitos Funcionais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No método de Análise de Ponto de Função (APF) simplificado, o Analista calcula a Contagem de Pontos de Função Não Ajustada (UFC). Antes de chegar à Contagem Final de Pontos de Função (FPC), é necessário aplicar o Fator de Ajuste de Valor (VAF).\n\nO principal objetivo da aplicação do Fator de Ajuste de Valor (VAF) na Metodologia APF é",
+   "alternativas": {
+    "A": "adaptar a contagem de pontos ao framework de desenvolvimento (backend ou frontend).",
+    "B": "ajustar a complexidade da contagem funcional com base nas 14 características de processamento da aplicação.",
+    "C": "transformar a métrica de Pontos de Função em Story Points para uso em metodologias ágeis.",
+    "D": "converter a estimativa de tamanho funcional em esforço (horas/pessoa).",
+    "E": "ponderar a experiência da equipe de desenvolvimento na contagem final."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um projeto de alta concorrência na Assembleia, o Analista de Sistemas precisa coletar requisitos para um novo módulo de apoio legislativo, mas o tempo disponível com os stakeholders é muito limitado. O analista decide utilizar uma técnica de elicitação de requisitos que permite explorar em profundidade as exceções e detalhes dos workflows com o mínimo de pessoas.\n\nA técnica de elicitação de requisitos, que envolve a interação direta com stakeholders-chave, e a mais adequada para obter informações detalhadas e em profundidade sobre os processos e regras de negócio é a de",
+   "alternativas": {
+    "A": "Brainstorming.",
+    "B": "Etnografia.",
+    "C": "Prototipação Rápida.",
+    "D": "Entrevistas Estruturadas ou Não-Estruturadas.",
+    "E": "Surveys."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante o Processo de Engenharia de Requisitos para o novo sistema de gestão de documentos, o Analista de Sistemas identificou que dois stakeholders importantes têm requisitos conflitantes sobre a funcionalidade de arquivamento. Um exige arquivamento imediato e o outro exige retenção por 90 dias.\n\nA fase do Processo de Engenharia de Requisitos é responsável por resolver essas inconsistências e conflitos entre requisitos e stakeholders é",
+   "alternativas": {
+    "A": "Elicitação.",
+    "B": "Especificação.",
+    "C": "Análise e Negociação.",
+    "D": "Validação.",
+    "E": "Gerenciamento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em contraste com os Requisitos Não-Funcionais (RNF), os Requisitos Funcionais (RF) são essenciais para a codificação das funcionalidades do sistema.\n\nA principal característica que define um RF é",
+   "alternativas": {
+    "A": "a velocidade de carregamento da página em milissegundos.",
+    "B": "o uso de um banco de dados relacional específico.",
+    "C": "a capacidade de descrever o comportamento ou o serviço que o sistema deve fornecer ao usuário.",
+    "D": "a exigência de criptografia de dados com AES-256.",
+    "E": "o tempo máximo de inatividade aceitável por funcionalidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas está configurando a comunicação segura HTTPS para o portal de serviços da Assembleia. Durante a fase de handshake do protocolo TLS (Transport Layer Security) entre o cliente e o servidor, as chaves de sessão são negociadas.\n\nO principal mecanismo de segurança garantido pela utilização do Certificado Digital do Servidor (X.509) durante o handshake inicial do TLS.",
+   "alternativas": {
+    "A": "Garantir a Confidencialidade da chave simétrica através de criptografia simétrica.",
+    "B": "Garantir a Autenticidade do Servidor e permitir que o cliente criptografe a chave simétrica negociada.",
+    "C": "Estabelecer o algoritmo de hashing usado para a integridade da comunicação.",
+    "D": "Assegurar a Idempotência das requisições HTTP subjacentes.",
+    "E": "Controlar a autorização do usuário logado através do cookie de sessão."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um módulo de relatórios da Assembleia foi projetado de modo que, sempre que um novo formato de relatório é necessário, o código da classe GeradorDeRelatorio precisa ser modificado para incluir a nova lógica de exportação.\n\nAssinale o princípio SOLID está sendo violado por esse design, e a técnica ideal de design seria ideal para corrigi-lo",
+   "alternativas": {
+    "A": "Dependency Inversion Principle; Correção: Padrão Adapter.",
+    "B": "Single Responsibility Principle; Correção: Padrão Singleton.",
+    "C": "Open-Closed Principle; Correção: Padrão Strategy ou Decorator.",
+    "D": "Liskov Substitution Principle; Correção: Herança.",
+    "E": "Interface Segregation Principle; Correção: Facade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assembleia está avaliando o uso de uma blockchain privada para o registro imutável de seus Atos Oficiais. Uma das características fundamentais que confere segurança a essa tecnologia é a imutabilidade dos registros.\n\nAssinale a combinação de mecanismos técnicos que garante a imutabilidade dos dados em uma blockchain após a criação de um bloco",
+   "alternativas": {
+    "A": "Proof-of-Stake (PoS) e chaves simétricas.",
+    "B": "Criptografia assimétrica (RSA) e Web of Trust.",
+    "C": "Função Hash Criptográfica para encadeamento e Mecanismo de Consenso para validação distribuída.",
+    "D": "Smart Contracts e Gossip Protocol.",
+    "E": "Criptografia de ponta a ponta e Rate Limiting."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Segurança detecta que os web servers da Assembleia ainda suportam as versões antigas do protocolo SSL 3.0 e TLS 1.0/1.1. As versões mais recentes (TLS 1.2 e 1.3) devem ser exigidas.\n\nO principal risco de segurança associado à continuação do suporte a versões obsoletas do protocolo SSL/TLS, como o TLS 1.0 ou SSL 3.0 é a(o)",
+   "alternativas": {
+    "A": "violação do princípio de Defense in Depth do sistema.",
+    "B": "exposição a vulnerabilidades e ataques conhecidos, como o POODLE e o BEAST.",
+    "C": "aumento da latência de rede e degradação da performance do handshake.",
+    "D": "incompatibilidade com navegadores modernos como Chrome, Firefox.",
+    "E": "violação do princípio de Menor Privilégio (PoLP) na comunicação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas precisa projetar um módulo de cálculo de impostos para a Receita Federal onde o algoritmo de cálculo ICMS, ISS e IPI muda frequentemente, dependendo do estado ou do tipo de produto. O código deve ser flexível para aceitar novos algoritmos de cálculo sem modificar a classe principal de checkout.\n\nAssinale o Padrão de Projeto Comportamental que deve ser utilizado para definir uma família de algoritmos, encapsular cada um e torná-los intercambiáveis, permitindo que o cliente use o algoritmo de forma transparente.",
+   "alternativas": {
+    "A": "Factory Method.",
+    "B": "Singleton.",
+    "C": "Observer.",
+    "D": "Adapter.",
+    "E": "Strategy."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Estruturas de dados e algoritmos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Apesar das vantagens de imutabilidade e descentralização, as blockchains públicas como Bitcoin ou Ethereum enfrentam desafios significativos de escalabilidade, manifestados pela baixa taxa de transações por segundo (TPS).\n\nA principal razão técnica pela qual as blockchains públicas, baseadas em algoritmos de consenso como Proof-of-Work (PoW), têm inerentemente baixa escalabilidade é",
+   "alternativas": {
+    "A": "o uso de criptografia simétrica no payload das transações.",
+    "B": "a exigência de que todos os nodes na rede processem, validem e armazenem todas as transações.",
+    "C": "a limitação física do tamanho do bloco.",
+    "D": "a ausência de Smart Contracts na maioria das blockchains de primeira geração.",
+    "E": "o baixo custo computacional para minerar novos blocos (PoW)."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Assembleia Legislativa está avaliando a implementação de RPA para automatizar o workflow de criação de pedidos de diárias, um processo que envolve a interação humana com diversas aplicações legadas e Web Forms.\n\nA principal característica que torna um processo de negócio adequado para automação via RPA é que ele seja",
+   "alternativas": {
+    "A": "não-repetitivo, altamente complexo e baseado em tomada de decisão humana.",
+    "B": "altamente estratégico e exija a criatividade e a inteligência emocional do funcionário.",
+    "C": "regrado, repetitivo, de alto volume e baseado em dados estruturados ou semiestruturados previsíveis.",
+    "D": "exclusivamente baseado em microsserviços e APIs, sem interface gráfica.",
+    "E": "um processo que nunca muda e que não exige manutenção."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante o evento de Sprint Planning do projeto de e-Legislação, o Time de Desenvolvimento estima o esforço dos itens do Product Backlog. O Product Owner (PO) questiona uma estimativa alta, alegando que o requisito é simples. O Time insiste na estimativa devido à alta incerteza técnica de integração com um sistema legado.\n\nAssinale qual das seguintes ações deve resolver a incerteza técnica na Sprint Planing, de acordo com as práticas ágeis.",
+   "alternativas": {
+    "A": "O PO deve simplesmente aceitar a estimativa, pois o Time é auto-organizado.",
+    "B": "O Scrum Master deve redefinir a Meta da Sprint para um objetivo mais fácil.",
+    "C": "O Time deve transformar a incerteza em uma Spike a ser incluída no Sprint Backlog.",
+    "D": "A incerteza deve ser resolvida pelo gerente de projetos após a Sprint.",
+    "E": "O Time deve reduzir a estimativa para forçar o desenvolvimento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após a conclusão de um Sprint que introduziu uma nova funcionalidade no sistema de Protocolo, o Analista de QA deve executar um conjunto de testes que garantam que as funcionalidades já existentes como login, busca de documentos e workflow de aprovação não foram afetadas negativamente pelas novas alterações no código.\n\nO tipo de teste automatizado utilizado para alcançar esse objetivo é",
+   "alternativas": {
+    "A": "Load Testing.",
+    "B": "Testes de Aceitação do Usuário (UAT).",
+    "C": "Testes de Usabilidade.",
+    "D": "Testes Exploratórios.",
+    "E": "Testes de Regressão."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em um teste unitário para o método GerarProtocolo(Doc doc), o Analista de Programação precisa garantir que a lógica de negócio do método funcione corretamente. No entanto, o método GerarProtocolo depende da classe PersistenciaBD, que acessa o banco de dados.\n\nO objetivo do uso de objetos Mock ou Stub para substituir a classe PersistenciaBD durante o teste unitário é:",
+   "alternativas": {
+    "A": "Testar a conexão real entre a aplicação e o banco de dados.",
+    "B": "Garantir o Isolamento da unidade de código em teste, eliminando dependências externas e não-determinísticas.",
+    "C": "Medir o tempo de execução da query SQL para identificar gargalos de performance.",
+    "D": "Automatizar o preenchimento de formulários no frontend.",
+    "E": "Validar o contrato da API REST que o sistema consome."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Em equipes que praticam metodologias ágeis (Scrum/XP), a abordagem de testes é integrada e contínua.\n\nEm contraste com os modelos tradicionais, onde os testes eram uma fase separada no final do ciclo, a cultura ágil exige que o teste seja",
+   "alternativas": {
+    "A": "exclusivamente automatizado e sem envolvimento do usuário final.",
+    "B": "realizado apenas pelo Time de QA, que atua como gatekeeper de qualidade.",
+    "C": "uma atividade contínua e colaborativa, responsabilidade de toda a equipe.",
+    "D": "focado primariamente em Testes de Performance em detrimento de Testes Funcionais.",
+    "E": "totalmente documentado em um Plano de Teste formal antes da codificação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No final do desenvolvimento de uma nova interface para a área de consulta pública do portal, o Analista de Sistemas conduz testes de usabilidade.\n\nO principal objetivo de Testes com Usuários em Testes de Usabilidade é de",
+   "alternativas": {
+    "A": "confirmar que o código JavaScript foi escrito de forma otimizada para ser rápido.",
+    "B": "medir a eficácia, eficiência e satisfação com que usuários específicos podem alcançar objetivos específicos na interface.",
+    "C": "assegurar que 100% dos bytes de dados foram transferidos com sucesso pela rede.",
+    "D": "verificar se as queries SQL geradas pelo sistema são seguras contra injeção.",
+    "E": "validar que o layout está em conformidade com as diretrizes de acessibilidade WCAG."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O setor de integração da Assembleia Legislativa utiliza documentos XML para a troca de informações estruturadas com órgãos externos. Um Analista de Programação recebe um documento XML que cumpre todas as regras sintáticas fundamentais como: tags aninhadas corretamente, apenas um elemento raiz, fechamento correto de tags, etc., mas que não segue a estrutura definida no dicionário de dados compartilhado. Neste cenário, o documento XML é classificado como:",
+   "alternativas": {
+    "A": "Não-XML, pois a validação é um requisito obrigatório.",
+    "B": "XML Válido, mas não bem-formado.",
+    "C": "XML Bem-Formado, mas não Válido.",
+    "D": "XML Sintaticamente Correto e Semanticamente Válido.",
+    "E": "XML Inconsistente e mal-estruturado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O sistema legado da Assembleia gera dados de votação em um formato XML que não pode ser consumido diretamente pelo novo portal de transparência, pois os nomes dos elementos (<ParlamentarID>, <VotoFinal>) são incompatíveis com o backend do portal. O Analista de Programação precisa criar um mecanismo para transformar o documento XML de um esquema para outro.\n\nAssinale qual a tecnologia, baseada em XML, é a ferramenta padrão e mais eficiente para realizar a transformação de um documento XML (fonte) em outro documento XML (destino) ou em outro formato estruturado (como HTML)",
+   "alternativas": {
+    "A": "XPath (XML Path Language).",
+    "B": "SOAP (Simple Object Access Protocol).",
+    "C": "DOM (Document Object Model).",
+    "D": "XSLT (Extensible Stylesheet Language Transformations).",
+    "E": "XML Schema Definition (XSD)."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao realizar uma revisão de código no sistema de protocolo, o Analista de Programação identificou vários trechos de código que repetem a lógica de validação de CPF/CNPJ em diferentes classes. Ele sugere a refatoração para colocar essa lógica em uma classe utilitária única.\n\nAssinale qual princípio de desenvolvimento e reuso que a refatoração proposta visa satisfazer.",
+   "alternativas": {
+    "A": "KISS.",
+    "B": "DRY.",
+    "C": "YAGNI.",
+    "D": "OCP.",
+    "E": "DIP."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para um novo módulo de acompanhamento dos processos da Assembleia, há grande incerteza sobre a usabilidade e o design da interface. O Analista alocado no projeto decide construir rapidamente uma simulação da interface, focando na aparência e na navegação.\n\nO principal objetivo de utilizar a Prototipação como técnica de Elicitação de Requisitos é:",
+   "alternativas": {
+    "A": "Gerar o código de produção final do sistema de forma limpa e ágil.",
+    "B": "Obter feedback rápido e concreto do usuário sobre a interface e as interações, reduzindo a ambiguidade dos requisitos de interface.",
+    "C": "Validar a arquitetura de banco de dados e os serviços backend.",
+    "D": "Formalizar o documento de Especificação de Requisitos de Software com a descrição estendida dos requisitos funcionais do sistema.",
+    "E": "Gerar o histórico completo de commits para a auditoria com base nos resultados da simulação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Sistemas deve garantir a Rastreabilidade dos requisitos do projeto de forma bidirecional.\n\nO principal benefício da Rastreabilidade no Gerenciamento do Ciclo de Vida do Software é o de",
+   "alternativas": {
+    "A": "reduzir o custo da documentação em 50%.",
+    "B": "aumentar a velocidade de compilação do código.",
+    "C": "permitir avaliar o impacto de uma mudança no requisito sobre os artefatos downstream e vice-versa.",
+    "D": "automatizar a geração de testes de aceitação no pipeline de CI/CD.",
+    "E": "garantir que todos os stakeholders aprovem o Plano de Teste."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A área de TI está avaliando a adoção de plataformas Low-Code para agilizar o desenvolvimento de aplicações internas de baixo impacto.\n\nA principal desvantagem ou limitação que o Analista de Programação deve considerar ao utilizar plataformas Low-Code para desenvolver um sistema com requisitos de integração complexos ou regras de negócio altamente específicas é",
+   "alternativas": {
+    "A": "a falta de documentação automática e de relatórios de compliance.",
+    "B": "o custo de licença é geralmente zero para aplicações corporativas.",
+    "C": "a dificuldade em acessar ou modificar o código-fonte subjacente, limitando a customização profunda e a extensibilidade.",
+    "D": "a impossibilidade de deploy em ambiente de nuvem pública como AWS e Azure.",
+    "E": "a incompatibilidade inerente com APIs RESTful e Web Services existentes."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de desenvolvimento utiliza a ferramenta SonarQube no pipeline de CI/CD para manter a qualidade do código-fonte.\n\nAssinale o principal tipo de análise que o SonarQube realiza no código-fonte, e o seu objetivo primário na cultura de Clean Code",
+   "alternativas": {
+    "A": "Análise Dinâmica (DAST) para simular ataques e quebrar a segurança interna e externa do sistema.",
+    "B": "Análise Estática (SAST) para identificar code smells, dívida técnica, vulnerabilidades e duplicidade, sem executar o código.",
+    "C": "Testes de Mutação para validar a eficácia dos testes unitários conduzidos pela equipe de desenvolvimento.",
+    "D": "Testes de Performance (Load Testing) para medir a latência da API.",
+    "E": "Análise de Cobertura de Testes Exclusivamente no projeto."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O novo portal da Assembleia utiliza botões verdes para ações primárias como Aprovar e Enviar em todas as páginas, exceto no módulo de votação, onde o botão Votar é vermelho.\n\nAssinale a Heurística de Usabilidade de Nielsen que está sendo violada por essa diferença no uso de cores para ações similares",
+   "alternativas": {
+    "A": "Reconhecimento em vez de Recordação.",
+    "B": "Ajuda e Documentação.",
+    "C": "Flexibilidade e Eficiência de Uso.",
+    "D": "Consistência e Padrões.",
+    "E": "Correspondência entre o Sistema e o Mundo Real."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 75,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Programação está iniciando a Engenharia de Requisitos para um novo sistema que deve se integrar com o Sistema de Controle Interno (SCI) de outro órgão. Em vez de entrevistar os usuários finais do SCI, o analista foca em levantar e estudar o Manual de Integração de Sistemas, a Especificação da API REST e os contratos de serviço definidos.\n\nAssinale a técnica de Elicitação de Requisitos que está sendo utilizada, e qual é sua principal vantagem neste cenário de integração",
+   "alternativas": {
+    "A": "Brainstorming; Geração rápida de soluções técnicas.",
+    "B": "Prototipação Rápida; Clarificação da interface do usuário com base na especificação.",
+    "C": "Observação de Campo; Entendimento do workflow real.",
+    "D": "Análise de Documentos; Obter requisitos de interface e regras de negócio formalmente definidas.",
+    "E": "Entrevista Não-Estruturada; Descoberta de requisitos não documentados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Analista de Programação está realizando a Validação de Requisitos para o sistema de e-Protocolo. Ele decide utilizar a técnica que envolve a leitura do documento de requisitos, linha por linha, por um grupo de stakeholders e especialistas, para encontrar ambigüidades, omissões ou erros.\n\nEsta técnica de Validação de Requisitos é conhecida como:",
+   "alternativas": {
+    "A": "Teste de Usabilidade (User Testing).",
+    "B": "Prototipagem Evolutiva.",
+    "C": "Geração de Testes de Aceitação.",
+    "D": "Revisão Formal ou Inspeção (Walkthrough).",
+    "E": "Análise de Risco."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um Portal Corporativo, como o portal de transparência da Assembleia, exige um componente robusto para gerenciar notícias, documentos regulamentares e páginas estáticas de forma dinâmica, permitindo que a área de Comunicação atualize o site sem intervenção da Programação.\n\nAssinale o componente de software essencial na arquitetura de um Portal Corporativo para gerenciar o ciclo de vida e a publicação de conteúdo não-estruturado como documentos, imagens e textos",
+   "alternativas": {
+    "A": "Enterprise Resource Planning (ERP).",
+    "B": "Customer Relationship Management (CRM).",
+    "C": "Business Intelligence (BI).",
+    "D": "Content Management System (CMS).",
+    "E": "Single Sign-On (SSO)."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao planejar o Portal de Transparência, o Analista de Sistemas percebe que a enorme quantidade de informações como leis, diários, gastos e logs pode sobrecarregar o usuário. É necessário um design que ajude o usuário a navegar, localizar e processar o conteúdo de forma eficaz.\n\nAssinale a disciplina de UX fundamental para estruturar o Portal Corporativo, focando na organização, rotulação e esquemas de navegação do vasto volume de informações",
+   "alternativas": {
+    "A": "Visual Design.",
+    "B": "Interaction Design.",
+    "C": "Service Design.",
+    "D": "User Research.",
+    "E": "Arquitetura da Informação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ambas as metodologias, Kanban e Scrum, são ágeis e visam a entrega de valor. No entanto, elas utilizam mecanismos diferentes para gerenciar a cadência de trabalho.\n\nA principal diferença no mecanismo de controle de fluxo entre o Scrum e o Kanban é que o Scrum",
+   "alternativas": {
+    "A": "é push-based por eventos, enquanto o Kanban é pull-based por limites.",
+    "B": "usa Story Points para estimativa, e o Kanban usa apenas T-shirt Sizes.",
+    "C": "foca na eliminação de desperdício, e o Kanban foca no time-boxing.",
+    "D": "é baseado em time-boxed Sprints, e o Kanban é baseado em fluxo contínuo e limites de WIP.",
+    "E": "não permite mudanças de escopo durante a iteração, enquanto o Kanban exige mudanças diárias."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  }
+ ]
+}

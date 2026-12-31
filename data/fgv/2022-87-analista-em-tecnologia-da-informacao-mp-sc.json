@@ -1,0 +1,1246 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "MPSC 2022",
+  "ano": 2022,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Ministério Público de Santa Catarina",
+   "sigla": "MPSC",
+   "categoria": "ministerio_publico",
+   "esfera": "estadual",
+   "uf": "SC",
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "MPSC 2022 – Analista em Tecnologia da Informação",
+  "cargo": "Analista em Tecnologia da Informação",
+  "ano": 2022,
+  "dataAplicacao": null,
+  "nivel": "superior",
+  "gabaritoStatus": "definitivo"
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“Já contei esta história tantas vezes e ninguém quis me acreditar. Vou agora contar tudo especialmente para a senhora que, se não pode ajudar, pelo menos não fica me atormentando como fazem os outros.”\nEsse é o início de um conto de Lygia Fagundes Telles; sobre esse texto, é correto afirmar que:",
+   "alternativas": {
+    "A": "a estrutura narrativa ainda não foi iniciada, estando seu começo preparado;",
+    "B": "o narrador da história se coloca como de terceira pessoa, narrando uma história aparentemente inacreditável;",
+    "C": "o narrador da história, como em outros momentos, conta com algum interlocutor;",
+    "D": "o relato a ser feito a seguir faz parte certamente das narrativas de terror ou fantásticas;",
+    "E": "o narrador se apresenta como simples observador dos fatos narrados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Tipos e gêneros textuais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 3,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte trecho informativo, publicado na primeira página de um jornal carioca:\n“O crime aconteceu na noite de domingo. Depois da tentativa de sedução, o sitiante brigou com a mulher. Sônia e Neusa apareceram no quarto e viram que ele tentava estrangulá-la. Pediram que largasse o pescoço da mãe e, como ele insistiu, pegaram barras de ferro e o mataram. As duas estão no presídio de Ribeirão Bonito”.\nEsses pequenos textos de primeira página são apresentados de forma mais extensa e detalhada em alguma página interior do jornal.\nA afirmativa correta sobre ele é:",
+   "alternativas": {
+    "A": "os fatos narrados são dados aos leitores de forma resumida, omitindo-se informações importantes;",
+    "B": "os personagens envolvidos no texto da notícia são claramente identificados no texto;",
+    "C": "o último período do texto mostra a preocupação moral do jornal, indicando o castigo por crimes cometidos;",
+    "D": "o crime relatado mostra detalhes sangrentos, num tipo de notícia considerada de profundo mau gosto;",
+    "E": "o autor do texto mostra a vítima do assassinato como indefeso, denunciando a covardia do crime."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 4,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Certos textos provocam riso, tristeza, exaltação, emoções... Tais textos mostram um tom, isto é, características que provocam um estado afetivo particular.\nEntre os pensamentos abaixo, aquele que mostra um tom irônico é:",
+   "alternativas": {
+    "A": "Quando eu era pobre, chamavam-me louco; agora que sou rico, sou excêntrico;",
+    "B": "Cuidado com os inimigos, pois são os primeiros a descobrir seus enganos;",
+    "C": "Eu não sou rico. Eu sou um pobre homem com dinheiro, o que não é a mesma coisa;",
+    "D": "Estranhos são apenas amigos que a gente ainda não conhece;",
+    "E": "Um irmão é um amigo dado pela natureza."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte texto:\n“Entre as cordas do ringue, o pugilista é como o prisioneiro entre as paredes da cela: durante esse encarceramento ele sofre um castigo que lhe deixará marcas irreversíveis”.\nSobre esse fragmento de texto, a afirmação INADEQUADA à estruturação do texto é:",
+   "alternativas": {
+    "A": "os dois termos que se comparam no texto são o pugilista e o prisioneiro;",
+    "B": "o pugilista representa o mundo real, enquanto o mundo figurado é representado pelo prisioneiro;",
+    "C": "a função da comparação, nesse caso, é a de tornar concreta uma ideia abstrata;",
+    "D": "o fator de comparação entre os elementos comparados é o pequeno espaço que ocupam;",
+    "E": "o termo que estabelece formalmente a comparação entre elementos é a conjunção como."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todas as frases abaixo foram reescritas, com o deslocamento do vocábulo só; a opção em que as duas frases mostram o mesmo significado é:",
+   "alternativas": {
+    "A": "Só as árvores balançam quando tem vento / As árvores só balançam quando tem vento;",
+    "B": "A loteria só contemplou um cidadão de Tiradentes-MG / A loteria contemplou só um cidadão de Tiradentes-MG;",
+    "C": "Um homem que só trabalha e não se diverte, leva uma vida infeliz / Um homem que trabalha só e não se diverte, leva uma vida infeliz;",
+    "D": "Só um cliente deixou o guardanapo sobre a mesa / Um cliente deixou só o guardanapo sobre a mesa;",
+    "E": "Só ele viu o carro ao longe / Ele só viu o carro ao longe."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte segmento textual:\n“Ele abriu e fechou várias vezes o grosso livro, cada uma dessas vezes acompanhada de um palavrão. Finalmente ele se recompôs, releu o parágrafo a consertar, gemeu. Bom, tudo bem, vamos lá!\n– Vamos lá, falou em voz alta.\nLevantou-se e saiu da sala”.\nNesse segmento de texto, o trecho que exemplifica o discurso indireto livre, é:",
+   "alternativas": {
+    "A": "Ele abriu e fechou várias vezes o grosso livro;",
+    "B": "...cada uma dessas vezes acompanhada de um palavrão;",
+    "C": "Bom, tudo bem, vamos lá!",
+    "D": "Vamos lá, falou em voz alta;",
+    "E": "Levantou-se e saiu da sala."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Entre as opções abaixo, aquela que exemplifica o tipo de texto instrucional, é:",
+   "alternativas": {
+    "A": "Separe os parafusos e coloque-os nos buracos das dobradiças;",
+    "B": "Criar é matar a morte;",
+    "C": "A imprensa mente, deturpa os fatos e agride o vernáculo;",
+    "D": "Os pequenos anúncios contêm toda a verdade que se pode encontrar num jornal;",
+    "E": "Para saber falar é preciso saber escutar."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Todas as frases abaixo jogam com a ambiguidade intencional de algum vocábulo, tornando-as curiosas e interessantes.\nA frase em que está ausente essa estratégia é:",
+   "alternativas": {
+    "A": "Tantos anos o país se descuidou do meio ambiente que, agora, se quiser salvar alguma coisa, vai ter que tratar do ambiente inteiro;",
+    "B": "De uma caverna nada se tira, a não ser fotos; nada se deixa, a não ser pegadas; e nada se mata, a não ser o tempo;",
+    "C": "Todo bom percussionista não bate bem;",
+    "D": "Um avião é lugar perfeito para fazer dieta;",
+    "E": "Eu cozinho com vinho, às vezes até mesmo acrescento comida a ele."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte segmento textual:\n“As folhas caindo lembram sempre lágrimas derramadas pelas grandes árvores tristes que choram em função do fim do ano, do fim das auroras de temperatura agradável e dos doces crepúsculos”.\nSobre esse fragmento de texto, a afirmação INADEQUADA à estruturação do texto é:",
+   "alternativas": {
+    "A": "os dois termos que se comparam no texto são as folhas e as lágrimas;",
+    "B": "as folhas fazem parte do mundo figurado, enquanto o mundo real é representado pelas lágrimas;",
+    "C": "o fator de comparação entre os elementos comparados é o movimento de queda;",
+    "D": "a função da comparação, nesse caso, é a poética, ou seja, a criação de mundo paralelo esteticamente atraente;",
+    "E": "o termo que estabelece formalmente a comparação entre elementos é o verbo lembrar."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "“A força bruta, quando não governada pela razão, desmorona sob o próprio peso.” (Horácio)\nA forma de reescrever esse pensamento que se mostra INADEQUADA, é:",
+   "alternativas": {
+    "A": "Quando não governada pela razão, a força bruta desmorona sob o próprio peso;",
+    "B": "Desmorona sob o próprio peso a força bruta, quando não governada pela razão;",
+    "C": "Quando a força bruta não é governada pela razão, desmorona sob o próprio peso;",
+    "D": "Sob o próprio peso desmorona, quando não governada pela razão, a força bruta;",
+    "E": "A força bruta, quando desmorona sob o próprio peso, não é governada pela razão."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Reescrita de frases",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte pensamento de Heródoto, o pai da História: “Onde é necessária a astúcia, não há lugar para a força”. Um outro pensamento que expressa o mesmo significado, é:",
+   "alternativas": {
+    "A": "Onde a pele do leão não cobre é preciso costurar a da raposa;",
+    "B": "Um príncipe deve tomar como exemplo a raposa e o leão, pois o leão não é capaz de se defender das armadilhas, assim como a raposa não sabe se defender dos lobos;",
+    "C": "O uso da força tem apenas um efeito temporário. Pode subjugar por certo tempo, mas não remove a necessidade de subjugar novamente;",
+    "D": "A violência não é força, mas fraqueza, nem poderá ser nunca criadora de coisa alguma, apenas destruidora;",
+    "E": "A força bruta, quando não governada pela razão, desmorona sob o próprio peso."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A frase abaixo que NÃO contém termos desnecessários, por já estarem contidos em outros vocábulos, é:",
+   "alternativas": {
+    "A": "Cada deputado, individualmente, tem direito a apresentar dois projetos por semestre;",
+    "B": "Na reunião, os vereadores poderão ir acompanhados de suas esposas e filhos;",
+    "C": "Há muitas notícias falsas sobre o acidente; os fatos reais, porém, são outros;",
+    "D": "O planejamento antecipado para o ano próximo vai ser votado na semana que vem;",
+    "E": "Um hemisfério corresponde a uma das duas metades iguais do planeta."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Semântica e vocabulário",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ulpiano, um jurista latino do século II d. C., é autor do seguinte pensamento: “Tais são os preceitos do direito: viver honestamente, não ofender ninguém, dar a cada um o que lhe pertence”.\nOutro modo de reescrever esse pensamento, com o deslocamento de seus termos, que altera o seu sentido original, é:",
+   "alternativas": {
+    "A": "Viver honestamente é um dos preceitos do direito, assim como não ofender ninguém e dar a cada um o que lhe pertence;",
+    "B": "Os preceitos do direito são tais: dar a cada um o que lhe pertence, não ofender ninguém e viver honestamente;",
+    "C": "Os preceitos do direito são: a doação a cada um do que lhe pertence sem uma ofensa a ninguém, e uma vida honesta;",
+    "D": "Viver honestamente, não ofender ninguém, dar a cada um o que lhe pertence, tais são os preceitos do direito;",
+    "E": "Os preceitos do direito são tais como uma vida honesta, a não ofensa a ninguém e a doação a cada um do que lhe pertence."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um escritor russo disse o seguinte: “Dizem que não há justiça sobre a terra. Mas por acaso existe no céu?”\nNesse pequeno texto argumentativo, o argumento utilizado para rebater a primeira afirmação é falacioso, caracterizando-se como um(a):",
+   "alternativas": {
+    "A": "falsa analogia;",
+    "B": "fuga do assunto;",
+    "C": "confusão causa/efeito;",
+    "D": "argumento autoritário;",
+    "E": "generalização excessiva."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Interpretação de texto",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 16,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O filósofo inglês Francis Bacon escreveu: “São todos descobridores ruins, que pensam que não há terra quando nada veem além do mar”.\nO erro desses descobridores era, portanto:",
+   "alternativas": {
+    "A": "desconsiderarem opiniões alheias, diferentes das suas;",
+    "B": "considerarem uma dúvida como certeza;",
+    "C": "partirem de premissas insuficientes;",
+    "D": "utilizarem o método dedutivo;",
+    "E": "realizarem uma generalização exagerada."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 18,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte parágrafo:\n“Tem-se discutido muito sobre as funções da linguagem humana e a hierarquia natural que há entre elas. É fácil observar, por exemplo, que é pela posse e uso da linguagem, falando mentalmente ao próximo ou a nós mesmos, que conseguiremos organizar nosso pensamento e torná-lo articulado, concatenado e nítido”.\nConsiderando o primeiro período como tópico frasal, o seu tipo de desenvolvimento é identificado como:",
+   "alternativas": {
+    "A": "contraste;",
+    "B": "explicitação;",
+    "C": "enumeração;",
+    "D": "localização temporal / espacial;",
+    "E": "relação causa / efeito."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Sintaxe da oração e do período",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A forma da oração reduzida abaixo que foi adequadamente substituída por uma oração desenvolvida, de mesmo sentido, é:",
+   "alternativas": {
+    "A": "Foi necessário vacinarem-se as pessoas no momento adequado / Foi necessário que as pessoas se vacinassem no momento adequado;",
+    "B": "Chegando ao trabalho, mandarei as cartas / Na chegada ao trabalho, mandarei as cartas;",
+    "C": "O chefe pediu para chegarmos sem atraso / O chefe pediu que cheguemos sem atraso;",
+    "D": "Era natural os alunos preferirem sair antes da hora / Era natural a preferência dos alunos por saíram antes da hora;",
+    "E": "Saíram todos da sala para poderem fotografá-la / Saíram todos da sala para uma possível fotografia."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Sintaxe da oração e do período",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 20,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Se reescrevermos as frases abaixo, eliminando a palavra porque, a forma INADEQUADA dessa reescritura, será:",
+   "alternativas": {
+    "A": "O jogador foi expulso porque assim decidiram os juízes / por decisão dos juízes;",
+    "B": "Entreguei-lhe a encomenda porque confiava nele / em confiança;",
+    "C": "Causou um acidente porque a estrada molhada fez derraparem os pneus / por derrapagem dos pneus na estrada molhada;",
+    "D": "Não fez a redação porque o tema era muito complexo / pela complexão do tema;",
+    "E": "O juiz sentou-se longe dos demais passageiros, porque temia a reação do público / por medo da reação do público."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Português",
+   "assunto": "Reescrita de frases",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Seja A uma matriz 4 x 4 cujo determinante é igual a 2. O determinante da matriz 3A é igual a:",
+   "alternativas": {
+    "A": "6;",
+    "B": "12;",
+    "C": "24;",
+    "D": "64;",
+    "E": "162."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 24,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O número de anagramas da palavra ASSADO que não têm as 2 letras S juntas é:\nOBS.: Anagramas de uma palavra são as permutações das letras dessa palavra.",
+   "alternativas": {
+    "A": "720;",
+    "B": "360;",
+    "C": "120;",
+    "D": "84;",
+    "E": "72."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Raciocínio Lógico",
+   "assunto": "Contagem e combinatória",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 29,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Márcio, prefeito do Município Gama, praticou ato administrativo consistente na remoção do servidor público estável João, do Departamento X para o Departamento Y, e apresentou expressamente como motivação do ato o fato de que no Departamento Y só havia dois servidores na área de apoio administrativo. Inconformado, João ajuizou ação judicial, pleiteando o retorno à sua lotação no Departamento X, haja vista que comprovou inequivocamente que no Departamento Y estavam lotados oito servidores da área de apoio administrativo. De acordo com a doutrina de Direito Administrativo, a pretensão de João:",
+   "alternativas": {
+    "A": "não merece prosperar, pois ato de remoção de pessoal é classificado como ato discricionário, portanto cabe ao gestor verificar a oportunidade e a conveniência em sua prática;",
+    "B": "não merece prosperar, pois ato de remoção de pessoal é classificado como ato vinculado, de maneira que não cabe ao Judiciário se imiscuir no mérito administrativo;",
+    "C": "merece prosperar, diante da teoria dos motivos determinantes, já que os motivos expostos por Márcio não correspondem à realidade fática;",
+    "D": "merece prosperar, diante da teoria da intranscendência subjetiva das sanções, uma vez que o servidor não pode ser penalizado por erro do gestor;",
+    "E": "não merece prosperar, pois não restaram violados princípios da administração pública, e se presume legítima a decisão do prefeito Márcio."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Agentes públicos",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 30,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, novo procurador-geral de Justiça do Ministério Público de determinado Estado que acabou de tomar posse, com o objetivo de reduzir gastos públicos e atender ao princípio da eficiência, anunciou que irá reunir dois órgãos distintos, o órgão Alfa e o órgão Beta, no âmbito daquele Ministério Público, que serão agrupados em um só novo órgão público chamado órgão Alfa Beta, ocasionando economia de pessoal, de material e de gastos com energia elétrica.\nDe acordo com a doutrina de Direito Administrativo, trata-se do fenômeno administrativo da:",
+   "alternativas": {
+    "A": "descentralização;",
+    "B": "outorga;",
+    "C": "centralização;",
+    "D": "avocação;",
+    "E": "concentração."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Princípios da Administração Pública",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 31,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Nova Lei de Licitações estabelece que o ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial.\nNesse contexto, consoante dispõe a Lei nº 14.133/2021, é hipótese de dispensa de licitação quando o Estado Alfa realiza:",
+   "alternativas": {
+    "A": "contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;",
+    "B": "aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;",
+    "C": "aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha, observados os requisitos legais;",
+    "D": "celebração de contrato de programa com ente federativo ou com entidade de sua Administração Pública indireta que envolva prestação de serviços públicos de forma associada nos termos autorizados em contrato de consórcio público ou em convênio de cooperação;",
+    "E": "contratação dos serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, de estudos técnicos, planejamentos, projetos básicos ou projetos executivos, na forma da lei."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Licitações",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 32,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, analista de Dados e Pesquisa do Ministério Público do Estado Alfa, em maio de 2022, dolosamente, no exercício da função, revelou fato de que tinha ciência em razão de suas atribuições, pois está lotado em órgão de inteligência do parquet, e que devia permanecer em segredo, propiciando beneficiamento por informação privilegiada e até colocando em risco a segurança da sociedade e do Estado.\nDe acordo com a tipologia da Lei de Improbidade Administrativa em sua atual redação, no caso em tela, João, em tese:",
+   "alternativas": {
+    "A": "praticou ato de improbidade administrativa que causou prejuízo ao erário;",
+    "B": "praticou ato de improbidade administrativa que atentou contra os princípios da administração pública;",
+    "C": "praticou ato de improbidade administrativa que importou em enriquecimento ilícito;",
+    "D": "não praticou ato de improbidade administrativa, diante da ausência de previsão legal, desde a redação originária da lei de improbidade;",
+    "E": "não praticou ato de improbidade administrativa, diante da revogação do dispositivo que previa o ato narrado como ato de improbidade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Direito Administrativo",
+   "assunto": "Improbidade administrativa",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 33,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Maria, cidadã moradora do Município Alfa, constatou que uma área de preservação ambiental estava sendo diariamente desmatada, de modo que ela pudesse ceder lugar a pastagens para a criação de bovinos.\nIrresignada com essa situação, procurou um advogado e solicitou esclarecimentos a respeito da medida que poderia adotar, sendo respondido, corretamente, que ela:",
+   "alternativas": {
+    "A": "pode ajuizar uma ação popular visando à interrupção do desmatamento e à recuperação da área de preservação ambiental;",
+    "B": "pode ajuizar ação popular ou ação civil pública visando à interrupção do desmatamento e à recuperação da área de preservação ambiental;",
+    "C": "apenas pode exercer o direito de petição, peticionando aos poderes públicos para que identifiquem e multem os responsáveis pelo desmatamento;",
+    "D": "apenas pode exercer o direito de petição, para a adoção de medidas administrativas ou representar ao Ministério Público ou a outro legitimado para o ajuizamento de ação civil pública;",
+    "E": "pode impetrar mandado de segurança para que os responsáveis pelo desmatamento observem o seu direito líquido e certo ao meio ambiente ecologicamente equilibrado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de MPSC",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 34,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após ampla mobilização das lideranças partidárias, o Congresso Nacional aprovou projeto de lei ordinária disciplinando, no âmbito nacional, a data da posse do prefeito e do vice-prefeito, o limite máximo de vereadores nas Câmaras Municipais e os critérios para a fixação dos subsídios dos vereadores. O projeto veio a ser sancionado pelo chefe do Poder Executivo, dando origem à Lei federal nº XX.\nApesar do apoio partidário, a Lei federal nº XX gerou grande insatisfação junto aos Municípios. Por tal razão, foram solicitadas manifestações de diversos especialistas da área, os quais concluíram, corretamente, que esse diploma normativo é:",
+   "alternativas": {
+    "A": "constitucional, pois a União tem competência concorrente para legislar sobre a matéria e a Lei federal nº XX apenas dispôs sobre normas gerais;",
+    "B": "inconstitucional, pois, apesar de a União ter competência para legislar sobre a matéria, isso deveria ser feito por meio de lei complementar;",
+    "C": "inconstitucional, pois a matéria deve ser disciplinada na Constituição de cada Estado, observados os balizamentos constitucionais;",
+    "D": "inconstitucional, pois a matéria deve ser disciplinada na lei orgânica de cada Município, observados os balizamentos constitucionais;",
+    "E": "constitucional, pois a União tem competência privativa para legislar sobre a matéria, podendo discipliná-la por meio de lei complementar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de MPSC",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 35,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O presidente da Assembleia Legislativa do Estado Alfa solicitou que sua assessoria realizasse estudos a respeito da possibilidade de ser fixado, no âmbito do respectivo Estado, um limite remuneratório único para os agentes públicos. Esse limite somente não se aplicaria àqueles agentes que, na sistemática constitucional, tenham como limite remuneratório o subsídio de ministro do Supremo Tribunal Federal.\nA assessoria respondeu, corretamente, que a ordem constitucional:",
+   "alternativas": {
+    "A": "já estabelece limite remuneratório único no âmbito de cada Estado-membro;",
+    "B": "veda expressamente a fixação de limite remuneratório único no âmbito de cada Estado-membro;",
+    "C": "autoriza a fixação do subsídio do governador como limite remuneratório único, o que deve ser veiculado em lei complementar;",
+    "D": "autoriza a fixação do subsídio de desembargador como limite remuneratório único, mediante emenda à respectiva Constituição Estadual, excepcionados os parlamentares;",
+    "E": "autoriza a fixação do subsídio do governador como limite remuneratório único, para todas as estruturas estatais de poder, mediante emenda à respectiva Constituição Estadual."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de MPSC",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 36,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Promotoria de Tutela Coletiva com atribuição na defesa do consumidor investigou, por meio de procedimento próprio, determinado supermercado e concluiu que, de fato, estava praticando a chamada “venda casada”. Veja-se que o Código de Defesa do Consumidor prevê o seguinte: “Art. 39. É vedado ao fornecedor de produtos ou serviços, dentre outras práticas abusivas: I - condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço, bem como, sem justa causa, a limites quantitativos”.\nDessa forma, finda a investigação, verificada a ilegalidade, deve a Promotoria, na defesa dos consumidores, ajuizar:",
+   "alternativas": {
+    "A": "mandado de segurança coletivo;",
+    "B": "mandado de segurança individual;",
+    "C": "ação civil pública;",
+    "D": "ação popular;",
+    "E": "habeas data."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de MPSC",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 37,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Estatuto da Criança e do Adolescente estabelece que a colocação em família substituta far-se-á mediante determinados institutos, independentemente da situação jurídica da criança ou adolescente, nos termos daquela Lei.\nComo exemplo desses institutos, a Lei nº 8.069/1990 destaca a:",
+   "alternativas": {
+    "A": "curatela, que obriga a prestação de assistência material, moral e educacional à criança ou ao adolescente, conferindo a seu detentor o direito de opor-se a terceiros, exceto aos pais;",
+    "B": "curatela, que é exercida pelo curador nomeado por testamento ou qualquer documento autêntico, que deverá, no prazo de trinta dias após a abertura da sucessão, ingressar com pedido destinado ao controle judicial do ato;",
+    "C": "adoção, que atribui a condição de filho ao adotado, com os mesmos direitos e deveres, exceto sucessórios, desligando-o de qualquer vínculo com pais e parentes, inclusive os impedimentos matrimoniais;",
+    "D": "adoção, que é medida excepcional e revogável, à qual se deve recorrer apenas quando esgotados os recursos de manutenção da criança ou adolescente na família natural ou extensa;",
+    "E": "tutela, que será deferida, nos termos da lei civil, a pessoa de até 18 anos incompletos e pressupõe a prévia decretação da perda ou suspensão do poder familiar e implica necessariamente o dever de guarda."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de MPSC",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 38,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Lei Maria da Penha estabelece que o Ministério Público intervirá, quando não for parte, nas causas cíveis e criminais decorrentes da violência doméstica e familiar contra a mulher. De acordo com a citada lei, caberá ao Ministério Público, sem prejuízo de outras atribuições, nos casos de violência doméstica e familiar contra a mulher, quando necessário:",
+   "alternativas": {
+    "A": "requisitar força policial;",
+    "B": "cadastrar os casos de violência doméstica e familiar contra a mulher;",
+    "C": "requisitar serviços públicos de saúde, de educação, de assistência social e de segurança, entre outros;",
+    "D": "fiscalizar os estabelecimentos públicos e particulares de atendimento à mulher em situação de violência doméstica e familiar;",
+    "E": "aplicar, diretamente e de imediato, ao agressor, em conjunto ou separadamente, medidas protetivas de urgência, como a suspensão da posse ou restrição do porte de armas."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de MPSC",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 39,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João, servidor do Ministério Público do Estado de Santa Catarina, por ter concluído curso de pós-graduação lato sensu, passou da referência inicial do cargo que ocupava para outra, superior, mas permaneceu no mesmo nível da carreira.\nNessa hipótese, é correto afirmar que João obteve:",
+   "alternativas": {
+    "A": "progressão funcional horizontal, decorrente de remoção por aperfeiçoamento;",
+    "B": "progressão funcional vertical, decorrente de promoção por aperfeiçoamento;",
+    "C": "progressão funcional horizontal, decorrente de promoção por aperfeiçoamento;",
+    "D": "promoção funcional vertical, decorrente do critério de merecimento;",
+    "E": "promoção funcional horizontal, decorrente do critério de merecimento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de MPSC",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 40,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Joana, promotora de Justiça do Ministério Público do Estado de Santa Catarina, decidiu concorrer à remoção, pelo critério de merecimento, para a Promotoria de Justiça da Comarca Alfa, conforme edital recentemente publicado.\nPara que seja Joana removida, é necessário que:",
+   "alternativas": {
+    "A": "seja a mais votada pelo Colégio de Promotores de Justiça, a partir de lista tríplice apresentada pelo procurador-geral de Justiça;",
+    "B": "integre lista tríplice a ser formada pelo Conselho Superior do Ministério Público e seja escolhida pelo procurador-geral de Justiça;",
+    "C": "seja escolhida pelo procurador-geral de Justiça, entre todos os candidatos que se inscreveram para o concurso de remoção;",
+    "D": "seja a mais votada na lista tríplice a ser formada pelo Conselho Superior do Ministério Público;",
+    "E": "integre lista tríplice a ser formada pelo Órgão Especial do Colégio de Procuradores de Justiça e seja escolhida pelo procurador-geral de Justiça."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Legislação Específica",
+   "assunto": "Normas de MPSC",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O valor binário resultante da conversão do valor hexadecimal 1000 é:",
+   "alternativas": {
+    "A": "0100000;",
+    "B": "010000000000;",
+    "C": "011100000000;",
+    "D": "100000000000;",
+    "E": "0001000000000000."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No âmbito da linguagem C#, analise o trecho de código a seguir.\nclass Pessoa\n{\nprivate string nome;\npublic string Nome\n{\nget { return nome; }\nset { nome = value; }\n}\n}\nA sintaxe C# permite que a sexta e a sétima linhas sejam resumidas pelo trecho:",
+   "alternativas": {
+    "A": "{ get; set; }",
+    "B": "{ get(); set(value); }",
+    "C": "{ get <- nome; set -> nome; }",
+    "D": "get { -> nome }\n   set { nome <= args[] }",
+    "E": "get { return this.nome; }\n   set { let this.nome = args[]; }"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com relação à library jQuery, considere os supostos seletores listados a seguir.\n$(\"*”)\n$(\"[teste]\")\n$(\"p.teste\")\n$(\".teste\")\n$(\"#teste\")\nO número de seletores dessa lista que fazem referência a uma classe é:",
+   "alternativas": {
+    "A": "zero;",
+    "B": "um;",
+    "C": "dois;",
+    "D": "três;",
+    "E": "quatro."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No âmbito do NodeJS, analise o código a seguir.\nexports.xpto = function () {\nreturn Date();\n};\nEsse código, gravado num arquivo .js, permite disponibilizar a função xpto em outras aplicações por meio da função:",
+   "alternativas": {
+    "A": "import();",
+    "B": "include();",
+    "C": "library();",
+    "D": "module();",
+    "E": "require()."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Sobre elementos block-level (nível de bloco) e elementos inline (em linha) no HTML, analise as afirmativas a seguir.\n\nI. Um elemento block-level sempre começa numa nova linha.\nII. <p> é um elemento inline.\nIII. <div> é um elemento block-level.\n\nEstá correto somente o que se afirma em:",
+   "alternativas": {
+    "A": "I;",
+    "B": "II;",
+    "C": "I e II;",
+    "D": "I e III;",
+    "E": "II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Python a seguir.\ndef xpto(L):\nreturn (L[::-1])\nA expressão xpto([1,2,3]) retorna:",
+   "alternativas": {
+    "A": "[]",
+    "B": "[1]",
+    "C": "[3]",
+    "D": "[1, 2, 3]",
+    "E": "[3, 2, 1]"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código Python a seguir.\nclass xptoClass:\ndef __iter__(self):\nself.a = [0]\nreturn self\ndef __next__(self):\nself.a.append( \\\nself.a[-1] \\\n+ self.a[-2] if len(self.a) > 1 else 1)\nreturn self.a\nxpto = xptoClass()\nxptoIter = iter(xpto)\nfor k in range(1,6):\n        print(next(xptoIter))\nNo resultado produzido pela execução do código acima, a quinta linha contém exatamente:",
+   "alternativas": {
+    "A": "[0, 1, 1, 2, 2, 3]",
+    "B": "[0, 1, 1, 2, 3, 5]",
+    "C": "[0, 1, 2, 3, 4, 5]",
+    "D": "[0, 1, 3, 5, 7, 9]",
+    "E": "[1, 2, 3, 4, 5, 6]"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Considere o conteúdo de uma página web simplificada, exibido a seguir.\n<!DOCTYPE html>\n<html>\n<head>\n<XXXXXXX rel=\"stylesheet\" href=\"mystyle.css\">\n</head>\n<body>\n<h1>This is a heading</h1>\n</body>\n</html>\nO elemento que deve substituir a string XXXXXXX, na quarta linha, para especificar corretamente a referência a uma folha de estilos externa (external style sheet) é:",
+   "alternativas": {
+    "A": "import",
+    "B": "include",
+    "C": "link",
+    "D": "ref",
+    "E": "url"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No JavaScript, as três funções nativas que permitem uma rápida comunicação com o usuário de uma página web são:",
+   "alternativas": {
+    "A": "alert, confirm, input;",
+    "B": "alert, input, output;",
+    "C": "exhibit, read, write;",
+    "D": "input, msgbox, print;",
+    "E": "read, ring, output."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise o código JavaScript exibido a seguir.\nvar numeros = [4,9,16];\nvar xpto = numeros.map(function(num) {\nreturn num << 2;\n});\nApós a execução desse trecho de código, os valores de numeros e xpto são, respectivamente:",
+   "alternativas": {
+    "A": "undefined [16,36,64]",
+    "B": "[4,9,16]\n[16,36,64]",
+    "C": "null [0,1,4]",
+    "D": "[4,9,16]\nNull",
+    "E": "[16,36,64]\nUndefined"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do JavaScript, analise um trecho do HTML de uma página web.\n<div id=\"xpto\">\n<p>Texto de teste 1</p>\n<p id=\"234\">Texto de teste 2</p>\n</div>\nA linha de código que altera o tamanho da fonte do segundo parágrafo acima é:",
+   "alternativas": {
+    "A": "document.getElementById(\"234\").style.fontSize=\"48px\";",
+    "B": "document.getElementById(\"xpto.234\").style.fontSize=\"48px\";",
+    "C": "document.getElementById(p<\"234\">).style.fontSize=\"48px\";",
+    "D": "document.getElementsById(\"div.p\").style.fontSize=\"48px\";",
+    "E": "xpto.getElementById(\"234\").style.fontSize=\"48px\";"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um usuário de um computador com sistema operacional Windows 10 instalou uma nova unidade de disco, que formatou usando o sistema de arquivos FAT32, pois ouviu dizer que conseguiria transferir os arquivos mais rapidamente dessa forma. Considerando a escolha desse usuário, um recurso do sistema que ficará indisponível na unidade de disco instalada é:",
+   "alternativas": {
+    "A": "registro da data de última modificação dos arquivos;",
+    "B": "desfragmentação do disco;",
+    "C": "execução de arquivos de programas de 64 bits;",
+    "D": "controle de permissões de acesso aos arquivos;",
+    "E": "transferência de arquivos maiores que 1GB."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Após comprar um headset bluetooth para usar em videoconferências, um usuário de um computador com sistema operacional Windows 10 ligou o headset, mas este não se conectou automaticamente ao computador.\nO caminho mais simples que esse usuário pode usar para configurar esse dispositivo é:",
+   "alternativas": {
+    "A": "Botão Iniciar → Configurações → Dispositivos → Bluetooth & outros dispositivos;",
+    "B": "Botão Iniciar → Configurações → Sistema → Som → Bluetooth;",
+    "C": "Botão Iniciar → Configurações → Som → Bluetooth & outros dispositivos;",
+    "D": "Botão Iniciar → Painel de controle → Dispositivos → Comunicação sem fio;",
+    "E": "Botão Iniciar → Painel de controle → Dispositivos → Som → Bluetooth."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um analista obteve acesso a um terminal Linux para realizar o teste de um sistema, mas não tem certeza se o computador tem acesso à Internet, o que será necessário para o teste.\nA forma mais simples de o analista verificar a conectividade do computador à Internet é:",
+   "alternativas": {
+    "A": "nc -vzu 127.0.0.1 80;",
+    "B": "mtr 192.168.0.1;",
+    "C": "ping 1.1.1.1;",
+    "D": "nmap -A 127.0.0.1;",
+    "E": "telnet 10.0.0.255 22."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um funcionário foi temporariamente alocado em uma mesa com um computador com um sistema operacional Linux. Ele gostaria de editar algumas planilhas que criou usando o software Microsoft Excel.\nUma aplicação que atende à necessidade desse usuário é:",
+   "alternativas": {
+    "A": "GNU Planilhas;",
+    "B": "LibreOffice Calc;",
+    "C": "OpenOffice Excel;",
+    "D": "GIMP;",
+    "E": "GNU Emacs."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao receber um novo laptop de trabalho da empresa com um sistema operacional Linux, o funcionário notou que não havia instalada uma suíte de aplicativos de escritório, que ele precisaria para o seu trabalho.\nConsiderando o problema acima descrito, uma forma segura de instalar a aplicação desejada nesse laptop é:",
+   "alternativas": {
+    "A": "procurar o pacote de instalação na internet e baixar para o computador;",
+    "B": "transferir o pacote de instalação de um colega, por meio de um pendrive;",
+    "C": "utilizar o gerenciador de certificados digitais do sistema;",
+    "D": "procurar um script de instalação automática em um site Linux oficial;",
+    "E": "utilizar o gerenciador de pacotes do sistema."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No contexto do Oracle, os termos BY RANGE\nBY HASH\nBY LIST\npodem ser utilizados em declarações a respeito da criação de:",
+   "alternativas": {
+    "A": "Clustered indexes;",
+    "B": "Clustered tables;",
+    "C": "Indexed tables;",
+    "D": "Nested tables;",
+    "E": "Partitioned tables."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "João trabalha na migração para o MySQL de um sistema baseado originalmente no SQL Server.\nNesse contexto, nos comandos SQL que eventualmente utilizem o operador like, João:",
+   "alternativas": {
+    "A": "é obrigado a substituir o operador like pelo operador regexp;",
+    "B": "pode manter o comando como está, pois o MySQL interpreta o operador corretamente;",
+    "C": "pode manter o comando, mas deve substituir todas as ocorrências do caractere curinga “%” por “*”;",
+    "D": "pode manter o comando, mas deve substituir todas as ocorrências do caractere curinga “*” por “%”;",
+    "E": "pode manter o comando, mas deve substituir todas as ocorrências do caractere curinga “?” por “_”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Sistemas operacionais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Analise os comandos SQL abaixo, supondo que T é uma tabela que contém as colunas A, B e C.\nI. select A, B from T order by C\nII. select A, B, C from T order by 2\nIII. select A, B from T order by max(C)\nIV. select A, B, C from T order by B+C\nSão aceitos no SQL Server, no MySQL e no Oracle somente os comandos:",
+   "alternativas": {
+    "A": "I e II;",
+    "B": "I, II e III;",
+    "C": "I, II e IV;",
+    "D": "I, III, IV;",
+    "E": "II, III e IV."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "SQL",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um Grupo de Desenvolvimento de Software (GDS) está trabalhando na especificação de requisitos de um novo aplicativo para dispositivos móveis. Como requisitos não funcionais, o cliente solicitou que o aplicativo atenda às cláusulas de proteção e privacidade de dados em consonância com legislações federais em vigor.\nOs requisitos não funcionais solicitados pelo cliente devem ser classificados pelo GDS como requisitos:",
+   "alternativas": {
+    "A": "externos;",
+    "B": "de produto;",
+    "C": "de proteção;",
+    "D": "de confiança;",
+    "E": "organizacionais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um dos diagramas comportamentais definidos na UML 2.5.1 é o Diagrama de Máquina de Estados.\nEm um Diagrama de Máquina de Estados, os(as):",
+   "alternativas": {
+    "A": "transições entre estados geram eventos;",
+    "B": "estados podem ser utilizados para descrever o cenário de um Caso de Uso;",
+    "C": "transições internas entre estados podem ser descritas em diagramas de Casos de Uso;",
+    "D": "comportamentos associados com um estado podem ser expressos por meio de Diagramas de Atividades;",
+    "E": "estados são comportamentos especificados como sequenciamentos de unidades subordinadas, usando um modelo de controle e fluxo de dados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um Time de Desenvolvimento de Sistemas de Software (TDSS) decidiu adotar um modelo de processo de software prescritivo como padrão para novos desenvolvimentos de sistemas. O modelo de processo adotado visa à redução do impacto de mudanças em requisitos, no qual a qualidade da documentação não é uma prioridade.\nO TDSS adotou o modelo de processo:",
+   "alternativas": {
+    "A": "espiral;",
+    "B": "cascata;",
+    "C": "unificado;",
+    "D": "evolutivo;",
+    "E": "prototipagem."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Requisitos e UML",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Escritório de Métricas (EM) de um órgão público já determinou o tipo e o escopo de uma contagem de pontos de função. Para determinar o posicionamento da fronteira da aplicação a ser medida, o EM deve:",
+   "alternativas": {
+    "A": "definir o que é externo à aplicação;",
+    "B": "identificar os tipos de usuários da aplicação;",
+    "C": "basear-se nos dados que são mantidos pela aplicação;",
+    "D": "considerar aspectos técnicos da implementação, como a divisão em camadas;",
+    "E": "determinar as partições que requerem esforço de desenvolvimento."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A Equipe de Sistemas de Software (ESS) de um Ministério Público deseja criar um Web Service para verificação do andamento dos processos a ser reutilizável por diversos usuários e aplicações. Para que o Web Service seja utilizado, a ESS deve incluir na descrição do serviço a:",
+   "alternativas": {
+    "A": "definição dos namespaces em WSDL (Web Service Definition Language);",
+    "B": "descrição da assinatura do serviço com as operações, parâmetros e seus tipos;",
+    "C": "especificação de suas características não funcionais, como desempenho e confiança;",
+    "D": "definição da interface de serviço incluindo informações sobre a semântica do serviço;",
+    "E": "especificação do padrão UDDI (Universal Description, Discovery and Integration) como protocolo para troca de mensagens."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A adoção da Arquitetura Orientada a Serviços (Service Oriented Architecture - SOA) viabiliza a utilização de vários recursos que proporcionam benefícios aos softwares que suportam as operações de negócios das organizações.\nA detecção de ataques de segurança, como ataques de negação de serviço, é um benefício proporcionado pelo recurso de SOA denominado:",
+   "alternativas": {
+    "A": "Orquestração de Serviços;",
+    "B": "Coreografia de Serviços;",
+    "C": "Monitoramento de Mensagens;",
+    "D": "Virtualização de Serviços;",
+    "E": "Processamento de Eventos Complexos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Arquitetura de software",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de analistas de sistemas de um órgão público decidiu utilizar o framework Scrum para agilizar o desenvolvimento dos seus sistemas de informação.\nNo Scrum, a lista ordenada do que é necessário para melhorar o produto contendo os requisitos de desenvolvimento é o:",
+   "alternativas": {
+    "A": "increment;",
+    "B": "backlog;",
+    "C": "sprint review;",
+    "D": "sprint retrospective;",
+    "E": "burndown chart."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Métodos ágeis",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 74,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte recorte de um documento WSDL.\n<message name=\"getProcessoRequest\">\n<part name=\"processo\" type=\"xs:string\"/>\n</message>\n<message name=\"getProcessoResponse\">\n<part name=\"numero\" type=\"xs:string\"/>\n</message>\n<portType name=\"ServicoProcesso\">\n<operation name=\"getProcesso\">\n<input message=\"getProcessoRequest\"/>\n<output message=\"getProcessoResponse\"/>\n</operation>\n</portType>\nO tipo de operação que pode ser executado pelo serviço descrito é:",
+   "alternativas": {
+    "A": "one-way;",
+    "B": "request-response;",
+    "C": "solicit-response;",
+    "D": "notification;",
+    "E": "binding."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 76,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para tratar os riscos da segurança da informação, uma organização deve definir e aplicar um processo contendo controles sobre seus ativos de informação. Nesse sentido, para assegurar que a informação receba um nível adequado de proteção, de acordo com a sua importância para a organização, deve-se implementar o(a):",
+   "alternativas": {
+    "A": "controle de acesso;",
+    "B": "classificação da informação;",
+    "C": "responsabilidade pelos ativos;",
+    "D": "gerenciamento de acesso do usuário;",
+    "E": "conformidade com requisitos legais e contratuais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 77,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista em TI Josué está desenvolvendo o software SApp e implementou o teste K. O teste K consiste em determinar se a função F do código de SApp retorna o resultado esperado C ao receber dois valores A e B.\nO teste K implementado por Josué é de:",
+   "alternativas": {
+    "A": "aceitação;",
+    "B": "integração;",
+    "C": "ponta a ponta;",
+    "D": "unidade;",
+    "E": "sanidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "Testes e qualidade",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 78,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista em TI Tomé implantou a aplicação MPWebApp no servidor web HServer. Para controlar o acesso à MPWebApp, Tomé habilitou em HServer um esquema de autenticação do HTTP (Hypertext Transfer Protocol). O esquema habilitado por Tomé exige que o cliente envie o usuário e a senha de acesso codificados em Base64 diretamente no cabeçalho Authorization da mensagem de requisição.\nLogo, Tomé habilitou em HServer o esquema de autenticação HTTP:",
+   "alternativas": {
+    "A": "Digest;",
+    "B": "Bearer Token;",
+    "C": "Hawk;",
+    "D": "OAuth 1.0;",
+    "E": "Basic."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 79,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O analista em TI Pedro constatou que o site principal do MPSC www.mpsc.mp.br está direcionando os usuários a uma página que apresenta o aspecto visual correto, mas que possui um endereço IP desconhecido pela equipe de infraestrutura de TI do MPSC.\nPedro logo concluiu que a infraestrutura de TI do MPSC está sofrendo um ataque do tipo:",
+   "alternativas": {
+    "A": "backdoor;",
+    "B": "negação de serviço;",
+    "C": "ransonware;",
+    "D": "cavalo de troia;",
+    "E": "spoofing."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 80,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A analista em TI Isabel está implementando o web service DocService para o MPSC. A comunicação do DocService deve se basear em especificações derivadas do protocolo SOAP (Simple Object Access Protocol) e do framework WS-Security (Web Services Security).\nPara que DocService possa utilizar contextos de segurança baseados em token entre múltiplas mensagens SOAP, Isabel deve observar diretamente a especificação WS (Web Services):",
+   "alternativas": {
+    "A": "BrokeredNotification;",
+    "B": "MakeConnection;",
+    "C": "SecureConversation;",
+    "D": "BaseNotification;",
+    "E": "MetadataExchange."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Web, APIs e frameworks",
+   "classificacao": "automatica"
+  }
+ ]
+}

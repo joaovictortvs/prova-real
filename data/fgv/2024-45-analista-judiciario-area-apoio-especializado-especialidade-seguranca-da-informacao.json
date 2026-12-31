@@ -1,0 +1,657 @@
+{
+ "fonte": {
+  "nome": "Cadernos oficiais da FGV",
+  "url": "https://conhecimento.fgv.br/concursos",
+  "licenca": "Prova divulgada pela banca; sem licença aberta declarada"
+ },
+ "concurso": {
+  "nome": "TRF1 2024",
+  "ano": 2024,
+  "banca": "FGV",
+  "orgao": {
+   "nome": "Tribunal Regional Federal da 1ª Região",
+   "sigla": "TRF1",
+   "categoria": "tribunal",
+   "esfera": "federal",
+   "uf": null,
+   "municipio": null
+  }
+ },
+ "prova": {
+  "nome": "TRF1 2024 – Analista Judiciário - Área Apoio Especializado - Especialidade: Segurança da Informação",
+  "cargo": "Analista Judiciário - Área Apoio Especializado - Especialidade: Segurança da Informação",
+  "ano": 2024,
+  "dataAplicacao": "2024-09-29",
+  "nivel": "superior",
+  "gabaritoStatus": "preliminar"
+ },
+ "questoes": [
+  {
+   "numero": 41,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Com o crescente número de ataques cibernéticos, o Tribunal Regional Federal da 1ª Região (TRF1) resolveu criar um departamento de cybersegurança. Esse departamento conterá inicialmente os times A e B. A diferença entre eles é que o time A é responsável por ataques e o time B, pela defesa. João, Denise e Sônia foram contratados para o departamento. João realizará coleta de dados, análises dos dados, sistemas, redes e servidores que devem ser protegidos, além de produzirem avaliações de riscos. Denise fará prevenção, identificação, contenção e mitigação de qualquer tentativa de acesso indevido. Sônia buscará vulnerabilidades conhecidas e testará novas combinações de ataques e de engenharia social para obter acesso aos sistemas.\nDe acordo com o que cada um executará, João, Denise e Sônia serão alocados, respectivamente, nos times:",
+   "alternativas": {
+    "A": "A, A e A;",
+    "B": "B, A e A;",
+    "C": "B, B e A;",
+    "D": "B, B e B;",
+    "E": "A, B e B."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 42,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Walace está fazendo uma verificação de segurança da empresa X, onde trabalha na busca de alguma falha no controle de acesso das aplicações. Ele está seguindo o modelo OWASP, que indica algumas ferramentas que auxiliam nessa tarefa. Walace identificou adulteração do JSON Web Token (JWT) de controle de acesso para elevação de privilégios na aplicação.\nCom isso, Walace teve a necessidade de implementar rapidamente a ação de prevenção:",
+   "alternativas": {
+    "A": "invalidar JSON Web Tokens (JWT) após o logout;",
+    "B": "corrigir ou atualizar todos os processadores e bibliotecas de XML usados pela aplicação;",
+    "C": "garantir que todos os dados em repouso sejam encriptados;",
+    "D": "desativar a cache para respostas que contenham dados sensíveis;",
+    "E": "restringir e monitorizar o tráfego de entrada e saída dos contêineres e servidores que realizam desserialização."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 43,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Como forma de aumentar a segurança em sua rede local, o Tribunal Regional Federal da 1ª Região (TRF1) implementou um modelo de mapeamento de ataques baseado no framework MITRE ATT&CK. Esse modelo é dividido em alguns passos, que vão desde o entendimento do ataque até a comparação de resultados de análise. Dentro desse modelo, o pessoal de segurança do TRF1 está fazendo uma pesquisa no site attack.mitre.org na expectativa de que esse modelo já tenha sido mapeado.\nA equipe de segurança encontra-se na etapa de:",
+   "alternativas": {
+    "A": "entender o ataque;",
+    "B": "encontrar o comportamento;",
+    "C": "pesquisa do comportamento;",
+    "D": "tradução do comportamento em uma tática;",
+    "E": "determinar qual técnica se aplica a um comportamento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 44,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A empresa K está prestando um serviço de consultoria no desenvolvimento de aplicações para o Tribunal Regional Federal da 1ª Região (TRF1). O Tribunal trabalha com a ferramenta de versionamento GIT e, para auxiliar no desenvolvimento, a empresa K deverá ter acesso ao repositório remoto criado pela equipe de desenvolvimento. Ao chegar ao Tribunal, a equipe da empresa K precisará identificar o link de acesso ao repositório remoto e outras configurações:\nPara isso, deverá ser executado o comando:",
+   "alternativas": {
+    "A": "git remote;",
+    "B": "git remote show;",
+    "C": "git push;",
+    "D": "git init;",
+    "E": "git status."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 45,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Davi está modificando a forma de trabalho de sua empresa de desenvolvimento para usar o processo de Continuous Delivery e Continuous Integration (CI/CD). As aplicações em desenvolvimento vão passar por um conjunto de etapas nas quais o código passará por alterações até chegar à produção (pipeline).\nUma das aplicações de Davi está na fase de certificação de sistema/subsistema em um ambiente de staging.\nNesse pipeline de CD/CI, a aplicação de Davi encontra-se na fase de:",
+   "alternativas": {
+    "A": "integração contínua;",
+    "B": "componente;",
+    "C": "subsistema;",
+    "D": "sistema;",
+    "E": "produção."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Engenharia de software",
+   "subassunto": "DevOps e versionamento",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 46,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O órgão XYZ está passando por um processo de transformação digital e adaptou vários processos que passaram a adotar assinatura digital em documentos nato digitais, eliminando tarefas de coleta física de assinaturas e posterior digitalização para armazenagem.\nSobre o processo de assinatura digital, é correto afirmar que:",
+   "alternativas": {
+    "A": "o documento é codificado e decodificado por chaves simétricas;",
+    "B": "o documento é codificado por uma chave pública do certificado digital, recebe aplicação de uma função hash e é decodificado com a chave privada do certificado digital;",
+    "C": "o documento é codificado por uma chave secreta do certificado digital, recebe aplicação de uma função hash e é decodificado com a chave pública do certificado digital;",
+    "D": "é gerado um hash criptográfico do documento, cujo resultado é codificado pela chave secreta do certificado digital e decodificado pela chave pública;",
+    "E": "é gerado um hash criptográfico do documento, cujo resultado é codificado pela chave pública do certificado digital e decodificado também pela chave pública."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 47,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A arquitetura de segurança do modelo OSI é definida na Recomendação X.800 da International Telecommunication Union (ITU-T), que estabelece os serviços e mecanismos de segurança disponíveis em cada uma das camadas OSI.\nOs serviços de confidencialidade da conexão e do fluxo de tráfego são ofertados nas camadas:",
+   "alternativas": {
+    "A": "2 e 7;",
+    "B": "1 e 3;",
+    "C": "3 e 6;",
+    "D": "4 e 7;",
+    "E": "5 e 7."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 48,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma equipe de segurança contratou uma solução de antimalware como mecanismo adicional de segurança. O método de detecção da solução contratada simula a execução de arquivos específicos para analisar seu comportamento em busca de características suspeitas.\nO método de detecção adotado na solução é:",
+   "alternativas": {
+    "A": "assinatura;",
+    "B": "anomalias;",
+    "C": "comportamental;",
+    "D": "heurística;",
+    "E": "análise estática."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 49,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão precisa enviar informações rotineiras para seus usuários por e-mail. Para que os e-mails enviados não sejam caracterizados como SPAM, é necessário que:",
+   "alternativas": {
+    "A": "impeçam a coleta do endereço eletrônico, apresentando cabeçalho incompleto com o campo do remetente vazio;",
+    "B": "contenham caracteres especiais no lugar de algumas letras para validar o domínio do e-mail enviado;",
+    "C": "não permitam a identificação do órgão, o que exige que o campo assunto inclua termos vagos e genéricos, a fim de impedir um ataque de e-mail spoofing;",
+    "D": "sejam usadas listas de divulgação de terceiros ou de fornecedores de mala direta para garantir a validação dos e-mails destinatários;",
+    "E": "sejam usados como contato com o cliente apenas com sua prévia autorização."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 50,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Para incrementar o processo de autenticação em seus sistemas, um órgão está adotando uma solução de multifator de autenticação. Esse tipo de autenticação é implementado em camadas, utilizando vários fatores de autenticação. O fator de posse do usuário, ou seja, aquilo que ele tem, pode ser implementado com:",
+   "alternativas": {
+    "A": "senha complexa;",
+    "B": "single sign-on (SSO);",
+    "C": "pergunta pessoal;",
+    "D": "senhas de uso único (One-Time Password – OTP);",
+    "E": "biometria."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 51,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Parte de um setor administrativo de um órgão foi transferido fisicamente para outra localidade. Para permitir acesso seguro aos sistemas hospedados em ambos os locais, a equipe de Tecnologia da Informação (TI) configurou uma VPN (Virtual Private Network) baseada em IPsec (Internet Protocol Security).\nAo estabelecer uma conexão IPSEC, as associações de segurança (Security Associations - SA) são criadas contendo as especificações de segurança definidas entre os dois dispositivos que participam da VPN.\nO componente IPSEC responsável por criar as SA é:",
+   "alternativas": {
+    "A": "Authentication Header Protocol;",
+    "B": "Encapsulating Security Payload Protocol;",
+    "C": "Internet Key Exchange;",
+    "D": "Security Association Database;",
+    "E": "Security Policy Database."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 52,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de desenvolvimento de um aplicativo para comunicação interna de uma organização utilizou um algoritmo de criptografia simétrica que utiliza chave de 256 bits.\nO algoritmo de criptografia utilizado é o:",
+   "alternativas": {
+    "A": "AES;",
+    "B": "RSA;",
+    "C": "DES;",
+    "D": "DiffieHellman;",
+    "E": "3DES."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 53,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão implementou uma solução de segurança que permite gerenciar usuários, concedendo-lhes acesso aos recursos disponíveis, com base em funções. A autenticação é realizada por meio de um único ponto de acesso. A solução também permite gerar relatórios dos tempos de autenticação dos usuários e dos recursos acessados.\nA solução de segurança implementada pelo órgão é:",
+   "alternativas": {
+    "A": "kerberos;",
+    "B": "RBAC;",
+    "C": "IAM;",
+    "D": "SIEM;",
+    "E": "proxy."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Controle de acesso e defesa",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 54,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Na análise de um roteador, foi identificado que estava ocorrendo um grande atraso no tempo para examinar o cabeçalho do pacote e determinar para onde direcioná-lo.\nÉ correto afirmar que está ocorrendo um atraso de:",
+   "alternativas": {
+    "A": "fila;",
+    "B": "propagação;",
+    "C": "transmissão;",
+    "D": "processamento;",
+    "E": "encapsulamento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 55,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Durante sua análise da estrutura do segmento TCP, Luiza, analista do TRF, identificou que o destinatário deve passar os dados para a camada superior imediatamente.\nDiante disso, conclui-se que o bit marcado é o:",
+   "alternativas": {
+    "A": "PSH;",
+    "B": "SYN;",
+    "C": "RST;",
+    "D": "FIN;",
+    "E": "URG."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 56,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao conectar uma máquina a uma rede, foram observadas as seguintes etapas no processo de configuração automática de endereço IP via DHCP:\nI. o cliente DHCP envia a primeira mensagem dentro de um pacote UDP para a porta 67;\nII. o servidor DHCP que recebe essa mensagem responde ao cliente com uma mensagem, transmitida por difusão para todos os nós presentes na sub-rede, utilizando o endereço IP de transmissão 255.255.255.255;\nIII. o cliente DHCP recém-conectado escolhe uma dentre uma ou mais ofertas recebidas do servidor e responde com uma mensagem, repetindo os parâmetros de configuração oferecidos;\nIV. para finalizar, o servidor responde à mensagem de requisição DHCP do cliente, confirmando os parâmetros requisitados. Com base na descrição acima, a alternativa que identifica corretamente as mensagens citadas, respectivamente, nos itens I e III é:",
+   "alternativas": {
+    "A": "DHCPACK e DHCPREQUEST;",
+    "B": "DHCPACK e DHCPCHOOSE;",
+    "C": "DHCPDHELLO e DHCPOFFER;",
+    "D": "DHCPDISCOVER e DHCPCHOOSE;",
+    "E": "DHCPDISCOVER e DHCPREQUEST."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 57,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "No gerenciamento de uma rede, foi verificado que um agente recebeu uma mensagem SNMPv2-PDU do tipo InformRequest. É correto afirmar que o agente:",
+   "alternativas": {
+    "A": "informa ao gerente um evento excepcional;",
+    "B": "define valores de uma ou mais instâncias de objetos MIB;",
+    "C": "pega o valor da próxima instância de objeto MIB na lista ou tabela;",
+    "D": "informa à entidade gerenciadora remota valores da MIB que são remotos para seu acesso;",
+    "E": "informa valores em grandes blocos de dados; por exemplo, valores em uma grande tabela."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 58,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao analisar um protocolo de comunicação em rede, foram observadas as características a seguir.\nI. Os tipos de mensagens trocadas, por exemplo, de requisição e de resposta.\nII. A sintaxe dos vários tipos de mensagens, tais como os campos da mensagem e o modo como os campos são delineados.\nIII. A semântica dos campos, isto é, o significado da informação nos campos.\nIV. Regras para determinar quando e como um processo envia mensagens e responde a mensagens.\nConsiderando as camadas do modelo OSI, o protocolo que define as características citadas opera na camada:",
+   "alternativas": {
+    "A": "rede;",
+    "B": "física;",
+    "C": "enlace;",
+    "D": "aplicação;",
+    "E": "transporte."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 59,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um IPS identificou pacotes maliciosos por meio de escaneamento em busca de assinaturas de ataque no contexto de um conjunto de tráfego de dados, em vez de considerar apenas pacotes individuais.\nO método empregado denomina-se:",
+   "alternativas": {
+    "A": "bastião duplo em T;",
+    "B": "anomalia de tráfego;",
+    "C": "anomalia estatística;",
+    "D": "correspondência com estado;",
+    "E": "correspondência com padrão."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 60,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um técnico está configurando uma rede Wi-Fi em um tribunal e precisa garantir que a autenticação WEP esteja funcionando corretamente entre os dispositivos cliente e o ponto de acesso.\nA sequência que descreve o processo de autenticação WEP é:",
+   "alternativas": {
+    "A": "desafio, resposta, requisição e sucesso;",
+    "B": "requisição, desafio, sucesso e resposta;",
+    "C": "requisição, sucesso, desafio e resposta;",
+    "D": "requisição, desafio, resposta e sucesso;",
+    "E": "desafio, sucesso, resposta e requisição."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 61,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Ao analisar a estrutura de DNS de uma determinada empresa, foi identificado que a organização possui hospedeiros acessíveis publicamente na Internet, como servidores Web e servidores de correio. Esses hospedeiros devem fornecer registros DNS\npublicamente acessíveis que mapeiem os nomes dos hospedeiros para endereços IP.\nA classe de servidor DNS responsável por essas funções é o servidor DNS:",
+   "alternativas": {
+    "A": "raiz;",
+    "B": "recursivo;",
+    "C": "autoritativo;",
+    "D": "de alto nível;",
+    "E": "encaminhamento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Redes de computadores",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 62,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Cláudio, um analista designado ao Tribunal Regional Federal, observou que, cotidianamente, durante o período noturno e ocasionalmente durante a manhã subsequente, um considerável volume de tráfego oneroso sobrecarrega a infraestrutura de rede do tribunal. Tal fenômeno tem origem no procedimento diário de backup, que abarca a totalidade dos dados do ambiente. Com vistas a mitigar esse problema, Cláudio propôs substituir o tipo de backup atual por um que grave exclusivamente os arquivos novos/modificados desde a última operação de backup, independentemente do tipo desse backup.\nAssim sendo, é adequado afirmar que o tipo de backup sugerido é o:",
+   "alternativas": {
+    "A": "full;",
+    "B": "clone;",
+    "C": "mirror;",
+    "D": "diferencial;",
+    "E": "incremental."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Banco de dados",
+   "subassunto": "Administração e transações",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 63,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A fim de tratar os riscos técnicos identificados nos ativos, a equipe de segurança do órgão SICRIT está implementando um processo para gestão das vulnerabilidades técnicas de acordo com a ABNT NBR ISO/IEC 27002:2022.\nPara realizar a identificação das vulnerabilidades, a equipe de segurança deve seguir a orientação de:",
+   "alternativas": {
+    "A": "analisar e verificar relatórios para determinar qual atividade de resposta e remediação é necessária;",
+    "B": "identificar os riscos associados e as ações a serem tomadas após a identificação da vulnerabilidade;",
+    "C": "testar e avaliar as atualizações antes de serem instaladas para assegurar que sejam eficazes;",
+    "D": "blindar sistemas vulneráveis contra ataques por meio da implantação de filtros de tráfego adequados;",
+    "E": "definir e estabelecer os cargos e responsabilidades associados ao processo de avaliação de risco de vulnerabilidade."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 64,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A equipe de gestão de riscos de um órgão está adequando o seu processo de tratamento de riscos à norma ABNT NBR ISO/IEC 27005:2023. Para tal, foi estabelecido um processo interativo que engloba as seguintes atividades:\nI. formular e selecionar opções de tratamento de riscos;\nII. avaliar se os riscos estão de acordo com o contexto do SGSI;\nIII. decidir sobre a aceitabilidade do risco residual;\nIV. identificar os riscos da organização;\nV. avaliar os riscos identificados.\nDentre as atividades acima, fazem parte do processo interativo de tratamento de riscos, segundo a ABNT NBR ISO/IEC 27005:2023, somente as atividades:",
+   "alternativas": {
+    "A": "I e III;",
+    "B": "II e IV;",
+    "C": "III e V;",
+    "D": "IV e V;",
+    "E": "I e IV."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 65,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A criptografia assimétrica utiliza um par de chaves para codificar e decodificar as mensagens trocadas entre o emissor e o receptor.\nSobre a criptografia assimétrica, é correto afirmar que:",
+   "alternativas": {
+    "A": "o texto cifrado pela chave pública somente poderá ser decifrado com a chave pública;",
+    "B": "o texto cifrado pela chave pública poderá ser decifrado com a chave privada;",
+    "C": "o texto cifrado pela chave privada somente poderá ser decifrado com a chave privada;",
+    "D": "a chave pública não deve ser compartilhada aleatoriamente, devendo ser compartilhada apenas com o receptor da mensagem;",
+    "E": "a chave privada não deve ser compartilhada aleatoriamente, devendo ser compartilhada apenas com o receptor da mensagem."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Criptografia e certificação digital",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 66,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Alguns computadores de uma rede segmentada de um órgão foram infectados por códigos maliciosos inseridos por um invasor que se utilizou das vulnerabilidades existentes no seu sistema operacional. Os códigos maliciosos não se propagam, mas permitem o retorno do invasor sempre que desejar e permitem a instalação de outros códigos maliciosos.\nO tipo de código malicioso que infectou os referidos computadores é um:",
+   "alternativas": {
+    "A": "BOT;",
+    "B": "spyware;",
+    "C": "backdoor;",
+    "D": "rootkit;",
+    "E": "vírus."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Desenvolvimento de software",
+   "subassunto": "Linguagens e programação",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 67,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um Centro de Operações de Segurança (Security Operations Center – SOC) foi instituído em um órgão para manter o seu ambiente de Tecnologia da Informação (TI) seguro, estável e controlado.\nUma das atribuições do SOC é monitorar os ativos, permitindo:",
+   "alternativas": {
+    "A": "executar ações previamente definidas para a manutenção de sua disponibilidade;",
+    "B": "identificar a causa raiz de lentidão e outros problemas que podem afetar o seu desempenho;",
+    "C": "enviar alertas para os responsáveis pelo tratamento de possíveis incidentes;",
+    "D": "correlacionar os dados coletados, identificando padrões anômalos de comportamento;",
+    "E": "cumprir os requisitos estabelecidos no SLA (Service Level Agreement)."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Assunto não classificado",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 68,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Uma estação de trabalho (ET) de um desenvolvedor foi infectada por um trojan (Cavalo de Troia) que instala códigos maliciosos que estão embutidos em seu próprio código.\nA ET do desenvolvedor foi infectada por um trojan do tipo:",
+   "alternativas": {
+    "A": "downloader;",
+    "B": "dropper;",
+    "C": "backdoor;",
+    "D": "destrutivo;",
+    "E": "spy."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 69,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "Um órgão contratou um profissional especialista em ethical hacking para identificar os riscos de ataques aos quais está sujeito. O profissional coletou inúmeras informações sobre os sistemas e ativos, utilizando ferramentas e engenharia social, para realizar testes de segurança e identificar as vulnerabilidades existentes.\nEsse procedimento de coleta de informação é conhecido como:",
+   "alternativas": {
+    "A": "footprinting;",
+    "B": "pen test;",
+    "C": "scanning;",
+    "D": "exploitation;",
+    "E": "forense digital."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Ataques e códigos maliciosos",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 70,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Conselho Nacional de Justiça (CNJ) instituiu a política pública para a governança e gestão de processo judicial eletrônico, integrando todos os tribunais do país com a criação da plataforma digital do Poder Judiciário brasileiro (PDPJ-Br). A PDPJ-Br provê aplicações, módulos e microsserviços por meio do serviço de computação em nuvem.\nO serviço de computação em nuvem da empresa XYZ foi contratado para hospedar a PDPJ-Br. No contrato firmado, a empresa XYZ se compromete a cumprir todos os preceitos da Lei Geral de Proteção de Dados Pessoais (LGPD) e atuar no limite das determinações do controlador de dados pessoais.\nSegundo a LGPD, a empresa XYZ exerce o papel de:",
+   "alternativas": {
+    "A": "operador;",
+    "B": "controlador;",
+    "C": "suboperador;",
+    "D": "agente de tratamento;",
+    "E": "encarregado pelo tratamento de dados pessoais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 71,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O Conselho Nacional de Justiça (CNJ) instituiu a política pública para a governança e gestão de processo judicial eletrônico, integrando todos os tribunais do país com a criação da plataforma digital do Poder Judiciário brasileiro (PDPJ-Br). Caso uma solução tecnológica integrada à PDPJ-Br adote decisão automatizada, o titular do dado pessoal terá direito a:",
+   "alternativas": {
+    "A": "requerer a anonimização de seus dados tratados por decisões automatizadas;",
+    "B": "revogar seu consentimento e requerer a eliminação de seus dados pessoais;",
+    "C": "requerer a portabilidade de seus dados para outra solução que não adote decisões automatizadas;",
+    "D": "requerer informações claras e adequadas a respeito dos critérios e dos procedimentos utilizados para a decisão automatizada;",
+    "E": "peticionar em relação a seus dados pessoais tratados de forma automatizada junto ao encarregado pelo tratamento de dados pessoais visando a bloquear a operação de tratamento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 72,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "A estratégia nacional de tecnologia da informação e comunicação do Poder Judiciário (ENTIC-JUD) preconiza que cada órgão do Poder Judiciário deve elaborar seu plano de gestão de continuidade de negócios.\nConsiderando os requisitos de um sistema de gestão de continuidade de negócios, os procedimentos estabelecidos no plano de gestão de continuidade de negócios devem ser:",
+   "alternativas": {
+    "A": "genéricos quanto às medidas a serem adotadas durante uma disrupção;",
+    "B": "efetivos, eliminando o impacto por meio da implementação de soluções apropriadas;",
+    "C": "capazes de avaliar a natureza e a extensão de uma disrupção e seu impacto potencial;",
+    "D": "flexíveis para responder às mudanças de condições internas e externas de uma disrupção;",
+    "E": "adequados, com foco em eventos que potencialmente demandem uma resposta formal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Segurança da informação",
+   "subassunto": "Gestão e normas de segurança",
+   "classificacao": "automatica"
+  },
+  {
+   "numero": 73,
+   "tipo": "multipla_escolha",
+   "textoApoio": null,
+   "enunciado": "O TRF1 realiza o tratamento de dados pessoais dos usuários dos serviços jurisdicionais, em especial, os dados registrados nos processos tramitados no sistema de processo judicial eletrônico (PJe).\nCaso um incidente de segurança comprometa a disponibilidade do sistema PJe, a Autoridade Nacional de Proteção de Dados deverá ser comunicada:",
+   "alternativas": {
+    "A": "em até três dias, após confirmada a indisponibilidade do sistema;",
+    "B": "imediatamente, pois o sistema armazena um grande volume de dados pessoais;",
+    "C": "imediatamente, se a ocorrência de violação de dados pessoais for confirmada;",
+    "D": "em até três dias úteis, se a ocorrência de violação de dados pessoais for confirmada e acarretar risco ou dano relevante aos titulares;",
+    "E": "em até três dias úteis, se a ocorrência de violação de dados pessoais for confirmada e o titular requerer a confirmação da existência de tratamento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "disciplina": "Tecnologia da Informação",
+   "assunto": "Proteção de dados e marcos legais",
+   "subassunto": null,
+   "classificacao": "automatica"
+  }
+ ]
+}
