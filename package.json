@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Plataforma de questões de concursos públicos com simulados e revisão espaçada",
   "engines": {
-    "node": ">=20.9"
+    "node": ">=22"
   },
   "scripts": {
     "dev": "next dev",

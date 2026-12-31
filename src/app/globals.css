@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "@fontsource-variable/archivo";
+@import "@fontsource-variable/literata";
+
+/*
+ * Cores tiradas do material de prova: papel branco, tinta azul de esferográfica
+ * e a linha rosada em que os cartões-resposta costumam ser impressos.
+ */
+@layer base {
+  :root {
+    color-scheme: light;
+    --fundo: #f2f4f8; --papel: #ffffff; --tinta: #141d38; --tinta2: #56617b; --linha: #d9dfea;
+    --caneta: #1f3fb8; --caneta-forte: #17318f; --sobre-caneta: #ffffff; --caneta-fraca: #e7ecfb;
+    --cartao: #d987a5; --cartao-fundo: #fdf3f7;
+    --certo: #0a7038; --certo-fundo: #e4f5ea; --errado: #b72b25; --errado-fundo: #fcebea; --aviso: #7a4f00; --aviso-fundo: #fdf2d8;
+    --acertos: #257de0; --erros: #f47230;
+  }
+  [data-tema="escuro"] {
+    color-scheme: dark;
+    --fundo: #121622; --papel: #1b2130; --tinta: #e9edf8; --tinta2: #a5afc7; --linha: #323b51;
+    --caneta: #96adff; --caneta-forte: #b4c5ff; --sobre-caneta: #101a3d; --caneta-fraca: #273259;
+    --cartao: #8d4d67; --cartao-fundo: #241f2f;
+    --certo: #63cf8d; --certo-fundo: #17342a; --errado: #ff9089; --errado-fundo: #3d2229; --aviso: #f3c566; --aviso-fundo: #382f1e;
+    --acertos: #338ced; --erros: #e76624;
+  }
+  @media (prefers-color-scheme: dark) {
+    [data-tema="sistema"] {
+      color-scheme: dark;
+      --fundo: #121622; --papel: #1b2130; --tinta: #e9edf8; --tinta2: #a5afc7; --linha: #323b51;
+      --caneta: #96adff; --caneta-forte: #b4c5ff; --sobre-caneta: #101a3d; --caneta-fraca: #273259;
+      --cartao: #8d4d67; --cartao-fundo: #241f2f;
+      --certo: #63cf8d; --certo-fundo: #17342a; --errado: #ff9089; --errado-fundo: #3d2229; --aviso: #f3c566; --aviso-fundo: #382f1e;
+      --acertos: #338ced; --erros: #e76624;
+    }
+  }
+  body { background: var(--fundo); color: var(--tinta); font-family: "Archivo Variable", system-ui, sans-serif; font-size: 0.9375rem; line-height: 1.5; }
+  h1, h2, h3 { text-wrap: balance; }
+  button, summary, label:has(input:not(:disabled)), select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2.5px solid var(--caneta); outline-offset: 2px; }
+  ::selection { background: var(--caneta); color: var(--sobre-caneta); }
+}
+
+@theme inline {
+  --color-fundo: var(--fundo); --color-papel: var(--papel); --color-tinta: var(--tinta); --color-tinta2: var(--tinta2); --color-linha: var(--linha);
+  --color-caneta: var(--caneta); --color-caneta-forte: var(--caneta-forte); --color-sobre-caneta: var(--sobre-caneta); --color-caneta-fraca: var(--caneta-fraca);
+  --color-cartao: var(--cartao); --color-cartao-fundo: var(--cartao-fundo);
+  --color-certo: var(--certo); --color-certo-fundo: var(--certo-fundo); --color-errado: var(--errado); --color-errado-fundo: var(--errado-fundo);
+  --color-aviso: var(--aviso); --color-aviso-fundo: var(--aviso-fundo);
+  --color-acertos: var(--acertos); --color-erros: var(--erros);
+  --font-prova: "Literata Variable", Georgia, serif;
+}
+
+@layer components {
+  .painel { background: var(--papel); border: 1px solid var(--linha); border-radius: 10px; }
+  .botao { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.5rem; padding: 0 1rem; border-radius: 7px; font-weight: 600; border: 1px solid transparent; white-space: nowrap; }
+  .botao:disabled { opacity: 0.55; }
+  .botao-principal { background: var(--caneta); color: var(--sobre-caneta); }
+  .botao-principal:hover:not(:disabled) { background: var(--caneta-forte); }
+  .botao-neutro { background: var(--papel); border-color: var(--linha); color: var(--tinta); }
+  .botao-neutro:hover:not(:disabled) { border-color: var(--tinta2); }
+  .botao-texto { color: var(--caneta); padding: 0 0.5rem; }
+  .botao-texto:hover:not(:disabled) { text-decoration: underline; }
+  .botao-perigo { background: var(--papel); border-color: var(--errado); color: var(--errado); }
+  .entrada { width: 100%; min-height: 2.5rem; padding: 0.45rem 0.75rem; border: 1px solid var(--linha); border-radius: 7px; background: var(--papel); color: var(--tinta); }
+  .entrada::placeholder { color: var(--tinta2); opacity: 0.85; }
+  .elo { color: var(--caneta); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .elo:hover { text-decoration-thickness: 2px; }
+
+  /* Bolha do cartão-resposta: vazia é impressa, marcada é preenchida a caneta. */
+  .bolha { display: inline-grid; place-items: center; flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%; border: 1.5px solid var(--cartao); background: var(--papel); color: var(--tinta); font-size: 0.8125rem; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; }
+  .bolha[data-estado="marcada"] { background: var(--caneta); border-color: var(--caneta); color: var(--sobre-caneta); }
+  .bolha[data-estado="certa"] { background: var(--certo); border-color: var(--certo); color: var(--papel); }
+  .bolha[data-estado="errada"] { background: var(--errado); border-color: var(--errado); color: var(--papel); }
+
+  .prova { font-family: var(--font-prova); font-size: 1.0625rem; line-height: 1.65; max-width: 72ch; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
