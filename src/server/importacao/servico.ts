@@ -152,3 +152,26 @@ export class Catalogo {
     return linha!.id;
   }
 }
+
+/** Edição feita na administração. Marca a classificação como manual. */
+export async function editarQuestao(id: number, q: Omit<QuestaoImportada, "numero" | "classificacao">) {
+  await db.transaction(async (tx) => {
+    const [antiga] = await tx.select().from(s.questoes).where(eq(s.questoes.id, id)).for("update");
+    if (!antiga) throw new ErroDeArquivo("Questão não encontrada.");
+    const cat = new Catalogo(tx);
+    const disciplinaId = await cat.disciplina(q.disciplina);
+    const assuntoId = await cat.assunto(disciplinaId, null, q.assunto ?? SEM_ASSUNTO);
+    const subassuntoId = q.subassunto ? await cat.assunto(disciplinaId, assuntoId, q.subassunto) : null;
+    const gabarito = q.anulada ? null : q.gabarito;
+    const reclassificada = disciplinaId !== antiga.disciplinaId || assuntoId !== antiga.assuntoId || subassuntoId !== antiga.subassuntoId;
+    await tx.update(s.questoes).set({
+      tipo: q.tipo, textoApoio: q.textoApoio, enunciado: q.enunciado, gabarito, anulada: q.anulada, desatualizada: q.desatualizada, alerta: q.alerta,
+      disciplinaId, assuntoId, subassuntoId, classificacao: reclassificada ? "manual" : antiga.classificacao, dificuldade: q.dificuldade,
+      comentario: q.comentario, comentarioFonte: q.comentarioFonte, atualizadaEm: new Date(),
+    }).where(eq(s.questoes.id, id));
+    await tx.delete(s.alternativas).where(eq(s.alternativas.questaoId, id));
+    const alts = Object.entries(q.alternativas).map(([letra, texto]) => ({ questaoId: id, letra, texto }));
+    if (alts.length) await tx.insert(s.alternativas).values(alts);
+    if (gabarito !== antiga.gabarito) await recorrigir(tx, id);
+  });
+}
