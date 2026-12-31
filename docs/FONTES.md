@@ -46,6 +46,12 @@ npm run db:semear
 - **ENEM (`yunger7/enem-api`)**: enunciados cortados, disciplinas trocadas e sem gabarito oficial para conferir. Também não é concurso público.
 - **`araujochavesjr/estudoquest`**: questões sem a prova de origem, com códigos típicos de um site de questões.
 
+## Antes de abrir o site ao público
+
+Isto não é orientação jurídica. Há decisões que não reconhecem proteção autoral a questões de prova (TJSP, Apelação 1112376-68.2021.8.26.0100, por maioria), mas elas não obrigam outros juízes, e não encontramos autorização da FGV. O risco maior está em **notícias, poemas e trechos de livros** reproduzidos nas questões, cujos direitos são de outros autores.
+
+Para um site público e gratuito, gere o acervo com `montar.ts … --sem-textos-de-terceiros` ou, com as questões já importadas, use `npm run retirar -- --textos-de-terceiros "Cadernos oficiais da FGV"`. A seleção é automática (`src/lib/terceiros.ts`) e pode deixar passar casos, como citações curtas. Para um site pago ou com anúncios, consulte um advogado e peça autorização à banca.
+
 ## Como ampliar
 
 Não encontramos base aberta, com licença clara, de questões de concursos de polícias. Copiar o acervo de sites de questões não é uma opção. Os caminhos são:

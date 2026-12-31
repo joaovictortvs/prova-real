@@ -15,7 +15,7 @@ export async function bancoDeRevisao(usuarioId: string, agora = new Date(), con:
     select v.assunto_id as "assuntoId", coalesce(pai.nome, a.nome) as assunto, case when pai.id is null then null else a.nome end as subassunto,
       d.id as "disciplinaId", d.nome as disciplina, v.dominio, v.facilidade, v.intervalo_dias as "intervaloDias", v.ultimo_erro_em as "ultimoErroEm", v.proxima_em as "proximaEm",
       coalesce(h.erros, 0)::int as erros, coalesce(h.acertos, 0)::int as acertos,
-      (select count(*)::int from questoes q where coalesce(q.subassunto_id, q.assunto_id) = v.assunto_id and not q.anulada and not q.desatualizada) as disponiveis
+      (select count(*)::int from questoes q where coalesce(q.subassunto_id, q.assunto_id) = v.assunto_id and not q.retirada and not q.anulada and not q.desatualizada) as disponiveis
     from revisoes v join assuntos a on a.id = v.assunto_id left join assuntos pai on pai.id = a.pai_id join disciplinas d on d.id = a.disciplina_id
     left join (select coalesce(q.subassunto_id, q.assunto_id) as aid, count(*) filter (where r.correta) as acertos, count(*) filter (where not r.correta) as erros
       from respostas r join questoes q on q.id = r.questao_id where r.usuario_id = ${usuarioId} group by 1) h on h.aid = v.assunto_id
@@ -40,7 +40,7 @@ export async function selecionarRevisao(con: Conexao, usuarioId: string, quantid
     select id from (
       select q.id, c.n, row_number() over (partition by c.assunto order by (u.correta is null) desc, u.correta asc, u.em asc, random()) as pos
       from (values ${valores}) as c(assunto, n)
-      join questoes q on coalesce(q.subassunto_id, q.assunto_id) = c.assunto and not q.anulada and not q.desatualizada
+      join questoes q on coalesce(q.subassunto_id, q.assunto_id) = c.assunto and not q.retirada and not q.anulada and not q.desatualizada
       left join lateral (select r.correta, r.em from respostas r where r.usuario_id = ${usuarioId} and r.questao_id = q.id order by r.em desc, r.id desc limit 1) u on true
     ) x where pos <= n order by random()`);
   return rows.map((r) => r.id);

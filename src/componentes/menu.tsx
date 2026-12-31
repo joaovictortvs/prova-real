@@ -39,7 +39,8 @@ export function Menu({ nome, admin, vencidas }: { nome: string; admin: boolean; 
             })}
           </ul>
         </nav>
-        <div className="mt-auto flex items-center justify-between gap-2 border-t border-linha px-3 pt-4">
+        <Link href="/fontes" className="mt-auto px-3 pb-3 text-sm text-tinta2 hover:underline">Fontes e direitos</Link>
+        <div className="flex items-center justify-between gap-2 border-t border-linha px-3 pt-4">
           <span className="truncate text-sm font-semibold">{nome}</span>
           <form action={sair}><button className="botao botao-texto !min-h-9 text-sm">Sair</button></form>
         </div>

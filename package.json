@@ -21,6 +21,7 @@
     "importar": "tsx scripts/importar.ts",
     "extrair:pdf": "tsx scripts/extrair-pdf.ts",
     "preparar:oab": "tsx scripts/oab/preparar.ts",
+    "retirar": "tsx scripts/retirar.ts",
     "admin": "tsx scripts/promover-admin.ts"
   },
   "dependencies": {

@@ -63,7 +63,7 @@ export type Analise = {
 export async function analisar(usuarioId: string): Promise<Analise> {
   const [grupos, { rows: inc }] = await Promise.all([
     desempenhoPor(usuarioId, "assunto"),
-    db.execute<{ id: number; n: number }>(sql`select coalesce(subassunto_id, assunto_id) as id, count(*)::int as n from questoes where not anulada group by 1`),
+    db.execute<{ id: number; n: number }>(sql`select coalesce(subassunto_id, assunto_id) as id, count(*)::int as n from questoes where not anulada and not retirada group by 1`),
   ]);
   const incidencia = new Map(inc.map((i) => [i.id, i.n]));
   const maior = Math.max(1, ...incidencia.values());
@@ -82,7 +82,7 @@ export async function historico(usuarioId: string, f: { resultado?: "acertos" | 
   const onde = sql`r.usuario_id = ${usuarioId} ${f.resultado === "acertos" ? sql`and r.correta` : f.resultado === "erros" ? sql`and not r.correta` : sql``} ${f.disciplina ? sql`and q.disciplina_id = ${f.disciplina}` : sql``}`;
   const [{ rows: [t] }, { rows }] = await Promise.all([
     db.execute<{ n: number }>(sql`select count(*)::int as n from respostas r join questoes q on q.id = r.questao_id where ${onde}`),
-    db.execute<LinhaHistorico>(sql`select r.id, r.questao_id as "questaoId", r.letra, r.correta, r.em, r.tempo_seg as "tempoSeg", r.origem, d.nome as disciplina, a.nome as assunto, b.sigla as banca, p.nome as prova, left(q.enunciado, 160) as trecho
+    db.execute<LinhaHistorico>(sql`select r.id, r.questao_id as "questaoId", r.letra, r.correta, r.em, r.tempo_seg as "tempoSeg", r.origem, d.nome as disciplina, a.nome as assunto, b.sigla as banca, p.nome as prova, case when q.retirada then 'Questão retirada do ar' else left(q.enunciado, 160) end as trecho
       from respostas r join ${DE} on q.id = r.questao_id where ${onde} order by r.em desc, r.id desc limit ${porPagina} offset ${(pagina - 1) * porPagina}`),
   ]);
   return { total: t!.n, linhas: rows };

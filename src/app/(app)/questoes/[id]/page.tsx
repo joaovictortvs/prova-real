@@ -13,7 +13,7 @@ export default async function PaginaQuestao({ params }: Props) {
   const u = await exigirUsuario();
   const { id } = await params;
   const [q] = /^\d{1,9}$/.test(id) ? await questoesPorId([Number(id)], u.id) : [];
-  if (!q) notFound();
+  if (!q || q.retirada) notFound();
   return (
     <>
       <Cabecalho titulo={`Questão Q${q.id}`}>

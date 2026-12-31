@@ -15,7 +15,7 @@ export class ErroDeEstudo extends Error {}
 export async function registrarResposta(tx: Tx, e: EntradaResposta): Promise<Correcao> {
   const agora = e.agora ?? new Date();
   const [q] = await tx.select().from(questoes).where(eq(questoes.id, e.questaoId));
-  if (!q) throw new ErroDeEstudo("Questão não encontrada.");
+  if (!q || (q.retirada && !e.simuladoId)) throw new ErroDeEstudo("Questão não encontrada.");
   const valida = q.tipo === "certo_errado" ? /^[CE]$/.test(e.letra)
     : (await tx.select({ l: alternativas.letra }).from(alternativas).where(and(eq(alternativas.questaoId, q.id), eq(alternativas.letra, e.letra)))).length === 1;
   if (!valida) throw new ErroDeEstudo("Escolha uma das alternativas da questão.");

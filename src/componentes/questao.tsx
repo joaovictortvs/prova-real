@@ -25,6 +25,7 @@ export function Origem({ q, posicao }: { q: Questao; posicao?: string }) {
         {q.classificacao === "automatica" && <span title="Disciplina ou assunto atribuídos por classificação automática. Pode haver erro."><Selo>Assunto automático</Selo></span>}
         {q.dificuldade && <Selo>{DIFICULDADES[q.dificuldade as keyof typeof DIFICULDADES]}</Selo>}
         {q.anulada && <Selo tom="aviso">Anulada</Selo>}
+        {q.retirada && <Selo tom="aviso">Retirada do ar</Selo>}
         {q.desatualizada && <Selo tom="aviso">Desatualizada</Selo>}
       </div>
       <p className="mt-1.5 text-tinta2">
@@ -42,7 +43,7 @@ const CERTO_ERRADO = [{ letra: "C", texto: "Certo" }, { letra: "E", texto: "Erra
  */
 export function Corpo({ q, escolha, aoEscolher, gabarito, travada }: { q: Questao; escolha: string | null; aoEscolher?: (l: string) => void; gabarito?: Gabarito | null; travada?: boolean }) {
   const opcoes = q.tipo === "certo_errado" ? CERTO_ERRADO : q.alternativas;
-  const fechada = !!gabarito || travada;
+  const fechada = !!gabarito || travada || q.retirada;
   return (
     <>
       {q.alerta && <p className="mb-4 rounded-lg bg-aviso-fundo px-3.5 py-2.5 text-sm font-medium text-aviso">{q.alerta}</p>}
@@ -83,6 +84,7 @@ export function Explicacao({ q, gabarito, children }: { q: Questao; gabarito: Ga
         <Link className="elo" href={`/questoes${paraUrl({ assunto: [q.subassuntoId ?? q.assuntoId], situacao: "nao_resolvidas" })}`}>Resolver outras deste assunto</Link>
         {q.urlProva && <a className="elo" href={q.urlProva} target="_blank" rel="noreferrer">Prova original</a>}
         {q.urlGabarito && <a className="elo" href={q.urlGabarito} target="_blank" rel="noreferrer">Gabarito original</a>}
+        <Link className="elo" href={`/fontes?questao=Q${q.id}#pedido`}>Pedir remoção</Link>
         {children}
       </div>
     </div>

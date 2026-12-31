@@ -162,3 +162,33 @@ test("sai, erra a senha, entra de novo e muda para o tema escuro no celular", as
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), rota).toBeLessThanOrEqual(0);
   }
 });
+
+test("pedido de remoção chega à administração e a questão sai do ar", async ({ page, browser }) => {
+  const { rows: [{ id }] } = await banco.query("select id from questoes where not retirada and not anulada and not desatualizada order by id desc limit 1");
+  const anonimo = await (await browser.newContext()).newPage();
+  const autora = `Autora ${randomUUID().slice(0, 8)}`;
+  await anonimo.goto(`/fontes?questao=Q${id}#pedido`);
+  await expect(anonimo.getByRole("textbox", { name: "Questões" })).toHaveValue(`Q${id}`);
+  await anonimo.getByLabel("Nome ou instituição").fill(autora);
+  await anonimo.getByLabel("E-mail para resposta").fill("autora@teste.dev");
+  await anonimo.getByLabel("Motivo").fill("Teste automatizado do canal de remoção.");
+  await anonimo.getByRole("button", { name: "Enviar pedido" }).click();
+  await expect(anonimo.getByText(/Pedido \d+ registrado/)).toBeVisible();
+  const email = await cadastrar(page);
+  await banco.query("update usuarios set papel = 'admin' where email = $1", [email]);
+  try {
+    await page.goto("/admin");
+    const item = page.getByRole("listitem").filter({ hasText: autora });
+    await item.getByRole("link", { name: `Q${id}` }).click();
+    await page.getByRole("button", { name: "Retirar do ar" }).click();
+    await expect(page.getByRole("button", { name: "Devolver ao ar" })).toBeVisible();
+    await page.goto(`/questoes/${id}`);
+    await expect(page.getByText("Página não encontrada")).toBeVisible();
+    await page.goto("/admin");
+    await item.getByRole("button", { name: "Marcar como resolvido" }).click();
+    await expect(item).toHaveCount(0);
+  } finally {
+    await banco.query("update questoes set retirada = false where id = $1", [id]);
+    await banco.query("delete from pedidos_remocao where nome = $1", [autora]);
+  }
+});

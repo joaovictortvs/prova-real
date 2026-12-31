@@ -1,11 +1,12 @@
 /**
  * Transforma a saída de extrair.py no formato de importação.
- * Uso: npx tsx scripts/fgv/montar.ts extraidas.json saida.json
+ * Uso: npx tsx scripts/fgv/montar.ts extraidas.json saida.json [--sem-textos-de-terceiros]
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { treinar, type Item } from "../oab/disciplinas";
 import { AREAS, classificarAssunto, REGRAS, SEM_ASSUNTO } from "../oab/taxonomia";
 import { REGRAS_GERAIS } from "./assuntos";
+import { temTextoDeTerceiros } from "../../src/lib/terceiros";
 
 type Extraida = { numero: number; secao: string | null; textoApoio: string | null; enunciado: string; alternativas: Record<string, string> };
 type Prova = { id: string; total: number; cabecalho: string | null; definitivo: boolean; data: string | null; gabarito: Record<string, string> | null; questoes: Extraida[] };
@@ -118,6 +119,12 @@ const lotes = provas.map((p, i) => {
     }),
   };
 }).filter((l) => l.questoes.length);
+// Versão para site público: sem notícias, poemas e trechos de livros reproduzidos nas questões.
+if (process.argv.includes("--sem-textos-de-terceiros")) {
+  const antes = lotes.reduce((s, l) => s + l.questoes.length, 0);
+  for (const l of lotes) l.questoes = l.questoes.filter((q) => !temTextoDeTerceiros(q));
+  console.log(`${antes - lotes.reduce((s, l) => s + l.questoes.length, 0)} questões com texto de terceiros ficaram de fora.`);
+}
 writeFileSync(process.argv[3]!, JSON.stringify(lotes, null, 1) + "\n");
 console.log({ provas: lotes.length, questoes: lotes.reduce((s, l) => s + l.questoes.length, 0), repetidas, precisaoClassificador: +(certos / total).toFixed(3), disciplinaPeloClassificador: automatica.n, semAssunto: semAssunto.n, anuladas: anuladas.n });
 console.log(Object.entries(cont).sort((a, b) => b[1] - a[1]));

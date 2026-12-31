@@ -61,6 +61,17 @@ npm run importar -- arquivo.json             # grava
 
 Também dá para enviar pela tela Administração. Formatos, modelo CSV e o conversor de PDF estão em [docs/FONTES.md](docs/FONTES.md).
 
+## Direitos sobre as questões
+
+A página pública `/fontes` mostra a origem de tudo, avisa que o site não tem vínculo com as bancas e recebe pedidos de remoção, que aparecem em Administração. Uma questão retirada do ar some de listas, filtros e simulados novos, mas as estatísticas de quem respondeu são mantidas.
+
+```bash
+npm run retirar -- Q12 Q340                                              # questões avulsas
+npm run retirar -- --textos-de-terceiros "Cadernos oficiais da FGV"      # notícias, poemas e trechos de livros
+```
+
+Acrescente `--devolver` para desfazer ou `--simular` para só contar. Leia as observações em [docs/FONTES.md](docs/FONTES.md) antes de abrir o site ao público.
+
 ## Testes
 
 ```bash

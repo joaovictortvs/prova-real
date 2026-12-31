@@ -36,13 +36,13 @@ export function condicoes(f: Filtros, usuarioId: string): SQL {
     f.situacao === "nao_resolvidas" ? sql`not ${respondida}` : f.situacao === "resolvidas" ? respondida
       : f.situacao === "acertei" ? sql`${ultima}` : f.situacao === "errei" ? sql`not ${ultima}` : undefined,
   ];
-  return sql.join([sql`true`, ...partes.filter((p) => p !== undefined)], sql` and `);
+  return sql.join([sql`not q.retirada`, ...partes.filter((p) => p !== undefined)], sql` and `);
 }
 
 export type Alternativa = { letra: string; texto: string };
 export type Questao = {
   id: number; numero: number; tipo: "multipla_escolha" | "certo_errado"; textoApoio: string | null; enunciado: string; alternativas: Alternativa[];
-  anulada: boolean; desatualizada: boolean; alerta: string | null; classificacao: "fonte" | "automatica" | "manual"; dificuldade: string | null;
+  retirada: boolean; anulada: boolean; desatualizada: boolean; alerta: string | null; classificacao: "fonte" | "automatica" | "manual"; dificuldade: string | null;
   disciplinaId: number; disciplina: string; assuntoId: number; assunto: string; subassuntoId: number | null; subassunto: string | null;
   banca: string; orgao: string; uf: string | null; concurso: string; prova: string; provaId: number; cargo: string | null; ano: number;
   urlProva: string | null; urlGabarito: string | null; gabaritoStatus: string | null;
@@ -51,12 +51,15 @@ export type Questao = {
 };
 export type Gabarito = { gabarito: string | null; comentario: string | null; comentarioFonte: string | null };
 
+const RETIRADA = "Esta questão foi retirada do ar. Sua resposta continua contando nas estatísticas.";
+
 /** Colunas públicas: gabarito e comentário ficam de fora de propósito. */
-const COLUNAS = (usuarioId: string) => sql`q.id, q.numero, q.tipo, q.texto_apoio as "textoApoio", q.enunciado, q.anulada, q.desatualizada, q.alerta, q.classificacao,
+const COLUNAS = (usuarioId: string) => sql`q.id, q.numero, q.tipo, q.retirada,
+  case when not q.retirada then q.texto_apoio end as "textoApoio", case when q.retirada then ${RETIRADA} else q.enunciado end as enunciado, q.anulada, q.desatualizada, q.alerta, q.classificacao,
   ${DIFICULDADE} as dificuldade, q.disciplina_id as "disciplinaId", d.nome as disciplina, q.assunto_id as "assuntoId", a.nome as assunto,
   q.subassunto_id as "subassuntoId", sa.nome as subassunto, b.sigla as banca, coalesce(o.sigla, o.nome) as orgao, o.uf, c.nome as concurso,
   p.nome as prova, p.id as "provaId", g.nome as cargo, p.ano, p.url_prova as "urlProva", p.url_gabarito as "urlGabarito", p.gabarito_status as "gabaritoStatus",
-  coalesce((select json_agg(json_build_object('letra', x.letra, 'texto', x.texto) order by x.letra) from alternativas x where x.questao_id = q.id), '[]') as alternativas,
+  coalesce((select json_agg(json_build_object('letra', x.letra, 'texto', x.texto) order by x.letra) from alternativas x where x.questao_id = q.id and not q.retirada), '[]') as alternativas,
   (select json_build_object('correta', r.correta, 'em', r.em) from respostas r where r.usuario_id = ${usuarioId} and r.questao_id = q.id order by r.em desc, r.id desc limit 1) as ultima`;
 
 export async function listarQuestoes(f: Filtros, usuarioId: string, pagina: number, porPagina: number) {
@@ -77,7 +80,7 @@ export async function questoesPorId(ids: number[], usuarioId: string): Promise<Q
 
 export async function gabaritos(ids: number[], con: Conexao = db): Promise<Map<number, Gabarito>> {
   if (!ids.length) return new Map();
-  const { rows } = await con.execute<Gabarito & { id: number }>(sql`select q.id, q.gabarito, q.comentario, q.comentario_fonte as "comentarioFonte" from questoes q where ${em(sql`q.id`, ids)}`);
+  const { rows } = await con.execute<Gabarito & { id: number }>(sql`select q.id, q.gabarito, case when not q.retirada then q.comentario end as comentario, q.comentario_fonte as "comentarioFonte" from questoes q where ${em(sql`q.id`, ids)}`);
   return new Map(rows.map(({ id, ...g }) => [id, g]));
 }
 
@@ -92,7 +95,7 @@ export type Opcoes = Record<"banca" | "categoria" | "orgao" | "uf" | "municipio"
 /** Opções dos filtros com a quantidade de questões de cada uma no banco. */
 export async function opcoesDeFiltro(): Promise<Opcoes> {
   const q = async (consulta: SQL) => (await db.execute<Opcao>(consulta)).rows;
-  const contagem = (chave: SQL) => sql`(select ${chave} as k, count(*)::int as n from questoes q join provas p on p.id = q.prova_id join concursos c on c.id = p.concurso_id join orgaos o on o.id = c.orgao_id group by 1)`;
+  const contagem = (chave: SQL) => sql`(select ${chave} as k, count(*)::int as n from questoes q join provas p on p.id = q.prova_id join concursos c on c.id = p.concurso_id join orgaos o on o.id = c.orgao_id where not q.retirada group by 1)`;
   const [banca, categoria, orgao, uf, municipio, concurso, prova, cargo, disciplina, assunto, anos] = await Promise.all([
     q(sql`select b.id::text as valor, b.sigla as rotulo, coalesce(k.n, 0) as n from bancas b left join ${contagem(sql`c.banca_id`)} k on k.k = b.id order by n desc, b.sigla`),
     q(sql`select k.k::text as valor, k.k::text as rotulo, k.n from ${contagem(sql`o.categoria`)} k`),
@@ -104,7 +107,7 @@ export async function opcoesDeFiltro(): Promise<Opcoes> {
     q(sql`select g.id::text as valor, g.nome as rotulo, k.n from cargos g join ${contagem(sql`p.cargo_id`)} k on k.k = g.id order by g.nome`),
     q(sql`select d.id::text as valor, d.nome as rotulo, coalesce(k.n, 0) as n from disciplinas d left join ${contagem(sql`q.disciplina_id`)} k on k.k = d.id order by d.nome`),
     q(sql`select a.id::text as valor, case when a.pai_id is null then a.nome else pai.nome || ' › ' || a.nome end as rotulo, k.n, a.disciplina_id::text as pai from assuntos a left join assuntos pai on pai.id = a.pai_id
-      join (select x.id as k, count(*)::int as n from questoes q join assuntos x on x.id in (q.assunto_id, q.subassunto_id) group by 1) k on k.k = a.id order by rotulo`),
+      join (select x.id as k, count(*)::int as n from questoes q join assuntos x on x.id in (q.assunto_id, q.subassunto_id) where not q.retirada group by 1) k on k.k = a.id order by rotulo`),
     db.execute<{ de: number; ate: number }>(sql`select coalesce(min(ano), 2010)::int as de, coalesce(max(ano), 2010)::int as ate from provas`),
   ]);
   return { banca, categoria, orgao, uf, municipio, concurso, prova, cargo, disciplina, assunto, anos: [anos.rows[0]!.de, anos.rows[0]!.ate] };

@@ -82,6 +82,8 @@ export const questoes = pgTable("questoes", {
   gabarito: char({ length: 1 }),
   anulada: boolean().notNull().default(false),
   desatualizada: boolean().notNull().default(false),
+  /** Fora do ar por pedido de titular ou decisão do administrador. O histórico de respostas é mantido. */
+  retirada: boolean().notNull().default(false),
   alerta: text(),
   disciplinaId: integer().notNull().references(() => disciplinas.id),
   assuntoId: integer().notNull().references(() => assuntos.id),
@@ -191,6 +193,11 @@ export const revisoes = pgTable("revisoes", {
   ultimoErroEm: instante().notNull(),
   adicionadoEm: instante().notNull().defaultNow(),
 }, (t) => [primaryKey({ columns: [t.usuarioId, t.assuntoId] }), index().on(t.usuarioId, t.proximaEm)]);
+
+export const pedidosRemocao = pgTable("pedidos_remocao", {
+  id: id(), nome: text().notNull(), email: text().notNull(), questoes: text().notNull(), motivo: text().notNull(),
+  em: instante().notNull().defaultNow(), resolvidoEm: instante(),
+});
 
 export const importacoes = pgTable("importacoes", {
   id: id(), usuarioId: uuid().references(() => usuarios.id, { onDelete: "set null" }),

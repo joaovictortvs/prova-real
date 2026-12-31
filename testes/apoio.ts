@@ -18,7 +18,7 @@ export const me = (numero: number, extra: Record<string, unknown> = {}) => ({
 export const ce = (numero: number, extra: Record<string, unknown> = {}) => ({ numero, tipo: "certo_errado", enunciado: `Item fictício ${numero}`, gabarito: "C", disciplina: "Direito Penal", assunto: "Assunto 1", ...extra });
 
 export async function limparBanco() {
-  await db.execute(sql`truncate fontes, bancas, estados, municipios, orgaos, concursos, cargos, provas, disciplinas, assuntos, questoes, usuarios, importacoes, tentativas_acesso restart identity cascade`);
+  await db.execute(sql`truncate fontes, bancas, estados, municipios, orgaos, concursos, cargos, provas, disciplinas, assuntos, questoes, usuarios, importacoes, tentativas_acesso, pedidos_remocao restart identity cascade`);
   await db.insert(estados).values([{ uf: "SP", nome: "São Paulo" }, { uf: "CE", nome: "Ceará" }]);
 }
 export async function criarUsuario(email = "a@teste.dev") {
