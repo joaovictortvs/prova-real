@@ -52,7 +52,7 @@ export function Corpo({ q, escolha, aoEscolher, gabarito, travada }: { q: Questa
           const estado = gabarito ? (certa ? "certa" : minha ? (gabarito.gabarito ? "errada" : "marcada") : undefined) : minha ? "marcada" : undefined;
           return (
             <label key={o.letra} className={`flex items-start gap-3 rounded-lg px-2.5 py-2 has-focus-visible:outline-2 has-focus-visible:outline-caneta ${certa ? "bg-certo-fundo" : estado === "errada" ? "bg-errado-fundo" : minha ? "bg-caneta-fraca" : fechada ? "" : "hover:bg-fundo"}`}>
-              <input type="radio" name={`q${q.id}`} value={o.letra} checked={minha} onChange={() => aoEscolher?.(o.letra)} className="sr-only" />
+              <input type="radio" name={`q${q.id}`} value={o.letra} checked={minha} {...(aoEscolher ? { onChange: () => aoEscolher(o.letra) } : { readOnly: true })} className="sr-only" />
               <span className="bolha mt-0.5" data-estado={estado} aria-hidden>{o.letra}</span>
               <span className="prova min-w-0 flex-1"><span className="sr-only">{o.letra}: </span>{o.texto}
                 {gabarito && certa && <span className="ml-2 font-sans text-sm font-bold text-certo">Gabarito</span>}

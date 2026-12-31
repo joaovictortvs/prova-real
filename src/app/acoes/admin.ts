@@ -1,6 +1,5 @@
 "use server";
 import { revalidatePath } from "next/cache";
-import { redirect } from "next/navigation";
 import { db, importacoes } from "@/db";
 import { exigirAdmin } from "@/server/contas/sessao";
 import { mensagens, questaoSchema } from "@/server/importacao/formato";
@@ -60,5 +59,5 @@ export async function cadastrarQuestao(_: Estado, fd: FormData): Promise<Estado>
   if (r.erros.length) return { erro: r.erros.map((e) => e.mensagem).join("; ") };
   revalidatePath("/admin");
   if (fd.get("depois") === "outra") return { ok: r.criadas ? "Questão cadastrada. Os dados da prova foram mantidos para a próxima." : "Já existia uma questão com esse número nesta prova. Ela foi atualizada." };
-  redirect("/admin/questoes");
+  return { destino: "/admin/questoes" };
 }

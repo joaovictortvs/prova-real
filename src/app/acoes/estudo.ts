@@ -1,7 +1,6 @@
 "use server";
 import { and, count, eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
-import { redirect } from "next/navigation";
 import { z } from "zod";
 import { db, filtrosSalvos } from "@/db";
 import { filtrosSchema, limpar, type Filtros } from "@/lib/filtros";
@@ -58,11 +57,9 @@ const novoSimulado = z.object({
   cronometro: z.enum(["nenhum", "progressivo", "regressivo"]), limiteMin: z.number({ error: "Informe o tempo limite em minutos." }).int().min(1, "O tempo limite mínimo é de 1 minuto.").max(600, "O tempo limite máximo é de 600 minutos.").optional(),
 }).refine((d) => d.distribuicao !== "por_disciplina" || Object.values(d.porDisciplina ?? {}).reduce((a, b) => a + b, 0) <= MAX_QUESTOES, `O limite é de ${MAX_QUESTOES} questões por simulado.`);
 
-export async function criarSimulado(dados: z.input<typeof novoSimulado>): Promise<Resultado> {
+export async function criarSimulado(dados: z.input<typeof novoSimulado>): Promise<Resultado<{ id: string }>> {
   const u = await exigirUsuario();
-  const r = await tentar(async () => criar(u.id, novoSimulado.parse(dados)));
-  if (r.erro !== undefined) return r;
-  redirect(`/simulados/${r.id}`);
+  return tentar(async () => criar(u.id, novoSimulado.parse(dados)));
 }
 const uuid = z.uuid();
 export async function salvarItem(simuladoId: string, questaoId: number, d: { letra?: string | null; marcada?: boolean; tempoSeg?: number }): Promise<Resultado> {
@@ -74,9 +71,7 @@ export async function salvarItem(simuladoId: string, questaoId: number, d: { let
 }
 export async function finalizarSimulado(id: string): Promise<Resultado> {
   const u = await exigirUsuario();
-  const r = await tentar(async () => { await finalizar(u.id, uuid.parse(id)); return {}; });
-  if (r.erro !== undefined) return r;
-  redirect(`/simulados/${id}/resultado`);
+  return tentar(async () => { await finalizar(u.id, uuid.parse(id)); return {}; });
 }
 export async function excluirSimulado(id: string): Promise<void> {
   const u = await exigirUsuario();

@@ -38,7 +38,7 @@ export type UsuarioAtual = NonNullable<Awaited<ReturnType<typeof lerSessao>>>;
 export const encerrarSessao = (token: string) => db.delete(sessoes).where(eq(sessoes.tokenHash, hashToken(token)));
 
 export async function cadastrar(d: { nome: string; email: string; senha: string }, ip: string) {
-  await verificarLimite([[`cadastro:${ip}`, 10]]);
+  await verificarLimite([[`cadastro:${ip}`, 30]]);
   await registrarTentativa([`cadastro:${ip}`]);
   if (await porEmail(d.email)) throw new ErroDeConta("Já existe uma conta com este e-mail. Entre ou recupere o acesso.");
   const senhaHash = await gerarHash(d.senha);

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState, useTransition } from "react";
 import { contar, criarSimulado } from "@/app/acoes/estudo";
 import { paraUrl, type Filtros } from "@/lib/filtros";
@@ -30,6 +31,7 @@ export function FormSimulado({ modo, opcoes, inicial, salvos, padroes, revisao }
   const [contagem, setContagem] = useState<Contagem | null>(null);
   const [erro, setErro] = useState<string | null>(null);
   const [pendente, iniciar] = useTransition();
+  const router = useRouter();
 
   const efetivo: Filtros = { ...f, desatualizadas: f.desatualizadas ?? (padroes.incluirDesatualizadas ? undefined : "nao") };
   const chave = JSON.stringify(efetivo);
@@ -46,13 +48,14 @@ export function FormSimulado({ modo, opcoes, inicial, salvos, padroes, revisao }
 
   const criar = () => iniciar(async () => {
     setErro(null);
-    const r = await criarSimulado({
+    let r: Awaited<ReturnType<typeof criarSimulado>>;
+    try { r = await criarSimulado({
       tipo: modo, titulo, filtros: efetivo, distribuicao: porDisc ? "por_disciplina" : modo === "aleatorio" ? "equilibrada" : "proporcional",
       quantidade: porDisc ? Math.max(1, totalPedido) : Number(quantidade || NaN),
       ...(porDisc ? { porDisciplina: Object.fromEntries(Object.entries(porDisciplina).map(([k, v]) => [k, Number(v) || 0])) } : {}),
-      cronometro: crono, ...(crono === "regressivo" ? { limiteMin: Number(limite || totalPedido * 3) } : {}),
-    });
-    if (r?.erro) setErro(r.erro);
+      cronometro: crono, ...(crono === "regressivo" ? { limiteMin: Number(limite || Math.min(600, totalPedido * 3)) } : {}),
+    }); } catch { setErro("Não foi possível criar o simulado. Verifique a conexão e tente de novo."); return; }
+    if (r.erro !== undefined) setErro(r.erro); else iniciar(() => router.push(`/simulados/${r.id}`));
   });
 
   return (

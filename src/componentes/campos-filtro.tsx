@@ -44,7 +44,7 @@ export function CamposFiltro({ opcoes, valor, aoMudar, incluirDesatualizadas = f
         {multi("orgao", "Órgão", orgaos)}
         {multi("uf", "Estado", opcoes.uf, "Brasil inteiro")}
         {multi("municipio", "Município", dentro(opcoes.municipio, lista("uf")))}
-        <div className="grid grid-cols-2 gap-3">{ano("anoDe", "De")}{ano("anoAte", "Até")}</div>
+        <div className="grid grid-cols-2 gap-3">{ano("anoDe", "Ano, de")}{ano("anoAte", "Ano, até")}</div>
       </div>
         <details open={["concurso", "prova", "cargo", "tipo", "dificuldade"].some((c) => lista(c as CampoLista).length) || !!valor.situacao || !!valor.comComentario || undefined}>
           <summary className="w-fit font-semibold text-caneta">Mais filtros</summary>

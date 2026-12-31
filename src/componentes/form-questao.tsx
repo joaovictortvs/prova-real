@@ -1,4 +1,5 @@
 "use client";
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 import type { Estado } from "@/app/acoes/contas";
 import { CATEGORIAS, DIFICULDADES, TIPOS } from "@/lib/rotulos";
@@ -15,6 +16,7 @@ export function FormQuestao({ acao, questao, sugestoes, nova }: { acao: (e: Esta
   const [enviando, setEnviando] = useState(false);
   const [tipo, setTipo] = useState(questao?.tipo ?? "multipla_escolha");
   const [versao, setVersao] = useState(0);
+  const router = useRouter();
   // Enviado à mão para não perder o que foi digitado quando há erro de validação.
   const enviar = async (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -22,10 +24,10 @@ export function FormQuestao({ acao, questao, sugestoes, nova }: { acao: (e: Esta
     setEnviando(true);
     try {
       const r = await acao({}, fd);
-      setEstado(r ?? {});
-      if (r?.ok && nova) setVersao((v) => v + 1);
-    } catch (erro) {
-      if ((erro as { digest?: string }).digest?.startsWith("NEXT_REDIRECT")) throw erro;
+      if (r.destino) { router.push(r.destino); return; }
+      setEstado(r);
+      if (r.ok && nova) setVersao((v) => v + 1);
+    } catch {
       setEstado({ erro: "Não foi possível salvar. Verifique a conexão e tente de novo." });
     } finally { setEnviando(false); }
   };

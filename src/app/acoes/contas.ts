@@ -5,7 +5,7 @@ import { enviarRecuperacao } from "@/server/contas/email";
 import * as contas from "@/server/contas/servico";
 import { abrirSessao, exigirUsuario, fecharSessao, ipDoCliente, tokenDaSessao } from "@/server/contas/sessao";
 
-export type Estado = { erro?: string; ok?: string; valores?: Record<string, string> };
+export type Estado = { erro?: string; ok?: string; valores?: Record<string, string>; destino?: string };
 const email = z.string().trim().max(254).pipe(z.email("Digite um e-mail válido, como nome@exemplo.com."));
 const senhaNova = z.string().min(8, "A senha precisa ter pelo menos 8 caracteres.").max(200, "A senha pode ter no máximo 200 caracteres.");
 

@@ -1,5 +1,6 @@
 "use client";
 import { Flag } from "lucide-react";
+import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, useTransition } from "react";
 import { finalizarSimulado, salvarItem } from "@/app/acoes/estudo";
 import { plural, relogio } from "@/lib/formato";
@@ -22,6 +23,7 @@ export function Prova({ id, titulo, questoes, itens: iniciais, cronometro, decor
   const dialogo = useRef<HTMLDialogElement>(null);
   const topo = useRef<HTMLDivElement>(null);
   const colher = useTempoDeEstudo();
+  const router = useRouter();
 
   const q = questoes[atual]!, item = itens[atual]!;
   const respondidas = itens.filter((i) => i.letra).length;
@@ -52,9 +54,13 @@ export function Prova({ id, titulo, questoes, itens: iniciais, cronometro, decor
   const finalizar = useCallback(() => iniciar(async () => {
     gravar(item.questaoId, {});
     await fila.current;
-    try { const r = await finalizarSimulado(id); if (r?.erro) setErro(r.erro); }
-    catch (e) { if ((e as { digest?: string }).digest?.startsWith("NEXT_REDIRECT")) throw e; setErro("Não foi possível finalizar. Verifique a conexão e tente de novo."); dialogo.current?.close(); }
-  }), [gravar, id, item.questaoId]);
+    try {
+      const r = await finalizarSimulado(id);
+      if (r.erro === undefined) { iniciar(() => router.replace(`/simulados/${id}/resultado`)); return; }
+      setErro(r.erro);
+    } catch { setErro("Não foi possível finalizar. Verifique a conexão e tente de novo."); }
+    dialogo.current?.close();
+  }), [gravar, id, item.questaoId, router]);
 
   return (
     <div ref={topo} className="scroll-mt-20">
