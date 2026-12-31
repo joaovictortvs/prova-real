@@ -16,9 +16,39 @@ Corpus [legal-nlp/oab-exams](https://github.com/legal-nlp/oab-exams), licença M
 
 Corrija qualquer campo em Administração, Editar questões. O que você reclassificar não é sobrescrito por novas importações automáticas.
 
+## Acervo adicional: cadernos da FGV
+
+3.530 questões de 80 provas de cargos de TI, de 40 concursos de 2021 a 2026. Além de Tecnologia da Informação (2.362), trazem Português (415), legislação, Raciocínio Lógico (125), Administração Pública e vários ramos do Direito.
+
+Os cadernos e gabaritos oficiais em PDF estão reunidos no repositório público [barbaradasilvadapper/T1-PLN](https://github.com/barbaradasilvadapper/T1-PLN), que os baixou do PCI Concursos. Nem a FGV nem aquele repositório declaram licença aberta. Por isso o resultado **não é publicado aqui** (`data/extras/` está no `.gitignore`), só o processo que o gera:
+
+```bash
+pip install pymupdf                      # e o pacote poppler-utils
+git clone --depth 1 https://github.com/barbaradasilvadapper/T1-PLN.git
+python3 scripts/fgv/extrair.py "T1-PLN/parte 1/dados/pdfs" extraidas.json
+python3 scripts/fgv/conferir.py extraidas.json "T1-PLN/parte 1/corpus"
+mkdir -p data/extras && npx tsx scripts/fgv/montar.ts extraidas.json data/extras/fgv.json
+npm run db:semear
+```
+
+| Dado | Confiança |
+| --- | --- |
+| Gabarito | Lido do PDF da banca, por cargo e tipo. 4.857 respostas comparadas com uma extração independente, sem divergência. 55 das 80 folhas são preliminares |
+| Texto | Extraído do PDF oficial. Mais de mil questões com figura, tabela, fórmula, sublinhado ou texto de apoio incompleto foram descartadas |
+| Disciplina | Título da seção do caderno. Em 185 questões, classificador com 90% de acerto em validação cruzada |
+| Assunto | Regras por palavras, precisão **não medida** |
+| Repetidas | 1.373 questões comuns a vários cargos aparecem só na primeira prova. "Ver a prova inteira" pode, portanto, não mostrar todas |
+
+15 das 95 provas ficaram de fora: o gabarito do cargo não pôde ser identificado com segurança ou o caderno não foi lido por completo.
+
+### Fontes avaliadas e recusadas
+
+- **ENEM (`yunger7/enem-api`)**: enunciados cortados, disciplinas trocadas e sem gabarito oficial para conferir. Também não é concurso público.
+- **`araujochavesjr/estudoquest`**: questões sem a prova de origem, com códigos típicos de um site de questões.
+
 ## Como ampliar
 
-Não encontramos base aberta, com licença clara, de questões de concursos de polícias, tribunais e prefeituras. Copiar o acervo de sites de questões não é uma opção. Os caminhos são:
+Não encontramos base aberta, com licença clara, de questões de concursos de polícias. Copiar o acervo de sites de questões não é uma opção. Os caminhos são:
 
 1. **Provas oficiais em PDF** publicadas pelas bancas (FGV, CEBRASPE, FCC, VUNESP e outras), com o conversor abaixo. Confira os termos de uso de cada banca antes de redistribuir.
 2. **Acervo licenciado** de um parceiro ou fornecedor, em JSON ou CSV.

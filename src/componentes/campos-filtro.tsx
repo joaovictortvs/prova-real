@@ -25,7 +25,7 @@ export function CamposFiltro({ opcoes, valor, aoMudar, incluirDesatualizadas = f
     const [de, ate] = opcoes.anos;
     return (
       <Campo rotulo={rotulo}>
-        <select className="entrada" value={valor[c] ?? ""} onChange={(e) => aoMudar({ ...valor, [c]: e.target.value ? Number(e.target.value) : undefined })}>
+        <select className="entrada !px-1.5" value={valor[c] ?? ""} onChange={(e) => aoMudar({ ...valor, [c]: e.target.value ? Number(e.target.value) : undefined })}>
           <option value="">Todos</option>
           {[...new Set([...Array.from({ length: Math.max(ate, new Date().getFullYear()) - Math.min(de, 2010) + 1 }, (_, i) => Math.max(ate, new Date().getFullYear()) - i), ...(valor[c] ? [valor[c]] : [])])].sort((a, b) => b - a).map((a) => <option key={a}>{a}</option>)}
         </select>

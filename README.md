@@ -15,7 +15,11 @@ Plataforma de estudo para concursos públicos: questões de provas reais com fil
 
 ## O que há no banco de questões
 
-**2.220 questões reais de 27 provas do Exame de Ordem (OAB), de 2010 a 2018**, com as 2.220 respostas conferidas com os gabaritos oficiais em PDF. Ainda **não há** questões de Polícia Civil, tribunais, prefeituras etc., nem de Português ou Matemática. Os filtros dessas áreas funcionam, mas mostram zero até que você importe provas. Leia [docs/FONTES.md](docs/FONTES.md).
+**2.220 questões reais de 27 provas do Exame de Ordem (OAB), de 2010 a 2018**, com as 2.220 respostas conferidas com os gabaritos oficiais em PDF. É o que vem no repositório.
+
+Há também um acervo adicional de **3.530 questões de 80 provas da FGV (2021 a 2026)**, de tribunais, Ministérios Públicos, assembleias, órgãos federais e prefeituras. Ele não está no repositório, porque a banca não declara licença aberta. Coloque os arquivos JSON em `data/extras/` e `npm run db:semear` os carrega junto.
+
+Ainda **não há** questões de Polícia Civil, Militar, Federal ou Rodoviária Federal. Leia [docs/FONTES.md](docs/FONTES.md).
 
 ## Como executar
 

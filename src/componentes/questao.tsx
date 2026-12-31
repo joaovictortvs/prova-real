@@ -7,8 +7,11 @@ import { Selo } from "./ui";
 
 export const caminhoAssunto = (q: Pick<Questao, "assunto" | "subassunto">) => (q.subassunto ? `${q.assunto} › ${q.subassunto}` : q.assunto);
 
+/** Trechos de código chegam com recuo em espaços fixos. */
+const CODIGO = /\u00a0{2}/;
+
 export function Texto({ children, className = "" }: { children: string; className?: string }) {
-  return <div className={`prova space-y-3 ${className}`}>{children.split(/\n{2,}/).map((p, i) => <p key={i} className="whitespace-pre-line">{p}</p>)}</div>;
+  return <div className={`prova space-y-3 ${className}`}>{children.split(/\n{2,}/).map((p, i) => <p key={i} className={`whitespace-pre-line ${CODIGO.test(p) ? "font-mono text-[0.9em]" : ""}`}>{p}</p>)}</div>;
 }
 
 export function Origem({ q, posicao }: { q: Questao; posicao?: string }) {
@@ -25,7 +28,7 @@ export function Origem({ q, posicao }: { q: Questao; posicao?: string }) {
         {q.desatualizada && <Selo tom="aviso">Desatualizada</Selo>}
       </div>
       <p className="mt-1.5 text-tinta2">
-        <strong className="font-semibold text-tinta">{q.banca}, {q.ano}.</strong> {q.prova}, {q.orgao}{q.uf ? `/${q.uf}` : ""}{q.cargo ? `, ${q.cargo}` : ""}, questão {q.numero}.
+        <strong className="font-semibold text-tinta">{q.banca}, {q.ano}.</strong> {q.prova}{q.prova.includes(q.orgao) ? "" : `, ${q.orgao}`}{q.uf ? ` (${q.uf})` : ""}{q.cargo && !q.prova.includes(q.cargo) ? `, ${q.cargo}` : ""}, questão {q.numero}.
       </p>
     </div>
   );
@@ -54,7 +57,7 @@ export function Corpo({ q, escolha, aoEscolher, gabarito, travada }: { q: Questa
             <label key={o.letra} className={`flex items-start gap-3 rounded-lg px-2.5 py-2 has-focus-visible:outline-2 has-focus-visible:outline-caneta ${certa ? "bg-certo-fundo" : estado === "errada" ? "bg-errado-fundo" : minha ? "bg-caneta-fraca" : fechada ? "" : "hover:bg-fundo"}`}>
               <input type="radio" name={`q${q.id}`} value={o.letra} checked={minha} {...(aoEscolher ? { onChange: () => aoEscolher(o.letra) } : { readOnly: true })} className="sr-only" />
               <span className="bolha mt-0.5" data-estado={estado} aria-hidden>{o.letra}</span>
-              <span className="prova min-w-0 flex-1"><span className="sr-only">{o.letra}: </span>{o.texto}
+              <span className={`prova min-w-0 flex-1 whitespace-pre-line ${CODIGO.test(o.texto) ? "font-mono !text-[0.95rem]" : ""}`}><span className="sr-only">{o.letra}: </span>{o.texto}
                 {gabarito && certa && <span className="ml-2 font-sans text-sm font-bold text-certo">Gabarito</span>}
                 {gabarito && minha && !certa && gabarito.gabarito && <span className="ml-2 font-sans text-sm font-bold text-errado">Sua resposta</span>}
               </span>
